@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T21:20:21.332Z",
+  "updatedAt": "2026-11-28T20:00:03.971Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -51961,6 +51961,816 @@
             ],
             "heatScore": 42,
             "publishedAt": "2026-11-26T16:01:50.000Z"
+          }
+        ]
+      }
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "updatedAt": "2026-11-28T20:00:03.971Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "224万粒药丸：迪拜海关协助挫败走私毒品运往非洲的企图",
+            "originalTitle": "2.24 million pills: Dubai Customs helps foil smuggling attempt of Africa-bound drugs",
+            "url": "https://www.khaleejtimes.com/uae/224-million-pills-dubai-customs-helps-foil-smuggling-attempt-africa-bound-drugs",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Voice Of Emirates",
+              "Khaleej Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-28T18:18:23.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "武装人员在索马里海岸劫持阿联酋货船，加剧外交紧张局势 - ABC新闻 - 最新消息、最新新闻和视频",
+            "originalTitle": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - ABC News - Breaking News, Latest News and Videos",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkY3SDRHTG9PVExpRmNIOGZnYTl2elZvalNxWFFmRmMzVnFoTkUzbjBmZ2pkN0V1S3BXaDFtVVd0YW9PaFhKa2kxd3hNV3ZZQzdWNG5WZi1qT3diV1g1TlV3Ymw2NDl1bUZ5czZnTkV1NERScWxqOUV4Tm96YVJ4V1FuX0RweUw5SjNNaDdMcUF4LXdOYi13MkRaWXJQSVE2XzNpcks4T1RneTFUY2p3NG14em9VenNzVGlFek0tcERpUlNtNDlEVWpUMnN6Z9IB0wFBVV95cUxPbWZnMGw3bkl2eTM1VjBScnNTSFYyXzdmT1JKWE5kUE5hODM3MkhfZEx3eXVueTUzVWppaFBkNWJ1LXRxS3lVRXVxbXdUdDBBSnZvWi0tR0paZWczNWNXWm01b3ZzVkpRdFduR0R6ZVdLRHE5Q2JlRmJsM0d2NUN3c09QQ01wV2NISkpQS1d5eEtZSFlRNUlrZHpFeTNicUhoQzhWNVBRT3RXR2FzX0ZCRWR2dnh6ZVB6SHowMGlEOWNTN0JLN3lfMzlPMW1TWEVBMXlN?oc=5",
+            "source": "Vartha Bharati",
+            "sources": [
+              "ABC News",
+              "Vartha Bharati",
+              "MailOnline",
+              "The Spec",
+              "Herald Bulletin",
+              "The Batesville Daily Guard",
+              "ABC News - Breaking News, Latest News and Videos"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-28T18:16:07.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "据报道，索马里海盗首次劫持了从也门驶出的阿联酋船只，安全官员表示。",
+            "originalTitle": "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
+            "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353",
+            "source": "Arab News",
+            "sources": [
+              "The Times of Israel",
+              "Arab News"
+            ],
+            "heatScore": 96,
+            "publishedAt": "2026-11-28T18:44:28.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "随着美国队在阿布扎比的希望破灭，Artemis队锁定总决赛席位 - 路透社",
+            "originalTitle": "Artemis book Grand Final berth as US hopes end in Abu Dhabi - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlV2TDN6R1FLMS1ReEY2Z21SeUpISFJBUUo0SzVfZGxHOTJfUkNwdlpHRFNxUkl5TVJBMjZEMGdheFBMZHlJN1FFakNPZmlQSEVkX0VEN1h3Qm42Z2x1VGJ5RnpGNV9BTE1OQU5YWFp3QU1xbi1sNDdHazZhTUxtQVRKNjg3NFlZVnJjS0tyYlh5c3RRdVlfTkJaUno?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Arab News",
+              "Reuters"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-11-28T16:53:30.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "科威特与阿联酋讨论地区局势发展以及保障科威特安全的措施",
+            "originalTitle": "Kuwait, UAE discuss regional developments, measures to safeguard Kuwait’s security",
+            "url": "https://c.newsnow.co.uk/A/1331000332?-15565:1965",
+            "source": "Syrian Arab News Agency",
+            "sources": [
+              "Syrian Arab News Agency"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-28T18:31:54.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋在扎耶德国际机场推出智能通道，以加快旅客离境速度",
+            "originalTitle": "UAE launches Smart Corridor at Zayed International Airport to speed up departures",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-smart-corridor-at-zayed-international-airport-to-speed-up-departures",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-28T17:54:42.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜首都队在ILT20第五赛季中让海湾巨人队遭遇首败",
+            "originalTitle": "Dubai Capitals hand Gulf Giants first defeat of ILT20 Season 5",
+            "url": "https://www.arabnews.com/cricket/dubai-capitals-hand-gulf-giants-first-defeat-of-ilt20-season-5-3014420",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T19:23:09.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋总统到穆罕默德·纳吉布家中拜访",
+            "originalTitle": "UAE President visits Mohammed Najeeb at his home",
+            "url": "https://c.newsnow.co.uk/A/1331002311?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T19:19:39.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋彩票公布中奖号码；3人各中5万迪拉姆",
+            "originalTitle": "UAE Lottery reveals winning numbers; 3 win Dh50,000 each",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-winning-numbers-november-28-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T18:00:08.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜风筝海滩的阿联酋国庆日飞行表演推迟举行",
+            "originalTitle": "UAE National Day air show at Dubai's Kite Beach postponed",
+            "url": "https://www.khaleejtimes.com/uae/eid-al-etihad/national-day-fursan-al-emarat-air-show-kite-beach-postponed",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T17:41:55.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "据报道，索马里海盗首次劫持了从也门驶出的阿联酋船只，安全官员表示。",
+            "originalTitle": "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
+            "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353",
+            "source": "Arab News",
+            "sources": [
+              "The Times of Israel",
+              "Arab News"
+            ],
+            "heatScore": 96,
+            "publishedAt": "2026-11-28T18:44:28.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "随着美国队在阿布扎比的希望破灭，Artemis队锁定总决赛席位 - 路透社",
+            "originalTitle": "Artemis book Grand Final berth as US hopes end in Abu Dhabi - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlV2TDN6R1FLMS1ReEY2Z21SeUpISFJBUUo0SzVfZGxHOTJfUkNwdlpHRFNxUkl5TVJBMjZEMGdheFBMZHlJN1FFakNPZmlQSEVkX0VEN1h3Qm42Z2x1VGJ5RnpGNV9BTE1OQU5YWFp3QU1xbi1sNDdHazZhTUxtQVRKNjg3NFlZVnJjS0tyYlh5c3RRdVlfTkJaUno?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Arab News",
+              "Reuters"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-11-28T16:53:30.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "科威特与阿联酋讨论地区局势发展以及保障科威特安全的措施",
+            "originalTitle": "Kuwait, UAE discuss regional developments, measures to safeguard Kuwait’s security",
+            "url": "https://c.newsnow.co.uk/A/1331000332?-15565:1965",
+            "source": "Syrian Arab News Agency",
+            "sources": [
+              "Syrian Arab News Agency"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-28T18:31:54.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜首都队在ILT20第五赛季中让海湾巨人队遭遇首败",
+            "originalTitle": "Dubai Capitals hand Gulf Giants first defeat of ILT20 Season 5",
+            "url": "https://www.arabnews.com/cricket/dubai-capitals-hand-gulf-giants-first-defeat-of-ilt20-season-5-3014420",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T19:23:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋总统到穆罕默德·纳吉布家中拜访",
+            "originalTitle": "UAE President visits Mohammed Najeeb at his home",
+            "url": "https://c.newsnow.co.uk/A/1331002311?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T19:19:39.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋彩票公布中奖号码；3人各中5万迪拉姆",
+            "originalTitle": "UAE Lottery reveals winning numbers; 3 win Dh50,000 each",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-winning-numbers-november-28-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T18:00:08.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜风筝海滩的阿联酋国庆日飞行表演推迟举行",
+            "originalTitle": "UAE National Day air show at Dubai's Kite Beach postponed",
+            "url": "https://www.khaleejtimes.com/uae/eid-al-etihad/national-day-fursan-al-emarat-air-show-kite-beach-postponed",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-28T17:41:55.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜RTA宣布11月29日学术城部分道路封闭",
+            "originalTitle": "Dubai RTA announces partial road closures in Academic City on Nov 29",
+            "url": "https://www.khaleejtimes.com/uae/transport/dubai-rta-partial-road-closure-academic-city-nov-29-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-11-28T17:18:38.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋3000万迪拉姆彩票：您的号码可能价值数百万",
+            "originalTitle": "Dh30m UAE Lottery: Your numbers could be worth millions",
+            "url": "https://c.newsnow.co.uk/A/1330998253?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-11-28T17:48:02.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋du在第55个国庆节（Eid Al Etihad）前夕推出55GB免费流量，年度套餐五折优惠",
+            "originalTitle": "UAE's du offers 55GB free data, 50% off yearly plans ahead of 55th Eid Al Etihad",
+            "url": "https://www.khaleejtimes.com/uae/eid-al-etihad/du-55gb-free-data-50-percent-off-yearly-plans",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-11-28T14:38:35.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "武装人员在索马里海岸劫持阿联酋货船，加剧外交紧张局势 - ABC新闻 - 最新消息、最新新闻和视频",
+            "originalTitle": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - ABC News - Breaking News, Latest News and Videos",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkY3SDRHTG9PVExpRmNIOGZnYTl2elZvalNxWFFmRmMzVnFoTkUzbjBmZ2pkN0V1S3BXaDFtVVd0YW9PaFhKa2kxd3hNV3ZZQzdWNG5WZi1qT3diV1g1TlV3Ymw2NDl1bUZ5czZnTkV1NERScWxqOUV4Tm96YVJ4V1FuX0RweUw5SjNNaDdMcUF4LXdOYi13MkRaWXJQSVE2XzNpcks4T1RneTFUY2p3NG14em9VenNzVGlFek0tcERpUlNtNDlEVWpUMnN6Z9IB0wFBVV95cUxPbWZnMGw3bkl2eTM1VjBScnNTSFYyXzdmT1JKWE5kUE5hODM3MkhfZEx3eXVueTUzVWppaFBkNWJ1LXRxS3lVRXVxbXdUdDBBSnZvWi0tR0paZWczNWNXWm01b3ZzVkpRdFduR0R6ZVdLRHE5Q2JlRmJsM0d2NUN3c09QQ01wV2NISkpQS1d5eEtZSFlRNUlrZHpFeTNicUhoQzhWNVBRT3RXR2FzX0ZCRWR2dnh6ZVB6SHowMGlEOWNTN0JLN3lfMzlPMW1TWEVBMXlN?oc=5",
+            "source": "Vartha Bharati",
+            "sources": [
+              "ABC News",
+              "Vartha Bharati",
+              "MailOnline",
+              "The Spec",
+              "Herald Bulletin",
+              "The Batesville Daily Guard",
+              "ABC News - Breaking News, Latest News and Videos"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-28T18:16:07.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋外交部长在袭击事件后致电科威特外交部长 - Wisevoter",
+            "originalTitle": "UAE Foreign Minister Calls Kuwait Counterpart After Attack - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXVfOGc1aHZKcG95YXNRUnowYnUtbjFtMW52bGZIQWYzS1p4RFBvOVBuSjBUeVc5a3A4UHBJVDJtelZlZENRa3JNWHVoaFJ1Y0hRM0pqS09TOVlWTE93a3VHT3ducGYwR0pCdGNOaGRYSUFOY3hRczdodjlCR251cHRlVDd0MUtUZFhwRXBR?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-28T19:38:48.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿卜杜拉·本·扎耶德与科威特外交部长通电话 - 阿拉伯联合酋长国外交部",
+            "originalTitle": "Abdullah bin Zayed holds phone call with Kuwaiti Foreign Minister - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzRMcUo5OGNOSW55dTdsWFphVTl5UlRsRzBHTnlGRklwTWdraXdfc0hIVU13V3p2aDNGaW40emlkMTA5WTd4YV80bVZnSDNzN3RaelczNTd2SzJZbnNkSjhaQkJDMTZMenJ6VEZNQnZHSm9pUkhZbXUzNTd3YXAyY0xhekwtVTA?oc=5",
+            "source": "وزارة الخارجية الإماراتية",
+            "sources": [
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-28T19:24:47.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋货船在索马里海域遭劫持，正值外交紧张局势升级之际——《印度时报》",
+            "originalTitle": "UAE-owned cargo ship hijacked off Somalia as diplomatic tensions escalate - The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1kxZm5PTW50SWhpOUw3WlExWEtuY05TclExR3VubWZkLWlPc2xvRHZtT3VPQU1FNkdSQXF4ZVhnQ0sxZVJUTmZDV3Nic09YekNoSVljMFUxZFg3eml5RF9kSzZ6OVAzeTEzUlhMVThJc25rTThGY2I0WmdubXIxSlZMUGZkb3FZZ2tKbTFSUElFd3BrbThyRkNCSXcyRTdqaFQ1X19YQ05PTHRXWmpmcF9pamhfV184Umhual9ITHlpRXJmenU3aTFXTFlaanl1RDF6Nl9ETVQtSEN5TFE3VmJwdDZUVE4x0gHuAUFVX3lxTE11RnVJZVczT0dubGZpejZaQ0dzQW10YWJRRjlnUUNSZWNyTEtTNkxaMGRhRUxyUHZPcUxRSVVhNzczSjJ3X3lLRWxXTjhrTWNaaHVpODM4U2lwUlFQMzVnUk5uZ21GZFpPWlJXVWlfSjZtd040bjVSUUVFTWRWMmZTbEJYa0hLaFZTd1h1bE5COGNvbHdhalZocEd5TGhBUEdXcEFPQkNiS0VhZFhKX0FqM0IwZTBFcVo5T1dmQk5ScDU4V1dlMDMydGE2QWdKSjFVT3pmLWx1LXZMZkxsekRUOWRIc0ZjQ0V0TVBEdUE?oc=5",
+            "source": "The Times of India",
+            "sources": [
+              "The Times of India"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-28T17:43:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "拉夫罗夫将与阿联酋的关系称为多极世界合作的典范——《阿拉伯周刊》",
+            "originalTitle": "Lavrov casts UAE ties as model for cooperation in a multipolar world - The Arab Weekly",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3BqREFjYTZONjZVN2NBYS1vZ0FpMm94bWIycW5CZmRvaXZoVk9RVDUzR1ZtQUEwN0hyR0hDTl9tcm5KYVlwTkJ4TVhQenI1WlNSczFrLVd5WXR0ZVdxbmR1Rm9Xdk43ekVxTUUzcUpCUVNodG1sVDRyeVl4aWhIMzBqbFV4VTFIQWc?oc=5",
+            "source": "The Arab Weekly",
+            "sources": [
+              "The Arab Weekly"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-28T13:52:47.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "CPTPP将就阿联酋、印度尼西亚和菲律宾的加入展开谈判 - 路透社",
+            "originalTitle": "CPTPP to start talks on accession of UAE, Indonesia, Philippines - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzJxUHRkS0RuMzBfZl9ZMnZ6UkR0eEpONEo1NXIxd2dxbkRVWU1TZWRieTJvM1Ayam00X0lZclJTVzVUY21uUXAyell4MWFjM0ZULUFZT0dmWkpIMEhQX3pnMjByUG1mMEVFRVFOTlJxZWwzbDV0N2JYWXdHbWxmZ2FsSllRbWJoSXdvcjlEa2x6a0hCN1VZR0RXanV3Qks0bkFEcEFpN0dMZEk?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-11-27T09:25:22.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "学院参加阿联酋高等教育峰会 - 《阿曼观察家报》",
+            "originalTitle": "College takes part in higher ed summit in UAE - Oman Observer",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1BQMDJOVkFOVXhCSzJNbEhMeG1hSGowQ2tNT0RJUW5JeDZ3bTJydzF6T3lUZHdRRGhidGtzSldaQmM0emVSOUgyd1NXY0NMTVJkbkg3VlRmU21HaTJoUGRFbGlGZ3dUaHJsU2pQSlJuZnp2Q3BpUmlJZURVbnp6UzJ4SE51WURma1NGUUh2RkhBU1E2Wmljcm130gFaQVVfeXFMTnVjaGh1aDVQMEZNaXVyQjA5V1djdkZINEpQX25mTGo0eXktQU1KVVZlXzV1dEotMnl5QVF1WVNHeTYtU1VkUHYyYmxzNXI5R0hVVXFLdEY0MmpR?oc=5",
+            "source": "Oman Observer",
+            "sources": [
+              "Oman Observer"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-11-28T16:40:20.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "俄罗斯与阿联酋庆祝建立外交关系55周年 - Wisevoter",
+            "originalTitle": "Russia, UAE Mark 55 Years of Diplomatic Ties - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR05wb3hQcHYxZFRmcXotUkxkWUNYb1NHVGEwOEp0UXlQTnFreFNGLV9hM2JLNW9JdUM1WlBiSy1ISEEwSHNUT0cyR2d0eUt5c01nTUIxZHVSSEVRbEZkWE5nTXByZVJDUlRubVF2T1A2TTFEMjU2bkNnR2l1RUhVOXpaUFVCZw?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-28T11:23:11.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "塞舌尔与阿拉伯联合酋长国（阿联酋）在第25届印度洋区域合作联盟（IORA）部长理事会期间举行双边会晤 - Africa.com",
+            "originalTitle": "Seychelles and United Arab Emirates (UAE) hold bilateral meeting on the margins of the 25th IORA Council of Ministers - Africa.com",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOVFzTVZMQ2dIcjh6MlMtTVdUazNOWkk1SzNHOEtFOWplWUdiNWxGMHc5VE5yeUxrNFZfUHVnb0tGX29KdVJXaThiMmg1QlluOFd3N3FqeDNDNWNYa0pEQ1k2ZDMwZkFaSUphT0VzVXVabW5KVkExUjdobmhNNzBGN0l3R0Eya21odkRrME02UDJDVlJodEE1WmNyZG1Dbkp3YXQzaTBTNllOUDBnTnFmaHBhSVNlM2tHQVR0ZDdlLUVpN1BCSjlfSWE4Z1JmdDE1dThCTg?oc=5",
+            "source": "Africa.com",
+            "sources": [
+              "Africa.com"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-11-28T08:44:04.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "曹操出行与哈伊马角酋长国交通局签署协议；自动驾驶出租车试点测试将在阿联酋启动 - Gasgoo",
+            "originalTitle": "CaoCao Signs Agreement with Ras Al Khaimah Transport Authority; Robotaxi Pilot Tests to Launch in UAE - Gasgoo",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQa2M2TWJmUkRjSDB0TGRCdGU0TXRLQ1Z4UE9nWGJTX3JENm8wLTVIY0FQSU5yeWV2bkJGMU5OdDVnYkR1eUR6VnlhLUdvb1I0MFUwc0VnNnBhVzFDTjM4LURYMUJoQjNZa1VpWkprcVExb3liU2RfbHNua3N6a3BLTFotTjQzRUNNSnVELTRtb0tMcnNBY2FSbWlQcnRBb3pxaTdUYkpkckszTkpSYjJfOE5DekUzVGxGNUpobE9SbENmQnltMHlYc2lReVU3X1hVQnVCV0hiR0Q3V043OVpGcGMzaTV3Z2pxak9tc1M4dFd5cEpf?oc=5",
+            "source": "Gasgoo",
+            "sources": [
+              "Gasgoo"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-11-28T05:43:28.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "224万粒药丸：迪拜海关协助挫败走私毒品运往非洲的企图",
+            "originalTitle": "2.24 million pills: Dubai Customs helps foil smuggling attempt of Africa-bound drugs",
+            "url": "https://www.khaleejtimes.com/uae/224-million-pills-dubai-customs-helps-foil-smuggling-attempt-africa-bound-drugs",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Voice Of Emirates",
+              "Khaleej Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-28T18:18:23.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋在扎耶德国际机场推出智能通道，以加快旅客离境速度",
+            "originalTitle": "UAE launches Smart Corridor at Zayed International Airport to speed up departures",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-smart-corridor-at-zayed-international-airport-to-speed-up-departures",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-28T17:54:42.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比机场推出无闸门护照查验",
+            "originalTitle": "Abu Dhabi airport launches gate-free passport controls",
+            "url": "https://c.newsnow.co.uk/A/1331001475?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-11-28T18:59:11.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿治曼财政部推出新系统",
+            "originalTitle": "Ajman Finance Department launches new system",
+            "url": "https://c.newsnow.co.uk/A/1331000935?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-11-28T18:48:53.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋人权机构在10月漏油事件后视察沿海地区",
+            "originalTitle": "UAE's human rights institution visits coastal sites after October oil spill",
+            "url": "https://www.khaleejtimes.com/uae/human-rights-institution-visits-coastal-sites-after-october-oil-spill",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-11-28T16:19:05.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋人权机构评估对10月漏油事件的应对措施",
+            "originalTitle": "UAE rights body assesses response to October oil spill",
+            "url": "https://c.newsnow.co.uk/A/1330992563?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-11-28T15:45:43.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋国庆节：工人们将在40个地点的庆祝活动中赢得包括汽车在内的奖品",
+            "originalTitle": "Eid Al Etihad: Workers to win prizes, including car, at celebrations across 40 locations",
+            "url": "https://www.khaleejtimes.com/uae/eid-al-etihad/national-day-workers-win-prizes-car-celebrations-40-locations",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-11-28T12:13:44.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "受海湾地区供应中断担忧影响，油价上涨提振阿联酋股市 - 路透社",
+            "originalTitle": "Oil gains lift UAE stocks amid Gulf supply disruption fears - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnFmTFlSRjMzQmVwcXRuVW9udDhWUXptaTV2VmFMdE1nWFhEamg5SjZTT0Q3dW00XzlsTzZqSldBQ1RPWWtTU0tCYm11VHVMVURFZWZ0alFmWEdqME1hNTcwVmpON3RMVlpDaHo3Y001bE1zU0kyNHpWWDI2NWlXQ2FUWlRIVV95MlVjc19EeEF0Q1RnM3RZbXhEeUp4aWFmTGZvZTlOcWJ3V2dpSXZVY0lWUQ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-11-27T12:15:42.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "首日比赛激烈，黑马队几乎无缘阿布扎比决赛",
+            "originalTitle": "Tough Opening Day Leaves Black Foils All But Out Of Abu Dhabi Final",
+            "url": "https://c.newsnow.co.uk/A/1330997510?-15565:1965",
+            "source": "Scoop",
+            "sources": [
+              "Scoop"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-11-28T17:30:59.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "中东战争：阿联酋居民今天需要了解的5件事（2026年11月28日） - 海湾新闻",
+            "originalTitle": "Middle East war: 5 things UAE residents need to know today (Nov 28, 2026) - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnNMN3lTTERQbWNLZmR6LVA5YmhMelYwY2xiVldQT29LcHpLYm1IV250YUVFVkVRMXFGSGRwMnowMk1oSk1uS3RHRzd2ZXVUcE8yUGZWN1E5Yk9jUE5Sbkt6akttMEZXMXUxUkdRTTNCT3h6OTJjZW44UG9DTWV2dlI1bzRyQm5zR3F6enlESW5meUZ4djJyOE1QZTB3ZjdVb2FvN2hhVGRRQdIBugFBVV95cUxOd2xNbl9Iajd4OWJoZWtQUXhETkdLb3hZRW9xUkZQemdxTVJTbFZKNmsxM0xRVzhlUmJEVTc0WEhCSV8tYWhTY0dhSzhBcGhDd1VvSHlrUjVfNVJENmxEZGRsM1FYX3E0RjBSMGc3dWlZaEJfaXBROE9yNzFqdUYyT2xMUWlxdWdKd0pxalhMTmtmWHJzbkMyVV9PY0ZHQ21YcmxkSkJBRUwxWW5KVjVmUFYxV1BHUGdXdFE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-11-28T15:10:21.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "DefenseAI携100多名工程师团队正式在阿联酋开展业务",
+            "originalTitle": "DefenseAI officially launches operations in UAE with team of over 100 engineers",
+            "url": "https://www.khaleejtimes.com/uae/defenseai-officially-launches-operations-in-uae-with-team-of-over-100-engineers",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-28T10:28:49.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋居民最新消息：地区紧张局势、麦加协议和霍尔木兹海峡僵局 - 《海湾新闻》",
+            "originalTitle": "UAE residents' update: Regional tensions, Mecca pact and Hormuz standoff - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWXBuVlpqYzZMNGlVVE5NZlJRWkNIOS1YRmVPamtGYXdlQ0Jfb21BSTc4Y3JRZU9HUG1nYnNSeHlWNFFfQ1dGb0tjbVRsakMyWWVUUE5pVmJYVDlmbWxBVjd6cnlZRHN3X0FNNFE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-11-28T07:10:56.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋周末指南：哪里可以观看烟花、无人机表演和空中表演 - 《海湾新闻》",
+            "originalTitle": "UAE weekend guide: Where to watch fireworks, drone shows and air displays - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFU2SmQzcGM1a2pPVmRjY1lsc05LTTFFUDQ3UHRJbVJ5dVRwckRkSEtRb1ZNODVRYmM5YUtrX3ZRQjVnMDRub20xVWpqeE9rZGdIWTRST2h1WkVXTlgzelJoNUtxQ01ic3JRY1FnWHRhNFNMeVR6N3JmbWhCSlVEaVpQYUVsLVFJZUJZZ0doc2NQTnRoeTFaNWw1dlh5eVRpbEl2NEE2LTM3Sm1CRTdCSUdOVU1QMDJEbWfSAcwBQVVfeXFMTXVhZTYyTWZvWVQ0dHA1emlpcUxyREJiT29MUkVjZkNINmg3Ty1XVHRUUTl2cnA1ZmdjMlp0dHRBZ1J1ODhOVW9OQWZtY2FlTV9UeUJ1VU53c1A2ZHY4b0R1RXZmUDQ0dzlISXhQVGd5VTJOQmxOdk4xVkJNYm9mSzRrcWFxQ29Kb083YXNwUE91MFFwRW1nbHBYdnBJMExCMnNnVDdFZFRkZ1NJR1J6bUltd3RTV2EwQVBSMmxWejdRQzNROG1qckNkd0U4?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-11-28T06:47:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿卜杜拉酋长殿下谴责伊朗对科威特的无人机袭击 - Dubai Eye 103.8",
+            "originalTitle": "H.H. Sheikh Abdullah condemns Iranian drone attack on Kuwait - Dubai Eye 103.8",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVBlU09xcTB1VnlXLU5qdEJmRjZlS2Q3QXBwakg4QVdtdDFCVXdsYTViNzBtRmd6UG1rUjRzakFrS3dPeGZrVHZJc2c0TEIyRnl2Zk53NTNQXzQtUXpEZ3V5Z0Rab1VxSzY3cFF3aUdJazd3ek5BY0hXTFVoRktTVnFET29NM1JvZ3Vna3J2amplWkh6ZGp2NGVLckJzc0s0YXc?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-28T19:54:12.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋居民最新消息：美伊紧张局势、科威特袭击事件、沙特炼油厂遭袭和航班中断 - 《海湾新闻》",
+            "originalTitle": "UAE residents' update: US-Iran tensions, Kuwait attack, Saudi refinery strike and flight disruptions - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWUh6cVBnbW1MRC03azJIdW1yamlqR1IwY0RPSW9oc3JfcjVMeWo1QzVkT2VIbXlWQnpWZW5uRXNmb1pSZDBlNkV2QktxTWRKYmc2cmxsS3BOLUU0MWRud3FpTEw3ZXZaWTAzLTZOTmFDd19HUE5UWVBPTzE0Yk00R3JacUxfYWhRUkw0cEsyT0F2S1lZM0t0SDJJdE5OaTdpZm9uU3FMVUF3SU1aa2xrN0d6dUg5TlBUY3liXzNwN0tOV2dTdVg2T3VrcF9md0ZjdGdEWjlRQdIB6gFBVV95cUxPRlE3bDZDN3VVRmNwY3FoTjZwM0hnRW9NMHNjdW9iZVRLakZGY09VOGxlNUNCTmxodTctMks5Y3Yxdi1DbjVOdlJ3dnczOGxRZ2lSd0tGV09EWDNVV3I0RjhZQ0dWNEFwOHdtdUNwSkhubGFabGV1WmtDRjUxVGxTTjIzdzA0eUFXTmMwT3FkZlVtdHB5VFJGRnI1SlUtS0kzc2oxUG4xbzMxLV9jQlpIWjVQbnRsOGFtY3paMWtDNVBIeEtNeFFfN0UwaEMtWHJ4WVFzUU9WVG1JUjYyVl9HOVlfWWhLVnNRTnc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-11-27T07:46:11.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "在阿联酋哪里可以观看第55个国庆日的烟花和无人机表演 - 《海湾新闻》",
+            "originalTitle": "Where to watch fireworks and drone shows in the UAE for the 55th National Day - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0M0bThyN2J0ejZJeG41bVh5VTZ3eEZpVXJfbkRIN2pxWFI1a0dYVGFSU1ctM21ob0NwOWRjRndCTUZLUUNkc2JsSmx4SjZnU015Rm1BQ2Y5a2hUUG0xb3pKM1ZQbkp2S25MRTBrajFtU1JfQTRqVFF5VHB5VGJaRFJrVFJ4WG90dmYyMHYyWEFHcThUazRpTHB6d0Y4MGF3VzlCVEdhQzNhOXUwemNVTE14U1FLZUUweU5NRNIBzAFBVV95cUxQRFl0OGJQd1RpOE5uTGJ2d3ZyZW1sTktIbzJrMEh1OEd0V2FubVN5RzdfZlBaNTA3Nm1NdWF1M2NnYkZEZ1lOTGFBUnNsTFZ0bjFxSVpSU3BZTUdYY0c4UUhSWmNLaHhmdWVERDlvSGplMzF2R2NEOE1wT21zdUkwNmpnOFVURkQ1OEtVdDUyWC1KNm5DXzNadmhVWFdHbDRwZkhMRmlIN0xwb2JCZG5VN29pRVJsM3dpYTA1ZmVGSDNtYmRkR0NNWG5xU3o?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-27T08:11:50.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋成立国防人工智能公司，用于国防行动 — 《国家报》- UA.NEWS",
+            "originalTitle": "defenseAI company for defense operations launched in UAE — The National - UA.NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0dPdm9aenRfOTRCdGJSMUR0ajhVTGE4UEhTRkk0OG5jWmZjeXJmVXFpRHV4elJ6YlR2LXNvWHJxZUxCYkJzem9WRThxSURKcTBOZVpRbXZLWXhSZXk1dXBEbXNrQm4xMi1ZQkxSbXZCRGlqclRqXzEtZU1xUk9KSTZ3S0RpUWRmeENwLWVaczcxa0c4ZGFGdDVRX1BrSnZLRE5vSEc3TEUxbEk?oc=5",
+            "source": "UA.NEWS",
+            "sources": [
+              "UA.NEWS"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-28T13:13:04.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿布扎比媒体办公室称，阿布扎比沙赫油田大火系无人机袭击所致 - EnergyNow.com",
+            "originalTitle": "Fire at Abu Dhabi Shah Oil Field Caused by Drone Attack, Abu Dhabi Media Office Says - EnergyNow.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkN3QXgtckxxR2tTMG44TXZ5OGhRLWZRcEIxc3pVY0ZPemxSV0xJN3BiR1NXYTRvVTV4U2g4azlVVU1zOC1CS3Z1cTFTX0lsbHJzQjJtbnB4TklfSWQ5Wmg3TUtFS092RmJ1NjZ4d2RNc3RnSmphNzFRNWZxLUdaR1BvQWFZbjZfbU9DcUd6TkE2SUxULUtMTGJiaFlpNmo4YkJCbjREUV9fZl9lMXdFeTFzZVI?oc=5",
+            "source": "EnergyNow.com",
+            "sources": [
+              "EnergyNow.com"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-28T12:41:13.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋投资量子技术。其国防工业将从中获得哪些益处？- Defence24.com",
+            "originalTitle": "The UAE invests in quantum technology. What does its defence industry stand to gain? - Defence24.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW54Wktnb1lnYWJ5aTZmTjF0bkhPRnZQdVhGSHgyd2JRdXJ2YmxXR0FYRU9CUjFRU0NkR21rQm53OVRyNGpwV2tjZTJXSnViSU56VzVqajNqOFBFTnFMRW5PeTlpa2FCa0pMcE5iWVZjOGlOMDFDQVBianJqUHNIMVlPYUxIUm9KeWhuUkNTd1J1a093UFRyX2FJaHNXNHRFWm92WVVvRnFJZXFpeTR4aktLWQ?oc=5",
+            "source": "Defence24.com",
+            "sources": [
+              "Defence24.com"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-28T07:00:02.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿治曼爆红的漂浮船舶视频幕后之人是谁？认识这位来自喀拉拉邦、现居迪拜的摄影师 - 《海湾新闻》",
+            "originalTitle": "Who is the man behind Ajman’s viral floating ship video? Meet the Dubai-based photographer from Kerala - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWG84Smc0V2tZeFVKY1pfekI2NXNfMFZFMkh2NWRFQmFsaU95X1JrbmoybHdQS2Zkak5wWUZVejZYVnFRYjBBSnI3UkJxbHRNU3ZZQ3ZQNG8zTkhWajhzcmFFTnFCdnd2SUxJM2NFUkpBZFo1aHBnM2RfRDNXSlpLMjBIZ2lxcFI1TzAtLWJYczl2OVh5V1BkZzZDamJ6ZHc3Nkk2dWJxNnZUdFZGMEI1UXhTM0RxQnpidWZDQkNGRDk0X2RvcUMtQ2lQYWZCYjc2c3ZqZU9WTnNUUjY10gHvAUFVX3lxTFBkcG1tX2pEUmJnTzdORkV2ZnBLTV9TeDdyY2otRjV1Z1JMSHVUMWhZWVRBTUtZLXNGdzVzc0pjLXVzcmNwRWJvQV9ISGNCeFhoUjFJdjFxQ25wY2c0NDRGaG5kd05maUpMcG9MSGRGOFlzSnJ0TzJ3QXQzOGFmWHBYZkZ3Z2wxWEcyNndRLWhIZHNWb1gxZFlMZHpObkxhaGNZMUpLRGZoTjdqMGdUZF9XSTFtd1JJRTJPSFdlbDNOcVVMczJwNnlnZC1RRlQtbXF0ZFVKNUtwRFoyN1dGU2p6dDBEV1ZEMXNOaHduc3Nr?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-28T09:27:12.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "“超现实”：阿联酋摄影师回忆起拍摄“漂浮船舶”爆款视频的时刻 - 《海湾时报》",
+            "originalTitle": "'Surreal': UAE-based photographer recalls moment he took viral video of 'floating ships' - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWJLSzltYXFRUmc5RmU3S1k1aC1VWnRFLU5BeUs4SDJZWU1WSjFBb2x0RU5ucFRzV3B0YVZRTzBjOVVpYU1MSWc1ZGh6TFlBYjNwa3YyQjUzQ2l6VDc3YzZfMDNRT1JUNUhNSGUzdHpjclh4TDdIYWhaN0s0Wlg2XzJ1bmtOaEhyaEw4dWdGQzU4aE9Ua1hJQ1FSaw?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-28T09:09:51.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋“漂浮的船”：迪拜摄影师的视频走红，船只似乎在阿治曼附近漂浮——《海湾新闻》",
+            "originalTitle": "'Floating ship' off UAE: Ship appears to hover off Ajman as Dubai photographer's video goes viral - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWI5Q05sMVZ1TmNjZUxseWIxcmFpZF82NTUtWDV1d2J0VVppSWxXaWRCbGVyZnItZ25vNFZRX0pDZ2VRbGVtamRhOXRUUElEVzlUelk4bHh0bE9ORExRdE1YdXZQZmJQV08yYkJyNUJ5cHFOY1laUEdvdWh2ZkdUSUh4ZWxVdHlKS3RwcnBHN3NyOG9BaXNIc05wNkpXVzMyYkdWaXhsS0tGNldab2FxLTFlRGdrSmPSAcoBQVVfeXFMTVBJeEZmYmExV3dJdHVNWjh0YVRDN3kybHAyd25WN1VKWmhUbGZ3VDQzRXQ1WUF5RWxpeE8tQkNIZ0ZjdXNwTlgxWkFrQXhKRVVNTF8zYi1rQjNkVzRpVnpLTVhqMk1BQjRDajNzLVhFc3BIOGFDUW1LRTB3NS0yNW53dWFjdS16dGw0NDBCZkFOQWlNZGRta1hESEV2WjVuZ0Z1Sl91SkdqYVFwRnFFcTNPZkpJVzVPcFIyNjNQNXY0SVY5SGwwWkh2QQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-11-28T01:59:25.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Atif Aslam在迪拜演唱会上演唱《Dhurandhar 2》歌曲《Jaan Se Guzarte Hain》，爆款视频赢得粉丝喜爱 | 观看 - ABP Live英文版",
+            "originalTitle": "Atif Aslam Sings Dhurandhar 2 Song Jaan Se Guzarte Hain At Dubai Concert, Viral Video Wins Fans Over | WATCH - ABP Live English",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWG1YLTNCWEQ5VW53b0tlNUJZUkt2bnUzLXVJNExjdlM5NEZjVVhuVHhNTS10bmNBZ0VoMXZGeFJaVjlPYklQMHFCRzlmQlE0MWpZZnpRRGxVczB0TGlORlRheVRoT0d2V3RKN3BpeFVTRUR6TGFYUE45S2lFMkVUOGxoeVd1VGJ2dEZ4YmgyZWFrM2QwMUh6RW9OQ0d0QXdabGo3S19Mc1hWNXlLdFlmOFJjS0FlVTBRX0MwUUhKdzRfZUJkcS00NHRSWnNBM3pDekRtdXpuaGVseDNmaDRuNjcyUUZoejhBMFpEOWVmWFhxQW1MVW9v0gH8AUFVX3lxTE9PTVZSMmhvVzZiVWNVamRTRlRQX2FZRVhjb21BQkRSY0JYVksxWi1qc2VpMGNRNHBjNUpLSEUyRjZvZVlMeng3YjFKelgtd3RSUTBOM3FWWWZMeVkxdjRENGx5cVR6eUNKZW9mSGtVQi1wSzdOaDJ2RGJVRE5ETk0wSUlObnR5NDhKVHh1SmVJN1dqbkM5dTM1VnpQNm1BV3JETERjMU13bzNRQTdiNFNiaWVFN0RSTFZ6QjlHSzlDUGtDVkQwcVBpQVBFUWRpNm5ETlhyMnNOeFdtOE9VUzVBTWtNeGFOU2F0ZngtdkdmbGc0alM0cno2N1pXYw?oc=5",
+            "source": "ABP Live English",
+            "sources": [
+              "ABP Live English",
+              "India.com"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-11-28T07:55:51.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Atif Aslam在迪拜的演唱会爆红，他演唱了Ranveer Singh的歌曲《Dhurandhar: The Revenge》——IndulgExpress",
+            "originalTitle": "Atif Aslam's Dubai concert goes viral as he sings Ranveer Singh's Dhurandhar: The Revenge track - IndulgExpress",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUjdZMDI4aHROaTZxNkQxRlBJbkozdHFZQTlyWVFOOXFKNXBMb25NMnExdnFaTWJfaHNhYmczQjJJNkFUbVUyd0QxQk9ZbzRVSVUzdDMta2d2ejMzWFBUWjlhS3Y3UFZVUG54T01QRG9nRDdkYk1HOV91dEd2TWxnektKSmJPU2p3dkFDMFd0M2c3cktzWUlkYVZGd09HN29Lbm8wRkdVV3ROZzRvdGVVb09pVy03cVQ3bFUxNVYtVEhFMDMtOG1XN01aSnhmQndKcWwwc2VqM090cWU4amNhZ2Nic29VdExfQW5z0gH4AUFVX3lxTE1LeEprQ05pTFo3bmp4clRzTXV4Z1JQb2Vxc3AtMC1VVlJCRXgwQnFKZThFTjhqSzhFaU1IUmZNTmVNU2FMR0dEYVZCQm1aWnNPb09vQS0xRXpINVEtcE5LZUNnUEYyTENGQlY4UWNOVVY4Q0xCMC1aT081aVhOTUlEc0xpelNiNEhTcUVUaGRycE1XdDU2czF0Q204TFBYbjJRc2FmRE9FbXNSenc3MHF5dDBoMkxQcDB1QXYxdGR0WF9PUDBlVERyOVczZmFmd3ltNENNamFjektqSmdOVGtfc0JhYUFucTJCdnE3Sy1MMDA3dHppS0pU?oc=5",
+            "source": "IndulgExpress",
+            "sources": [
+              "IndulgExpress"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-28T07:08:50.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "迪拜男子历时5年的会见王储Sheikh Hamdan的夙愿终于得到令人暖心的回应（视频） - Asianet Newsable",
+            "originalTitle": "Dubai Man's 5-Year Mission To Meet Crown Prince Sheikh Hamdan Finally Gets A Heartwarming Response (WATCH) - Asianet Newsable",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdTFoZVNSWS1GWDFzUHlyZ3U4bGdnVF9EWFBqeF83Y2g5cXNmcXJPX3d3c2NDU3pIX0M0RUNJOURERW9qVU5mX1h2UmhEdDVYSDdSSmZrcEc0VEFsQ0NaYVhvckRrZWpEWUpRck5qVWRTN2FCOTRYZzYtMWY1Z0g5ekVVZVc3dEJoR01iM1VZLTB1UjhDZWxQSEdzU2pBdU5ZeGtQWU1MVGIyVXdvTDliSUZ0VjZvQ3Y5OFRzUDloU0duWTl3SmNtYlEyRXJpRllWVVdIbHpTVmxnVzJxTHM4NnFJczJOQWZvcmtkVVdBODNKd0XSAfgBQVVfeXFMTmVqUGZYUlB6S01IOVYxQVlRRE1iQVJLQ2xYRnFjV3ZScHRPaUhzUml4R0NQOTFpUHpSN1V4S1RiUi10RGx4NlpYSzRYRWNDblowUEVIX3FvVmJJNV9Jdi1GOXpYRDRENllwaVdaY3phOUh1dHpmUVhweG5leE92dnVoakFYU205cEtCRFI4c2RwaXROY1hHUXBHM0xxV0o1NGJqbnZBYXZNOXBlaVhqZmJ0eVhfNmxEYXpPRU1Ocm5TS2tOcWJlN3UwWGtON2NBSVhIUDRNaUxVQjBmUEhXdHE0TFQyWlA4OVM0N3NSczNRZFU3QUQ3TXI?oc=5",
+            "source": "Asianet Newsable",
+            "sources": [
+              "Asianet Newsable"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-28T11:42:51.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "爆款：阿提夫·阿斯拉姆在迪拜演唱会上演唱杜兰达尔的《Jaan Se Guzarte Hain》——《今日印度》",
+            "originalTitle": "Viral: Atif Aslam sings Dhurandhar's Jaan Se Guzarte Hain at Dubai concert - India Today",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWWZGc2FGbG1xT3Y2S0dQNHp2RHVIVERlckVxams5YUxDUVBYVlRVMVZPREJ5SzVxaHVaYVR0SDIzSHdUcFdzamRiMkNXclFsRGpVN20ycmsxZkxWeFFXRFVvaXhpdWNiRkp5UDM5ZHhCTm8yV2hvV0ZFcUl0b1JqTkdaM29GOURRU1Q5SmdLMUhyNHVsVE1ac202OUUyVUdPaFdhckxUNGpjR1drTUJxcmxtWHhrTEFzZGlWZF9feldZMnRXT19GTzB3ZDVScW1BZXN5NDhrbFlMNnFTZzBtd0FOS0tzTUJfNVBqVkJnbXVNZkhTWnJpYTZ5THcyVkHSAYQCQVVfeXFMTnpoOTdua0NyVEtva2FTeHFJVExfR3hmcWtQb0dZRUxmTUU5MGJ2aEZQZWZmcUFXWG5jQ05la3kxdXFuTHVDSENVYTZIWTg4V0xCMTVyZk02VFR3VTFGdGZHWEtfdFJZekJWUkNfcFNFOE1iVFFCdlJoNzZBVDZzNklyN29lOEZvU3JBbXdCU0FiZ001NWFoclc1cngyakVkRk4tY00yS2RVUW9iTTdFWTNITmtWLXNwRV94OWw5MGpULW9WNnZsdG9UWFVCOXBEajNhZklwMXJlRTdDV1d5LTFMOHRkSzYtcEppbjcxc0U4SVFHLVlaYXBuSjhoeGdfbUw5X2k?oc=5",
+            "source": "India Today",
+            "sources": [
+              "India Today"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-28T07:43:43.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Atif Aslam在迪拜演唱会上演唱Ranveer Singh的《Dhurandhar》歌曲，视频爆红 - NDTV",
+            "originalTitle": "Atif Aslam Performs Ranveer Singh's Dhurandhar Song At Dubai Concert, Video Goes Viral - NDTV",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTVwQ3dlZjFVVXE4ZWg0ZWk4UVhZa1ljb3NqZzF2cnpWWXk3SXBham91WnZya2dsY3U3Zjg1U1pOTjlDUUZVdV9UeEd1dC1Yck9qcEdvY1YzM2pBRGdsc2FtX2hsdUNvZGdNY21leW9uN0NIaE9vX0sweE9ocVlzaU9RRGtGSHlhMDhEcmlKQ0d1SklEejJBZTlnU28yUHFFdktTOUFRbEpxdUlnRVlBalhCLS12SUNVQXJVbzQ1SWszb09NMzJB0gHPAUFVX3lxTE5SQlVKRFRTMmhJWWtXLWxFSi1XeS1XOHRTeUxVNk4yaWViRDBOTV9QcVNwUDJfaWNmSXBIa1FEb2VSamhZLXY0QUQ0TUNrRlRGeF9FWEI3UEpkN0stelpvdXhob2NBZXQ3bDl1bmhEbVphN0U3THotby1TM2Vza1ZfTDV1dGw1a1A0MU1zaUFZcmw3cDh0R1N6NGU4MEI3MFBrUWRVWGhvcUhFeHBtRnRWMlJfbEZfWEUyUkFuYzAwM081dVdmMmhVQjJGZE1kcw?oc=5",
+            "source": "NDTV",
+            "sources": [
+              "NDTV"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-28T06:14:46.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "巴基斯坦歌手阿提夫·阿斯拉姆在迪拜演唱会上演唱了杜兰达尔的《Jaan Se Guzarte Hain》。网友表示：“这……”——《经济时报》",
+            "originalTitle": "Pakistani singer Atif Aslam performs Dhurandhar's Jaan Se Guzarte Hain at Dubai concert. Netizens say, 'It - The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQcGtrOFVDOUE5VE9XX3pkRmVqRUUtWmVJenVOSDJ6dDdpbjN4SDJ5U1VzZHBobW5qQnNlV004YzltY3pmMC1sbkx6RkF3dzQ3ckpMSG9FTDVIcElyVGZaWHEzX3VRUkNzTVNtMDlWakJjeFlnT3pTVENiV1NRZjdWY0hZMklMN1dEOHdWanppWHBaV3BfSVdTTHpiQWxiRkphWVV5Z2NkYTZEal82LUJQUHZCQ2ZyeDRmWVFJU2hMNURGLVc3aFdlMXNJNVhUU2JSQWNjYWdTd3lvRlFJa1RYNWFaWmg4M3VKRVpqdm5JR01ZMHZHelFWdGN1T3dhRXFYQVdJS1dmblAwWWpwX1BuVU5pd21tWW1kcVNaSFItUndCR2tkTWNLOVd4cmdwZThMTG5GeXcxUVluOEF50gHCAkFVX3lxTFByZVk4d2xFM3VpaVVqY1Rpa0RKalNlZ2JobmhIc08zY2ZhVUpDNWRBV0Y5VEZZOEhZTi1hWDVTYS1qajBlTlU5ZGRlS2lOd2NVbWFMTlVoWjRfeV84ODJBb2hMeUtHNmg5a0FOaUd5M29zb3BlV0tKZ290ZkJsX2dIeENsbzBVcFFzS1JSWHVZelF3VzhBaVlRbHNrWWYtWHBvNEx4ekZ4alVYWDA3SUJZWWpSa2NQOTNBeHI3VnBORTdTOVFnNElMbzItZnJMN1I2QUkzY1d2S0JBQlc0YXp3RWREbHVQQ3VvYV83YUd1bHROam9vRFR4cHVKZTFsSnVoODhOVGNBZ3FacFRHaTdQTVJUZ3VrZkRUNWFia21LTDdCTlZuY1FrWmhRNGlmSUYwbHZjcnROUU5IS2N1VFJFSGc?oc=5",
+            "source": "The Economic Times",
+            "sources": [
+              "The Economic Times"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-11-28T08:48:51.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜法院判令向在阿布扎比车祸中永久残疾的外卖司机赔偿75万迪拉姆 | 热点新闻 - 印度斯坦时报",
+            "originalTitle": "Dubai court awards Dh750,000 to delivery driver left permanently disabled in Abu Dhabi crash | Trending - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDNyWGRmdjFCYkZxNmV2SHMwaGF5VWJ5OWw0bGFYMnZuVWRkbm44VWc3U1dMQ1JuNkR0ekVfRE1NQkVTMkxWMFBkd2JyMzBTLVlySXVOZlJmS0doTUUtS25QcDFaQTl3b0FETnFqcDhQMWkyTjA4WmdvSk0zSGFmV1o2bnBxZS14ZWVIOE5YQkY1SEp6X29yTnlHcE1XWk44cTEzbDJpN1VIY0dyZlZQMWVQQ3pKelZJTjJLY3pyZHJFb3JqU2RhX00zWVJMdmJldHFpWXlINk1BUGU1SEV4VUd4aGVKLWhl0gHuAUFVX3lxTE9WTUNNbm9GVHNobTVNREVxNkxqUjFWZ21JaWg5NWlJVVQwTHluMVRIRUs3Q0Y1NWFMQUdMeXA2SjNBSVFtdUFEeUdQYjdGLVJDSnk3a1FWX3ZWbUtZQ29aRl80RlRjVW42WjBud3RjSmZ0VHpYaFlnR0dYSFR1blFndE5wQ3JpY1M3SHhvdDc1TkxzM0dnc1NjMkNiZ1lDT1VNUXN2T0JYX3hSTXhkSWxuVG40U3B2dHd1cmkzb2VSbktObTBSRzdjQ203WFFzTXJkd01zczZPb3BuaFdmUWtqWllNOHpnRzZQRl9NLXc?oc=5",
+            "source": "Hindustan Times",
+            "sources": [
+              "Hindustan Times"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-11-28T08:31:17.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "中国成立全国学会，旨在促进科技伦理和负责任的创新 - www.uaebarq.ae",
+            "originalTitle": "الصين تؤسس جمعية وطنية لتعزيز أخلاقيات العلوم والتكنولوجيا والابتكار المسؤول - www.uaebarq.ae",
+            "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOdF95WEROSFRZQW95OFF2S3RMOHAzVVNGLVNwNVh3SktvcFhXWkwxc0Z4V0lNbXFzS3JUTXR2WF9wNVp3VHlrVEQyblZCM1djYnEtOTN1T2xhQnI2dFJhdE1NTGMyVUhyRjZINTlPYUJDc1Z3ZHRUaHNqU29EWDY3N1dPRWdJTVhVNmhWelZKMG94SEJycmVFYTNFU0NLcC1ER3Q3WThLNXNMWEdVMnROVVhmYldtd0k3OHZTR2hUZjVaYkNqYlFJaGJWazhVVFNzNGExNWRKaE0wMExiSVVFWVRiV2o2T1p0T1NkS3picElacXJ6WGFFVFRIZTNRcVlpX28yamNIUUNBeGdiNTk3bUt1SVhNcXNRZlNOQ2xWblk4VDh4cjB0VTNQZE1jNnlkVXNXUEh2S2ZtUVZZM0hsYlp4M3ZFMW1KQ2ZVVERoZi13NjV0aXc?oc=5",
+            "source": "www.uaebarq.ae",
+            "sources": [
+              "www.uaebarq.ae"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-28T09:25:46.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "中国证券股份有限公司在迪拜国际金融中心设立代表处，以加强其在中东的投资 - 金融科技门户网站",
+            "originalTitle": "شركة «China Securities» تفتتح مكتباً تمثيلياً في مركز دبي المالي العالمي لتعزيز استثماراتها بالشرق الأوسط - بوابة التكنولوجيا المالية",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80aXg2NlFrVnAzN0d1RGhoY2dmdjRENGVEU0hBM1lTanBlOE9TclgzbUMzNUhkTXFyeTk2My1vajVZNFlRcTZNMUtB?oc=5",
+            "source": "بوابة التكنولوجيا المالية",
+            "sources": [
+              "بوابة التكنولوجيا المالية"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-28T11:01:18.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "中国边境的动向引发人们猜测朝鲜领导人将访问中国——《今日阿联酋》",
+            "originalTitle": "تحركات على حدود الصين تثير تكهنات بزيارة زعيم كوريا الشمالية لها - الإمارات اليوم",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oUE9UclBZbXlDb25fTi1zLVl0ZVF1Z2N0MHI0STlMamRlaDNnNm9tYjFidUVCY0tIMkVxeHh0MUt3OGlUY19BWnlydVFhTTFOM2tuMW5yMFY3OHRxZ3JTY2F4SzhBcXpGbzdLTWZ6dGUyQ2c?oc=5",
+            "source": "الإمارات اليوم",
+            "sources": [
+              "الإمارات اليوم"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-11-28T05:46:42.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "华为nova 16s正式登陆阿联酋，配备2亿像素摄像头，起售价为1799迪拉姆 - 埃及之星",
+            "originalTitle": "هواوي nova 16s تصل الإمارات رسميًا.. كاميرا 200 ميجابكسل وسعر يبدأ من 1,799 درهم - نجوم مصرية",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43THhsN2RTSHp0TS1XaVlQT0plb3l3X0JkbUY2NWVDWTJnYnlXNE41NUZ3MUY2R3d6aDNVOGR6VTNCRGhOckQwRTZLQXZVbEZlZ3QwLWJqX3RZd2E3NGtwLWFoWk9qTTdZRGZxSQ?oc=5",
+            "source": "نجوم مصرية",
+            "sources": [
+              "نجوم مصرية"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-11-28T06:13:39.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "中国“第一夫人”彰显中国文化外交与软实力——《今日阿联酋》",
+            "originalTitle": "سيدة الصين الأولى تعزز دبلوماسية بلادها الثقافية وقوتها الناعمة - الإمارات اليوم",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1BRWGpoWF90SzlHQ1p4RGxlV3VmTXlNNVd2S3diRkFTb3RjWXJ1M2kyd25tLUp3XzBVa0swVC1lWTlLQ0dYS1hIZnp0cVlHSm54MFlyMDUzcWR0MXdoLTNYSnNiRkZpVHdSN1IxN3NGVDJmZkZYc3MtbWl1ZUhXZEhWNm1DZTI1OTFiMjZvNi14aEU?oc=5",
+            "source": "الإمارات اليوم",
+            "sources": [
+              "الإمارات اليوم"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-11-27T00:00:00.000Z"
           }
         ]
       }
