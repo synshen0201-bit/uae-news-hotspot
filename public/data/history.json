@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:00:03.971Z",
+  "updatedAt": "2026-11-29T23:16:24.243Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -52771,6 +52771,744 @@
             ],
             "heatScore": 45,
             "publishedAt": "2026-11-27T00:00:00.000Z"
+          }
+        ]
+      }
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "updatedAt": "2026-11-29T23:16:24.243Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋总理邀请塔里克·拉赫曼参加世界政府峰会 - www.daily-sun.com",
+            "originalTitle": "UAE PM invites Tarique Rahman to World Governments Summit - www.daily-sun.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0E0RlVkSVNBZkFxUG9zQkl6VXRCRzRsSjBONThLZ2IwUTdnb2NYTnBoaHp2TlhXMUU3eWlFMTkxZnFGOWlDWG1IYURoQ0lkbXBXTkwyWXRYT1ZjUVlETWs2NEZtdGR5cjJIajZkZ1VPQ1dEZncwMlhYS1lQVUlBel9oNHRubFc2dG9aaFRzVXJOVTM2UmwyeDVUdkotVmdOSllGVmtUelFwcTlfblNFaURLOWpQUQ?oc=5",
+            "source": "New Age BD",
+            "sources": [
+              "New Age BD",
+              "www.daily-sun.com",
+              "Banglanews24",
+              "bnpbd"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-29T18:57:11.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋天气：预计国庆假期期间将有降雨",
+            "originalTitle": "UAE weather: Rains expected during National Day break",
+            "url": "https://www.khaleejtimes.com/uae/weather/uae-weather-national-day-break-eid-al-etihad-holidays-rain",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-29T07:08:52.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "穆罕默德·本·拉希德殿下缅怀阿联酋烈士的英名",
+            "originalTitle": "Mohammed bin Rashid honours UAE martyrs’ legacy",
+            "url": "https://c.newsnow.co.uk/A/1331054710?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-11-29T20:06:32.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋燃油价格今日公布：汽油价格是否会降至4迪拉姆以下？",
+            "originalTitle": "UAE fuel prices out today: Will petrol drop below Dh4?",
+            "url": "https://c.newsnow.co.uk/A/1331054709?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-11-29T20:06:32.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜法院为母亲的受教育权制定规则",
+            "originalTitle": "Dubai court sets rules for mothers’ education rights",
+            "url": "https://c.newsnow.co.uk/A/1331052561?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-11-29T19:15:23.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋总统拜访法里斯·哈拉夫·马兹鲁伊",
+            "originalTitle": "UAE President visits Faris Khalaf Al Mazrouei",
+            "url": "https://c.newsnow.co.uk/A/1331052031?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-11-29T19:05:20.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "富查伊拉酋长谈阿联酋烈士和扎耶德的遗产",
+            "originalTitle": "Fujairah Ruler on UAE martyrs, Zayed’s legacy",
+            "url": "https://c.newsnow.co.uk/A/1331049376?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-11-29T18:04:05.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "谢赫·艾哈迈德谈到缅怀阿联酋烈士",
+            "originalTitle": "Sheikh Ahmed on honouring UAE's martyrs",
+            "url": "https://c.newsnow.co.uk/A/1331048536?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-11-29T17:43:46.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "WhatsApp 回复费用：阿联酋中小企业如何节省开支",
+            "originalTitle": "WhatsApp reply fees: How UAE SMEs can save money",
+            "url": "https://c.newsnow.co.uk/A/1331046653?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-29T17:06:58.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "富查伊拉在发生事故后重新开放谢赫·哈利法·本·扎耶德路",
+            "originalTitle": "Fujairah reopens Sheikh Khalifa bin Zayed Road after accident",
+            "url": "https://www.khaleejtimes.com/uae/transport/fujairah-sheikh-khalifa-bin-zayed-road-road-closure-after-accident",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-29T12:48:42.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋天气：预计国庆假期期间将有降雨",
+            "originalTitle": "UAE weather: Rains expected during National Day break",
+            "url": "https://www.khaleejtimes.com/uae/weather/uae-weather-national-day-break-eid-al-etihad-holidays-rain",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-29T07:08:52.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "穆罕默德·本·拉希德殿下缅怀阿联酋烈士的英名",
+            "originalTitle": "Mohammed bin Rashid honours UAE martyrs’ legacy",
+            "url": "https://c.newsnow.co.uk/A/1331054710?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-11-29T20:06:32.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋燃油价格今日公布：汽油价格是否会降至4迪拉姆以下？",
+            "originalTitle": "UAE fuel prices out today: Will petrol drop below Dh4?",
+            "url": "https://c.newsnow.co.uk/A/1331054709?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-11-29T20:06:32.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜法院为母亲的受教育权制定规则",
+            "originalTitle": "Dubai court sets rules for mothers’ education rights",
+            "url": "https://c.newsnow.co.uk/A/1331052561?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-11-29T19:15:23.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋总统拜访法里斯·哈拉夫·马兹鲁伊",
+            "originalTitle": "UAE President visits Faris Khalaf Al Mazrouei",
+            "url": "https://c.newsnow.co.uk/A/1331052031?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-11-29T19:05:20.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "富查伊拉酋长谈阿联酋烈士和扎耶德的遗产",
+            "originalTitle": "Fujairah Ruler on UAE martyrs, Zayed’s legacy",
+            "url": "https://c.newsnow.co.uk/A/1331049376?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-11-29T18:04:05.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "谢赫·艾哈迈德谈到缅怀阿联酋烈士",
+            "originalTitle": "Sheikh Ahmed on honouring UAE's martyrs",
+            "url": "https://c.newsnow.co.uk/A/1331048536?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-11-29T17:43:46.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "WhatsApp 回复费用：阿联酋中小企业如何节省开支",
+            "originalTitle": "WhatsApp reply fees: How UAE SMEs can save money",
+            "url": "https://c.newsnow.co.uk/A/1331046653?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-29T17:06:58.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "富查伊拉在发生事故后重新开放谢赫·哈利法·本·扎耶德路",
+            "originalTitle": "Fujairah reopens Sheikh Khalifa bin Zayed Road after accident",
+            "url": "https://www.khaleejtimes.com/uae/transport/fujairah-sheikh-khalifa-bin-zayed-road-road-closure-after-accident",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-29T12:48:42.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋明日天气：预计有雨；夜间潮湿",
+            "originalTitle": "UAE weather tomorrow: Rains expected; humid conditions by night",
+            "url": "https://www.khaleejtimes.com/uae/weather/november-30-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-29T12:41:29.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋总理邀请塔里克·拉赫曼参加世界政府峰会 - www.daily-sun.com",
+            "originalTitle": "UAE PM invites Tarique Rahman to World Governments Summit - www.daily-sun.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0E0RlVkSVNBZkFxUG9zQkl6VXRCRzRsSjBONThLZ2IwUTdnb2NYTnBoaHp2TlhXMUU3eWlFMTkxZnFGOWlDWG1IYURoQ0lkbXBXTkwyWXRYT1ZjUVlETWs2NEZtdGR5cjJIajZkZ1VPQ1dEZncwMlhYS1lQVUlBel9oNHRubFc2dG9aaFRzVXJOVTM2UmwyeDVUdkotVmdOSllGVmtUelFwcTlfblNFaURLOWpQUQ?oc=5",
+            "source": "New Age BD",
+            "sources": [
+              "New Age BD",
+              "www.daily-sun.com",
+              "Banglanews24",
+              "bnpbd"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-29T18:57:11.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比王储批准为3,867名公民提供61.3亿迪拉姆的住房福利",
+            "originalTitle": "Abu Dhabi Crown Prince approves Dh6.13 billion housing benefits for 3,867 citizens",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-crown-prince-dh613-billion-housing-3867-citizens",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-11-29T09:17:32.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋邀请塔里克总理出席世界政府峰会——《新民族报》",
+            "originalTitle": "UAE invites PM Tarique to World Govts Summit - The New Nation",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xc19VNE5nU0N6LU5fWGRRQzNHWFVnUjFfWG1HUUVoSHUwUUJHY2JRcmdwbnhaYlJ4NlQwdWFLRXBCMTh3MHA2YVFWUVR2NEE?oc=5",
+            "source": "The New Nation",
+            "sources": [
+              "The New Nation"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-29T18:06:39.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "武装人员在索马里海岸劫持阿联酋货船，加剧外交紧张局势 - www.thesamaja.com",
+            "originalTitle": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - www.thesamaja.com",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEJ2N3dyejBUQjJoNnJIems4VHdSMWdZSGlaUGJnMGYyU2JKZnY2YmpscTZDOUp3T3pyTGYyMUpyX19ydjFFaDk0ZjRObThKWGpLdkE2ZEhlZy1QZ1RIUWxxR0hJeVJZTzh0Z0NnQVRYdTZ2X1VCTWt0azl2dF9ZckNURVQ5SURzd2tBdGgwUlVXNzBtRFEtT2l5YS0?oc=5",
+            "source": "camdenarknews.com",
+            "sources": [
+              "camdenarknews.com",
+              "www.thesamaja.com"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-28T22:00:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿卜杜拉·本·扎耶德与科威特外交部长通电话 - 阿拉伯联合酋长国外交部",
+            "originalTitle": "Abdullah bin Zayed holds phone call with Kuwaiti Foreign Minister - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2ZPVzB6S0VSc2pSZm9Lc1A5TmFFUjRFaFdFTi1haHdLYWdjOFJ3Q1dhblNOem1SUFAtTnZ4Uk9pMDBicWdCSHp5cDZWS0ZCaWt5WGxKWGhXRTAwZ0E4aHZ6QUNacEF1ZGppVk1ibTVCb19FekZWcWJCZ1Q0bFk4ekswRkdCai1lUGlyZ3JmX0F4Zi1MTEQ3cjh1dUVLaFB1Ql92X25FTXQ?oc=5",
+            "source": "برق الإمارات",
+            "sources": [
+              "برق الإمارات",
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-11-28T19:59:17.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋邀请塔里克·拉赫曼参加2027年世界政府峰会 - TheReport.live",
+            "originalTitle": "UAE invites Tarique Rahman to World Governments Summit 2027 - TheReport.live",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlIzd1NPaUVqV25rd29LRkhwMVpjTERtanVVMGIxbmFwelRnWHZQaFd4bnhISGtSR0xCRnVmeVdVcXhDZ2pKT3hDV19MLWlBOU5Uc1l0Tl9KUHBiOTNNUllURWljN3lzTS1oMVJKWkdKU0ZIVXB1TjkzLVdOWXc2VlAxdzVOY1lXZmVKTmdHa1pzMUdmeThLZExnX2o5ZHc?oc=5",
+            "source": "TheReport.live",
+            "sources": [
+              "TheReport.live"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-11-29T11:00:16.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋增长基金与阿联酋本土人工智能公司XEBO.ai签署1050万美元投资协议 - waya.media",
+            "originalTitle": "Emirates Growth Fund Signs USD 10.5M Investment Agreement with UAE-Built AI Firm XEBO.ai - waya.media",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmpiQ1kydlpHWEpjaF9hZ010b0xXWTRLbW9LaWcxU2NCczVZT2NoTTBLaHlEOHB4QVRQQXpiQjFlVVZJUHd2SUktek5iSW5lRTBiNkZBV0xFT0dseGU0MzdMRC1ueDd5TGpkazJJMTQ1VnFuaWsyYVktUUxjMWdxMFN3SjV6X05fZlQzR1hka2kzZnZuV1VPU25jN25YZVNIOHFoc01NbnZ0QlI2?oc=5",
+            "source": "waya.media",
+            "sources": [
+              "waya.media"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-11-29T10:36:45.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋航空和迪拜环球港务集团：阿联酋在巴西的互联互通合作伙伴 - 阿联酋外交部",
+            "originalTitle": "Emirates Airlines and DP World: UAE Connectivity Partners in Brazil - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWd3bGt0ejBzRUVMSlN2M0J1ZHo3QVBqZmhVOWtvWWY4TFZ3bXRSRDllQjZIZ281N2lEYUg4YU43Ym5xXzlsWTdlVjBRMkVmZzVnNHBaZ2xONjFNekZBamdXT3NnRHBTbkRXVzlucVpwRFVkYi04T05ldjRYdkpwWDlnbVdmUWtTNnBFU09B?oc=5",
+            "source": "وزارة الخارجية الإماراتية",
+            "sources": [
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-11-29T01:55:02.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "莫迪总理访问前夕，印度与阿联酋的贸易关系进一步深化 - 全印度广播电台新闻",
+            "originalTitle": "India-UAE Trade ties deepen ahead of PM Modi’s visit - News On AIR",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPejlaaHRPWG1uamhndE95djdkR3U3VkM5ZmRDeldVUmN2WGpVTk1OZXVYaV9Udl9hVV9SWjVtVG9NZHhkd2pLQ1ltM1VCM1JVbU82VFdXQlkxZ3poUFlCaHhJQmozMWp2NS13WktLTVU1TDllZlpadEo3SHdoTVBoZENPaw?oc=5",
+            "source": "News On AIR",
+            "sources": [
+              "News On AIR"
+            ],
+            "heatScore": 44,
+            "publishedAt": "2026-11-29T01:25:10.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "在摩加迪沙与阿布扎比之间外交裂痕加深之际，索马里兰总统从阿联酋返回 - Hiiraan Online",
+            "originalTitle": "Somaliland president returns from UAE amid deepening diplomatic rift between Mogadishu and Abu Dhabi - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQnowRV80M2pjblNBckFxOVJWSE1ZVHZDc3lKUXpueExKU1FzT2Z1a3R3Q1dwWjVDUUZlMFVIczd5eWdkVWVjQmVoZE5MTEZMam5hNjZyUVJXX1BldlVnc29VWUhTeE45WHJJTmRWTkI2T1h4T3ZhYUxheUprOG5XcU1rNTR4aGF2cjV1QlNYTDhxMVQ4OU96OUViNElnNWlTVnFpSXR2S0RuMkM4LWNMNFVLbWpwb3pGa3JaZHUxdmlvR0htMGgyNGZrazlHZ3lTa0VEaGJtWUhyUGQxX0VMemlOeXp5Zw?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 44,
+            "publishedAt": "2026-11-28T20:59:11.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿提哈德铁路开放从阿布扎比至利瓦站和扎耶德城站的车票预订",
+            "originalTitle": "Etihad Rail opens ticket bookings for Liwa, Madinat Zayed stations from Abu Dhabi",
+            "url": "https://www.khaleejtimes.com/uae/transport/etihad-rail-opens-ticket-bookings-for-liwa-madinat-zayed-stations-from-abu-dhabi",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-11-29T12:05:30.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "沙迦部分企业或可享受50%的停车费优惠；拟推出Sewa账单分期付款",
+            "originalTitle": "Some Sharjah businesses may get 50% parking discount; Sewa bill instalments proposed",
+            "url": "https://www.khaleejtimes.com/business/some-sharjah-businesses-may-get-50-parking-discount-sewa-bill-instalments-proposed",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-29T11:26:31.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋通过新法律将自由区与大陆金融联系起来",
+            "originalTitle": "UAE links free zones and mainland finance with new law",
+            "url": "https://www.khaleejtimes.com/business/uae-links-free-zones-and-mainland-finance-with-new-law",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-11-29T08:12:12.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "“大投资者感到害怕”：美伊战争促使巴基斯坦人重新考虑在迪拜的房地产投资",
+            "originalTitle": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets",
+            "url": "https://c.newsnow.co.uk/A/1331059374?-15565:1965",
+            "source": "Channel NewsAsia",
+            "sources": [
+              "Channel NewsAsia"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-11-29T22:15:06.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "STR通过新建沙迦海底枢纽在中东地区实现扩张",
+            "originalTitle": "STR expands in Middle East with new Sharjah subsea hub",
+            "url": "https://c.newsnow.co.uk/A/1331043104?-15565:1965",
+            "source": "World Oil",
+            "sources": [
+              "World Oil"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-29T15:57:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "索马里海盗在亚丁湾短暂劫持阿联酋货船",
+            "originalTitle": "Somali pirates briefly seize UAE-owned cargo ship in Gulf of Aden",
+            "url": "https://c.newsnow.co.uk/A/1331042357?-15565:1965",
+            "source": "AzerNews",
+            "sources": [
+              "AzerNews"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-29T15:40:41.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "2026年阿联酋国庆节：Fursan Al Emarat将风筝海滩飞行表演改期 - 《海湾新闻》",
+            "originalTitle": "UAE National Day 2026: Fursan Al Emarat reschedules Kite Beach flypast - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2p1SldDQjVaQ18tMmw4N3RJc2pJcUxNeU1qb3hLTmhYN2hhV1dpRVVEY1lMOFoyTzlJVUVhQTRta19LQTRRcDVGbU9VYW5JekphRU5PcWNEc3RtRVJaLWswZ2NKQncwN05sbk9QV3Rwc2dFMi03WWpxMEtjMDRxVlZibWlOeWxtczcyWk5hM0Z1RVE4Y2NydTlPcnM4YjBnQWZHS3BKWGJIV1prYWZPNUlR0gHEAUFVX3lxTE1tQ1l6VVlYMHd6SmFmcVk5MXJSVHRBMlZwWUFwbXFfLWgxdVR6UHFYR1RiOEJwSFo2VE5RcjlQTXpOMDlkX0Z3QzY5SjZvYUUzSW41OWZFaUFFS0NiNjdRT1p4YXdQUl9iMUd1cUUzcXpldi00T2thOFJiLWxGZDJKWThXdmxhOXZYNXhjSkpTOExJV3RqMUZYQW9jTDNpUlNhTUxhc1BfR0xoMndILXFLRGpESU14NDctMEdqeUVYbFRVUWo?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-28T17:20:28.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋居民最新动态：美伊紧张局势、巴基斯坦向沙特阿拉伯部署军队以及航班取消 - 《海湾新闻》",
+            "originalTitle": "UAE residents' updates: US-Iran tensions, Pakistan deploys troops to Saudi Arabia and flight cancellations - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS0JpRmJyWGxZUV9vM09KRkxIazlQUklzam5zMGZoUy1NR0MtSWZ6OXZDUlZaWUI3cFhWUDFmc0xlaWQya2lGLWhiZXBUOWloTUl5d3duT3djNWs4WG5sbmc1aGNWWUlHWUl2UFY5VWdtbXlkallpRWo4OFlqcnI4N290VlhJNkhESGs1cFdnb1V4Nk5kbExmZ3I0WEpub2ZkNmtVRG5waWNWbWl3R0lYUVNoX2xrYTNrNjN2RGtFcldhbjI5MzliN3hWQjlsdVA1ZkdvNENremRkRUN4NC1EetIB8wFBVV95cUxOSVVLemxUTUVqb05seTVIVjFEdWtfYXdpTzVzbTk5T01ETFI0dGxWSHFBUXZ5aExaWWZWUkZDclpQb19fejVhaVQ3Smd6ck9hLTVhMUlFNXZPYS1LYzhtT2ptWEJDcmUwXzNsTFlfNnBEdmhWS1BkWVVzX1hsMElvSDI4Mm5xOGpUTGE2Q2pOMDVqcUhXa01RZTF5anE0SDdWT2VCZFhBYlJURjZQdFZjdHVSMHZtSmp5SlpKblNCZWQxekxWSl9KamxDVzhVWWplUm1fQjBJREFYZ2hoTFhZdXg0cGM2TFVqYWRfV0JwbTVnT3M?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-11-29T08:28:42.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "英国解密文件显示，伊朗破坏了阿联酋群岛的和平希望——《国家报》",
+            "originalTitle": "Declassified UK documents show Iran shattered peace hopes over UAE islands - The National",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM1B1MjU3XzdENXZNbFd6b1BEeXpCZ2c4R0k0STBtQmF6ZWV2YlktcEVvRjFmV1Q1ZWVkbE1kY3FVUldIZ1NCQVVERERKMUxiNWZtX1ZpVWpEZm9tWXVvckdIM3JyWEdjNWZhWV9wbmxJcmdMbk9ROTN5cWtCRm9vYWk1N3VjVXh6WFVGRU9yd1h3akJWRTR5WWQ0TjNuUHI0Q1FNQnZydVBUdjU4VXpyalNDRC1fb0g4b19XajVTZmI4RjhidzZvb1V0Uy1EaGM3SVU0YzFFSUJZOHdZbWxxbW1ic18?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-11-29T04:24:17.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋谴责针对巴林及其司法机构的言论，拒绝接受冒犯性言论 - 《海湾新闻》",
+            "originalTitle": "UAE condemns remarks against Bahrain and its judiciary, rejects offensive remarks - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOW4tMXg0QWRrRzByT3ZOWks5eUpNSmtNRW9PazdRbHFFYUt1VFVqZEtqMFBCUlI3d3lnRkVQV0wwMjQ0Z2ZfWjIzM2d0Rjd3Z2w4cU1NaU9ZU3Q5aDFBaC1vdWxRVUFHcDYya2VWMS1hakxKV3RVclFHeG4wM2VNZXh5cjNhekJ3Tzh3cGFOaWk4OWtQcGZUUEJtZFdGeDFXd3JIa2gySmNVUy0tcmVydUdCbFBlRFN1M3R3QjhsTlk3VC0yZGRB0gHaAUFVX3lxTE9zVGh3QlJNQkV6RGQwMGNhcTJ4MmpIeGtRMnB5UDRkU3l6aHN3d2dUSi1BWEtQRW0zaERnZU1qV052VG93X1o3VUd4cV9lUUN0NEZOX1NKYnVzZUdRQnJwQnU1SGx5MDg3VGFMNnlqWXgxVng0cWJ6Um5YelpwV0I5VDRPdElTR1VVMG9NUDIzLXg4a3JpNms0djhtSEZDdkZvV09Zb1dWTUthU25NNTFpTGw3MlNNNzNVZl9uX1dKWHIxS0pmMVlMNnE2TnU3TzJBbHJoSkFESXRn?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-11-29T02:34:05.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋国防人工智能公司成立，旨在开发国防领域的人工智能软件 - entARABI",
+            "originalTitle": "Launch of UAE’s defenseAI to Develop Artificial Intelligence Software in the Defense Sector - entARABI",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmFJZUhOem1GNGdiMDVybC1sSS1kb0RXQ2NKdVdkQUg4WFFrNEtkbkpQTHc1cGhTUXh1cTNtaXZjbGVTSDU2elFZSHlYdlZLSXVKNHk3SVB4dE5PWHJXLWkwR1ZqVXJncXpzb2lFUmJaNHgyZjk5SXJoa2NwQ1I4OGFmZGl2cDhSTFRuQ0xkTHhXaTlIbi11UDFiQ1BDcGN3cFEzUw?oc=5",
+            "source": "entARABI",
+            "sources": [
+              "entARABI"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-11-29T19:02:27.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋居民最新消息：地区紧张局势、麦加协议和霍尔木兹海峡僵局 - 《海湾新闻》",
+            "originalTitle": "UAE residents' update: Regional tensions, Mecca pact and Hormuz standoff - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdllFVHJWdXR1OWJYc19tSi1BSDJUTWY4c210MGh5TFlSSDkyY2JtVWVoQjRLaVRvcl9uOVNNWjhmZ2FBTnZ3NXJ4a0h1aUk1SnV5eVRyS2hmMjJGWFdQd2NmcEMyMVFNaXN1UnVUQnZnaDZUQnhYMHN2Zm5oVDN2UmxPb1hFM3AzdXVZOWl4LUZNTk9VVURkUDRldERLQUVOMmhKa0ZVSFRxd9IBugFBVV95cUxPdHFDZ3I2aU5DQWw2QWc4TGJWYVV5SW56Ni1CWEM4VlRKNmNCTHpWM196TkdBTHpCT1VEc05NeUMzVHphV1pnX1VVWFlNbkZtb0dJMzZrWXBuVlpqYzZMNGlVVE5NZlJRWkNIOS1YRmVPamtGYXdlQ0Jfb21BSTc4Y3JRZU9HUG1nYnNSeHlWNFFfQ1dGb0tjbVRsakMyWWVUUE5pVmJYVDlmbWxBVjd6cnlZRHN3X0FNNFE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-28T07:10:56.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋周末指南：哪里可以观看烟花、无人机表演和空中表演 - 《海湾新闻》",
+            "originalTitle": "UAE weekend guide: Where to watch fireworks, drone shows and air displays - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFU2SmQzcGM1a2pPVmRjY1lsc05LTTFFUDQ3UHRJbVJ5dVRwckRkSEtRb1ZNODVRYmM5YUtrX3ZRQjVnMDRub20xVWpqeE9rZGdIWTRST2h1WkVXTlgzelJoNUtxQ01ic3JRY1FnWHRhNFNMeVR6N3JmbWhCSlVEaVpQYUVsLVFJZUJZZ0doc2NQTnRoeTFaNWw1dlh5eVRpbEl2NEE2LTM3Sm1CRTdCSUdOVU1QMDJEbWfSAcwBQVVfeXFMTXVhZTYyTWZvWVQ0dHA1emlpcUxyREJiT29MUkVjZkNINmg3Ty1XVHRUUTl2cnA1ZmdjMlp0dHRBZ1J1ODhOVW9OQWZtY2FlTV9UeUJ1VU53c1A2ZHY4b0R1RXZmUDQ0dzlISXhQVGd5VTJOQmxOdk4xVkJNYm9mSzRrcWFxQ29Kb083YXNwUE91MFFwRW1nbHBYdnBJMExCMnNnVDdFZFRkZ1NJR1J6bUltd3RTV2EwQVBSMmxWejdRQzNROG1qckNkd0U4?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-28T06:47:09.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "土耳其、阿拉伯联合酋长国和沙特阿拉伯在东非和非洲之角——Defence24.com",
+            "originalTitle": "Türkiye, United Arab Emirates and Saudi Arabia in East and the Horn of Africa - Defence24.com",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjJrelpzX2RLZkkzdm16S2tNNHZ5dnVDbmd6UnV2VzVadmNXT1lYR2JVdi1DdUJaNUliejlZRjRrbTkyRFZmdktoblpoVWNQQVhDbXpiWDNTSXExTUt1YTlkOU5GMXpXWTVUcW5GUm9nUGZMRVJpRTlXTWp1WVJGaVN4RjBTVmFTUmZRVVZSOG9yckFyTmpCN0ZZY21zcU5QdFZzRHpnek1ISE81UW5J?oc=5",
+            "source": "Defence24.com",
+            "sources": [
+              "Defence24.com"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-29T11:00:02.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "一名居住在迪拜的菲律宾女子被指控在乌克兰战争期间为俄罗斯军队招募菲律宾人 - 《每日论坛报》",
+            "originalTitle": "Dubai-Based Filipina Accused of Recruiting Filipinos for Russian Military Amid Ukraine War - Daily Tribune",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck9QdDZnYms5V042UlBlaWNwbDRLd1BCcVR1YkRtZ1ZqRGlEOFJxeUI2Tkk3ZnZIR0s0YzFIVlhYSE5sV1YzX0NWekUtSEZvLXV2MGlhd29BQmZvOUdUXzVUbXRsQlNLUG1NQmx4SmQtWnNYa3NyNnQ5V1UwSUt3bWw5cTlXYjJSekJnOFVmeC1nVHRmR0pEQXEzNzl3NE44dFhuNF9YeXNTTmQxYWxiNjNCX1p4ZklrbWMzV1l0REI?oc=5",
+            "source": "Daily Tribune",
+            "sources": [
+              "Daily Tribune"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-11-29T08:30:12.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿卜杜拉酋长殿下谴责伊朗对科威特的无人机袭击 - Dubai Eye 103.8",
+            "originalTitle": "H.H. Sheikh Abdullah condemns Iranian drone attack on Kuwait - Dubai Eye 103.8",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVBlU09xcTB1VnlXLU5qdEJmRjZlS2Q3QXBwakg4QVdtdDFCVXdsYTViNzBtRmd6UG1rUjRzakFrS3dPeGZrVHZJc2c0TEIyRnl2Zk53NTNQXzQtUXpEZ3V5Z0Rab1VxSzY3cFF3aUdJazd3ek5BY0hXTFVoRktTVnFET29NM1JvZ3Vna3J2amplWkh6ZGp2NGVLckJzc0s0YXc?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8"
+            ],
+            "heatScore": 50,
+            "publishedAt": "2026-11-29T07:33:31.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋天气：预计国庆假期期间将有降雨",
+            "originalTitle": "UAE weather: Rains expected during National Day break",
+            "url": "https://www.khaleejtimes.com/uae/weather/uae-weather-national-day-break-eid-al-etihad-holidays-rain",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-11-29T07:08:52.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜日出瑜伽：Sania Mirza和玛丽亚·莎拉波娃在屋顶视频中惊艳亮相 - 《海湾新闻》",
+            "originalTitle": "Dubai sunrise yoga: Sania Mirza and Maria Sharapova stun in rooftop video - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWxUSWJwbWk5UTRoWTA4S0RtaWZSajNZTDFuUG51cjdRSnlHdFY4T2hJV2pKQVlSTXN2bmpJSWdZUUxwOG02UVRDbGZDTEhUeE1VY1pIdTRHRjI3X2dKcjNVN0ZFN1d4NVctZWdhNi05QVZFMHAyeHZHTEtLMmUzbEhxZ3FWMFpVTW9zZVhFMzdlRmRIR1NUcTdfNEtqMkh1MWpVVms4WmJCUE14OEt4N2VUNmN0bzdSOWpjQ002N0JKMUJhYU00TNIByAFBVV95cUxPQWxUSWJwbWk5UTRoWTA4S0RtaWZSajNZTDFuUG51cjdRSnlHdFY4T2hJV2pKQVlSTXN2bmpJSWdZUUxwOG02UVRDbGZDTEhUeE1VY1pIdTRHRjI3X2dKcjNVN0ZFN1d4NVctZWdhNi05QVZFMHAyeHZHTEtLMmUzbEhxZ3FWMFpVTW9zZVhFMzdlRmRIR1NUcTdfNEtqMkh1MWpVVms4WmJCUE14OEt4N2VUNmN0bzdSOWpjQ002N0JKMUJhYU00TA?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-29T11:26:28.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "2026年阿联酋国庆节：Fursan Al Emarat将风筝海滩飞行表演改期 - 《海湾新闻》",
+            "originalTitle": "UAE National Day 2026: Fursan Al Emarat reschedules Kite Beach flypast - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2p1SldDQjVaQ18tMmw4N3RJc2pJcUxNeU1qb3hLTmhYN2hhV1dpRVVEY1lMOFoyTzlJVUVhQTRta19LQTRRcDVGbU9VYW5JekphRU5PcWNEc3RtRVJaLWswZ2NKQncwN05sbk9QV3Rwc2dFMi03WWpxMEtjMDRxVlZibWlOeWxtczcyWk5hM0Z1RVE4Y2NydTlPcnM4YjBnQWZHS3BKWGJIV1prYWZPNUlR0gHEAUFVX3lxTE1tQ1l6VVlYMHd6SmFmcVk5MXJSVHRBMlZwWUFwbXFfLWgxdVR6UHFYR1RiOEJwSFo2VE5RcjlQTXpOMDlkX0Z3QzY5SjZvYUUzSW41OWZFaUFFS0NiNjdRT1p4YXdQUl9iMUd1cUUzcXpldi00T2thOFJiLWxGZDJKWThXdmxhOXZYNXhjSkpTOExJV3RqMUZYQW9jTDNpUlNhTUxhc1BfR0xoMndILXFLRGpESU14NDctMEdqeUVYbFRVUWo?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-28T17:20:28.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "看：Sania Mirza和Maria Sharapova在迪拜DIFC大门上做瑜伽 - 《海湾时报》",
+            "originalTitle": "Look: Sania Mirza, Maria Sharapova perform yoga atop Dubai's DIFC gate - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkZrMzNDN0t0b0pWQk1OdEdNd3lSbUZic2E5SmdQSmZUVG9RSTNYbzhJMDhCSVlyMnlFbWlMYVRTNFU0YnRtUkRnblpFM1ZwNFptLWtsWXhhSGpmdllZaXlHQUZha1BWdWlOdWVGWFh3dTR6LWR1X1NONTlqWno2Q3kyTll4XzRucDhpeElUUG8wWUxp?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-11-29T09:14:07.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "“超现实”：阿联酋摄影师回忆起拍摄“漂浮船舶”爆款视频的时刻——《海湾时报》",
+            "originalTitle": "'Surreal': UAE-based photographer recalls moment he took viral video of 'floating ships' - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWJLSzltYXFRUmc5RmU3S1k1aC1VWnRFLU5BeUs4SDJZWU1WSjFBb2x0RU5ucFRzV3B0YVZRTzBjOVVpYU1MSWc1ZGh6TFlBYjNwa3YyQjUzQ2l6VDc3YzZfMDNRT1JUNUhNSGUzdHpjclh4TDdIYWhaN0s0Wlg2XzJ1bmtOaEhyaEw4dWdGQzU4aE9Ua1hJQ1FSaw?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-11-28T09:09:51.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "观看视频：《阿联酋海岸发现“漂浮”船舶，令观者目瞪口呆；以下是这一热门景象背后的惊人科学原理》——《星期日卫报》",
+            "originalTitle": "WATCH VIDEO: ‘Floating’ Ship Spotted Off UAE Coast Leaves Viewers Stunned; Here’s the Surprising Science Behind the Viral Sight - The Sunday Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcm5rZXlCVnR6cGEyVFgxSXF6ZE1YdHR2YlN3UUlybDBjTUpJWTZ2V0NUVzgzX1BJckNrb0ZFMUNsRFZjNkh3ZFRtdUZNV0o1RnhKNkM5cEVBaGMzOVN6aTI0bkNFNHhQOGNzRmFzaXp5UzRLVDZubFlYWGJSSG5xcDRVR3IyS2ZCTkZJVmxkbFI3WWNXLTRCRENmN2lhY256R0dHZHNCcFhYcUxUVl9mc0huUWZPTGlGa0xOU2ZpaXpJdXhaM2lzdnVUQTU5WG5DeEVQb2NVb3M2Q1pKb0I0WTl5dk8wRHNjRC04LXBXVjhWaWRvYmx2NjMwaTlBVDDSAYQCQVVfeXFMTTc2aWpJVFNLTzExVmtBbXI3bHl4VWV6LXRrd09PUEpMSDNCZHlMTDZObUdBckY2QzNSdGxwWU9TMHhSbGlmcmI4RVNSYXUyb3lNOVBBaDhJNlZVdlhEbUJhNXBoUHBnNGxqdnpoV1RWYVl0X0xVc3cxcG9VandGUndVc3I0cHFqN2pPalpBSDZSM2gxOXA4b3Y4dXNaOEQ1aDNIcFBIMkUxQzJZY2dSb1lDRHFnbFBVTmpfdWlzMDJHUzNXTllkSWx3TUNOdnpabDZCLUNhazBlMTBtQmtMWU1OelBvMWs2WVBRNDYtYnVQa29ISXgwd0x6YXF5SVQtMlJJTFU?oc=5",
+            "source": "The Sunday Guardian",
+            "sources": [
+              "The Sunday Guardian"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-11-28T18:48:21.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿治曼爆红的漂浮船舶视频幕后之人是谁？认识这位来自喀拉拉邦、现居迪拜的摄影师 - 《海湾新闻》",
+            "originalTitle": "Who is the man behind Ajman’s viral floating ship video? Meet the Dubai-based photographer from Kerala - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWG84Smc0V2tZeFVKY1pfekI2NXNfMFZFMkh2NWRFQmFsaU95X1JrbmoybHdQS2Zkak5wWUZVejZYVnFRYjBBSnI3UkJxbHRNU3ZZQ3ZQNG8zTkhWajhzcmFFTnFCdnd2SUxJM2NFUkpBZFo1aHBnM2RfRDNXSlpLMjBIZ2lxcFI1TzAtLWJYczl2OVh5V1BkZzZDamJ6ZHc3Nkk2dWJxNnZUdFZGMEI1UXhTM0RxQnpidWZDQkNGRDk0X2RvcUMtQ2lQYWZCYjc2c3ZqZU9WTnNUUjY10gHvAUFVX3lxTFBkcG1tX2pEUmJnTzdORkV2ZnBLTV9TeDdyY2otRjV1Z1JMSHVUMWhZWVRBTUtZLXNGdzVzc0pjLXVzcmNwRWJvQV9ISGNCeFhoUjFJdjFxQ25wY2c0NDRGaG5kd05maUpMcG9MSGRGOFlzSnJ0TzJ3QXQzOGFmWHBYZkZ3Z2wxWEcyNndRLWhIZHNWb1gxZFlMZHpObkxhaGNZMUpLRGZoTjdqMGdUZF9XSTFtd1JJRTJPSFdlbDNOcVVMczJwNnlnZC1RRlQtbXF0ZFVKNUtwRFoyN1dGU2p6dDBEV1ZEMXNOaHduc3Nr?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-11-28T09:27:12.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "萨尼亚·米尔扎和玛丽亚·莎拉波娃在迪拜标志性建筑DIFC大门上做瑜伽，视频爆红 - 《自由新闻报》",
+            "originalTitle": "Sania Mirza, Maria Sharapova Perform Yoga Atop Dubais Iconic DIFC Gate, Video Goes Viral - Free Press Journal",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGU5Y0FYWEF5d0tnTzZVeXRadjlFMTB5WjJHQ2dDTk85TmxmYmNST3VOaVdXbFlwN2o5ajhxcGlxUmoxU2tEdEthNEZkTkFpeGxmT0dsZURUTnRRVGJhTUhtX1FHYVVjamRFVzd0a0V0UFAwNmxuY1JJSVVNWk5tTHhzUTJjdjhtUS10QzdiRWJ1ellLUzJsd0JNOTB5MTBlZGVYdHh1azItNVRjVDYzaFpiZkZRc1NvUG5DOUxodndackXSAcgBQVVfeXFMTXZkcnJXN0xWa3lSX3JVeDlDWmFkSHc4SFhfdHI3RnhFQUJyRnktUFRrRGdGX2VMeU00M05YN0tHUnAxT1l1Ml9CaUNMRE9GOVNKMS1ueFpXVFhVZ05rT3dXVXlHa2dRRGp3WXU0emRHZUsySllIdlFjZDk1b1hLMkRtZzAxekItb0lJV3UwTlA1Z3hSRWF0MEs1OVh1VXViNzNuZkNVV29wZ3hWOU5zcHBOemYxeDNLMzl5TG9aZEstUDZ3M3hNSjM?oc=5",
+            "source": "Free Press Journal",
+            "sources": [
+              "Free Press Journal"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-29T14:59:38.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "迪拜王储肖像：阿联酋男子5年等待终于得到回复 - theopenpress.in",
+            "originalTitle": "Dubai Crown Prince Portrait: UAE Man's 5-Year Wait Ends With a Reply - theopenpress.in",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYi1ud1BleDRpdUg1emp0cDhVZ2R3aFBfd0t1aGtxcmltOEJ0clk3enpFQ3NJYjRGc2g1bDFFNWVlSHZFbFpPRGFiUFl3VUFzNnF5N1p2WEtlQXhRTHktOGltbndMdWM1S3NTTVRVLWJXcHNadlBuT0FoUWtmNmxlZFdRR09RMEMybTIzZEg1VDNzTmpLdDAzY2ptYw?oc=5",
+            "source": "theopenpress.in",
+            "sources": [
+              "theopenpress.in"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-29T14:14:15.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Atif Aslam在迪拜演唱会上演唱《Dhurandhar 2》歌曲《Jaan Se Guzarte Hain》，爆红视频赢得粉丝喜爱 | 观看 - ABP Live英文版",
+            "originalTitle": "Atif Aslam Sings Dhurandhar 2 Song Jaan Se Guzarte Hain At Dubai Concert, Viral Video Wins Fans Over | WATCH - ABP Live English",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT01WUjJob1c2YlVjVWpkU0ZUUF9hWUVYY29tQUJEUmNCWFZLMVotanNlaTBjUTRwYzVKS0hFMkY2b2VZTHp4N2IxSnpYLXd0UlEwTjNxVllmTHlZMXY0RDRseXFUenlDSmVvZkhrVUItcEs3TmgydkRiVURORE5NMElJTm50eTQ4SlR4dUplSTdXam5DOXUzNVZ6UDZtQVdyRExEYzFNd28zUUE3YjRTYmllRTdEUkxWekI5R0s5Q1BrQ1ZEMHFQaUFQRVFkaTZuRE5YcjJzTnhXbThPVVM1QU1rTXhhTlNhdGZ4LXZHZmxnNGpTNHJ6NjdaV2PSAfwBQVVfeXFMT09NVlIyaG9XNmJVY1VqZFNGVFBfYVlFWGNvbUFCRFJjQlhWSzFaLWpzZWkwY1E0cGM1SktIRTJGNm9lWUx6eDdiMUp6WC13dFJRME4zcVZZZkx5WTF2NEQ0bHlxVHp5Q0plb2ZIa1VCLXBLN05oMnZEYlVETkROTTBJSU5udHk0OEpUeHVKZUk3V2puQzl1MzVWelA2bUFXckRMRGMxTXdvM1FBN2I0U2JpZUU3RFJMVnpCOUdLOUNQa0NWRDBxUGlBUEVRZGk2bkROWHIyc054V204T1VTNUFNa014YU5TYXRmeC12R2ZsZzRqUzRyejY3Wldj?oc=5",
+            "source": "ABP Live English",
+            "sources": [
+              "ABP Live English",
+              "India.com"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-11-28T07:55:51.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜世界商会在北京接待 30 家中国科技公司，展示在迪拜酋长国拓展业务的机会 - https://emirates24.net/",
+            "originalTitle": "غرفة دبي العالمية تستضيف 30 شركة تقنية صينية في بكين لاستعراض فرص التوسع في الإمارة - https://emirates24.net/",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fVjRxNlZObXNFRnhyY2p2ejZQS0FkeDY1akkzRjNlWWV0QTdoSkx2UTA5dEFIdExDUWVvY181RnkwUHBBNUdMUzF3RWhSNndpRkE0?oc=5",
+            "source": "https://emirates24.net/",
+            "sources": [
+              "https://emirates24.net/"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-11-29T13:25:07.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜商会与 30 家中国科技公司在北京举行圆桌会议 - 新闻与统计数据 - IndexBox",
+            "originalTitle": "غرفة دبي تلتقي 30 شركة تقنية صينية في مائدة مستديرة ببكين - الأخبار والإحصاءات - IndexBox",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWVXTHA3SC1WMThfQlM1cEwtd2pLT0h5WE15THpROTg4YUNGTVVlQ3NHYzdBa2FoaUJDQkJYUDAxaFlMT1FjVkxoNEJpWTdHNm03TFJWWUxScDA2RWpIZG5sUnIzVUVDWXl4QlUxTGZqNVpHSnRIVnVWa3JIZkJwYXhlbnBqOUJ4WDVMNlVfakxtY29WTUZXUld6NE1oaWhTMkJGWW56eXo2bmRq?oc=5",
+            "source": "IndexBox",
+            "sources": [
+              "IndexBox"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-11-29T10:31:08.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "中国成立全国学会，旨在促进科技伦理和负责任创新 - www.uaebarq.ae",
+            "originalTitle": "الصين تؤسس جمعية وطنية لتعزيز أخلاقيات العلوم والتكنولوجيا والابتكار المسؤول - www.uaebarq.ae",
+            "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOdF95WEROSFRZQW95OFF2S3RMOHAzVVNGLVNwNVh3SktvcFhXWkwxc0Z4V0lNbXFzS3JUTXR2WF9wNVp3VHlrVEQyblZCM1djYnEtOTN1T2xhQnI2dFJhdE1NTGMyVUhyRjZINTlPYUJDc1Z3ZHRUaHNqU29EWDY3N1dPRWdJTVhVNmhWelZKMG94SEJycmVFYTNFU0NLcC1ER3Q3WThLNXNMWEdVMnROVVhmYldtd0k3OHZTR2hUZjVaYkNqYlFJaGJWazhVVFNzNGExNWRKaE0wMExiSVVFWVRiV2o2T1p0T1NkS3picElacXJ6WGFFVFRIZTNRcVlpX28yamNIUUNBeGdiNTk3bUt1SVhNcXNRZlNOQ2xWblk4VDh4cjB0VTNQZE1jNnlkVXNXUEh2S2ZtUVZZM0hsYlp4M3ZFMW1KQ2ZVVERoZi13NjV0aXc?oc=5",
+            "source": "www.uaebarq.ae",
+            "sources": [
+              "www.uaebarq.ae"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-11-28T09:25:46.000Z"
           }
         ]
       }
