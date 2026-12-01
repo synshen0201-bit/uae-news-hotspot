@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:16:24.243Z",
+  "updatedAt": "2026-12-01T06:30:23.333Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -53509,6 +53509,745 @@
             ],
             "heatScore": 48,
             "publishedAt": "2026-11-28T09:25:46.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-01T06:30:23.333Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "据报道，美国和阿联酋在索马里发动的秘密无人机袭击造成平民死亡：报道 - 阿纳多卢通讯社",
+            "originalTitle": "US-UAE covert drone strikes in Somalia reportedly killed civilians: Report - Anadolu Ajansı",
+            "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+            "source": "The Guardian",
+            "sources": [
+              "Anadolu Ajansı",
+              "The Guardian"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-30T19:26:54.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋总统赦免1,316名公民的债务，总额超过4.54亿迪拉姆",
+            "originalTitle": "UAE President pardons 1,316 citizens' debts worth over Dh454 million",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-pardons-1316-citizens-debts-dh454-million",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-01T06:07:58.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋为1,316名阿联酋人免除4.54亿迪拉姆的债务",
+            "originalTitle": "UAE waives Dh454m in debts for 1,316 Emiratis",
+            "url": "https://c.newsnow.co.uk/A/1331170843?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-01T06:22:57.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "联合国秘书长竞选：阿联酋的拉娜·努赛贝赫在最新一轮投票中获得8票支持",
+            "originalTitle": "UN chief race: UAE's Lana Nusseibeh receives 8 positive votes in latest poll",
+            "url": "https://www.khaleejtimes.com/world/un-chief-race-uae-lana-nusseibeh-gains-ground-receives-8-positive-votes-latest-poll",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-01T04:13:02.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿布扎比F1：适合赛车明星的迷人酒店",
+            "originalTitle": "Abu Dhabi F1: The glamorous hotels fit for racing stars",
+            "url": "https://c.newsnow.co.uk/A/1331170736?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T06:20:29.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋的努赛贝赫在竞选下一任联合国领导人的过程中取得进展",
+            "originalTitle": "UAE's Nusseibeh makes gains in race to become next UN leader",
+            "url": "https://c.newsnow.co.uk/A/1331170358?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T06:14:39.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "“男人不哭”：阿联酋的男人终于可以哭泣的圈子",
+            "originalTitle": "'Men don't cry': The UAE circle where men finally can",
+            "url": "https://c.newsnow.co.uk/A/1331161429?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T02:59:18.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋总理邀请塔里克·拉赫曼参加2027年世界政府峰会 - New Age BD",
+            "originalTitle": "UAE PM invites Tarique Rahman to World Governments Summit 2027 - New Age BD",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xc19VNE5nU0N6LU5fWGRRQzNHWFVnUjFfWG1HUUVoSHUwUUJHY2JRcmdwbnhaYlJ4NlQwdWFLRXBCMTh3MHA2YVFWUVR2NEE?oc=5",
+            "source": "The New Nation",
+            "sources": [
+              "The New Nation",
+              "bnpbd",
+              "New Age BD",
+              "The Report"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-11-29T18:06:39.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "来自迪拜的菲律宾人面临10项涉嫌虐待的指控",
+            "originalTitle": "Filipino from Dubai faces 10 counts of alleged abuse",
+            "url": "https://c.newsnow.co.uk/A/1331167830?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-01T05:27:40.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋汽油价格每升下降88菲尔：家庭如何适应不断变化的燃油成本",
+            "originalTitle": "UAE petrol prices drop by 88 fils per litre: How families adjust to changing fuel costs",
+            "url": "https://www.khaleejtimes.com/business/energy/uae-petrol-prices-drop-88-fils-litre-families-adjust-changing-costs",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-01T02:00:00.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋总统赦免1,316名公民的债务，总额超过4.54亿迪拉姆",
+            "originalTitle": "UAE President pardons 1,316 citizens' debts worth over Dh454 million",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-pardons-1316-citizens-debts-dh454-million",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-01T06:07:58.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋为1,316名阿联酋人免除4.54亿迪拉姆的债务",
+            "originalTitle": "UAE waives Dh454m in debts for 1,316 Emiratis",
+            "url": "https://c.newsnow.co.uk/A/1331170843?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-01T06:22:57.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "联合国秘书长竞选：阿联酋的拉娜·努赛贝赫在最新一轮投票中获得8票支持",
+            "originalTitle": "UN chief race: UAE's Lana Nusseibeh receives 8 positive votes in latest poll",
+            "url": "https://www.khaleejtimes.com/world/un-chief-race-uae-lana-nusseibeh-gains-ground-receives-8-positive-votes-latest-poll",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-01T04:13:02.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋的努赛贝赫在竞选下一任联合国领导人的过程中取得进展",
+            "originalTitle": "UAE's Nusseibeh makes gains in race to become next UN leader",
+            "url": "https://c.newsnow.co.uk/A/1331170358?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T06:14:39.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "“男人不哭”：阿联酋的男人终于可以哭泣的圈子",
+            "originalTitle": "'Men don't cry': The UAE circle where men finally can",
+            "url": "https://c.newsnow.co.uk/A/1331161429?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T02:59:18.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "来自迪拜的菲律宾人面临10项涉嫌虐待的指控",
+            "originalTitle": "Filipino from Dubai faces 10 counts of alleged abuse",
+            "url": "https://c.newsnow.co.uk/A/1331167830?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-01T05:27:40.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋汽油价格每升下降88菲尔：家庭如何适应不断变化的燃油成本",
+            "originalTitle": "UAE petrol prices drop by 88 fils per litre: How families adjust to changing fuel costs",
+            "url": "https://www.khaleejtimes.com/business/energy/uae-petrol-prices-drop-88-fils-litre-families-adjust-changing-costs",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-01T02:00:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋卡车事故引发对实时监控的呼吁",
+            "originalTitle": "UAE truck crashes prompt calls for real-time monitoring",
+            "url": "https://c.newsnow.co.uk/A/1331166945?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-01T05:11:35.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋在国庆节假期降雨后，12月的冬季将比往常更暖和",
+            "originalTitle": "UAE to see warmer-than-usual winter in December after rainy National Day break",
+            "url": "https://www.khaleejtimes.com/uae/weather/uae-december-2026-forecast-warmer-than-other-years-winter",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-01T02:00:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜举行游行庆祝国庆节，市中心庆祝活动有600辆车参与",
+            "originalTitle": "Dubai parade to mark Eid Al Etihad with 600 vehicles in Downtown celebration",
+            "url": "https://c.newsnow.co.uk/A/1331164389?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-01T04:28:27.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋总理邀请塔里克·拉赫曼参加2027年世界政府峰会 - New Age BD",
+            "originalTitle": "UAE PM invites Tarique Rahman to World Governments Summit 2027 - New Age BD",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xc19VNE5nU0N6LU5fWGRRQzNHWFVnUjFfWG1HUUVoSHUwUUJHY2JRcmdwbnhaYlJ4NlQwdWFLRXBCMTh3MHA2YVFWUVR2NEE?oc=5",
+            "source": "The New Nation",
+            "sources": [
+              "The New Nation",
+              "bnpbd",
+              "New Age BD",
+              "The Report"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-11-29T18:06:39.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋和日本寻求加强双边关系 - 《国家报》",
+            "originalTitle": "UAE and Japan seek to strengthen bilateral ties - The National",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHNkOGtpSXZHTDhBYXVFSTgwVk80aWhEVmg3WEZIQUo5SW05OVpfSTdTZVpnRVNtaWE4VU5fNmI3TzAtVE9OR1BiU1U3eElMa0NNRUg5VDl3ejNrcFlucVUzRGNyc01jNWhxbGNrVl80MkozR2ExX2JXNGFGUGVCbVBDVm5ITmc5UmR1aHdTclJBcDV4NGFQMC1jZklMcnZET0h3dU1ZQUt5YWhB?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-11-30T13:22:41.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋在马尔代夫的影响力日益增强 - 《外交官》– 亚太时事杂志",
+            "originalTitle": "The UAE’s Growing Footprint in the Maldives - The Diplomat – Asia-Pacific Current Affairs Magazine",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbl8zTFVZaEJIb1RwRFUzV3doMkFhamhBZld5Q2laUGl3aDRKeXJXMzd3VDNndDFVX0FCa3I4SW9HSUl2eDVGcWhxeXJOd2VtclZ2Vnl0U0ptWUo4bU5kcUYxZkJqMlliZTdBWTlIWWdBYUtWLThPcE5FM1lLNFJmUA?oc=5",
+            "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+            "sources": [
+              "The Diplomat – Asia-Pacific Current Affairs Magazine"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-30T18:36:20.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋领导人向巴巴多斯总统致以独立日贺词 - 阿联酋外交部",
+            "originalTitle": "UAE leaders congratulate President of Barbados on Independence Day - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vcmh6UnpPbnpzcmVybnJ4Y2hxa1gxT3BGVzhaOFc1aXJXNnBvd0V5MFVpVVhyT2hGa2ZXTTZxRkdzbWR4ODVnS20xNmFJOHhPTjFMb1lWNWJkOTVjcGcxTFlWWDdkZTI4WDllaGNldzJDUQ?oc=5",
+            "source": "وزارة الخارجية الإماراتية",
+            "sources": [
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-11-30T20:59:23.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋和埃及将扩大双边经济和房地产合作 - 《海湾今日报》",
+            "originalTitle": "UAE and Egypt to expand bilateral economic, real estate cooperation - Gulf Today",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUpyNWlFYjM1VklUeTltRm5MczBuak9NMlJseFhpM1pQNmRTYmp4WV9fOWMzbTN4ZFA1YU1pX24wZUoxSDNtemZsZHRxVWJmTEthbWY4V1RjdVFwU2lJa1pGU1VHUW5HTWxGWHB2Q3JSVDN5cTRnXzVLa2l2RDB6TlJiNHZWWmZHa0VySXlFRnRvbEpKMjRrWm9pTWxEQjhSdExpLUVVSnJQYTA3TUhOMw?oc=5",
+            "source": "Gulf Today",
+            "sources": [
+              "Gulf Today"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-11-30T17:31:08.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋在日本的石油储存能力将增加1600万桶，日本将从阿联酋购买800万桶石油 - 福布斯中东版",
+            "originalTitle": "UAE's Oil Storage Capacity In Japan To Increase By 16M Barrels, Japan To Buy 8M Barrels From UAE - Forbes Middle East",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2thLUFqY011SnJiNE9EWnlGMTRlWUFlZlVuMUlWZDdzUTAya0FGX0RkeWtYWDhhWVA3N2RVZDBQQ2M2VjdxSzFzSTVsdnRSSzBVWnpRWXd5OGRET3BLTWQzRHZVMmhnQkFGalZYZGkxbTVlaW9mMFVJdE11MDdnRWlvemFJa0tqUmZrTUU4QlpBR1Y1ZXF3ZE9YUFBtenZJRFpGampjY0VmdTNseVhB?oc=5",
+            "source": "Forbes Middle East",
+            "sources": [
+              "Forbes Middle East"
+            ],
+            "heatScore": 49,
+            "publishedAt": "2026-11-30T12:33:54.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "消息人士：贝内特飞往阿联酋与阿联酋领导层商讨组建联合政府的可能性 - 以色列时报",
+            "originalTitle": "Bennett flew to UAE to consult with Emirati leadership on potential unity government — sources - The Times of Israel",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHJfaThQaEZwNjlWY2EwbFNWZkpCdTlIajBTSklrNFRpNzhFOGNJTXVHTlROblBEM3V1WVVVd3dNeEVMU1RJRzFnSklVeUJiUXBUVjgyektibmozbTJFbm9JWGFFRjY1N3BsTlhuRXY4Tm05N1dIdVU0bnczMGE1bkNKWi01QVJYdVZXOTRjblo2eVhxTzlNTFdQTm5idjdWVERMaUtsNjNRUDFCLWdmcFhrUk1ZaVpRaGlwQzlYYVPSAcYBQVVfeXFMTVdnSlRzQWdycXRSZUZucmtSUmtTZzEwYm0wT3NtRlFpRjJXSnl2SkR1cFdqaGJveGt1Q21HTThidEdIdHF1SlBPU1hZbndHaFk4X0xJRUtkSzNKTW1vU056OGt1ckdSZzBWd1RPUXNXdTd1QTZzWE5Ka0h4MnFLTE5sa0RPLXIwTkJsNFZCN0NrT1UwOENnd3ZjRDZQaS1hTDR3cmNHcXVPNV9PX2tBV1Z6RzBMV0c4azNGandxZ29GMk5IQlRn?oc=5",
+            "source": "The Times of Israel",
+            "sources": [
+              "The Times of Israel"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-11-29T21:34:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "图片报道：《海湾商业》阿联酋–印度门户峰会暨颁奖典礼2026 - 《海湾商业》",
+            "originalTitle": "In pictures: Gulf Business UAE–India Gateway Summit & Awards 2026 - Gulf Business",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlRqbU53aWRsWk9nZ29WY29uU2N1V1ltZ0JlaEhYeFUzdVJkbVluT2JzQ0VWWEc1UmplODBwUkhncHpXdklmXzRkWVJySGNURno4Tkt1Uk9yN2F5RUhPbXp0SG1JNDN2WTEtREdmcmRjcUZLaFc0dGV4eWZERjh6TEZBM3owcU1wMGNRN0dqaTlHeUlxNGRYOGhMNG5FNjhxUS1LVW9rQQ?oc=5",
+            "source": "Gulf Business",
+            "sources": [
+              "Gulf Business"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-11-30T10:47:15.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋邀请塔里克总理于2月出席世界政府峰会 - 《商业标准报》",
+            "originalTitle": "UAE invites PM Tarique to attend World Governments Summit in February - The Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczFSTGwwRG90OXZwd1lJVWM1R2VrWkVCSTBMcDdEZzdqQ2xxSzlFcndLXzVfWjZFLURFdlpPRnlEV0JZX2F5VUdraXJBS21naE82bTFnN0dNQUhvcmJiUUtPOVRFTGcyVjZOZUFJZC1zYmVVc09TVGZKNTB0a1hoRnRLVEpDZTVJMHZGNVVfakptNThEbjJCSkpOa1pTNlNtY0tLbU5NQy1ScVpfWTlZ?oc=5",
+            "source": "The Business Standard",
+            "sources": [
+              "The Business Standard"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-11-30T10:09:07.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿布扎比F1：适合赛车明星的迷人酒店",
+            "originalTitle": "Abu Dhabi F1: The glamorous hotels fit for racing stars",
+            "url": "https://c.newsnow.co.uk/A/1331170736?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-01T06:20:29.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "2027 年的迪拜房地产市场将是什么样子？",
+            "originalTitle": "What will Dubai’s property market look like in 2027?",
+            "url": "https://c.newsnow.co.uk/A/1331161545?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-01T03:02:39.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "日本与阿联酋商定将日本的联合石油储存能力提高两倍 - 路透社",
+            "originalTitle": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVpuX0R2eXBuNF9UYWJpS3pGbmExR1dHYXQzQlk5SEcxZVgzUUNQZWpqbDJsRG4xRXZkd3N5VC1iSU5FQS1ldmpPUmZnRTZUd24yZno4Q2lGZmxtbFpOM0JSbXJ0N0NvOHM1bDhvRzIzNHVsdkxTNHduWlB0UEVfLVFBNUxPSnRZcno3azdIcWhKek1kQjQ2OEJjR1JEX3RJXzVrLTh3Y21oSWFGbHg1dQ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-11-30T10:21:43.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Object 1 与 Baniyas Investment & Development Company 合作，进军阿联酋教育领域",
+            "originalTitle": "Object 1 marks entry into UAE education sector with Baniyas Investment & Development Company",
+            "url": "https://www.khaleejtimes.com/business/object-1-marks-entry-into-uae-education-sector-with-baniyas-investment-development-company",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-11-30T13:32:33.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Sharmax Motors：在阿联酋动力运动市场深耕三年，业务仍在不断扩张",
+            "originalTitle": "Sharmax Motors: Three years in the UAE powersports market and still expanding",
+            "url": "https://www.khaleejtimes.com/business/sharmax-motors-three-years-in-the-uae-powersports-market-and-still-expanding",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-11-30T11:12:16.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋推迟对餐厅、咖啡馆和其他企业征收新的音乐许可费",
+            "originalTitle": "UAE postpones new music licensing fees for restaurants, cafes, other businesses",
+            "url": "https://www.khaleejtimes.com/uae/uae-postpones-start-date-for-collection-of-music-licensing-fees",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-11-30T11:03:25.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿布扎比的扩张是否刚刚改变了加拿大帝国商业银行（多伦多证券交易所股票代码：CM）的投资叙事？",
+            "originalTitle": "Did Abu Dhabi Expansion Just Shift CIBC's (TSX:CM) Investment Narrative?",
+            "url": "https://c.newsnow.co.uk/A/1331164564?-15565:1965",
+            "source": "Simply Wall St",
+            "sources": [
+              "Simply Wall St"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-01T04:32:14.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿塞拜疆中央银行加入阿联酋的Jisr数字货币平台",
+            "originalTitle": "Central Bank of Azerbaijan joins UAE's Jisr digital currency platform",
+            "url": "https://c.newsnow.co.uk/A/1331170965?-15565:1965",
+            "source": "Trend News Agency",
+            "sources": [
+              "Trend News Agency"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-01T06:25:38.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "FF EAI机器人生态系统（FFR）在迪拜首次亮相六款机器人和五大应用场景……",
+            "originalTitle": "FF Eai Robotics Ecosystem (FFR) Debuts Six Robots and Five Application Scenarios at Dubai…",
+            "url": "https://c.newsnow.co.uk/A/1331159056?-15565:1965",
+            "source": "PR Newswire (Press Release)",
+            "sources": [
+              "PR Newswire (Press Release)"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-01T01:52:29.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "据报道，美国和阿联酋在索马里发动的秘密无人机袭击造成平民死亡：报道 - 阿纳多卢通讯社",
+            "originalTitle": "US-UAE covert drone strikes in Somalia reportedly killed civilians: Report - Anadolu Ajansı",
+            "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+            "source": "The Guardian",
+            "sources": [
+              "Anadolu Ajansı",
+              "The Guardian"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-11-30T19:26:54.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋为何要研制新型拦截无人机 - 《国家利益》",
+            "originalTitle": "Why the UAE Is Building a New Interceptor Drone - The National Interest",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTNtQTVXR0UtZVRJc0JRYmwwYmxBQ19URGYxdGtQekZHeEEtTGI0RjBfS0M4SGpQR0RGaXNzNEJvLUliNXRidFBVdW9wSWtRdldaTXRDLVRKcGVoMTRNSVJlNkVGYTFNSk9UTm96dnJ5cjNaQk5UOFR4ZXI3Y2NVUUJjTDF3TDBncm5JcFBqcWg?oc=5",
+            "source": "The National Interest",
+            "sources": [
+              "The National Interest"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-11-30T23:38:22.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋各地的国庆节：哪里可以观看烟花、无人机表演和游行 - Madhyamam",
+            "originalTitle": "Eid Al Etihad across the UAE: Where to watch fireworks, drone shows and parades - Madhyamam",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUEwMkw5X3pPYmxNR1lGWjAxSnFxaHZYeEI5eE1xRHljOU9senM4endTTHlYcDZsZ05MTFVMNG42Qi01SUZTUlRsVEtqR1dDTGx2VzhzZVlSWGxPME54RUNjSjV4bnFrejRMT0RpZEtPU2J4MnNuVlZmaHk0WGpoZW5HQjU2RWhzSUkwbVc3Z1hJRnA2ZVh2NEdqdjNBMFVVclBqdmozVnRpOXoybWZxempYLUMyYjRFTllkSkMySC1kd25hNXFhV9IBzgFBVV95cUxPY0hVMWRNdmFXb2FGaXMtcUMydGdlcDNRWmZMZi1jNmlidVBJQTN4ejJUZi1UbGpyb1Fzdjlzc1ZueWtzcG1zcEVoVXpkblBjSi0zSHUwVWI3Y1hJMk8zSEwzWmhaSXBYeWhnUFo4a2JyUVVxNnZpZ0l5cXZSOXdWb3FyVE80YWxzQUJJYXg2U3ZZc1IxcjJVSFNWeTN3TmxDWFFNS2gxdF9RYms5dndPLWlRNDZSOGlPOEFsREliWGpYU1JaQlV4M3VQNW9Gdw?oc=5",
+            "source": "Madhyamam",
+            "sources": [
+              "Madhyamam"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-01T05:13:07.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋航班状态更新：随着国庆节出行的增加，11月30日的最新航班取消和延误情况 - 《海湾新闻》",
+            "originalTitle": "UAE flights status update: Latest cancellations and delays for November 30 as National Day travel picks up - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd3ZiVHQwVUYtQzlUYVpVcFcxQnBzdlVlWTc5Y2xkaE8zdGN1RmpvR2RPUXZ3aFBsWlJHOHJLX2luOUc1WEdCeXQ0Y2d1VDljU2FCbS01M3NIV1dQeGMzU1ZVWE9JQTl5bzZobnI5Mm1OeURselJlU2tWajFUODVYUXhiWHlKbWN5X1pHZ19iTzFrbDFEalNkYXdRSWswQUhoWlVmNEJMNDNwaWZjc1NVcVdsT0hRUm5WTmtZeWo2N0ZVT3JYT3FRN0x3bUpKZEJkbnBZNXdvY1YyYldmTlFSTTNkUG12TFpjbklLNtIB_wFBVV95cUxQdDN5LTJuOTljalpqWXo5NnRRV0drT2pKMmFNWTkxbUhWTkFNYUI4ZkE0ekNhYWNkdU56aWZaSEpRdlo0dTdaZ2hlRVBlNnZSeTh4bzNRbDZETnozYjJJVFRtS0hKN2ZTRXFXT09KbWR5SE9MQV9mM0dTamN3OFExRmw5clpPcVRGeXNMV01yUWlLSDhCQkx6YUV6UDFHN294a2ZjeWtqOUh6Q0Y0VGc1cHU3bzdvSmh1ZTRucUt5SUNqQzA5VDNfR2N0UkRXTlJXdklzTVdwS2dzd1FzTmZEZ25pRUpRZEJkWnlVNXExZ3FCUE5CNXVpN0ZEYjRXLTA?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-11-30T08:48:29.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "《卫报》调查称，阿联酋在索马里的无人机袭击似乎造成平民死亡 - The Insight International",
+            "originalTitle": "UAE drone strikes in Somalia appear to have killed civilians, Guardian investigation says - The Insight International",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdU42aTAtb2Y5VWZ3T2d0VW9ObjNGLVlQN3ZiNjdLdVFrVG02dnNzMG11Wm9kVzJkSUVSb1ExNy1LX3lEMGVVOXFQcVFnYWFmVHlCLS04SE93RHBCblJNcTBLUHppU04xN3VkNDVPanBHMXVkOU03aFg4SWxONkNsQ1llMUd3eTYxUlF5NU15VDY2X0FuVUZNbmJrc0ZHV0JVUGtpenZ5R0FuOGFzeXY0OTh5X01PNHY4NjJIY0RDTlU?oc=5",
+            "source": "The Insight International",
+            "sources": [
+              "The Insight International"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-11-30T06:21:33.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "印度和阿联酋正在重塑全球军火贸易——《印度叙事》",
+            "originalTitle": "India and the UAE Are Rewriting the Global Arms Trade - India Narrative",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVlXRjNCdDFnVFR4bTZ5STVyMnl4NmE0Nl9Mb2QwYW81VHZ5dVZKbTF4SmpraFFqZHFaTXpWcHE3SDE2bm1fbW94NXViRDZyM1lmWl9iVTNjNDVpX2xSZDlwNjhrdV9KVThpeVlwOFYtQXdnSWJtRXg5a2tfQlJBXzZnNExCOFVwYUJ0cEM3Z2tYZ29KSFlJQQ?oc=5",
+            "source": "India Narrative",
+            "sources": [
+              "India Narrative"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-01T00:32:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋EDGE集团推出“沙欣”无人机拦截器 - Breaking Defense",
+            "originalTitle": "UAE’s EDGE Group unveils Shaheen drone interceptor - Breaking Defense",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3BsMkk4cjJSNi1tdU0teVFjdUNqUmF0eDAzb2ZjSktsb1VYNmJYQmszTk5DSkswTGFtSDl0dWhqSGZhc05KeHJrZjZRaHE2b2s3MVJaZ0M5TjRHX1NjRlhBRXBRSTFFZDBKY2RnejhNYldCZTJZajdaVktRQU9QSHRhandOcnNZZUMxdFpEdw?oc=5",
+            "source": "Breaking Defense",
+            "sources": [
+              "Breaking Defense"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-30T17:16:57.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "在索马里，阿联酋的无人机袭击可能造成平民伤亡——阿纳多卢通讯社 - UA.NEWS",
+            "originalTitle": "In Somalia, Emirati drone strikes may have killed civilians — Anadolu Agency - UA.NEWS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUFsMl9DRkdkVWZfSGFLT3dGVW1vSXBNcTNHMGpTdWlPWXJweHRFYlBsT1R5ZGVsRVB5bzZFZXhvbzQ1WFU2SzZqbG93MmlndUhiQm1SU3lNTFNjRUVpSWdjZmJWMTJ4clFpMXB1N0lzMWU0TzVJekFhTWtYYWhvSnpla3NBR1VYQWk3MEpSTDU5WjAzWGtuaF9MSG1kMWkxNWVmbHBOZw?oc=5",
+            "source": "UA.NEWS",
+            "sources": [
+              "UA.NEWS"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-11-30T20:36:07.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "有报告称，美国和阿联酋的无人机袭击在索马里造成平民伤亡 - 情报中心",
+            "originalTitle": "Report alleges US and UAE drone strikes killed civilians in Somalia - Operativ Məlumat Mərkəzi",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQXzBOY3hpUU5HN3RCUmhxRW5BckdwZk85dGVtX1ZxY094ZnZCV3NwdEh4SnR5aE9UVS1WMXVTbUQ3d25kSkRaaHJXYTJZRV9sSy1zcUg4YzVhckc3TDZ3b2RHa3I5R2dBd3lROHU4MXRqUVdfYldKM2I1dFExcDFGd0pleFZ5SVJaSzVTeEFlXy1CSktYbndpVnllWEYzYlV1QUZ2dDJB?oc=5",
+            "source": "Operativ Məlumat Mərkəzi",
+            "sources": [
+              "Operativ Məlumat Mərkəzi"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-30T19:31:31.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "2026年阿联酋国庆节：阿布扎比宣布将举办为期五晚的5000架无人机表演和烟花秀 - Arabian Business",
+            "originalTitle": "UAE National Day 2026: Abu Dhabi announces 5,000-drone shows and fireworks for five nights - Arabian Business",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXp3R0tydzV2MHRhbDYtUDFlQzE1N0JldU93cTJPQ3VScDNzQ3d1X25jby1vY2lDcnMweEtKeWVUVVRkT2lpNXgwX2swQno2endZOGxqdnNRYUl1WW5BYVE0Vmx4akdOV3RnVmFpYUlXcHhqSmp1VGlNVVZOZnVxS3oxODBUM1BSZE54QktIclN2bVVm?oc=5",
+            "source": "Arabian Business",
+            "sources": [
+              "Arabian Business"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-30T19:21:47.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "F1游艇视频爆红，展现阿布扎比大奖赛的极致奢华体验：“传奇人物尽享生活” - Motors Addict",
+            "originalTitle": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\" - Motors Addict",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWUZneTh2cEQ0RUE0Z25DWW5DY3RycndQeWtsVFRfdWNScEwwYUd0WWNvUmNQTEl2ZTdLNVJhNVBLYW5pM2N2YWJ6d24wUE5xYjl0M1RydWdZeTdhVWNJMDFfYnA4TXlZb3I3Z1A4TzlLa2RxazBQRW1HeVNkYzlRMUtYdnc0R1pXQlk5ZVdnWWZOUkVMNjBrYTFfaUlVNVdLLTZTc3h4ZmJPVjdfWnJBN2VZRFhray0zZEVKYW9PQlF3OGJ2TGVobjVrMThhRlhPMGwyX21JenVRZnpqMXc3SGdvT1pnNGNsM2owRE5uOU9jY05lQlE?oc=5",
+            "source": "Motors Addict",
+            "sources": [
+              "Motors Addict",
+              "Motorsport.com"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-11-30T16:27:18.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜国际游艇展确定永久在11月举办 - ARN新闻中心",
+            "originalTitle": "Dubai International Boat Show sets permanent November date - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOczhoWDlfcjdYM3NFSWZJYWFJUVZoWElRQkM2MDRCMmpuRm52MnVWbDFlS0JRSVc3ZGw5RjZtSkdwWThJeE8tODN2aVlfQWo3aUR4M0N6a1JoUlRRaEZKdTdVTVVuUURnMkRNN2QyamVScGJEaVRyb0xtYjhsaVF1bUZaYlZHNjlYcFNxYlFKXzVDcW1zcDJTTDgzSlpvdw?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-01T01:49:53.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "特拉维斯·海德表示，他可能在迪拜曾对篡改板球的阴谋提出过异议 - SSBCrack",
+            "originalTitle": "Travis Head Says He May Have Spoken Up Against Ball-Tampering Plot in Dubai - SSBCrack",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXVNUXdGbGtOY1hsMkZzb29mVWJjbHFvX2Q0cW1Mb2psdUpBV2lGOG1WMjUwYlNwZWdWV3RQV3ZpbGx5MDJoVkI3ZnMyQldiaWtyX2Q5SEo4T1RtemEwSWZKYkY3dWEwajJDcW9QYXAtM3o0d0VkOXBVTjVncTFSN255Z0F5eXdzRTZUZEZibWxRUlJQd2lvVVlhaHJFQmY1T3NPSw?oc=5",
+            "source": "SSBCrack",
+            "sources": [
+              "SSBCrack"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-01T04:54:13.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "TikTok美妆节在迪拜首次亮相 - Tbreak UAE",
+            "originalTitle": "TikTok Beauty Fest made its regional debut in Dubai - Tbreak UAE",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mV1dLcDJYc0NxNUtVYXF1YmdVWGZZSWZPTWJCZk9lNV9MSUxpQUt2aE5UR2VtTy1teVdYV3VILTgtOXA3N3p6WWcyTEZESHRmNFNia1ExclpmMGx4N01jRHVRWUNFQQ?oc=5",
+            "source": "Tbreak UAE",
+            "sources": [
+              "Tbreak UAE"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-11-30T22:29:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "萨尼亚·米尔扎和玛丽亚·莎拉波娃在迪拜 262 英尺高的 DIFC 大门上练习瑜伽，数百人参加日出瑜伽课 - News18",
+            "originalTitle": "Sania Mirza, Maria Sharapova Perform Yoga Atop Dubai's 262-Foot DIFC Gate, Hundred Join Sunrise Session - News18",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdkszaE9SWjgxVDFmcGsxQVgzdDFtdmh0VTQyV0xnWlRoNW1vT3VHNmo4djR0SU03TmlXdEM5RVdBTktlU2hXMUc1SmoycDFueXhidGM0cGdZcFhWWkdwSV9ad2otWXVDZU1mTEZBTDAxWlpUY3BFaDFQTjdUTmt3X1VIX3A1WTNManVqZmtMY2xpNjlad1RQWjFZVGluUDNnSHFFd3dUdHpJWW1aVFBhdVp2dzBwRFFub3ZnVVY2NEw3QzAwVkpXakZ5UkNJSDdMLWdWcEozejQ3OHdCVlVPLVNSS0ZmVnhreHk5X3laTzNVendzVFpCVdIB_gFBVV95cUxQNTNRWkNiOXpWaHRPMFdWVE0tam04VVBiSWlIQXhhQ1RGNmJqSXJhY1E4ZE9sbnF1Xzl6ZTBfRktqYkdjemZCNHVEdUgwdDZWRGtPanZfbDFScm1yM25BVm02Q09PWjFUbHNwNFJOU2M0MURELXhfVHo0Y0ZYVkVKY3hIZHIwckZJWTB5cGIzWWF3cTcyZEhmMTRPUTdwR3AxdUJvRlVLSXRxNXRjcDVhNlp1bFZid2JOM18wXy1TUUJzWjVQbW5EVEowSERYSVhWb2lHSk1MWFVjdm1jR0tzS25iSTJtNFJRaVk4QXJDTTBxTjViZlNmbEp0Tkt0UQ?oc=5",
+            "source": "News18",
+            "sources": [
+              "News18"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-01T01:22:54.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋医生警告针对癌症患者的社交媒体诈骗——《海湾今日报》",
+            "originalTitle": "UAE doctor warns against social media scams targeting cancer patients - Gulf Today",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWXVGbHc4T01HVnd6bkNpZjIzV3RWUENNbXp1YXFQUk5VamwtTmdXbFpDc0FKYWs5eU5sN3VSWjhRNTVIZEU3QXhpeHpWS0pOc0FTanVlb0xxd2ZETjFINDZpYnpQcWdnUUFEV1JYZjY5YlF6eDRJM1U3eWc5TEd3ajhYUG1obHlIeGV3Q21ES1JDTjU4QUFPSTFHeURhenI4X2M1WVphak02c3JldTln?oc=5",
+            "source": "Gulf Today",
+            "sources": [
+              "Gulf Today"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-11-30T18:35:50.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "事实核查：AI 生成的视频被误传为迪拜地震中哈利法塔倒塌的画面 - Telugu Post",
+            "originalTitle": "Fact Check: AI Video Passed Off As Burj Khalifa Collapsing In Dubai Earthquake - Telugu Post",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUgyUDZPOElMNXVvdEdyS0x3UnNfbk1BM2ltbWNoZ1FEcWdhNkZQQlZ4WXdXdGRWSHFkR2xiOW03WlJpdUFYcmUwLTB3bTNMMHVhN2QwT2xSNjREMWd0eFdSQ2tFWUE4aGtOVWFSZno5WHFONGFmc1R4dk1FY19VZm9NaWUtUEp0RDBoNl9KcnExTzdrUlR6MFRpWDFLOG9vd3fSAacBQVVfeXFMTXg1aHd0QzlOU0FGNUItWVBDc25UdzFkUEZic2VWS2xFai1SVXc3MC1VZVFadURsZW1jcnpEY2pjSDRGa0kydWNJQ3ZtMXB1NjZVelNBNHFibklSU05EM1ZmZkN0Z2d3X01pSXNlSlZCS2ZCMEFIWkk3LWFTX0NpbjBENGswUE9fOWs2WUplR1NkRUE5SlFPRlR1Q1FxSklVbFQ4SkJld1U?oc=5",
+            "source": "Telugu Post",
+            "sources": [
+              "Telugu Post"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-11-30T18:21:12.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜宣布为第55个国庆节（Eid Al Etihad）举办盛大的“阿联酋游行” - ARN新闻中心",
+            "originalTitle": "Dubai announces grand 'UAE Parade' for 55th Eid Al Etihad - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjkwbVlBWklYX2ZNc29yU19LemlHN2R0OXYyS3BNRVpMSWJmNlNTSWlYNjBZYWx5bTA0RGNMY1ZSTE1Zd3B0dmhSV09rMHRtcHFmdkRpZUY4cHhFZVVQcU16cm40SHUxSEgzblZhVmRiV2dvdTIwNG9RMGI2MlFuSVdtRE1tcW9CNEJYMmhRRE45MzhzMFN2ZnlB?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-11-30T19:18:15.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "贾斯汀·安德森离开迪拜，与帕纳辛奈科斯签约 - TalkBasket.net",
+            "originalTitle": "Justin Anderson leaves Dubai to sign with PAOK - TalkBasket.net",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV19QOENGWGpTaHNMd0d5bWZYUE9pdzJOY3daSmFrbXlRTDlEZTljWXl5cW84c3hYRjBuZWNBaFFSamdtWEhqUkYyZk1MVkFlVHpNNEF3NW5HTl82MFBVVi1SMy0wdTlVX2I5dmpFUTV5RllpWTdaZWsyNU9xNzFYdFg4QlJ1Wm8?oc=5",
+            "source": "TalkBasket.net",
+            "sources": [
+              "TalkBasket.net"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-11-30T18:02:14.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿布扎比摄影大赛与科威特国际书展吸引逾40万名参观者；海湾合作委员会5大最新动态 - Curly Tales",
+            "originalTitle": "Abu Dhabi’s Photography Competition To Kuwait International Book Fair Drawing 400,000+ Visitors; 5 GCC Updates - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeTJIZlQ2NUhzUUx2VG1YRWZ1REJEMTdzbDNTT0ltQ25rYmx1NC0xNm9PNkI1a01OOEdBZDY5c2RCY0NxUk1ScGZPRUh3M3VvejBVRlpzbk5LQ2xuQmhKRjNWQ2RtMERNWWRNTWxCTUxwenpzcVR3dW9KNV9jbEk1dDVRR3M5V0lpZk4zc3hBQVpVVFNBUFFTMjI4SmlmeUtrTDRDelZwVUpSRWdoZU56cXhGSUNVMFZUSUhrdEtCNl9TbnRpdE9ORFFnQ3g5QWZUTXhkeERDd3VRQdIB3wFBVV95cUxPQklXTFVuNEdFeWpwTE1WcUNHRjRHZlowZlV2Tk51akNWb2tMS0Q1YlJiQllvM1NKdWFpOFpXam5tUkYtZmVVWkxVQ3RCSHZRN2VMY0dZNncwcGk3S042bXJlc2NnUTdCX1NBMXlTNVYxM3pkcGlxSXh2SEhfMVh1LWxqY1FaLXVwSEdHa1hyNVdaTk9vaU9zYXUzVkE1WGRlcDNHV2dmZXBzbzFPM0Z3dUM2ZUp1NHhEblc0UXZPbmR5M3JxWEVYRnhCZXFQY1FuNGVnOUFLQVN1d0ZPdmpZ?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-11-30T11:17:26.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜国际商会向中国企业介绍酋长国的增长机遇 - 《今日阿联酋》",
+            "originalTitle": "غرفة دبي العالمية تُعرّف الشركات الصينية بفرص النمو في الإمارة - الإمارات اليوم",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45NE1ocENJeTNHUkJnTUR2amVDdVNSYWMxT3d1aEl3dXVFVlZLOVBnN1BKSmtzeV9QVnpac0tWaFlOankzb2RvWFF1aEhnSkRzNlBpV1hkSGNIT0w2MjBBZUFuQVg3SDFWaGFOZzF5a29WZjhJWDZpak54NA?oc=5",
+            "source": "الإمارات اليوم",
+            "sources": [
+              "الإمارات اليوم"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-11-30T00:00:00.000Z"
           }
         ]
       }
