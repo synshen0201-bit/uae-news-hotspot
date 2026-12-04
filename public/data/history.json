@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T02:52:58.618Z",
+  "updatedAt": "2026-12-04T03:52:26.018Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -55677,6 +55677,703 @@
             ],
             "heatScore": 57,
             "publishedAt": "2026-12-02T13:05:00.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-04T03:52:26.018Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "15 Emirati skiers raise UAE flag at Austria’s 2,732-metre Ischgl summit - Emirates 24|7",
+            "originalTitle": "15 Emirati skiers raise UAE flag at Austria’s 2,732-metre Ischgl summit - Emirates 24|7",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnFxNUFWa2NoYnBDbWpxdm1RVWQxRVRzcVBDM1hQTGpFQUhiT1ZnVVNXMjNPcUthZ3RkTzJBaW40OGVyLWZsdHh4UlBRZU51UHVfdzI5Nm9UOE5qOE5xamZuT3Q3dnM1SUFRNnFxVG5hRUt0U2hTVjAyVEpsN2xaUnZkekFtSzNlenVFYzUtRkhWdkFmbmJneDBMeGxWSTBZSWpnTk1iaUlIRFdIWm50bnhZZWdFd9IBtgFBVV95cUxOYnFxNUFWa2NoYnBDbWpxdm1RVWQxRVRzcVBDM1hQTGpFQUhiT1ZnVVNXMjNPcUthZ3RkTzJBaW40OGVyLWZsdHh4UlBRZU51UHVfdzI5Nm9UOE5qOE5xamZuT3Q3dnM1SUFRNnFxVG5hRUt0U2hTVjAyVEpsN2xaUnZkekFtSzNlenVFYzUtRkhWdkFmbmJneDBMeGxWSTBZSWpnTk1iaUlIRFdIWm50bnhZZWdFdw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Emirates 24|7",
+              "Gulf News",
+              "Arabian Business"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-03T21:06:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Watch: Heavy rains hit parts of Dubai, Abu Dhabi; alert issued for motorists",
+            "originalTitle": "Watch: Heavy rains hit parts of Dubai, Abu Dhabi; alert issued for motorists",
+            "url": "https://www.khaleejtimes.com/uae/weather/rains-dubai-abu-dhabi-rak-december-4-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-04T03:32:49.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Are unsigned tenancy contracts valid in Dubai?",
+            "originalTitle": "Are unsigned tenancy contracts valid in Dubai?",
+            "url": "https://c.newsnow.co.uk/A/1331475519?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-04T02:03:40.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "The UAE’s first lesson in diplomacy",
+            "originalTitle": "The UAE’s first lesson in diplomacy",
+            "url": "https://c.newsnow.co.uk/A/1331477902?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T03:14:50.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "After Dubai Police rescued her dogs from accident, expat surprised with new car",
+            "originalTitle": "After Dubai Police rescued her dogs from accident, expat surprised with new car",
+            "url": "https://www.khaleejtimes.com/uae/dubai-expat-surprised-with-new-car-dogs-rescued-from-accident-by-police",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T02:00:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "DSF kicks off today: 45 days of Dubai shopping and fun",
+            "originalTitle": "DSF kicks off today: 45 days of Dubai shopping and fun",
+            "url": "https://c.newsnow.co.uk/A/1331476497?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-04T02:34:17.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
+            "originalTitle": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-03T18:07:08.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Eid Al Etihad holidays: Is parking free today in UAE?",
+            "originalTitle": "Eid Al Etihad holidays: Is parking free today in UAE?",
+            "url": "https://c.newsnow.co.uk/A/1331475939?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-04T02:13:52.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "How Dubai is turning into a living lab to reduce urban heat as global temperatures rise",
+            "originalTitle": "How Dubai is turning into a living lab to reduce urban heat as global temperatures rise",
+            "url": "https://c.newsnow.co.uk/A/1331475578?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-04T02:05:05.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "WATCH: Telegram CEO Pavel Durov Curls Dumbbells Onstage In Dubai Before Unveiling App News Feed - The Sunday Guardian",
+            "originalTitle": "WATCH: Telegram CEO Pavel Durov Curls Dumbbells Onstage In Dubai Before Unveiling App News Feed - The Sunday Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEs0azliREMxa1FVZEhyZ1hHM1BSUUtSb19wY0MyS1VuQVdjUjQ2TVZDWnBjUG9IMVhkQzlsVVE4VlFualhvVmtLbUtOQkp5eV9yVnY2Q2xpSFhpSHFMTlNiSDJpSW1IRWRhaDlzdzRfaEJaRzNaamF5eXRYWVJTMTNWMW1iclNlSnBJYjdfZVpOLUtsUnFxU1VkeHV2SkVCLWppMkRKTDBnb3RGMEpJVm5EWWl0Z1VjRGdDdDlQMjYxVzloLTl1T0RHUGVBQ2lnU25qRzJ5eEdzUQ?oc=5",
+            "source": "The Sunday Guardian",
+            "sources": [
+              "The Sunday Guardian"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-03T23:58:34.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "Watch: Heavy rains hit parts of Dubai, Abu Dhabi; alert issued for motorists",
+            "originalTitle": "Watch: Heavy rains hit parts of Dubai, Abu Dhabi; alert issued for motorists",
+            "url": "https://www.khaleejtimes.com/uae/weather/rains-dubai-abu-dhabi-rak-december-4-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-04T03:32:49.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Are unsigned tenancy contracts valid in Dubai?",
+            "originalTitle": "Are unsigned tenancy contracts valid in Dubai?",
+            "url": "https://c.newsnow.co.uk/A/1331475519?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-04T02:03:40.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "After Dubai Police rescued her dogs from accident, expat surprised with new car",
+            "originalTitle": "After Dubai Police rescued her dogs from accident, expat surprised with new car",
+            "url": "https://www.khaleejtimes.com/uae/dubai-expat-surprised-with-new-car-dogs-rescued-from-accident-by-police",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T02:00:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "DSF kicks off today: 45 days of Dubai shopping and fun",
+            "originalTitle": "DSF kicks off today: 45 days of Dubai shopping and fun",
+            "url": "https://c.newsnow.co.uk/A/1331476497?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-04T02:34:17.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Eid Al Etihad holidays: Is parking free today in UAE?",
+            "originalTitle": "Eid Al Etihad holidays: Is parking free today in UAE?",
+            "url": "https://c.newsnow.co.uk/A/1331475939?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-04T02:13:52.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "How Dubai is turning into a living lab to reduce urban heat as global temperatures rise",
+            "originalTitle": "How Dubai is turning into a living lab to reduce urban heat as global temperatures rise",
+            "url": "https://c.newsnow.co.uk/A/1331475578?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-04T02:05:05.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Fujairah crash: Woman dies after 20 days in ICU",
+            "originalTitle": "Fujairah crash: Woman dies after 20 days in ICU",
+            "url": "https://c.newsnow.co.uk/A/1331474941?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-04T01:43:07.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE weather: Rain, falling temperatures and gusty winds",
+            "originalTitle": "UAE weather: Rain, falling temperatures and gusty winds",
+            "url": "https://c.newsnow.co.uk/A/1331474940?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-04T01:43:07.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Martinelli and Watkins inspire Al-Hilal to victory, as Al-Taawoun’s Hamdallah equals SPL record",
+            "originalTitle": "Martinelli and Watkins inspire Al-Hilal to victory, as Al-Taawoun’s Hamdallah equals SPL record",
+            "url": "https://www.arabnews.com/saudi-pro-league/martinelli-and-watkins-inspire-al-hilal-to-victory-as-al-taawouns-hamdallah-equals-spl-record-3015127",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-03T20:59:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Big Ticket Abu Dhabi: Indian expat wins Dh25 million in last live draw of 2026",
+            "originalTitle": "Big Ticket Abu Dhabi: Indian expat wins Dh25 million in last live draw of 2026",
+            "url": "https://www.khaleejtimes.com/uae/big-ticket-abu-dhabi-december-live-draw-big-spin-winner",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-03T16:16:58.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "15 Emirati skiers raise UAE flag at Austria’s 2,732-metre Ischgl summit - Emirates 24|7",
+            "originalTitle": "15 Emirati skiers raise UAE flag at Austria’s 2,732-metre Ischgl summit - Emirates 24|7",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnFxNUFWa2NoYnBDbWpxdm1RVWQxRVRzcVBDM1hQTGpFQUhiT1ZnVVNXMjNPcUthZ3RkTzJBaW40OGVyLWZsdHh4UlBRZU51UHVfdzI5Nm9UOE5qOE5xamZuT3Q3dnM1SUFRNnFxVG5hRUt0U2hTVjAyVEpsN2xaUnZkekFtSzNlenVFYzUtRkhWdkFmbmJneDBMeGxWSTBZSWpnTk1iaUlIRFdIWm50bnhZZWdFd9IBtgFBVV95cUxOYnFxNUFWa2NoYnBDbWpxdm1RVWQxRVRzcVBDM1hQTGpFQUhiT1ZnVVNXMjNPcUthZ3RkTzJBaW40OGVyLWZsdHh4UlBRZU51UHVfdzI5Nm9UOE5qOE5xamZuT3Q3dnM1SUFRNnFxVG5hRUt0U2hTVjAyVEpsN2xaUnZkekFtSzNlenVFYzUtRkhWdkFmbmJneDBMeGxWSTBZSWpnTk1iaUlIRFdIWm50bnhZZWdFdw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Emirates 24|7",
+              "Gulf News",
+              "Arabian Business"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-03T21:06:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "The UAE’s first lesson in diplomacy",
+            "originalTitle": "The UAE’s first lesson in diplomacy",
+            "url": "https://c.newsnow.co.uk/A/1331477902?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T03:14:50.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "The UAE’s first lesson in diplomacy - Gulf News",
+            "originalTitle": "The UAE’s first lesson in diplomacy - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWTd5UlpnbmRSR1BXc2pNdHZmTDFhU0c4WHlUTFN3SXhBODFINFBCUW1Ya1U4WVg1WjVDUk9zN2ZNTzVmTzd3cXVCX0VyUTUxTnQ3ckdmSlBheUFJMnNIbEVJZGMtcVBMRkVGMzBHaVpQR0Yybk9XbjFTY2RaMWctZVdrdGs4NTlzclHSAZwBQVVfeXFMUG1PUzNuU3lfQXIwT0Rqandjc0lWc1hNSGJhVnVqTzRIekVpQkREcXF1MDM1MEk0X1owc1dBNlZBLS1MMHB2cXZobng5S0tLOUFaSlp2c2RwU191STJOdFMtUG5XWWo0UG8wYkdlbDJmYVZzVUR6Q2xLUTFpMUdCbTBPdE1fQ3g5cnBDVnFOdExDVnJxSTljY2wybHN6?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-04T03:08:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate - The Guardian",
+            "originalTitle": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate - The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-02T17:30:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Sudan welcomes UAE's withdrawal from Quad peace mechanism",
+            "originalTitle": "Sudan welcomes UAE's withdrawal from Quad peace mechanism",
+            "url": "https://c.newsnow.co.uk/A/1331473613?-15565:1965",
+            "source": "CGTN",
+            "sources": [
+              "CGTN"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-04T01:04:51.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "New Zealand to lead negotiations for United Arab Emirates bid to join CPTPP - RNZ",
+            "originalTitle": "New Zealand to lead negotiations for United Arab Emirates bid to join CPTPP - RNZ",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamZaczAxalZja0I4UmthbTNkM3JTQ3UwT09vR202aFF1SEFHTVhlYjAzdlRFcVlHTEVEUDJjamVXWFRGWVN2dzZOLXhOUXlQbWo2UWRZQVdINENTTUxiclNOQi1ORkJIRVdfWGtONTZMUElGOHp2TXJIN2pxSFd0N0NRM3ZqdWwtWVJidGNBV1VJSHF1QlhvbDZmaDVwT2FaMnRESFpFdm83U2dQWmNxY2hSM2lGclNuaUJB?oc=5",
+            "source": "RNZ",
+            "sources": [
+              "RNZ"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-03T17:33:44.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "UAE withdrawal exposes limits of Sudan’s peace diplomacy - The Arab Weekly",
+            "originalTitle": "UAE withdrawal exposes limits of Sudan’s peace diplomacy - The Arab Weekly",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVThZMmZLRndSY1VlS0xnNDl4VU9VWEsyeFNpSVRiWjRjbjFTOHZsNjhDRzBKSFc3YmNwU3lEWHJDX2hSazNVUGJ4a0ticTMtSlFKQzhWdWh2UnNFMkNfTE1GR2R3WUc1LXNBTUxPaWk1a3dRb1FtVnc5TklNaGtCZ3lac0Y?oc=5",
+            "source": "The Arab Weekly",
+            "sources": [
+              "The Arab Weekly"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-03T09:22:11.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Why Has the UAE Withdrawn from Sudan’s Peace Talks as War Deepens? - Modern Diplomacy",
+            "originalTitle": "Why Has the UAE Withdrawn from Sudan’s Peace Talks as War Deepens? - Modern Diplomacy",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzk1STEyZXQ0dU1LdVFQVzNHcFBFbVVWT3ZkNDBRUzFTbEM1MDhEaF8xRjVZam8xVWZKZEJpUzJiZUJfekxEQWlMR2FGY0dLa3Q1N3BYbmNQSjhXN2xZWUZES0NMLVVJNDBDeVRCeGs3OWpMUV9RNDF1VlJ2VXJZX1dTcFM3R3dMV3Z6Y1h3M0dFNDVCcG9NdmRYdDNISlVjTDd0dE13?oc=5",
+            "source": "Modern Diplomacy",
+            "sources": [
+              "Modern Diplomacy"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-03T09:18:30.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Five-Day 55th Eid Al Etihad Celebrations in Karachi Highlight UAE–Pakistan Friendship, Family Values and Cultural Diplomacy - Biz Today",
+            "originalTitle": "Five-Day 55th Eid Al Etihad Celebrations in Karachi Highlight UAE–Pakistan Friendship, Family Values and Cultural Diplomacy - Biz Today",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQODNvdVlHRUwtbG0zUWZFcWtfRndmdGxvQzJ4YmhncTRkOVZuRTZqSkJlRlhKZnZoOGJhbGd3OGpzdnNvWDYzelpjNEIyZkI3SHVXcTZlOTFULXV3NmhRcW1PakVVU2F2b1dhSE1TLXlCRGhSc2tud1YzUXJ0OVBjdDU1eG0yc1NncWlUdDcwNF9oUlBZMThXU2pmWjk2emZJQlVteE9KTm9qaDM3Mnp6MFZ4UkVNX3VzRUFuNUJNY1Nqa21EOUZ0TXRNbnZramZqQVFic0NvbzN5SkNzY1BrMU5mczVTM1NVckoyUzMySUFKdw?oc=5",
+            "source": "Biz Today",
+            "sources": [
+              "Biz Today"
+            ],
+            "heatScore": 46,
+            "publishedAt": "2026-12-03T07:50:29.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE pulls out of Sudan peace talks, cites lack of consensus - PM News Nigeria",
+            "originalTitle": "UAE pulls out of Sudan peace talks, cites lack of consensus - PM News Nigeria",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjJpaWNnYW1XZzlhbVEtVDFzdkFXN0ZqZXFIbzdkdjE0ZWlxa1NJdUs5YTdaQkZmRWc4OUROSTN2MVVyRmZwNkZWS2dTREFERGtvNFcyLWxHcFFiZlFJVG4xX01lN2cxTUJZdFMxd0xGUEZCRVRQOV9YQVFST2JqLWxRVU1xcm1XbUtGX2dXaHBQQlREZm5rMnI5dWE?oc=5",
+            "source": "PM News Nigeria",
+            "sources": [
+              "PM News Nigeria"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-03T06:58:36.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
+            "originalTitle": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-03T18:07:08.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Flydubai resumes flights to Israel halted after September pilot crash attempt - Reuters",
+            "originalTitle": "Flydubai resumes flights to Israel halted after September pilot crash attempt - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZjZ5cy1BeUdYeXNSYVZ0VGkzc1RpeGVBd3pyT2lFdkdCYkI2UTFDWThFdGt2aGs4aGtUdjZFWC1qOVRadVEzTDZvQUdYOXNHNzlZUXEwNDQ3Y1I5V0F1TmtWSUZNamgtMEtwdVZyTUJoR1FIVzRvcWQ4eTZxbFNNcjNsMzkzcVVaeVJWeWhVNE9nb29mcXFuLVBHcXhKRXMxX0k5N3phQk9hOE1XRVJwRllaYVdsWG9ZbWtBVHVJWm0wVVVyekZJ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-03T12:44:06.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+            "originalTitle": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-02T20:41:06.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations",
+            "originalTitle": "State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations",
+            "url": "https://c.newsnow.co.uk/A/1331476223?-15565:1965",
+            "source": "Dawn",
+            "sources": [
+              "Dawn"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-04T02:22:30.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Flydubai resumes Israel flights after two-month suspension",
+            "originalTitle": "Flydubai resumes Israel flights after two-month suspension",
+            "url": "https://c.newsnow.co.uk/A/1331467448?-15565:1965",
+            "source": "The Arab Weekly",
+            "sources": [
+              "The Arab Weekly"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-03T22:52:21.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "Dubai Shopping Festival kicks off today: 45 days of deals, drone shows and events - Gulf News",
+            "originalTitle": "Dubai Shopping Festival kicks off today: 45 days of deals, drone shows and events - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFNjVFoxcldRWVMwYzJ2Q3VxUjYyek9Kbi1zVnRFaWRtaTBVUUpQdW9rbzZEa2lQM3FOZTNiRzI3Vlh1d2t1SVVGX0NrZlNTd09ySC1TTUlnV1h1cDM5MjNxbHQzb3NaVENCNEVVY1huencwOEs4bURqUWJsbXN6RlJhNnJ5bjlITDhMS0UtTnhicllsc1BjQlhQZGJqY194ZjFZRXFXc2x1QlRZdGpHYzY2bTJxal9hR3FhdWVma9IB0gFBVV95cUxORU1mNjlUR3hsQnRaZGJvSUxLb1FPUW9kbHF0cUNCbU96S01mVVprVXBfblZpT0QwRGpoVWlYdUhoY1U1a3RoT251Vnp3R2NFRExTTV9QZU1CZEdrTG9BRUxVSWthYnFBUVdoeGhHb1FXSDB2RUJpaUtsa2VYY29XMWNidTJmRUdmLXctR0gwX1RoVURybXJORmpINmRaTzZPTmlsSTFFZU5pSGdaVXBrSGxMWjhkQUh3VjVSZmJ6R1ZWd2hSMW1sd0RqUlVObldMdFE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-04T02:27:36.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Meet expat since '61 who helped shoot UAE flag skyward",
+            "originalTitle": "Meet expat since '61 who helped shoot UAE flag skyward",
+            "url": "https://c.newsnow.co.uk/A/1331474642?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-04T01:32:51.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
+            "originalTitle": "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-03T07:32:42.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Middle East war: 8 things UAE residents need to know tonight, December 3 - Gulf News",
+            "originalTitle": "Middle East war: 8 things UAE residents need to know tonight, December 3 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmVhaXRkaVYtM1lpM0ZCS2t1V0ZibHEzeEpUYXZMeG44cENxMTFLcHFfcmhxU3VENlI0RjFINDdmUmZ2UU5zb2hRNjhpaHhqbFFQenk3cXg5MkwxdGkxYWRnd3dIc19MMmVXSzhnUkpmYkdobjUxUnd1S1YtNzh3LTBFN0ZxUmRpY2ROb1VUWkQ1RzV0RkFpenpvWC14czRDdFNCQUNleUJlYTjSAbsBQVVfeXFMUDhqWkt1clFjSGl6WjNyNUNVMjRib3M5WFBnSVhJOWl6dExCV0RIeVlscnNkU3M4Wm5Yb3JZWl9BMHV4UDBUYUhFVnNLVS1BSzZIdnVDQXpyTkZhWUtaYkUxMmRiRFNxOTc4enJ3LVVja3FvLXVxQm1QcFQtbFFIMVdLbU5meVI5MEZmN0M1TU9hYTFJY0JJLVNRZjduV2ZGV0doTV9KUHdXMHJCRFY0QmFvNGd0UTJEbjNpVQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-03T15:22:41.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
+            "originalTitle": "Fake QR codes spotted on Abu Dhabi parking machines, Q Mobility warns",
+            "url": "https://www.khaleejtimes.com/uae/fake-qr-codes-spotted-on-abu-dhabi-parking-machines-q-mobility-warns",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-03T08:05:21.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "UAE's 55th Eid Al Etihad: Fireworks, drone shows and celebrations across the Emirates today - Gulf News",
+            "originalTitle": "UAE's 55th Eid Al Etihad: Fireworks, drone shows and celebrations across the Emirates today - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0R0Sk1yOTQ3T3hKMGpDS3ZZcHAtNGJsNzJqeERmX0l4SVhYakJONUFEa29ESjdydmJORUxKd1FFODNiQl9YVXdKUE5xSUc4cEVUM0ZjcE9iOGh0ZENrVHdyemxwOFV2cXFqZ3lFQWRIbU9yVHVHTk9yZFdZU0x3Q0tFY29jU0JQRWxHQlJ6eG9VZlFGVlAzUzc3U1dHZ2I5ZU1TRVQ4a2huWmN2ZTNfa0xwc1FKN3BKMnNRRFN4anFjaVXSAdMBQVVfeXFMTnJhUUFsX3o1QV9qSC1oaHRjNEgzdkpodDFNZXBQazJRckxSeHVEQjBUbE1UeUxPSks4a0JycURBalJyUVpQdi1WVHRaN1ZseXlXVEprSDVHbmNZNTdKa0J5MlU4SmgxSldQNnUwQ2RxeWZDNXlEOXAzQkxveVJLLUhxRVdRZUhNZzF0Tm1tOFZBQ1dtZ1FSZkZZZHpCc1lSemEyZm9HUXJIVjNFWUg1cnVQbzBFMTB6d3NpU09vaVR0dkk0MlMzMlFZcFBkUndoMWJtWQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-03T04:41:59.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Drones, warships: Striking display of UAE defence forces at 55th Eid Al Etihad parade - Khaleej Times",
+            "originalTitle": "Drones, warships: Striking display of UAE defence forces at 55th Eid Al Etihad parade - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjEwOVZ4UERITXFDelU4Q1dBbVFRYVo5aXByYUVpLWZ4ZEc3VUM0d0d0Q05uNVBTQUFlMzFsVGEzVXc0eTQtYXk5a1RseDNVbWJvbHo3TVRLZzVlcEN2bDE0OTA4bWdxa1ZuakZreF9Xc3M0QkdjakVJQ215cGpub1plNHRPel9ONklqRFB0N2tXUU5aOTNONnBhUdIBowFBVV95cUxOUjBnMmpGQUQyMUVDZWtKME5yRFctU1VLR25aelNsTTVSd29LS3pieFF6aUdjRnBxWG5zU0U1UzUxM1hJLWh6a0FFMmpBWEZxa3lDM2pWVFF3UUtqT0xHSjdTV1JwYmRmQ0R4dkllbnBQbDNwM2dfbWNqLTZZQ29jOVk4X09qMVVXZTJvTkpSQkV6bG8xMUdsczUzWkdLY2FYbjRn?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-02T17:36:40.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE Displays Military Firepower at National Day Parade: Celebration & A Warning to Iran? | Vantage - Firstpost",
+            "originalTitle": "UAE Displays Military Firepower at National Day Parade: Celebration & A Warning to Iran? | Vantage - Firstpost",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXU5SFJwQUtHc0dJOUx5bEpoWnpHTVVzOW1hN3pYM0hscU1qckVRSUNWVE91d0Q4Mm1WY3FBcXYxbHJsMVI2Zy1UdHZ0ZmtMMmM1T2ZqUTdTSnlraWFMNi1SbHRELXMxT0Jnbk9nb1I2UUs3VnNyaFZDSTdrSzFOOGZyQ0NBclI3a2Q2RHlfdUFrWDJUenRpUzZGN2lPUW9qZUg4SFdvdzIzLWFhaFpRMmNtSjhRcFQzRHlyU0xaQW9ySUloOF9fQ2tYODFjdGZBa3VR0gHYAUFVX3lxTE5wdkpveEFIREc4UTYyT21lYVgtcmlZOXgyUWRhaXNqcTRfYVc3dlh0X0NVLUk5UFZWRHBFeWhiYjNURGxzTGQxa1lHa3hFS2FTVFkyYnF1RGZVMDdUdm5Jb3J1NUlIRWtFN2VveEZKZ0NKQzV2eS1RdWZIQTExbkprQzJETUxqbVB0WEItTlVTRlVJMVZCRm1xUW9aODJGU3p2S1U5SGJHb2N1bU43Y3E0aFIzN0tEU0RNVXVrWHZtRGkyQVQxQnBRSFFyeWF3dWpDeGtZZEtNZw?oc=5",
+            "source": "Firstpost",
+            "sources": [
+              "Firstpost"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-03T17:24:21.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Abu Dhabi Civil Defence extinguishes fire at Khalifa Bin Zayed Street - Gulf Today",
+            "originalTitle": "Abu Dhabi Civil Defence extinguishes fire at Khalifa Bin Zayed Street - Gulf Today",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUZaSTR0NDd1Wl9Ic1owaHhuLTNGeUtudUtFV2VvRDN4ZXFSakRPVzhyVC1zMktLVzFNU2pMQnA4OFFIV2NlYTg3MEs5RGF3ZXoxSVp6OFhJSTBKWkpHRTNmck5GaVA2Z29yWGROOUJIT0NSdGVFS1VlRkxteUF0MTM2U1RMVVJweEhmOGJXcjBmQmpCN0pfSHB3SU9ITGJKY2E0OUMwQ3VEM0d0NXYw?oc=5",
+            "source": "Gulf Today",
+            "sources": [
+              "Gulf Today"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-03T16:43:47.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE in Talks to Buy Indian BrahMos Missiles in $800 Million Deal - Israel Defense",
+            "originalTitle": "UAE in Talks to Buy Indian BrahMos Missiles in $800 Million Deal - Israel Defense",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53Nko0RFNCZWhpdk4tVnFrSjN3UFQ2cVFBZDB6eGs1VTYtUk8ySnh1RDNKRVZJY1I4WWpsdmdyamswbEdzcXhYOTVPZnVEVGxZVFFXYm5faXE?oc=5",
+            "source": "Israel Defense",
+            "sources": [
+              "Israel Defense"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-03T13:00:34.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "WATCH: Telegram CEO Pavel Durov Curls Dumbbells Onstage In Dubai Before Unveiling App News Feed - The Sunday Guardian",
+            "originalTitle": "WATCH: Telegram CEO Pavel Durov Curls Dumbbells Onstage In Dubai Before Unveiling App News Feed - The Sunday Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEs0azliREMxa1FVZEhyZ1hHM1BSUUtSb19wY0MyS1VuQVdjUjQ2TVZDWnBjUG9IMVhkQzlsVVE4VlFualhvVmtLbUtOQkp5eV9yVnY2Q2xpSFhpSHFMTlNiSDJpSW1IRWRhaDlzdzRfaEJaRzNaamF5eXRYWVJTMTNWMW1iclNlSnBJYjdfZVpOLUtsUnFxU1VkeHV2SkVCLWppMkRKTDBnb3RGMEpJVm5EWWl0Z1VjRGdDdDlQMjYxVzloLTl1T0RHUGVBQ2lnU25qRzJ5eEdzUQ?oc=5",
+            "source": "The Sunday Guardian",
+            "sources": [
+              "The Sunday Guardian"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-03T23:58:34.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "'My heart pulls me back': Why these expats choose to call UAE home - Khaleej Times",
+            "originalTitle": "'My heart pulls me back': Why these expats choose to call UAE home - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-eid-al-etihad-2026-why-expats-call-it-home-social-media-personal-experiences",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-03T12:35:11.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "F1 drivers gather for traditional end-of-season dinner in Abu Dhabi without Verstappen - Grande Prêmio",
+            "originalTitle": "F1 drivers gather for traditional end-of-season dinner in Abu Dhabi without Verstappen - Grande Prêmio",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEo3ZXVyNkJPbjVaN1NIN3B3M2E2ajJxdnIteG54NFc3QTRYUEFmbm1abTdLV1V0QjFvU2Jsa0tuS3dLaXd2ZmFXSG5JVnZDbTNfMVRrRzIxQU56WTVlc2ZkRFdmSjdPSGFYY3c0aG9wVTN6MWI5R3hfVVVVakJQRU8tV2ZMUUlUWV9mcld2SDdEZ2hUN1FZS2dkckhISUwyWlRZY0dsTHB2Mkw2Y2NCeE0wTXVTQXZIOFE?oc=5",
+            "source": "Grande Prêmio",
+            "sources": [
+              "Grande Prêmio"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-03T22:45:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Ajman honours Indian photographer behind viral 'floating' cargo ship video - Gulf News",
+            "originalTitle": "Ajman honours Indian photographer behind viral 'floating' cargo ship video - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUNaY0VPb2JlX3pHNnNMbTh2elNNY1dxVVVHbVRJanZBZ3lIWS1zWmktcWNudTc2ZTB0aFdGZXRYZXlXY3RIbmNnMEZzUkFENVNLUENvTFVGQ1BxN19SQW9Va1JHM2lRN2x2VUxNd3NsUVpnU0VVeGhfMXBqd0FsUzJ2UEFTcmdqLU54V0ZPMkJxbTVLbmZsRWZLYWZGa1hILUUxZ3YxY0hGdHp6WUYwNTNjeC1yQdIByAFBVV95cUxPd001RWZsT0tWTURsMEpiMmtRNTE2ZzNiZk1yb2h3bm1LWExSNzBQSjZUTEdsQmZTWkpRYUFVbDRtamhlYnNzc2dZSXFuMm1BWFpFOThzQlY3SDBuQmlXSEx3UWxLTFJENXp5a2Y5aENacFk0TjBKbVVYaC1vX1BCZkdCODh5bzBRSS1uNWx4b0hOWW1aSENwSU5GcGc5dFhMVjY1TzRubzdlZjFSSk9rTi02SWNmUV8tMGtPTnZjZG9FQS1MVVBNSA?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-02T07:52:45.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "WATCH VIDEO: ‘Will This Ever Exist in India?’ Indian Woman Amazed by Dyson-Equipped Public Washroom in Abu Dhabi; Viral Clip Sparks Reactions - The Sunday Guardian",
+            "originalTitle": "WATCH VIDEO: ‘Will This Ever Exist in India?’ Indian Woman Amazed by Dyson-Equipped Public Washroom in Abu Dhabi; Viral Clip Sparks Reactions - The Sunday Guardian",
+            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcjBaQmpoQ0VhR3dGdXoyMFV4YlFBcUZTejhLMlF3Mk9ZS193OXd1cHphaGE5OUhURlZndHg4UTBZZkJTNFdqNFhjWXNDai12SU1CTFA1OHJ4S2Z6Zzk1em5wOTF2NFJiODRwYnNqMjdxczhkYUJ3VTJTd01QTXR2QkVnNGJHUFNWbDRUSUJZd09SOUt3eEZHNzlWLTg4M1IwYlUxTzlaQVRfNE9EVzdqakdQSVhMQkVab2tQcDhfV1ppWWU2d2lDQ2s2NFNoS2syaXdXcnJpbVBMVFJlVk84MXpzVlNoRjVYeEdzc2ZrUG04UXB6ZHI2TVE5VEZoMVdPTVZUNDFyLXJaLUJnYzZxSlVn0gGXAkFVX3lxTE1LNnp3YUgyVzdOMmpiNnMtLWpScUhoNEIwVDhQVGV0aUFxajBJdUZfUzd5RVd5TG11ZVQ0YV9qUmVmWnI1LVBVNXI3UkRtZ2xOZVktWUcwZ2tzNVpvQ0NxYTJxU01WS0ZvYkxXQ1d4NVFGUFd0Y0V5OURtckwzcEs4c0ZncTdCZ2V5VHdPemhxVmJkeExZS053UFR0dDdmT1NWd01hTGVWZ1MyMXA0YUVvMlkwR1VOQmhhQkhVUXpyY0Z1NUwtalBOSkltMmlRTE0xYUVNVS1hYV94YWtydDBmN1N1VXlDMTNhYl9BRm9UR3l0TjF2Ukdud2J5ZnIwdlppOHJScHpyak9DTjk3RUxmX1pMaFRKRQ?oc=5",
+            "source": "The Sunday Guardian",
+            "sources": [
+              "The Sunday Guardian"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-02T10:55:37.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Keralam photographer wins award in UAE for viral 'floating ship' video - Inshorts",
+            "originalTitle": "Keralam photographer wins award in UAE for viral 'floating ship' video - Inshorts",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZDU1U1aEFLMXFvQ1hKRmNwRnYtRFZCbGJMQW9qOXdXeEhVUFVnN09KZ0Jlb0R2Z0FiS3h2X3B2N0c5cDVXcl9WU2Nqcy1ZUWlHdzFPTTQ4RldMZGdpd21sNkJfdmZSWnV0T0s3U0FnUUllQlloa0xOX0lrZFJCWmdFTlZfY1c2dkVNZjRwSURpanBfazB1ZVUtWUVXV19qZXZDSm9DVkpBZHFKMzd5bU9uaEQyN2Nv?oc=5",
+            "source": "Inshorts",
+            "sources": [
+              "Inshorts"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-03T11:56:39.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Mohanlal grooves to Aaya Sher and Anirudh hits at Dubai show, clips go viral - India Today",
+            "originalTitle": "Mohanlal grooves to Aaya Sher and Anirudh hits at Dubai show, clips go viral - India Today",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSHk3QlJnclNrNFRrckJEN1E4clFZOWdNWnJ1S1lTOTlGbVZQNDRtd0lsTExOZXZvMW82Rzk2cVZOVVUzeEpYZU5jY1dsQ0xYWFBILUt4akxsMElHTjhRRWR3ZjJXc25oR0t3X0xSUmJnYU1tXzZuRDRrZTFlZHdaNW1GanBFTUF3YWdnNnRDSVNLNUJRZnFHUm43SU85Y1BZMXp0N09uMnVUNGFvOTJaMlo1MkhBZGl5bVVRaEppLUFJUERFeXNqTWV1dE9kbjZfZFhiWVlEQdIB3AFBVV95cUxNMFdnRU44WkRzeTQ4NXV6N2Zqc0R6Z0tFUzJyQWVndHUteVhsNlBaU2hubWhiZHI3SkFhcGgyRlJvY3EzbnVRUjQ3bkQtVG9aZjZ5QmZPdHZ4NmJ2Y2E5Y0FKRVRJRVB6emd6UlRQTzU2S251XzFXdzFWZUhBZENQVVZ3TmdVbE56Ym4tTTVlZ21hMXNFVHpMcUpBd2lXZmlMcTJQRnpzb3I3UnFGYm5nMnFxZjFwVVJuNG5XNlBENTgxVUxCX1Bxd3AyREpLTWotcExMc0U3QUdnVldx?oc=5",
+            "source": "India Today",
+            "sources": [
+              "India Today"
+            ],
+            "heatScore": 49,
+            "publishedAt": "2026-12-03T06:19:37.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Nigeria Congratulates UAE On 55th National Day, Seeks Stronger Bilateral Ties - TVC News",
+            "originalTitle": "Nigeria Congratulates UAE On 55th National Day, Seeks Stronger Bilateral Ties - TVC News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVF9jWE9PNnM2VDM1SE4yeUItUlJwV1hiS1RzYVRLUjZaeEM1WWFtMzB2ZUJ4N0NQZklPWjZ4WUhEbUowVjJHcG1DVDA2aUp2YVI3OUdIUDFDQ285VG5QOUZ6LXpoWEQ1SExJUXVRVllwVGpKTTBOQVlNemNzZjhlY3FKOWhrZUJVaFlMN2hJLUE1VVo4UEJKRkExX3l5bVZ0ZXc?oc=5",
+            "source": "TVC News",
+            "sources": [
+              "TVC News"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-02T14:27:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Abu Dhabi Police Urges Residents & Citizens To Partake In Celebrations Responsibly; Details Inside - Curly Tales",
+            "originalTitle": "Abu Dhabi Police Urges Residents & Citizens To Partake In Celebrations Responsibly; Details Inside - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzJ0aWdQV2t6dWoxc3BiREdmTWJKb0gtdVpSVXZlMXl6bkVRVmVGcE1KenNZRDB6TG5USzk2eV9nUzA2R0JEdnVFNThDWW1JM3ZIa2tUMWh6c0lqc1JfS1piNlY4TUZ1Y3VJeTJ2QU1KVlJhdVlZNnFHdVVvNU5WOEN5eEpTdE9jRWQ4UmJjaHhmVVExTWdn0gGcAUFVX3lxTE1iQ2c5TUVhYTFOY3lXOHZLSWJUV2JRV09YTXloSTV1QndpRF93dTRGODU3OEp6UmhVR3lLSVBtZF83TmxLZURrLV9mSHcxZzREeDQzbUVNSUVTbzlxRU01QWhqbmdMOHZHWE93YjB2bE5VUHFOMmRmR3pER2dFVEJIdFdCZ1NjcnRIcXVMSmU4VmtmRmVzS3BXNzBEeA?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-02T11:36:30.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Dubai Documents Raise Questions Over Tates’ Claims in Court About Ownership of Luxury Hypercars - Organized Crime and Corruption Reporting Project | OCCRP",
+            "originalTitle": "Dubai Documents Raise Questions Over Tates’ Claims in Court About Ownership of Luxury Hypercars - Organized Crime and Corruption Reporting Project | OCCRP",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXdMcUMyNG5jRnJUZGJnZmw2VEF3TGpCdjRCWUNFU2d1TExXZVRwUndJNzVHRjVOXy1rZElRZFJHNmI0VDNGM0lpVmhNVzhQSXJGV295LWFHV0RmN3pjUFZzRWQ1M3VkbFBqNjdobHhqTno1UE9Ib2pHbGVLeG45dVFiNXFWVG9MZWhyRGlLRGRwT1lqTXBzQ29nZzBjakc3OWltTGxnWFJqWXVXczlCeC0wVm9yNXpZaE0wTDZRcm9WSnM?oc=5",
+            "source": "Organized Crime and Corruption Reporting Project | OCCRP",
+            "sources": [
+              "Organized Crime and Corruption Reporting Project | OCCRP"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-02T10:45:25.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE withdraws from Quad on Sudan crisis",
+            "originalTitle": "UAE withdraws from Quad on Sudan crisis",
+            "url": "https://c.newsnow.co.uk/A/1331475336?-15565:1965",
+            "source": "China Daily",
+            "sources": [
+              "China Daily"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-04T01:58:02.000Z"
           }
         ]
       }
