@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T21:47:51.343Z",
+  "updatedAt": "2026-12-05T20:47:09.292Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -57060,6 +57060,660 @@
             ],
             "heatScore": 55,
             "publishedAt": "2026-12-04T06:26:04.000Z"
+          }
+        ],
+        "china": []
+      }
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-05T20:47:09.292Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "英国海上贸易组织称，一艘油轮在阿联酋富查伊拉附近海域被不明炮弹击中 - 路透社",
+            "originalTitle": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "gCaptain",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-05T19:55:38.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "据报道，万斯会晤卡塔尔、阿联酋官员，协调伊朗外交事务 - 今日土耳其",
+            "originalTitle": "Vance meets Qatar, UAE officials to coordinate Iran diplomacy: Report - Türkiye Today",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DcmdJclFESG1qcFdaNkdMaXB2NkJ3ZGhkUGduNnFKaW85Uk9iTllSUkEzWTdwTzMzajVVaWpKVTBqOGRFOS1rRnBBRTJzYTBXLUE?oc=5",
+            "source": "Iran International",
+            "sources": [
+              "Türkiye Today",
+              "Iran International"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-05T07:17:18.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比F1：俄罗斯车迷从索契远道而来观看詹妮弗·洛佩兹的表演",
+            "originalTitle": "Abu Dhabi F1: Russian fan travels from Sochi to watch Jennifer Lopez",
+            "url": "https://www.khaleejtimes.com/sports/f1/abu-dhabi-f1-russian-fan-travels-from-sochi-to-watch-jennifer-lopez",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-05T20:05:40.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Isack Hadjar将阿布扎比的首个杆位归功于赛季中期的休赛期",
+            "originalTitle": "Isack Hadjar credits mid-season break for maiden pole in Abu Dhabi",
+            "url": "https://www.arabnews.com/motorsport/isack-hadjar-credits-mid-season-break-for-maiden-pole-in-abu-dhabi-3015374",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-05T19:53:16.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装组织对沙特阿拉伯利雅得的袭击 - 《海湾时报》",
+            "originalTitle": "UAE strongly condemns Houthi group’s targeting of Riyadh in Saudi Arabia - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1ktOGhVaGRJOS1pUDVrNjNJNXpjajNIcTg5ajFQc1NORG55aTJ6NVNKZ2tuamFndmlvc21LVEg5NnQ2S2VBSnFFOGdiSFdUa1lyRjF1MXZ4R2V2UnNsMGFQR1dwc3RDXzRuOXNxNzBUTGE4NWZycDM2R0NCNUx3SnhXM3dPNVBKUFdwUUJvTlZXZzlLQlctUVdtYzd0bjJhcTg4eE9PQdIBrwFBVV95cUxNRTVMOExQd2lySGhBZWowdDJtcXc2V0NldTJxWm9YNXYtS0ZPaFNPaW53anFJbnlKNUFBSVZTYVcyX1B3VUE1MlNrUVhjTlZGUWJNdGNNYmF3cV8xaklpNUtzX1VZaHZEUFA3am13dWtQMGhVTUZ6cGdnSS1VWFhMbmZ1SGV0M3pORTZLU2tTUnNNNDJUbEQxMU1CMGlJaDdaNTRDaEYtMm5fSlp5MEFR?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times",
+              "Emirates 24|7",
+              "MENAFN.com"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T14:47:58.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "克拉森不败59分，帮助海湾巨人队以6个 विकेट的优势战胜骑士队",
+            "originalTitle": "Klaasen’s unbeaten 59 seals Gulf Giants’ 6-wicket win over Knight Riders",
+            "url": "https://www.arabnews.com/cricket/klaasens-unbeaten-59-seals-gulf-giants-6-wicket-win-over-knight-riders-3015372",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-05T19:29:15.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋彩票公布幸运日中奖号码",
+            "originalTitle": "UAE Lottery announces Lucky Day, Chance winning numbers",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-261205-lucky-day-lucky-chance-winning-numbers",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-05T17:41:54.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "哈米尔顿对哈贾尔在阿布扎比夺得杆位感到“欣喜若狂”",
+            "originalTitle": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+            "url": "https://c.newsnow.co.uk/A/1331607727?-15565:1965",
+            "source": "BBC",
+            "sources": [
+              "BBC"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T18:11:45.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "在阿联酋丢失的手机，以及一段她永远不会忘记的故事",
+            "originalTitle": "A lost phone in the UAE and a story she’ll never forget",
+            "url": "https://c.newsnow.co.uk/A/1331610206?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T19:15:28.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "F1 追求增长和商业成功，引发对倦怠的担忧",
+            "originalTitle": "Burnout concerns as F1 chases growth, commercial success",
+            "url": "https://www.arabnews.com/motorsport/burnout-concerns-as-f1-chases-growth-commercial-success-3015364",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T18:43:36.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "英国海上贸易组织称，一艘油轮在阿联酋富查伊拉附近海域被不明炮弹击中 - 路透社",
+            "originalTitle": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "gCaptain",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-05T19:55:38.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比F1：俄罗斯车迷从索契远道而来观看詹妮弗·洛佩兹的表演",
+            "originalTitle": "Abu Dhabi F1: Russian fan travels from Sochi to watch Jennifer Lopez",
+            "url": "https://www.khaleejtimes.com/sports/f1/abu-dhabi-f1-russian-fan-travels-from-sochi-to-watch-jennifer-lopez",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-05T20:05:40.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Isack Hadjar将阿布扎比的首个杆位归功于赛季中期的休赛期",
+            "originalTitle": "Isack Hadjar credits mid-season break for maiden pole in Abu Dhabi",
+            "url": "https://www.arabnews.com/motorsport/isack-hadjar-credits-mid-season-break-for-maiden-pole-in-abu-dhabi-3015374",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-05T19:53:16.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "克拉森不败59分，帮助海湾巨人队以6个 विकेट的优势战胜骑士队",
+            "originalTitle": "Klaasen’s unbeaten 59 seals Gulf Giants’ 6-wicket win over Knight Riders",
+            "url": "https://www.arabnews.com/cricket/klaasens-unbeaten-59-seals-gulf-giants-6-wicket-win-over-knight-riders-3015372",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-05T19:29:15.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋彩票公布幸运日中奖号码",
+            "originalTitle": "UAE Lottery announces Lucky Day, Chance winning numbers",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-261205-lucky-day-lucky-chance-winning-numbers",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-05T17:41:54.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "哈米尔顿对哈贾尔在阿布扎比夺得杆位感到“欣喜若狂”",
+            "originalTitle": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+            "url": "https://c.newsnow.co.uk/A/1331607727?-15565:1965",
+            "source": "BBC",
+            "sources": [
+              "BBC"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T18:11:45.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "在阿联酋丢失的手机，以及一段她永远不会忘记的故事",
+            "originalTitle": "A lost phone in the UAE and a story she’ll never forget",
+            "url": "https://c.newsnow.co.uk/A/1331610206?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T19:15:28.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "F1 追求增长和商业成功，引发对倦怠的担忧",
+            "originalTitle": "Burnout concerns as F1 chases growth, commercial success",
+            "url": "https://www.arabnews.com/motorsport/burnout-concerns-as-f1-chases-growth-commercial-success-3015364",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T18:43:36.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋总统与希腊总理会晤，讨论地区局势发展",
+            "originalTitle": "UAE President and Greek Prime Minister meet, discuss regional developments",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-and-greek-prime-minister-meet-discuss-regional-developments",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-05T14:47:11.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "视频：阿布扎比在国庆节庆祝活动后组织清洁活动",
+            "originalTitle": "Watch: Abu Dhabi organises clean-up campaign after Eid Al Etihad celebrations",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-clean-up-campaign-after-eid-al-etihad-celebrations-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-05T14:18:21.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "据报道，万斯会晤卡塔尔、阿联酋官员，协调伊朗外交事务 - 今日土耳其",
+            "originalTitle": "Vance meets Qatar, UAE officials to coordinate Iran diplomacy: Report - Türkiye Today",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DcmdJclFESG1qcFdaNkdMaXB2NkJ3ZGhkUGduNnFKaW85Uk9iTllSUkEzWTdwTzMzajVVaWpKVTBqOGRFOS1rRnBBRTJzYTBXLUE?oc=5",
+            "source": "Iran International",
+            "sources": [
+              "Türkiye Today",
+              "Iran International"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-05T07:17:18.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "萨尼·齐尤迪代表阿联酋总统出席在乌拉圭举行的第69届南方共同市场峰会 - www.wam.ae",
+            "originalTitle": "On behalf of UAE President, Thani Al Zeyoudi attends 69th Mercosur Summit in Uruguay - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlpGT2NKZkp3cnB6QlotRXZoYV9ibFd3UEdhZzNMeEV0YTRzQ3pFNHJ1QURoS2MwU2pzcUNhY1QxTTl5Q0Q2NmpDODBGNE1faEtmLVNoR3E5Szk2WUk3X3oyc1I1MmlJbklIbjlmVTFia2ZJdkMyQWRmcnN4ODdnOF9FZWpsYjFmd3ZUZTBn?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "www.wam.ae"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-05T09:47:45.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "肯尼亚州长、阿联酋总领事将与外交领袖一同出席GAH峰会——《卫报》尼日利亚新闻",
+            "originalTitle": "Kenyan governor, UAE Consul General to join diplomatic leaders at GAH Summit - The Guardian Nigeria News",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbS1LbTQwYUZnYXhxUkdWWjJfWFFnZGswTUU0cGVHYVMxVlJHN1ZZVEhxSUNpZnN2SlJEY0VhZno5anJnZGkwR3M5VXhGU2I5X3JENWgyV0IxYnlUSmpicDMxemZQVEVaRndsU0xTWUhPZG52b2xZQXlCdkR3bXhDN0hic0FDZ1M2ZFc0MmF3eHNmQUVHemVrbjY1ZXBnc3VId3JtQzZpQlZtWXFOcWxkMDZFMVNpSEhJLWxIdzRR?oc=5",
+            "source": "The Guardian Nigeria News",
+            "sources": [
+              "The Guardian Nigeria News"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-05T03:00:31.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋总统接见巴林王储，讨论双边关系 - 《海湾时报》",
+            "originalTitle": "UAE President receives Bahrain Crown Prince, discusses bilateral ties - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-bahrain-crown-prince-bilateral-ties",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-05T03:52:23.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋总统高级外交顾问抵达多哈 - Mena FN",
+            "originalTitle": "Senior Diplomatic Advisor To UAE President Arrives In Doha - Mena FN",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzRiQkI5dE5kd0c5WnV1Q1c0TVZPSy1JRlVxc2RvRk1TS0JKRldabGJoTzkwWDFIeURSb0xlZkkxaXIwRG1oRjJ0VjlxcEd3TUg2Q3NUYXlKRllnTVBpa1ZBX3dnLUgtRVl2eWotXy1tQkptdmVkYVp3b1VJUUR1VjRlbmFuR3A4WE1EdF9VWjRNZw?oc=5",
+            "source": "Mena FN",
+            "sources": [
+              "Mena FN",
+              "The Peninsula Qatar"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-05T09:05:52.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "据报道，随着伊朗外交接触的继续，万斯会晤阿联酋和卡塔尔官员 - 阿纳多卢通讯社",
+            "originalTitle": "Vance meets UAE and Qatari officials as Iran diplomatic contacts continue: Report - Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNNX0dZNExGQ3lJdEphRDRnYzI0VFhYblVZVGhET3BOWGRnaXVteTVxTUluaDE5MXhhMk10dmNYblFtOERfaFpNTWVvanNfWW5aVGM5VjdzV2cxdjhPVVFwSm9YcWUtTkU3a0wyQWFDSzBCeV90c2pBbWlsN2E1UzZzal81bjJlODV4SnBwTlhiRnBCNWphS3JZS3JXckNHRzVPV1MyWDQ3Y2MzbUdyT3BxZjVxNzRrTEE?oc=5",
+            "source": "Anadolu Ajansı",
+            "sources": [
+              "Anadolu Ajansı"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-05T14:30:34.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋表彰厄瓜多尔卸任大使莫莱斯蒂纳 - Wisevoter",
+            "originalTitle": "UAE Honors Ecuador's Outgoing Ambassador Molestina - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZExUMTJwMFBwd0xQRy1vbG9peHhnNGxlQUVXRjZULTIyYmxYcHNBRGRMYWpQcmVsdkxubzJhZElMNy10cXVrWG9GVVpZeXd1THZHd0dKQ29QOWRNWFRjTWlyWWxjendIN3VIWi14bFBaWExwY1h0YXFUb0pXdlNXb0YxWFQ?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-05T18:12:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "10 亿粉丝峰会：TikTok 的 #1MillionStories 征集活动收到超过 70 万份参赛作品 - 阿联酋闪电新闻",
+            "originalTitle": "1 Billion Followers Summit, TikTok’s #1MillionStories competition receives over 700,000 entries - برق الإمارات",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHJKSlFUcWF6R1YxM0UxQmpSbDNqWVd2ZkIwZkRvRUlteS0xc3RYWEZqRXlNWV9lLUMybl9mQ2oxREs3VlItN1VUVnBuVGZmbjQ4VEt2TmJaV05YNnpwOGFHbWhhMzBpOGNqQm5iaGdJRUUwaGRsOF9GOWx0UnBoYXc2cGhtS3RKdEQ1UWFxdWRxN2lRMHQ2dm9fWk5RY3FnVlh5M0hUQ3NnYUI0amJRM2hscl9vQ1VYR1JPV291cHZ5MEY4OGlqYw?oc=5",
+            "source": "برق الإمارات",
+            "sources": [
+              "برق الإمارات"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-05T16:48:42.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "G20受邀名单显示，尼日利亚、肯尼亚、阿联酋和其他12个国家受邀参加特朗普的迈阿密峰会——《商业内幕》非洲版",
+            "originalTitle": "G20 invitee list reveals Nigeria, Kenya, UAE and 12 other countries invited to Trump's Miami summit - Business Insider Africa",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjhiOVhtZEczU0w4RFdxZHM3MFFGeUVMNFc0VU5NMnJpLVIzTEt0dVFicHBISEl5ZjAwS0JuLVdSQmtUaEV1M0tpazNUb0VnNmY0SzJSbTVSWXRWNWxjbE5LZER3Q2wtS3NQX0pzckxFby15SnJhbmd3ZmRic1dNeVJuNzkwX2w1RklBcF9KUnNDQVhmMVV3Vjk4TWtEZDRKa3dkd2ttZXROZS1JdEMyVktnWVd3NzlHZGRua1kxYWtxbkVxUVZzaUZwNmZ3TVhCZnlfbGJoNA?oc=5",
+            "source": "Business Insider Africa",
+            "sources": [
+              "Business Insider Africa"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-05T11:58:03.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "TempraMed与印度和阿拉伯联合酋长国签署五年独家经销协议，最低目标额为600万美元 - TMX Newsfile",
+            "originalTitle": "TempraMed Signs Five-Year Exclusive Distribution Agreement for India and the United Arab Emirates with US$6 Million Minimum Targets - TMX Newsfile",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1Jfcnk2OUZHQWhmWXdOaGpJLTVpalR2MV9DLXFJS25CaEJmWnBzZXBrREtfT1ZfYjZkaWZ1dDZ5T1VzdGhubmwtZ2lnMm0wTFZnOTM5RDY1amN6MWVaT3k2akNySzJHaE41WVVDTGlZYnFFQTBOcjV5WjBuNW94QmxlREFTOXp0a00xbzlaRXBGRDJDdFY3R1plMkQwZWFLLU5RNUNpdk1GZ0dyRExhaUNUMko0VXVPa0RUS3BYVEdWSGJtVEo4?oc=5",
+            "source": "TipRanks",
+            "sources": [
+              "TipRanks",
+              "TMX Newsfile"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-04T12:36:09.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿提哈德铁路新增两个阿布扎比巴士站，票价五折优惠",
+            "originalTitle": "Etihad Rail adds two Abu Dhabi bus stops, fares 50% off",
+            "url": "https://c.newsnow.co.uk/A/1331608266?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-05T18:24:43.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜扩张将如何影响雀巢（SWX：NESN）的投资者",
+            "originalTitle": "How Dubai Expansion Will Impact Nestlé (SWX:NESN) Investors",
+            "url": "https://c.newsnow.co.uk/A/1331612605?-15565:1965",
+            "source": "Simply Wall St",
+            "sources": [
+              "Simply Wall St"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-05T20:22:03.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装组织对沙特阿拉伯利雅得的袭击 - 《海湾时报》",
+            "originalTitle": "UAE strongly condemns Houthi group’s targeting of Riyadh in Saudi Arabia - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1ktOGhVaGRJOS1pUDVrNjNJNXpjajNIcTg5ajFQc1NORG55aTJ6NVNKZ2tuamFndmlvc21LVEg5NnQ2S2VBSnFFOGdiSFdUa1lyRjF1MXZ4R2V2UnNsMGFQR1dwc3RDXzRuOXNxNzBUTGE4NWZycDM2R0NCNUx3SnhXM3dPNVBKUFdwUUJvTlZXZzlLQlctUVdtYzd0bjJhcTg4eE9PQdIBrwFBVV95cUxNRTVMOExQd2lySGhBZWowdDJtcXc2V0NldTJxWm9YNXYtS0ZPaFNPaW53anFJbnlKNUFBSVZTYVcyX1B3VUE1MlNrUVhjTlZGUWJNdGNNYmF3cV8xaklpNUtzX1VZaHZEUFA3am13dWtQMGhVTUZ6cGdnSS1VWFhMbmZ1SGV0M3pORTZLU2tTUnNNNDJUbEQxMU1CMGlJaDdaNTRDaEYtMm5fSlp5MEFR?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times",
+              "Emirates 24|7",
+              "MENAFN.com"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-04T14:47:58.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "“我给每位车手都写了信”：本·苏拉耶姆谈到在冲突中确保阿布扎比大奖赛的顺利进行",
+            "originalTitle": "‘I wrote to every driver’: Ben Sulayem on securing Abu Dhabi GP amid conflict",
+            "url": "https://www.khaleejtimes.com/sports/f1/i-wrote-to-every-driver-ben-sulayem-on-securing-abu-dhabi-gp-amid-conflict",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-05T15:48:11.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "无人机表演、烟花秀：阿联酋各地的天空表演在呼唤您的名字 - 《海湾新闻》",
+            "originalTitle": "Drone shows, fireworks: Skyshows around the UAE are calling out your name - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXJUUzJJWWdHWnZ0YzNSdDJ6d2NZRFZueXhqLWMxU3RIdVE5V3UxLW1tVWdVYnJNRWtyRWdOTjJkN2tlaEVJR0hRc2xrYTNLeERONkh6T0d1bXQ1ZWcxZWdfMjRybWdocVZzQnNLQlVRVElwckw1VmJtbDJNRFpjbmFZbEljOExfbXR2YjE5UzBBVjVKY19QNVJERExnb0NRSXgzejR5enlObE5LY0NEZlJyZkPSAcQBQVVfeXFMT05nLUxsLTJYNGx1ZlBTRVFjb0ZBeW82OGRuOE81d01pcEhLUE5DbDMzXzdaY2dlc2Jzc055R0F2aXV2dW4zMGE1bFE4Ym4yczJlNHRnWTR0WHdSQkhsX2JLQ2JzUEktTnJmNF94MGZhNzc3SUh3VkwwTGZJT1FyLXRuTlZQek9sMEQ3azJOQzVmX1U1RUxtTTVQM1JvOXk2VUhtUEM5bVNKT0Q4Vk1pTWNtMkhvTy1DV05nV29PQTVBMWVVeg?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-05T06:00:09.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比工厂火灾：民防队应对穆萨法大火 - 海湾新闻",
+            "originalTitle": "Abu Dhabi factory fire: Civil Defence teams respond to Musaffah blaze - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEd6dUd5V05ub2Z3djExYnlxZXBMZGx3LVg5Wmh0UTgzMWs1QW11NzFOZHNQMk5JMjNpc3JxelVfR1NpTWhTZkdEV01DWjRrdDJPRHdMTWRFM0MtZC03dm9Zckp4b2tiQW90SVI4SS1GR1pGSzk1SVExMTBXTDhjT2xyVUV3Y1MwaGcxMXdNbFF3UkhCZ2Rha0o3dmxTaE5laTF6ZE5vbDJXa3NLN2hSS20xZGpJUjJZNnpRTWlNaU1zV0p30gHEAUFVX3lxTFAwR3p1R3lXTm5vZnd2MTFieXFlcExkbHctWDlaaHRRODMxazVBbXU3MU5kc1AyTkkyM2lzcnF6VV9HU2lNaFNmR0RXTUNaNGt0Mk9Ed0xNZEUzQy1kLTd2b1lySnhva2JBb3RJUjhJLUZHWkZLOTVJUTExMFdMOGNPbHJVRXdjUzBoZzExd01sUXdSSEJnZGFrSjd2bFNoTmVpMXpkTm9sMldrc0s3aFJLbTFkaklSMlk2elFNaU1pTXNXSnc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-05T11:07:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "中东战争：阿联酋居民今天需要了解的4件事 - 海湾新闻",
+            "originalTitle": "Middle East war: 4 things UAE residents need to know today - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGUxMVhJVXhEX1B5azI5a1p3bktUd2Vmc1ZJcDRicVZ2SWJNZzY1Mi1zeWRaSEt2MHJiRDlwdFZqOVFITDFndmtsUUVkQkE5dTZfOHZROXpuWWZGMGpyMTJSUFJoR3YwV0I2RmtMNlJCbDNtb2Jad0xYcnR0VVk5dVpkNTNSUDJzTkY5enE2a011S1BnUVdkZldR0gGqAUFVX3lxTE1VSDVvQzFUUlRodjJvZE1QSkpyVEM2Z05fMGVoeGs3X2p1cm1ZZElHaEhXcmJqd21YSTBKNWM5ZVJwUkVKTGFfVDJRMFVVMEVuQmhQRVhLQVpRRG1GVjRFTUExY2FQWWx2bUVYMmNrYlFSeDlsRlFObnpSVkFOLWlLSkluWVdJZkZ4a1h1YXFTckZicDFHLXA3cXlNYjdnZHBMRnA4akhuYlNn?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-05T06:47:21.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "海事机构：油轮在阿联酋海域遇袭后起火",
+            "originalTitle": "Tanker catches fire off UAE after attack: maritime agencies",
+            "url": "https://c.newsnow.co.uk/A/1331610653?-15565:1965",
+            "source": "Macau Business",
+            "sources": [
+              "Macau Business"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-05T19:28:40.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "一艘载有33名海员的印度油轮在阿联酋附近海域遭到导弹袭击，所有船员均安全无恙",
+            "originalTitle": "Indian tanker carrying 33 seafarers targeted in projectile attack off UAE, all crew safe",
+            "url": "https://c.newsnow.co.uk/A/1331608619?-15565:1965",
+            "source": "The Hindu",
+            "sources": [
+              "The Hindu"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-05T18:33:38.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "随着伊朗加紧对富查伊拉海峡转运枢纽的袭击，印度VLCC油轮遭到袭击",
+            "originalTitle": "Indian state VLCC hit as Iran ramps up strikes in Fujairah Sts transfer hub",
+            "url": "https://c.newsnow.co.uk/A/1331605941?-15565:1965",
+            "source": "TradeWinds",
+            "sources": [
+              "TradeWinds"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-05T17:32:30.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "随着LODD获得关键航空批准，阿联酋本土货运无人机离起飞更近了一步 - 海湾新闻",
+            "originalTitle": "UAE’s homegrown cargo drone moves closer to take-off as LODD secures key aviation approval - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUzF3RFA4U2pOdk9wZGFrbnhlSHd4LTBLdWdtcWxnUHNEaklTZHdYclBkTGFqVkdWeVo2dDdHNWJ4NEUwS2Q1M1FKVFBGcEg3c0xkRmJaSU8xNHdXaFgwQmZqNTdJbzRNWVljdFVZem4xSTBmd1c4OXY0QVMyTm1iUnhNY1VMbG1nZFN4MUtRQmRvY0NaemlZWW51SkJnaTdXNmQ2STktRWxlcVI3Mmx1bkNHZzJjdlQtRjRMLWp2RUpXZVREVTVsa0x6YTFaS3ZFTzJMVkg4QdIB6gFBVV95cUxQVC1HSnZybXpWdE1yeGNuOURqRzFLZXpXUGV3ZnJydEJ2QWo3UTJQWlc1bGpWRHMzd28zZjBVcERoUWNDRVZTckdxMkhyLTVXWkhIOGNWODFQME9fcF9iOVZxcy1TWjdPYTR5MVRGc1lxT1BTVnhVZmZuRmJMM01SemNBODJSNDlQV0FkbUU0QnFMVDQ3Q3BqSElERm9HSGJDRnNucFNFa2h2eTVKSUZMa1hlbkFXa3JLTl9LV0RTOWc1emVib0lZMWZuMnJEUlZZcTJVczVHZDExaEp6OC1ZaHpDZlh2dW9FeUE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-04T09:39:26.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋就叙利亚海军演习中军官遇难向叙利亚表示哀悼 - 海湾新闻",
+            "originalTitle": "UAE offers condolences to Syria over deaths of army officers during naval exercise - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTDNYVWViRFFnQUZCNmxuZkoxWnI5Mjc2VXl1RjdoU0YydUVWcWE1dEpHSVdGZVFES2YyaXFaa0p2cnhPc1hKb1I3a1EzbFRXUnVxcHRBaW5lc3RWMXlFYTd4eVdnM3VkM3NjUUpMT1JOUjV6SzYyTG1yaWlvY3FMaEdpUjNDM251TllTZlZqMjh1SGMzR0lqdmw3bkdVY1M0c1BZQTJOWDFnQy1HdG8xOXBlNHFncGQzT3RF0gHLAUFVX3lxTFAwMTA3ZThET3R0eHgxNEdiYjZmcDQ2RmZWVWhRSm1ubVJIQlRud3ZmYllZZnJIUlJFc3hBR1Q0Wjh1T3A4NmdBQnZabnBRZUJUZkltX2d2NVo4TllCU280UkNNYmxMdHZmWE45cUx1WFhfdXE3TFJnMWdVdXRKa2VvX0J6Rk5KUF9ITTJINWVPNlNKNnE3clZpZlhWSkw1NTBZWEE0OG1uVzBWbUFUVXJ0dWR1UmRWd296TGVhN19SX09PcVYwTFMxZXlN?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-04T12:15:40.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜警方因司机在住宅区内做出吵闹的特技动作而扣押其车辆 - 《国家报》",
+            "originalTitle": "Dubai Police impound driver's car after noisy stunt in residential area - The National",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHMyMXVvbmxDQ3JrSWJCb2NrcnBtTFZUZ2F2bUxmN2lrdkNOQkltam5YY2I4NmYtak42NFN3WHliVm9oM3ZQTXlaaERxQnJfMk5WMV9jVUNXeFBUQXR0M28wMkl6SnhJNS15alRia3o5dEZkc2Rkd1FTcW5QanhsX05vc1BfME5ndnhlSUJXT3V3LW9mYnc1V1RDSnRRWVk4TG1BZ2dfX1RyQmZkRHI2M1hGdmxCWm85ZUNtNWF5bTBXZ2Y5SDFB?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-04T18:38:34.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "19岁飞机爱好者拍摄的迪拜航展“光辉”坠机视频爆红——《印度教徒报》",
+            "originalTitle": "The 19-year-old plane spotter whose Dubai Airshow video of the Tejas crash went viral - The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDN3SXJhN3dkejFQNU9GTmVmSFVadmNsTzFyamRPSi1VZTZDaHp0RmI4bXp6Z2ZXRmZaRE1tZF9zVEdKWEZSZU5DYXA5Q0FPTzFSdDlPZzhxM2FOWVpWam02QUV6cC1SRHBqTThJa2RSRl9WbWNOYy1hUUVoVjB2X3BqT3VyNUFzeUNuN0F5c29ieE1SSWhldUFRdXBCalVIZ1hzNExodUdMeUg4WlFlM3ctLVFTOXROUTVFaDR4UDBQT05aWnc3dHlEcGJ3dWwyY2drR2o5M0NZcWZOdGFuRExR0gHoAUFVX3lxTFA5dkx3Ujlfam5EbmNwMVFnNjlzRlg3N0hZeGo3bG5LMXNUWlFaNXpaNTNUelRiYXVOLXI1aUFhZFZpdUg1M0pTcC1KLVBuM1RXcVJVUjgwTUU0enM2LTBkZmltTnlNaWlTN2dGRE94OVE5ZGFqMmNvU2NWVnJhX2VLNVdNZEpYRnFKRnNfNl92c1dELTc5OHNKMXhKMG83bjlmTjRsOHloQ0FpTWJMUmZWaUNyS1hRQ0ljQndlYzh2bU1DVnYwOW5wRzhvSmZUOTFldG1lUzd4NER3Z2xVSzJjbHN6SGpOcG0?oc=5",
+            "source": "The Hindu",
+            "sources": [
+              "The Hindu"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-05T14:24:31.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜宣布周日将封闭Al Mamzar的道路 - ARN新闻中心",
+            "originalTitle": "Dubai announces Sunday road closures in Al Mamzar - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTFCR1NNOXE0SXZ1SnpzUF9QWTFvUDJ0TnZraUR1VkM1OXFJdURDdUZWSDBiVUFoYjFrQTgzZTVlc2pZamlxUjRWam5MVHY3ZzBFOV9idGNVeW1pcFRVSURwcUI2SmxoWkhmMzhoUU9CS2xHakpSN3lYZEZtVGFVZ2VHNjNaVjF2ZkhTdmNnNks4QWZvSEE?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-05T13:19:19.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "詹妮弗·洛佩兹分享阿布扎比演出的造型 - Wisevoter",
+            "originalTitle": "Jennifer Lopez Shares Abu Dhabi Show Looks - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUpYWlBCLUxEUGhJRGRoXy1uS3FxS3A3NXU4cVlzUWUwNk9yU1lLcGE2TDFsRzRucFhJRUZwT015ekUxM0wzMDZRQWZYQkVrQUlNUllUYmNwNHFlb2t4RFpiN1Zjcl84bmVadjl3T1BVeDV5ekFCeHMwTlNfVzRsMw?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-05T17:25:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "JLo在阿布扎比演出后预告“太空天使”夏季巡演 - HOLR杂志",
+            "originalTitle": "JLo Teases Space Angel Summer Tour After Abu Dhabi Show - HOLR Magazine",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVBkNnE0V2JuZmROVE0xSDc2VjVlMXA2YXEyaEdiNVZCTGo1TDBsdHYxWDZhWlZ5dnAwN3p6ZEg5WWd1c0NXd1lmSkU1MTdzN2ZucHBsMzZtS2M1cmJ1bVF3bkVLY1ItSEJsaVhEWXJCSlF2M2htaXdvY1M4QmxKcmd6RkZwQQ?oc=5",
+            "source": "HOLR Magazine",
+            "sources": [
+              "HOLR Magazine"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-05T16:49:40.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "消防员扑灭阿布扎比穆萨法工厂大火 - ARN新闻中心",
+            "originalTitle": "Firefighters extinguish factory blaze in Abu Dhabi's Musaffah - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXdWSGxZRkpDY1Q5bHcxM1ZEaEVVb1I0eG5vQkdOODR4QTFJMlVqckFHWTBCRW4xU0thaFdZeGpnNENKUUl6WUl0M2RkWmFPVkhoWTdHRXRJcjN6RWdSN2JhN3ZVZ1NGN0d6UXFUU01sblBBeDZlX0RtOVRKWDY0Qi1mZ0w1YWItODd3UWNjd2llc3dzNktPM3BXRGIzYzg0?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-05T12:20:34.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜至阿布扎比的自行车道网络正在扩建，交通将改道；为您带来5条海湾合作委员会国家最新消息 - Curly Tales",
+            "originalTitle": "Traffic Diversion In Dubai To Abu Dhabi’s Expanding Cycling Network; 5 GCC Updates For You - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRvSjQ2b21FUEpzUG1EY1BhR2JORHF4MGdLUE9VM3drbm9fZ2xCZTctUGRLSzJvTU9YSF9fbHBnZDVhUTRLa0tjY0hnRU93ODcxVXE3eUk4ZkJuME1EMGczQUVuQll3a1IxeVcyUnl5VDZNcXVCLVg3NlV6TC1RZVJTMEhDNG9UYkJIUW0wSmh1LWxUQ3U5MnBTZUhJeTJ2VmRCYlFJbkpQU1ZfS2R4amdmN25EbllFNjFfNElMWXhIUGpvM2tFdXVpc9IB0AFBVV95cUxOc3ZqSHIxZXp5dXNYa2VMbV80WnJRbVkwUGRMVUZYbWR2bGhfS0k1ZzFBUFlzT3huMGFPbTA2SU80cURBZS1NX1YteGZ0U2c2cUZvTDZfQ2J0T2M1VDZEMGw5c3lObGNPa0xjY1RScUsxMFNCRS1NNmJWbERjcUJiZHlBbXJzYkdfMUY0UHJ5RHY1dkljdTc5SFV5N0NSTUdoXzVkQ1NBTVQxcHNRckwwT0dUbHJ3YWloT3NLbjA3d0hkMkkxMC1wQVU3bFZEeGQ0?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-05T09:59:49.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜节庆与零售机构 (DFRE) 公布迪拜 2027 年零售日历中的 19 项活动和节日 - Curly Tales",
+            "originalTitle": "DFRE Reveals 19 Events And Festival For Dubai’s 2027 Retail Calendar - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHh1dFR5TnAyMEZ0NzRXUzEwVFNRVUp0eEZScF9uZjdJaFN6VndfS1UtQ3ZGMlIwM0JXcktuTzRzQUwwVXpMNlFQcTAwdTJ0ZzRwOHJQRUdKbU11cXhWVUJCQ0J6YTduVmdWSTNRX3pNVDYzXzhVZWpxVEpSZFE0VTlGTlB0NTQtbG1KZTFBMzNyMEYyakFFakQ5MzhvUURKOUJRNXM0ONIBrAFBVV95cUxPaW0zMk1HSE5ubnlFMHRUS3d3cV9uN3BiWW1qY0hGUV9fVVVVOURwQ3ZBRFpsN1h4RllrcUI2MEt4WEM0WC1rcU9LRjluNEU1cXlhdUx0QVdaZXJYSjk4akVhRUQybDNUXzBKSGFxTGN5T2VrR2hLbEJOOTBGMnlTcVhVbzRpSzFpQkNlTEE1a2RScmxneXNWMWZuNjAyUjVjUU5IbHM4eno5eWNI?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-05T09:55:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Anoushay Abbasi在迪拜与印度说唱歌手Yo Yo Honey Singh见面 - ARYnews.tv",
+            "originalTitle": "Anoushay Abbasi meets Indian rapper Yo Yo Honey Singh in Dubai - ARYnews.tv",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3VaYW9iRnQtRDN6WnhHbHhBWDljc0FfN0x1NUc4ZENWV3laYjFhb2RKVDMyYjJUVklNcEJrU0hJeXEtSUI5dVpYMjA2RERzMVZiTjcwbVZNaUk2U0lmQS1mM2JHMEtrOG12WnMyZmk2MFpZYTVONXNhUTFKVWI1U0tCODlzX1dR?oc=5",
+            "source": "ARYnews.tv",
+            "sources": [
+              "ARYnews.tv"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-05T09:43:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "凯特·费迪南德在举家搬到迪拜后，与丈夫里奥在迪拜海滩上亲密相处 - 《镜报》",
+            "originalTitle": "Kate Ferdinand cosies up to husband Rio on Dubai beach after moving family there - The Mirror",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVTlobHotTllxN3FRUVlWNVNhYzZvVVNYLWNTZDNMWVdrZXZFNTJDaThrNll6VzFPNjhZaHNxYWNzemVxNk1uVi1FUG9vVDMweGllZXljZy16cjNlN0ItczFPZExLT3Foano5cUZuUDRiRmNzRXhpdXlTNG1ibkxOQVFTcW5wU3lRRUstOXNwdTTSAZYBQVVfeXFMTjR0UXNsN1hFRnJ5V28zWml2ZzJBZkNnTXhsRWNFZ3lSSl84TmkxeExub0djNDdzUGwySDJDeFFFWmNHNTN6RXEwOVNER1VqN1JYSlRsZzUwMHNCcDdZM1lQWmJtZDV0U2RPRm85bWtIQnY3cjBIeWp6LUJqMUE5b3VEakIxeDlBb0hyYjJjMFpZQTlaS2Vn?oc=5",
+            "source": "The Mirror",
+            "sources": [
+              "The Mirror"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-05T09:36:00.000Z"
           }
         ],
         "china": []
