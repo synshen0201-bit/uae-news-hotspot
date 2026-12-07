@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T00:54:30.886Z",
+  "updatedAt": "2026-12-07T23:08:30.062Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -58431,6 +58431,706 @@
             "publishedAt": "2026-12-05T07:29:22.000Z"
           }
         ]
+      }
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "updatedAt": "2026-12-07T23:08:30.062Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "人权观察组织称，阿联酋在苏丹指导哥伦比亚雇佣兵和RSF战斗人员 - 中东之眼",
+            "originalTitle": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Middle East Eye",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-07T11:48:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜环球村宣布将于12月举办烟花秀、无人机表演和节日市集 - Travels Dubai",
+            "originalTitle": "Dubai Global Village announces December fireworks, drone shows and festive market - Travels Dubai",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGpoa1BOWFIweVBSWmNqWUMwcXlNdVZ3ME9qX1JyV2VpdW41MExHTEdqcUZobGFaUDlURVhOcGF2NHdPaDVuOEpvR0lmbzhGWEZKREQzb2FRNDRib2dpTkxwNVVUX2sxTnlPZFUwSXlHVzlFVHA5OFhRemkwaktROFFSTXE1Q1pEZWdfR3BBU1A3OXNUelhjOWRERVdKSkHSAacBQVVfeXFMT3hleTZKSVJWSEVSakRib21nZ0RycER3aTJjMFctUUhUOVF1eFB5M1lkQWJyc3Bvc3J0OXVNV2lqNjdtNnAtUl81SFliemRhZGF4RHA3SVFFdkk2LXBpNUV3eHdKbkhxS2VGdGgtRENJbWxDYmdqRm5Qc0hZd2tOVlJWeTFXY2ZKd3IxZ205cHJCQ2tWRlg0X3BjX08zUGJWbkJRbHMzLTg?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Travels Dubai",
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-07T14:12:00.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "苏丹陆军参谋长要求RSF解除武装，并要求阿联酋停止对其支持",
+            "originalTitle": "Sudan’s army chief demands RSF disarm and UAE end its support",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-07T19:53:21.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿治曼推出人工智能助手“Amina”，以简化政府服务",
+            "originalTitle": "Ajman launches AI assistant 'Amina' to simplify government services",
+            "url": "https://www.khaleejtimes.com/uae/ajman-ai-assistant-amina-simplify-government-services",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-07T17:28:37.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜警方将一名被抓获走私24公斤毒品的男子移交给检察院",
+            "originalTitle": "Dubai Police refer man who was caught smuggling 24kg of drugs to Public Prosecution",
+            "url": "https://www.khaleejtimes.com/uae/crime/dubai-police-refer-man-who-was-caught-smuggling-24kg-of-drugs-to-public-prosecution",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-07T16:20:56.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "不仅仅是一个箱子：阿联酋学生展开竞赛，保护无人机上的200公斤货物",
+            "originalTitle": "Not just a box: UAE students compete to protect 200kg cargo in unmanned aircraft",
+            "url": "https://www.khaleejtimes.com/uae/uae-university-competition-aerospace-engineering-challenge-unmanned-aircraft-cargo-protect-the-payload",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-07T15:56:11.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿布扎比F1：20.5万名车迷、全球明星以及阿联酋韧性的象征",
+            "originalTitle": "Abu Dhabi F1: 205,000 fans, global stars and a symbol of the UAE's resilience",
+            "url": "https://www.khaleejtimes.com/sports/f1/abu-dhabi-f1-205000-fans-global-stars-and-a-symbol-uae-resilience",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-07T14:52:19.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "哈立德酋长审阅阿布扎比新商务区总体规划",
+            "originalTitle": "Sheikh Khaled reviews masterplan for new Abu Dhabi business district",
+            "url": "https://c.newsnow.co.uk/A/1331747942?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-07T19:08:02.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋明日天气：预计有雨；沙迦气温将降至18°C",
+            "originalTitle": "UAE weather tomorrow: Rains expected; Sharjah temperatures to drop to 18°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-8-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-07T15:08:34.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Capital.com研究发现阿联酋的交易习惯发生转变",
+            "originalTitle": "Capital.com study finds shift in UAE trading habits",
+            "url": "https://c.newsnow.co.uk/A/1331743812?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-07T18:14:11.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜警方将一名被抓获走私24公斤毒品的男子移交给检察院",
+            "originalTitle": "Dubai Police refer man who was caught smuggling 24kg of drugs to Public Prosecution",
+            "url": "https://www.khaleejtimes.com/uae/crime/dubai-police-refer-man-who-was-caught-smuggling-24kg-of-drugs-to-public-prosecution",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-07T16:20:56.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比F1：20.5万名车迷、全球明星以及阿联酋韧性的象征",
+            "originalTitle": "Abu Dhabi F1: 205,000 fans, global stars and a symbol of the UAE's resilience",
+            "url": "https://www.khaleejtimes.com/sports/f1/abu-dhabi-f1-205000-fans-global-stars-and-a-symbol-uae-resilience",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-07T14:52:19.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋明日天气：预计有雨；沙迦气温将降至18°C",
+            "originalTitle": "UAE weather tomorrow: Rains expected; Sharjah temperatures to drop to 18°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-8-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-07T15:08:34.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Capital.com研究发现阿联酋的交易习惯发生转变",
+            "originalTitle": "Capital.com study finds shift in UAE trading habits",
+            "url": "https://c.newsnow.co.uk/A/1331743812?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-07T18:14:11.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "告别排队和表格：阿布扎比计划在2027年前实现政府“隐形”",
+            "originalTitle": "No queues, forms: How Abu Dhabi plans to make government 'invisible' by 2027",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-ai-native-invisible-government-by-2027-gitex-global",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-07T14:21:56.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "自2018年以来，迪拜警方志愿者已累计服务社区近300万小时",
+            "originalTitle": "Dubai Police volunteers clock nearly 3 million hours of community service since 2018",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-volunteers-3-million-hours-community-2018",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-07T13:51:18.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "沙迦酋长批准为105个案例减免超过2500万迪拉姆的债务",
+            "originalTitle": "Sharjah Ruler approves over Dh25 million debt relief for 105 cases",
+            "url": "https://www.khaleejtimes.com/uae/sharjah-ruler-dh25-million-debt-relief-105-cases",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-07T12:44:07.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "谢赫·穆罕默德表示，超过17万名车迷观看了2026年阿布扎比一级方程式大奖赛",
+            "originalTitle": "Over 170,000 fans attended Formula One Abu Dhabi GP 2026, Sheikh Mohammed says",
+            "url": "https://www.khaleejtimes.com/sports/f1/over-170000-fans-formula-one-abu-dhabi-gp-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-07T12:39:40.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿布扎比F1决赛精彩纷呈，六大看点盘点",
+            "originalTitle": "Six takeaways from a thrilling F1 finale in Abu Dhabi",
+            "url": "https://www.arabnews.com/motorsport/six-takeaways-from-a-thrilling-f1-finale-in-abu-dhabi-3015568",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-07T15:43:50.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋和韩国通过智能仪表解决漏水问题",
+            "originalTitle": "UAE, South Korea tackle water losses with smart metering",
+            "url": "https://www.khaleejtimes.com/uae/uae-south-korea-tackle-water-losses-with-smart-metering",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-07T12:26:37.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "王储前往阿联酋",
+            "originalTitle": "Crown Prince heads to UAE",
+            "url": "https://c.newsnow.co.uk/A/1331752582?-15565:1965",
+            "source": "Kuwait Times",
+            "sources": [
+              "Kuwait Times"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-07T20:12:40.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "卡塔尔和阿联酋外交学院签署培训协议 - Wisevoter",
+            "originalTitle": "Qatar and UAE Diplomatic Academies Sign Training Pact - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3l1Uml4RTdESVcyOC1YM3ZMRWZYeXotSU1RcnpUQ3RXOWR6dnRQNFpyanlJTEFkSjZtR0xxMkd5ckJ6SXVrWk9sMmhYRjRBRmotTGZtd0d4VTR3Rk9aa2o0Ukp1cjgtLUhPSFdoak1KZ25NeGNJVXhIZVQ5QThseGwweHN2eWhjTmpwNTFzQVk3X3c?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-07T21:18:00.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "随着多哈论坛领导人将目光投向本雅明·内塔尼亚胡之外，阿联酋的外交影响力不断提升——《耶路撒冷邮报》",
+            "originalTitle": "UAE diplomatic influence rises as Doha Forum leaders look beyond Benjamin Netanyahu - The Jerusalem Post",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yR2s0NnBwOEhNMXozOTY1bE9QRVFuZ05ybnNIaU1aa3JCSGJSTUxpNGZFNGRueFdvQWVJc0tFb0NnWS1DMm1PbWI5VnFJcFBIT1lGeENzS1R4YWtO?oc=5",
+            "source": "The Jerusalem Post",
+            "sources": [
+              "The Jerusalem Post"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-07T14:58:09.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "GITEX 峰会宣布将于 2026 年举办 GITEX GLOBAL，奥拉马部长力推阿联酋成为人工智能的“发射台” - Arageek",
+            "originalTitle": "GITEX Summit Opens GITEX GLOBAL 2026 as Al Olama Pitches UAE as AI Launchpad - أراجيك - Arageek",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWFJby1vNEI0LWtUaVczTkh0dTBMa0lLNHpMcWpGQTBybWZnOFJXaTR2MDFYaDhtSDNxbno3clA0NVNyM3NrV0UyVmR1em15NVN2bWY1UzVrNXZrdXZhbFBjTWdRT0NLamNreVZaWWFfMlVrNk8zNUEtT2RrRHFHRnp0dTh6UFJ3MGFlTUZ1NzNhVjNlV3FyUWJ2S2V1MGRiYmJ6YnBn?oc=5",
+            "source": "أراجيك - Arageek",
+            "sources": [
+              "أراجيك - Arageek"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-07T16:03:15.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋商业：GITEX峰会在全球科技领袖的见证下开幕——《海湾日报》（巴林）",
+            "originalTitle": "UAE Business: GITEX Summit opens with global technology leaders - Gulf Daily News (Bahrain)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd21HQmswZ2xYQXZsWTFnajlkVjNDVFFpUG9hbUhWbkxvSGozQ04yUEpjODFieWRncFZXazNCNEVLU1FMbGI0aHdzLURHRTVYNGMtOENVRjIzU1pGTm1lSDhJZm1yeEJuZXdSVnBKekhHSGR2dkw1T0VYOTJJbjVjTktJT0pWVVVObjhtRWVWaGw5ZlB0cWRF?oc=5",
+            "source": "Gulf Daily News (Bahrain)",
+            "sources": [
+              "Gulf Daily News (Bahrain)"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-12-07T09:35:06.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "随着阿联酋面临有关支持RSF的新指控，苏丹战争走向国际化 - 现代外交",
+            "originalTitle": "Sudan’s War Goes International as UAE Faces Fresh Allegations Over RSF Support - Modern Diplomacy",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkxoMzZ0NXdtZnJMX0c0RFlzNUE4TW5vZ25pYTZoN2hhaFRpWUdRc2ZJUDUzdW9RNnNTY095VncyWk9PNGxkYmw4WWc2WHhlbXNzekptd2RLVGEyQXhPUHBNdVZtZ01iRG5rekQ3dGxNX3c5RlVTYTg1TDBXcFRaRkdsNFZMeHFQdmNEb2ZiWHpUMmRsdGJuUXNBS0FUSnp4LXNkTDUyZ0VnVW55anFDZnZFd3dsYUk?oc=5",
+            "source": "Modern Diplomacy",
+            "sources": [
+              "Modern Diplomacy"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-12-07T05:39:36.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "卡塔尔、阿联酋院校签署协议 | 海湾时报 - 海湾时报",
+            "originalTitle": "Qatar, UAE institutes sign pact | Gulf Times - Gulf Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVBTNjQyNWV5ZVZZOXQwSlBfYkx2WkxPSDQtWWJoc2RCRXpNOXdPSHdhZkVTTGpJanVqWjdjdXhIdGQzYTA4MWtpMTdmUFBfY215Vi1aanM2SmJCUk5PY0NUUUN4NjZvLW1oc0VBMWM3N1lUUzdEUlVyYktiRTFaRDZVS1LSAYoBQVVfeXFMT1NsdnZZMWtEY3JHZUJlM1M3ZlU2T1M5blNiTWJLdDVzR2wyaU9BTFlGVWxjVl8wYVp3cnVXOThPSTlqWkpCN1RfYm5hWGxxNUZFVG9OMkdzRE5vaXRfbkszbEE0bk9pQ1Nkbi0zTF9CYk5MVjdtV3hxOHBQMGJYaXRnQXAzSVdoZXdB?oc=5",
+            "source": "Gulf Times",
+            "sources": [
+              "Gulf Times"
+            ],
+            "heatScore": 42,
+            "publishedAt": "2026-12-06T21:00:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "在迪拜被判18年监禁的英国商人经外交干预后获释 - Middle East Eye",
+            "originalTitle": "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYW1FaXF1NG9JdmZCd0YzV0E1N0RqTk1aWEVKWGVlRFNRYi1MYlhSQ3ROeGFHelZYMExQd1QzbFpUM0tCMTZjTF9wWGFubFJFanVYVEotckVHN3FjNUVZbjBDeE1yWldxVVhwOTBrVE1hOEJ3MWVBNG1UeXkzdVp4ZENHSnY5VmlRbnNoMS02ZXQ3dl9kaTlKMEJXYmpES1NTSHBhM3loQTBFcWswVGN4Nk9OT0JLQXc?oc=5",
+            "source": "Middle East Eye",
+            "sources": [
+              "Middle East Eye"
+            ],
+            "heatScore": 42,
+            "publishedAt": "2026-12-06T14:19:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋商业：迪拜Gitex峰会将聚焦人工智能竞赛、基础设施和全球安全——《海湾日报》（巴林）",
+            "originalTitle": "UAE Business: Gitex Dubai summit to focus on AI race, infrastructure and global security - Gulf Daily News (Bahrain)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXZkQW1lUnhiOHBWVzIwTlE2amIyd0dfa1VrdTZrMWdtaGRUcGRCM1dxV2ZsTFVlNzNwTzVXZEFKUk9sVEM1VzY4Q2ZaMmFxejZQS2hPUVZPTXNEZWk3RFVheHI2bk9tbDZVY1E4VFRJWHVJdFlzZllNMjlweU1CcTdjS2pTUWJfeFJZeGd2VWJVY2ZZSy0tUUJrYkxyNFptZFp3TFpTaXFvbm93VlJtbTRhcEZaRTg?oc=5",
+            "source": "Gulf Daily News (Bahrain)",
+            "sources": [
+              "Gulf Daily News (Bahrain)"
+            ],
+            "heatScore": 42,
+            "publishedAt": "2026-12-06T09:26:19.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "不仅仅是一个箱子：阿联酋学生展开竞赛，保护无人机上的200公斤货物",
+            "originalTitle": "Not just a box: UAE students compete to protect 200kg cargo in unmanned aircraft",
+            "url": "https://www.khaleejtimes.com/uae/uae-university-competition-aerospace-engineering-challenge-unmanned-aircraft-cargo-protect-the-payload",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-07T15:56:11.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Sheikh Hamdan批准迪拜宗教基金会的新投资政策，以促进资产增长",
+            "originalTitle": "Sheikh Hamdan approves Awqaf Dubai's new investment policy to boost asset growth",
+            "url": "https://c.newsnow.co.uk/A/1331741227?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-07T17:46:36.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Adfw 2026开幕，聚焦阿布扎比的经济活力与影响力",
+            "originalTitle": "Adfw 2026 Opens with Focus on Abu Dhabi's Economic Momentum and Influence",
+            "url": "https://c.newsnow.co.uk/A/1331754417?-15565:1965",
+            "source": "PR Newswire (Press Release)",
+            "sources": [
+              "PR Newswire (Press Release)"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-07T20:43:22.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比的XRG与阿美支持的MidOcean考虑联合竞购Santos",
+            "originalTitle": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
+            "url": "https://c.newsnow.co.uk/A/1331745606?-15565:1965",
+            "source": "OilPrice.com",
+            "sources": [
+              "OilPrice.com"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-07T18:36:46.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿治曼推出人工智能助手“Amina”，以简化政府服务",
+            "originalTitle": "Ajman launches AI assistant 'Amina' to simplify government services",
+            "url": "https://www.khaleejtimes.com/uae/ajman-ai-assistant-amina-simplify-government-services",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-07T17:28:37.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋网络安全负责人：阿联酋已将超过15%的关键基础设施转向后量子安全",
+            "originalTitle": "UAE shifts over 15% of critical infrastructure to post-quantum security: Cyber chief",
+            "url": "https://www.khaleejtimes.com/uae/uae-shifts-critical-infrastructure-post-quantum-security-cyber-chief",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-07T10:11:57.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "OpenAI高管乔治·奥斯本表示，阿联酋是全球人工智能竞赛中的“主要参与者之一”",
+            "originalTitle": "UAE is 'one of the central players' in global AI race, says OpenAI executive George Osborne",
+            "url": "https://www.khaleejtimes.com/business/tech/uae-one-of-central-players-global-ai-race-openai-george-osborne",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-07T08:11:08.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "人权观察组织称，阿联酋在苏丹指导哥伦比亚雇佣兵和RSF战斗人员 - 中东之眼",
+            "originalTitle": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Middle East Eye",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-07T11:48:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜环球村宣布将于12月举办烟花秀、无人机表演和节日市集 - Travels Dubai",
+            "originalTitle": "Dubai Global Village announces December fireworks, drone shows and festive market - Travels Dubai",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGpoa1BOWFIweVBSWmNqWUMwcXlNdVZ3ME9qX1JyV2VpdW41MExHTEdqcUZobGFaUDlURVhOcGF2NHdPaDVuOEpvR0lmbzhGWEZKREQzb2FRNDRib2dpTkxwNVVUX2sxTnlPZFUwSXlHVzlFVHA5OFhRemkwaktROFFSTXE1Q1pEZWdfR3BBU1A3OXNUelhjOWRERVdKSkHSAacBQVVfeXFMT3hleTZKSVJWSEVSakRib21nZ0RycER3aTJjMFctUUhUOVF1eFB5M1lkQWJyc3Bvc3J0OXVNV2lqNjdtNnAtUl81SFliemRhZGF4RHA3SVFFdkk2LXBpNUV3eHdKbkhxS2VGdGgtRENJbWxDYmdqRm5Qc0hZd2tOVlJWeTFXY2ZKd3IxZ205cHJCQ2tWRlg0X3BjX08zUGJWbkJRbHMzLTg?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Travels Dubai",
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-07T14:12:00.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "苏丹陆军参谋长要求RSF解除武装，并要求阿联酋停止对其支持",
+            "originalTitle": "Sudan’s army chief demands RSF disarm and UAE end its support",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-07T19:53:21.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "人权观察组织指控阿联酋在苏丹训练哥伦比亚战斗人员：我们所知的信息 - 半岛电视台",
+            "originalTitle": "HRW accuses UAE of training Colombian fighters in Sudan: What we know - Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbFJSLWdfNTQxdDJudHhpdGY0VGt5eU54OC1yQnhkaGtxcmJpR1JiQ2tReEFWWE1EVlVoVmw2bXNDeGZBNmEtckZJMVY2Z3p0c2dCNHZFQlNJRl9FQVVWdWI5NUFkaWI4aC1mOW90ZjZCcHo2RDJ2b0VmLWljaEhsak1ZNDg1ajR0ZmlDTUM5eW5aSDNLX25GODBtTVlmNFNFeEJWQVdzNGRXSnJuUEHSAbMBQVVfeXFMTUl4RGxwLVJBVEVQR2VCbkJ0aGFYNTZuQnFhcEdmOFJBOUJlV01oeUVGektkc0hPMk9uWnJraTROVjFKbkVmQVdFRnJ6V3M1OG9UWTdOSVpGWjN3dW1PWmVhQzRtcWNBV2ZDd0xZV1Z4ZnVibkx0UWJUaVlXazRVTV9aME9Rcld4aGpGYnI0Z0xGTC1nUkZqZHljeV9NSTg3bFFUa2RpR0NzYTlPeEF2R3oyMEU?oc=5",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-07T09:01:47.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装组织袭击沙特阿拉伯利雅得 - Emirates 24|7",
+            "originalTitle": "UAE strongly condemns Houthi group’s targeting of Riyadh in Saudi Arabia - Emirates 24|7",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1BkWjFjNHVvbHlnMElPckh5emhuZHBYZ3gydHFyaWx1emlCZGM3cy1rS2R6SU5EMV9RMlI4RGZGa0J3Q0RwN0pTaGt1Mlg5Y0ZKMGN2YkN3ZmtSbEhFdkE1cDJ2N1FJN1I5d0h2eHhWR080Z1VZWExWZVVTX1NDS3RlczFTOHB4SFRRQnRLTWJPRUhXLU9oSkg1cS1PN1ZZM05TSGNDZDlPY1FW0gHHAUFVX3lxTE5XVndzYWFkTTZTekt1OVlNa0VERXZpRVdjdmN0b1B0U2Nja3g3TDJPNG9BRVBpTFBHVVEwSEc1Ympod3pLQi01Uk82T1ZMc1dJbmtSRU9hZ0Fjdmd0QWFuc05Mdm4wa1VaYjlRckNfZk1mM2ZsWW9uRGRwaTIxdHFVdDhwaFpPWnNHLWMtclV1MFJSZGlOdTJDNFFxRVBiTmpyN01zS2ZjSTRKWTJWeVhLVTBKN0V0QjRBcnNGQ05aRFZtVEZ5S00?oc=5",
+            "source": "Emirates 24|7",
+            "sources": [
+              "Emirates 24|7",
+              "Sharjah24"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-07T21:14:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "印度超级油轮是周末在阿联酋海域遇袭的船只之一 - 路透社",
+            "originalTitle": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-07T00:18:24.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "全球村喜迎佳节：在适合家庭游玩的迪拜景点体验6大乐趣 - 《海湾新闻》",
+            "originalTitle": "Global Village gets festive: 6 things to try at the family-friendly Dubai spot - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNE9NNndMMWlqc2dLNWU4QW94TW1odm9zY0pURWZUOVdFYUJ0a1lMaWtGV2RERGN3eDI5aTVuN0wtWkUyUklYOVg0bHhPTDduTkYxOEtOanZHSW91amxjaWxEMmJJVFVBSmRsM1A1dEw2WXJybTZXajR1M2xadXk4Q1I0ZjVGUFRTYzhGemRNTV83M2Jfeml0NlpEWTZabEFWdjlEcFFqaU9Oc3ZzZFVRV2ViMTYyc3NIckZ6dtIBzwFBVV95cUxOYmhXaklDeUdTeWhoanN1ck81SHlOMUtSQzJNMjJqRndmZ0FHTEdMdlZpaUh4cnJyRGE2R0QxNUQyMXNXS0trbzFwQlY2WWt3QkZPNmJBSkFIbTk2WVpna1lYOGlzbVNyYkxwZGFqQkJrZWdDOVhtUW4zODVmOXZlMEtEZ0RHS1Y4YUJTa3ZSc3ZDa1B1RmRnWURaZnpMdUlfbk9acFNBNjgxR1NmLVBCUktSUXctZllLNGtVTjFQWXgzSWdtQVJta3BYbkR1cW8?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-07T07:50:59.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋居民最新消息：胡塞武装无人机袭击利雅得高楼、美国F-16事件、艾森科特调动等——《海湾新闻》",
+            "originalTitle": "UAE residents' update: Houthi drone strikes Riyadh tower, US F-16 incident, Eisenkot's move and more - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHlwN3hXaklWYWNma0oxTzBoT2lRdzJyakVib0MzbER5a0hlYWRDakttclluRG11WWFXYzdnblF0c3lOcTFfYjVzaGZsc3l5WTVTNlUwZXA3elZkNmtqRUItTTBTRDRCencwN0FGTnZONm9YNzNmOUNBU1NxUmRXSTIzYWJjSEdKN2pkNklEaHBNM2xGWFNhMzBlRm9oNGcyUEstejdoeHhnQ3p0Yi1GTENQR1JkSzAzV0JWVDNpNTBpTDNTZlBZWmp0b2vSAdwBQVVfeXFMTnREWFc0Ujg0QmROeG4xRjNfNkZjSlA4T184WlJYeFhVYzZYdWhUMVBHVld5UHlYX1Zkd0s3YktxdFVCS2J5LXV1RkVLUUtiXzc3ZV9LZ0g1MzJuN3RvZk9jUDJGVHJYVU1zSEdGOGh0LThIQ1dSdG43NlN6QkJiQUxJM0prNEJpZGhyMnJQY2d5WW96ay0xNDRkSVlfZXZmZHpxRV9mZk4zdmdLeldXWnRGUVZWR1ZKZ0xhWV9xdjZKLVA2TGJGd2d5cWI3RFBNbFc1LTl0ZGVHYXRXMQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-07T06:42:32.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "据报道，阿联酋训练哥伦比亚雇佣兵在苏丹作战，以支持准军事部队 - myMotherLode.com",
+            "originalTitle": "UAE trained Colombian mercenaries to fight in Sudan in support of paramilitaries, report says - myMotherLode.com",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSzA0QU9palJSTHM1LVk0LUdscXNyTWd4QlhaNlZYc0pUam1SNGpwTnFSLUF4STN5TEljSUQ5Y1RWMHFVU3JzUjdaMU0xbUZFeVNyMWtBNEVCeXdMQWREaERjUkphOS1XS280WXhnNjhIWnVob0VfdTFpWmExajEzcUE0WFA1eXhLZXJRRUpYNTZGWGpObXNWa21NdEd1WE9GUmdOaGtnTFhPSEo5SVo2cGwweHZLRnJYYk1HSEt2Y1U2RUZKRFJFQzB5Vm0tN1BmOWEwQ2dlRU1zd9IB3wFBVV95cUxPYVNZWUZjS3NMMUlpMjltLVF4REVPdzBuZTliZjhZZ19aRVJ3V3FldVh5VGpieklQV1BvSmYzbnI3THpxekZxQ0VHVWFDbFRCZmNKRnJwQXFfT3RIZ1R1U1dsUEU3OS1ZRkVuZ1dJTWJ0UWNBVTF6M28tbmNwV2JvNW5GTnN4aDdCc0dVcmF3V1BuV0xPX0xNYUI5ZHdWWThoUGdIV0VtVmVGeE03cUdmOEdPeW9Zdy11ZHJZSkkxd2FKQTZtQmhvQ0R4UzhPSGJNeHVUMlMxSF94SGFSMWJV?oc=5",
+            "source": "myMotherLode.com",
+            "sources": [
+              "myMotherLode.com"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-07T16:29:18.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋油轮遇袭，船上有23名印度船员，这是该国一周内发生的第三次袭击事件",
+            "originalTitle": "23 Indian sailors aboard oil tanker targeted in UAE, third attack in a week",
+            "url": "https://c.newsnow.co.uk/A/1331746047?-15565:1965",
+            "source": "India Today",
+            "sources": [
+              "India Today"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-07T18:42:58.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "哈立德酋长审阅阿布扎比新商务区总体规划",
+            "originalTitle": "Sheikh Khaled reviews masterplan for new Abu Dhabi business district",
+            "url": "https://c.newsnow.co.uk/A/1331747942?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-07T19:08:02.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "观看热门视频：刘易斯·汉密尔顿在阿布扎比大奖赛上将金·卡戴珊抱上他的法拉利SF-26赛车驾驶舱，并用她的孩子们赢得了人心——《星期日卫报》",
+            "originalTitle": "WATCH Viral Video: Lewis Hamilton Lifts Kim Kardashian Into His Ferrari SF-26 Cockpit at Abu Dhabi GP, Wins Hearts With Her Kids - The Sunday Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOV3hOblpsUEZaZkZTQUdaLVlhY1JuM3dGUDQxYjdzLXJkZGw2aUxYbVd5elU0TlNFa2lySld1eDJaTHI4VFl1VUFHbW5aNkVZNWVyUnlZTnlZSDlQOUJyVEF0QzlLN2xicjFmMWpPYkpZU2F4aGdteEZTOHRpUXJOczFRLXQyaUZSSGVac21Hd18yQ0w4S0VPQVpLRi02ZDJTaERXVFRLVG15My1fS1E0VjFQb2tNN2hwSC1Zd1NRMGVIRWpXcGxWY3V1NDBnd29vWlRNWGh0ZWM3LWxRRW9WNC1ZTmFGTDYybW9UT01udUFWZERkLTQ0cnloZVp1V0ZNbEdFcUNNYU5jU09MTmM5SEs4dmJTNjNOT2gxU1ZCT21EbTRUZU9Bd1V4QlpvbE1vVjJycjdpR2lvVkRVQ0NjbjVORFdQUDMybms0VzJvclhOeUhyN1dzQTdR?oc=5",
+            "source": "The Sunday Guardian",
+            "sources": [
+              "The Sunday Guardian"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-07T13:05:27.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比大奖赛：Ranveer Singh拥抱Rashmika Mandanna，视频爆红 - theopenpress.in",
+            "originalTitle": "Abu Dhabi Grand Prix: Ranveer Singh Hugs Rashmika Mandanna, Video Goes Viral - theopenpress.in",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVJtY3VPSGRoZmJpeWwtWUFFdlZXTlVOdlBZUnlMSU9IWi1QeE5kRkZpUmpDczBqeWVFUC15SnVTQU9wTmxRLXNrNXF5N1dxY2t1Ulo4bnNEcmJXbEpvWkNkY0VRd0w0ZFlGc1RGSXJWbWZjT2Z5UGJqWFNXSUJwR1h2SGxIblRTc2NsaGJJaHhXTGRmbnpmT0VCaVZKSUk1d2haU3B3Qzh5VmItT0w3ODRiT05jbTYzQWFMUkRuMXfSAc4BQVVfeXFMTWE4Sjd2WjdsRVNQZFZfd2ljZDA1QnpDdUJvZzNub2pHZExnZ3h4TjZ2M2ZaZEViR0R4bkdYYmpuYTFBUVR1ZjRXdVRtWmZpaTA5SDZvVzlfMG5HejRER084enBvWXRSNDNxZ2pMR2VFMEVUWU1rTndrbFVBWkNzamgxMFFLWjJ6c2MtbjQwWUhzRUNMczJmZ3h5OGhQbS1xS1I4Rnd6ZGJ5UVlhZEFpS3VQTTZ6YTJqWmpkczV3TXl4ZHYxdVhMbEUtMGR1MFE?oc=5",
+            "source": "IndulgExpress",
+            "sources": [
+              "IndulgExpress",
+              "theopenpress.in"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-07T09:41:45.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋推出国家人权建议跟踪系统 - ARN新闻中心",
+            "originalTitle": "UAE launches National Human Rights Recommendations Tracking System - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmVfQ2tQblYxRUdUX2pzLVd4TlJOb0tBRzFuOTg2c1NuUGtkbUk5aWlyN21qak1FUVpYSU9GZktxU1hWNy1PZEVnUzJBTmh1N3Qzam9INFR5b1VLalFlQW0ySExNZXlCRVNTU09CWm5OYjJkR1VwU05pODJjb2NrTzJRY0xab1hfdmdBOWI5NjVfSzNHYWROTXR1WUdfbFMxLXNzYzNRV2VHbm1C?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre",
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-07T09:12:39.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "在阿联酋国歌表演走红网络后，菲律宾歌手Clarita de Quiroz将在迪拜举办免费音乐会 - 《全球菲律宾人》杂志",
+            "originalTitle": "After viral UAE anthem performance, Filipino singer Clarita de Quiroz to host free Dubai concert - The Global Filipino Magazine",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGRnSEI3OUhxR1ExQkZ4MGw1elNybGZTMk1aUUtncTlMOUFObnpfV0NMa1JKYlB4T2haTjBhaENvbGFncm04NG44akRIQkltWjhSLVJ5MVZyYmJJaHU1TGVDRWxyYy1ieUdibVBOZHFXMmluaHJMLUowdmRpM3NXX2ZDd2E1d1JBMk44V3RjZmE1TElfZmFjX3FEcmVuaGhieHBXZlhiV1B1eFN3dGJ6dWV1R2hhZENsdkh1WG1ZSjFsT0VmdlhiWFlTOUZoSGs?oc=5",
+            "source": "The Global Filipino Magazine",
+            "sources": [
+              "The Global Filipino Magazine"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-07T18:11:47.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "布里斯托尔的Sandwich Sandwich在迪拜开业，将免费赠送500份三明治 - Curly Tales",
+            "originalTitle": "Bristol’s Sandwich Sandwich Opens In Dubai & It’s Giving Away 500 Free Sandwiches - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1h4UXdRbXB5NDQ4RW11V1RuOFphdUJiOW9yc0l1aFBjSlBkN2ViN0x3emRPRm1CdVJSX0oxcDYwaGpCVm5UWE1FMHpCLXhHeEk4dElFSEtfdkFQdnJNbktjdmV2TE9BQXU2SkxPZFg5UkFfUHhiRngwLUt5aFBKY1M2RkRuclRheUJpaDlHUTl6eDNreDY0MFkwQTI2REtLTmUxeU82d2dBaHJFemxod0xHeDZlY1Fid3c?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-07T12:13:39.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "内马尔在阿布扎比大奖赛上无视舒布曼·吉尔了吗？网友在社交媒体上发声 - 《Sportscape》杂志",
+            "originalTitle": "Did Neymar Jr. Ignore Shubman Gill At Abu Dhabi GP? Netizens Take On Social Media - Sportscape Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3U2Nlh1bXpwcTBDdFlicWZyelhxc3lnV04wZFMzMk43LU93VElWOTdpOEZxSmxIS2R4N1dEMWZDalI1ZmpuZmVRcTdHQWx5Z0JURXhiVHB3UkpFRFY0a05PY0xwMXozSHNHby0zWkItX0FqcjJpeFhNSk9BREd0TzZ0UmFZVXZyOEdSbEszNGVhUERNTnJSS3JSMDJZNVBIYTl0TEdqQ2tIU0VHMS00ald4cVZTSFBDNE5n?oc=5",
+            "source": "Sportscape Magazine",
+            "sources": [
+              "Sportscape Magazine"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-07T07:55:09.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋博物馆展出在迪拜和阿布扎比发现的已灭绝野生骆驼遗骸 | 热点 - 《印度斯坦时报》",
+            "originalTitle": "UAE museum displays remains of extinct wild camels discovered in Dubai and Abu Dhabi | Trending - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTEFfVEZIdzE1SkxPNm40cjBmY3JRQmd1YmVqaWFoMkd2LW1KcHZpSlV4V1h1WFNxLXh3THFqUF9WZGJlRmRPRV82dHFNN2tMMlhaVk1Zem5qMXFNN1Y3eUpGZzB6UTB2cWJzZG11LWU2Ymlzb0RMTVlNZ2R6ZVFhei1ISGZ5LW1wZkVwYi12NjVFUTM3R0lKaUpNTmNRSExjMWo3ZmVQSl9PR2hQV1RqWXlkX1RDQ08wZ0Z2aDhUbDNPejloTGw5ZjlDd0oyOWhrSzNkRHY0QVZZRF81b2fSAeMBQVVfeXFMTm1ZTElqRDcxSmdzZlR4VFZNaTZVY1BiaU81QTVfaXZLWkVSY2o0aWF1bVR5QjZIYzM0eFFQQTh6WTNnbngtbjVYanNSM0VGOFduWW0wM3AtZzc3dU5kOVhBQTlDR19Wbm9KN1BmQVY1RFl3SWFVQ2sxbTQ4RE5McVB1Rks1OTdOUXJjUTJWOVczNEZmNl9yWWNnZkFiN1lic2ZTOFVhQW4tb25VajE2MTZhbHI2Zy1YU2tITHc2QlY5Zno2UGFDV2VNcGF2MzY5ZTNHYXRiMldyQmdhdXl6WmtCYnc?oc=5",
+            "source": "Hindustan Times",
+            "sources": [
+              "Hindustan Times"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-07T11:30:07.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Sandwich Sandwich：从一家经营困难的餐厅到爆红网红店，如今进驻迪拜 - Arabian Business",
+            "originalTitle": "Sandwich Sandwich: From a struggling restaurant to a viral sensation and now Dubai - Arabian Business",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQemR6cFRxZGlJMXItZ3I5NjVUOVlwTWR2TU9fOGxob3RPeVBpMmxYeUs2MDZZRHF6ZER6TFBPN3Q5TTRhbmxDV2FhcE1wSWVWQ0pNNTREeF9ZTU93clZWX2g0S0ltQ2J4NTBBeTlTX2oxQlZ6VEFOSWxRT25JZXBQTGtiaDVya1BZb1VzTXB0RmhMVFIwRHlmNk8wek5kblVVQ3JHSEdVUXhnajJBZ01Zc3haaDBLdG8wSXhNYkVhTjJ4aHpqNGNOMg?oc=5",
+            "source": "Arabian Business",
+            "sources": [
+              "Arabian Business"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-07T07:25:25.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "从阿联酋皇室成员到名人，以下是出席亚斯码头赛道2026年阿布扎比大奖赛的嘉宾名单 - Curly Tales",
+            "originalTitle": "From UAE Royals To Celebs, Here’s Who Attended The 2026 Abu Dhabi Grand Prix At Yas Marina Circuit - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUlFUkVUSG1xeU9aSjBTTFoyaVlKOUw5bzA0N1JOS3N6M0YtbGlfX2tMTlhvdnl3WmlxY1RHSndvWEtLb3VYTGlWSFdRSkhPZGRBa0NzMm8zVGI3dUs4OFNTNndGSDdrLUZ1S1BJdndjT2dWeEZKbmx1RVJFd2VkUzdkeV9Nclk1S2FWWWFMeW5fM19VVldRY01ZZGd3N3EwRzlwdFNoejZhalpUNG9xbldNYnhUdm5ibzZaX2RVd2RfckRpQWtONmc1V05TdFNNZ3fSAdcBQVVfeXFMTmxhdTlla2dwQ3o3THltaUE4NnFRSWJlZmwtUHlaYUlQMjhYUFhSNmo3bTFZVllrZFJ2MC1CcWd0SGdobC1kcnlkR2dKblBDeUhVWGR6WTZwZG5Ec1Uxd0FZZ0pHdlZmeFBrdEtidjBSSVkwbGNZYnFWVnFPQ09aamZvbEZHVm92cDBiTzBKTzNUazAwY3FiUldxVC1QOUdDMldPNWxXNXpFRU5nNnhjMDc4clZwblVMTUtPMmswa2ZoTTJJUTZieUpaTV9xdXB6bDg2eHk4M1U?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-12-07T08:29:26.000Z"
+          }
+        ],
+        "china": []
       }
     }
   }
