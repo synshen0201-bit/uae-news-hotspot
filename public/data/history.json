@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T23:08:30.062Z",
+  "updatedAt": "2026-12-08T20:25:37.525Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -59131,6 +59131,759 @@
           }
         ],
         "china": []
+      }
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "updatedAt": "2026-12-08T20:25:37.525Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋和哈萨克斯坦总统讨论双边关系 - Wisevoter",
+            "originalTitle": "UAE and Kazakhstan Presidents Discuss Bilateral Ties - Wisevoter",
+            "url": "https://c.newsnow.co.uk/A/1331849176?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Wisevoter",
+              "Gulf News",
+              "UrduPoint"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-08T20:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "卡塔尔首相兼外交大臣会晤阿联酋国防大臣、巴林国家安全顾问 | 海湾时报 - 海湾时报",
+            "originalTitle": "Prime Minister and Minister of Foreign Affairs meets UAE Defence Minister, Bahraini National Security Advisor | Gulf Times - Gulf Times",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQzJxWjNUZnVKUzhQV2ljaXU4dkNBS2xqcDFhVlg3bjJGSDEtVVdBUFgxZ3JOb2NqMXY4eU9nSWNqV243VXRQRW1lVDRnVEdrd29fZ1ZIRzVyRUk5a25mems5a0hiU2d2WUxZZkl2dkFEcUZndnNpVEh2dTFGMTYxSHF0SXZRRzhtNnZyenhxc1Zndk9lTVliUmNRcEdnMndrYm5KQWFfT0x5ZzdvVzJEd0c2dS1BMkZ4bFhsSGhWaGRoU1lkTzEtTXRBOU41VTRGS0RfUGpTdW9KUWlYNFZ0d2NBOE1DMmVFVGFnUnNSY3RaQ0gtSnBPQ29zUkhDaFlJLTJUSC1fY2ZyS2dHS3g5MkRaSQ?oc=5",
+            "source": "وزارة الخارجية القطرية",
+            "sources": [
+              "Gulf Times",
+              "وزارة الخارجية القطرية",
+              "The Peninsula Qatar"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-08T20:03:01.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比、哈伊马角探索新的电动Seaglider海上航线",
+            "originalTitle": "Abu Dhabi, RAK explore new electric Seaglider sea links",
+            "url": "https://c.newsnow.co.uk/A/1331852911?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-08T20:12:16.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "在F1测试的最后一天之后，哈贾尔以高昂的士气结束了本赛季",
+            "originalTitle": "Hadjar ends the season on a high after final day of F1 testing",
+            "url": "https://www.arabnews.com/motorsport/hadjar-ends-the-season-on-a-high-after-final-day-of-f1-testing-3015712",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-08T19:35:41.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "在亚冠精英联赛中，利雅得胜利队为战胜多哈加拉法队而努力",
+            "originalTitle": "Al-Nassr made to work for victory over Al-Gharafa in AFC Champions League Elite",
+            "url": "https://www.arabnews.com/sport/al-nassr-made-to-work-for-victory-over-al-gharafa-in-afc-champions-league-elite-3015703",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-08T19:16:22.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿布扎比王储正式为古根海姆博物馆揭幕",
+            "originalTitle": "Abu Dhabi Crown Prince officially opens Guggenheim museum",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-crown-prince-officially-opens-guggenheim-museum",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-08T17:34:52.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "BBC新闻任命尼克·马什为中东商业记者",
+            "originalTitle": "BBC News names Nick Marsh as Middle East business correspondent",
+            "url": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-08T18:45:55.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋启动RAY，这是一项旨在解决农业用水短缺问题的全球性倡议",
+            "originalTitle": "UAE launches RAY, global initiative to tackle water scarcity in farming",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-ray-international-initiative-water-scarcity-farming",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-08T16:35:56.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "中东最新消息：阿联酋谴责胡塞武装对沙特天然气设施的袭击 - 《国家报》",
+            "originalTitle": "Middle East latest: UAE condemns Houthi attack on Saudi gas facility - The National",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:55:07.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋总统接见白俄罗斯总统",
+            "originalTitle": "UAE President receives President of Belarus",
+            "url": "https://c.newsnow.co.uk/A/1331849178?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:21:33.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "卡塔尔首相兼外交大臣会晤阿联酋国防大臣、巴林国家安全顾问 | 海湾时报 - 海湾时报",
+            "originalTitle": "Prime Minister and Minister of Foreign Affairs meets UAE Defence Minister, Bahraini National Security Advisor | Gulf Times - Gulf Times",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQzJxWjNUZnVKUzhQV2ljaXU4dkNBS2xqcDFhVlg3bjJGSDEtVVdBUFgxZ3JOb2NqMXY4eU9nSWNqV243VXRQRW1lVDRnVEdrd29fZ1ZIRzVyRUk5a25mems5a0hiU2d2WUxZZkl2dkFEcUZndnNpVEh2dTFGMTYxSHF0SXZRRzhtNnZyenhxc1Zndk9lTVliUmNRcEdnMndrYm5KQWFfT0x5ZzdvVzJEd0c2dS1BMkZ4bFhsSGhWaGRoU1lkTzEtTXRBOU41VTRGS0RfUGpTdW9KUWlYNFZ0d2NBOE1DMmVFVGFnUnNSY3RaQ0gtSnBPQ29zUkhDaFlJLTJUSC1fY2ZyS2dHS3g5MkRaSQ?oc=5",
+            "source": "وزارة الخارجية القطرية",
+            "sources": [
+              "Gulf Times",
+              "وزارة الخارجية القطرية",
+              "The Peninsula Qatar"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-08T20:03:01.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比、哈伊马角探索新的电动Seaglider海上航线",
+            "originalTitle": "Abu Dhabi, RAK explore new electric Seaglider sea links",
+            "url": "https://c.newsnow.co.uk/A/1331852911?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-08T20:12:16.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "在F1测试的最后一天之后，哈贾尔以高昂的士气结束了本赛季",
+            "originalTitle": "Hadjar ends the season on a high after final day of F1 testing",
+            "url": "https://www.arabnews.com/motorsport/hadjar-ends-the-season-on-a-high-after-final-day-of-f1-testing-3015712",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-08T19:35:41.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "在亚冠精英联赛中，利雅得胜利队为战胜多哈加拉法队而努力",
+            "originalTitle": "Al-Nassr made to work for victory over Al-Gharafa in AFC Champions League Elite",
+            "url": "https://www.arabnews.com/sport/al-nassr-made-to-work-for-victory-over-al-gharafa-in-afc-champions-league-elite-3015703",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-08T19:16:22.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋启动RAY，这是一项旨在解决农业用水短缺问题的全球性倡议",
+            "originalTitle": "UAE launches RAY, global initiative to tackle water scarcity in farming",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-ray-international-initiative-water-scarcity-farming",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-08T16:35:56.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋总统接见白俄罗斯总统",
+            "originalTitle": "UAE President receives President of Belarus",
+            "url": "https://c.newsnow.co.uk/A/1331849178?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:21:33.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋总统在阿布扎比会见联合国秘书长",
+            "originalTitle": "UAE President meets UN Secretary-General in Abu Dhabi",
+            "url": "https://c.newsnow.co.uk/A/1331849175?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:21:33.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋明日天气：部分地区预计有雨；部分多云",
+            "originalTitle": "UAE weather tomorrow: Rains expected in some areas; partly cloudy conditions",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-9-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T16:30:41.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋总统接见卡塔尔首相",
+            "originalTitle": "UAE President receives Prime Minister of Qatar",
+            "url": "https://c.newsnow.co.uk/A/1331848245?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-08T19:10:11.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "拉斯海马计划于2027年推出空中出租车服务",
+            "originalTitle": "Ras Al Khaimah targets 2027 launch of air taxi services",
+            "url": "https://c.newsnow.co.uk/A/1331847431?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-08T19:01:19.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋和哈萨克斯坦总统讨论双边关系 - Wisevoter",
+            "originalTitle": "UAE and Kazakhstan Presidents Discuss Bilateral Ties - Wisevoter",
+            "url": "https://c.newsnow.co.uk/A/1331849176?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Wisevoter",
+              "Gulf News",
+              "UrduPoint"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-08T20:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比王储正式为古根海姆博物馆揭幕",
+            "originalTitle": "Abu Dhabi Crown Prince officially opens Guggenheim museum",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-crown-prince-officially-opens-guggenheim-museum",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-08T17:34:52.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "用心聆听与共享空间：文化峰会小组重新构想公共空间",
+            "originalTitle": "Deep listening and the shared space: Culture Summit panel reimagines the commons",
+            "url": "https://www.arabnews.com/art-culture/deep-listening-and-the-shared-space-culture-summit-panel-reimagines-the-commons-3015633",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-08T13:42:11.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "塞浦路斯外交部长：与阿联酋的关系达到“前所未有”的水平 - www.thenationalnews.com",
+            "originalTitle": "Cypriot foreign minister: Ties with UAE reach ‘unprecedented’ level - www.thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3RhSTN6aGJmWFdoeFBZRGRMVnBKSElUcmh4SDZmSVNDMzFBRUtJeU9COVlyUW16bEk5SHhOdXppMF8zMF9mam5HYmJXdGVsZVg5SEQ1b3BuVFUwMFcxVlFKVzM2QU5nU0pndnBiVWpOZlJ3aUktWXdUenZIU0o4ZGpqekJJRV9rTUU3Q25ZRldwVVJYMlVJVG10VkFKbi1yMHk3SlR1MVktQjZpc2NpVVV3?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "www.thenationalnews.com"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-08T10:04:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "哈萨克斯坦与阿联酋签署五项关于贸易、投资和人工智能合作的协议 - 《阿斯塔纳时报》",
+            "originalTitle": "Kazakhstan, UAE Sign Five Agreements on Trade, Investment and AI Cooperation - The Astana Times",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJ3VkxSU3pNNEtIR2VjdGphei1fNDB1YWR5c2xYTm5IN1A5QTI2QVJUWnZFeXdvd21COEhPVFdWNEZwajJEMHF1VDRTaHh3RWo3WmE2MV94UEF2RUQ3MGJfQWtNOEExRjdjR1h4bGg5andEdmVkQWNIOW1GVWhhekJsNUFwVzNXX2dINUVSZUxRekwySXcxME56cWxDamNLZUFNR0hDSUJjbkE?oc=5",
+            "source": "The Astana Times",
+            "sources": [
+              "The Astana Times",
+              "Caspian Post"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-08T14:53:12.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "大韩民国总统向阿联酋大使颁授外交功绩勋章一等勋章 - 阿联酋外交部",
+            "originalTitle": "President of the Republic of Korea Confers Order of Diplomatic Service Merit, First Class, on UAE Ambassador - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSUg5Ny1yekRRanMzM1Z5VDFIeW1DODhuTUtHbTY5UHBGUklGN0dReFJiU095NXU2Vzl2RXVoSzBQYWdiUkYtWlZ3S1BySWJNby1wc0pOYjQ3VG9xNUlCN2NLbjRGc1VTRXM1Tg?oc=5",
+            "source": "وزارة الخارجية الإماراتية",
+            "sources": [
+              "وزارة الخارجية الإماراتية",
+              "برق الإمارات"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-08T15:28:45.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "金融科技领域的人工智能：阿联酋和海湾合作委员会国家不断演变的法律和监管环境",
+            "originalTitle": "Artificial Intelligence In Fintech: The Evolving Legal And Regulatory Environment In The UAE And GCC",
+            "url": "https://c.newsnow.co.uk/A/1331851375?-15565:1965",
+            "source": "JD Supra",
+            "sources": [
+              "JD Supra"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-08T19:52:18.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE and Mauritanian Presidents discuss ways to strengthen bilateral cooperation - Big News Network.com",
+            "originalTitle": "UAE and Mauritanian Presidents discuss ways to strengthen bilateral cooperation - Big News Network.com",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTY5bzJnSGloTUJkWW5vWGdLY1ZHS05EVWV0NXFFa0xzZEVodjZMVzdha0tUeXJJR2piVDY2amN4U1Q1X3FENXNiZy02Mk00di1LZkV4Zk82NS05SHVpQy1WVW1ISkhYZWtZM1dwdm1ZbU04cnJTNFBnYkFwV2ZTTlJyOEl6M3c2OXdvNzh2d01mcm1idFBhN0V4Rk5tNTJReVZPUlh1bXBXQ213VHBXcHAyZnlhZkwyV3RWWEs0aTJXenM?oc=5",
+            "source": "Big News Network.com",
+            "sources": [
+              "Big News Network.com"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-08T19:52:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "UAE President and Georgian Prime Minister discuss bilateral cooperation - UrduPoint",
+            "originalTitle": "UAE President and Georgian Prime Minister discuss bilateral cooperation - UrduPoint",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT21qUVZYT2dlR2tZSnBnczZ1bzNVZzlDNXU3ZmttMnM3NWFhdXhNZ0ZsU1A3MTNLNWMxUUdTcTVzNTFaTGRKYnZBZ0VBNW92OUZlY3ZuVEFLRXFWZzFHTGt1ZW93TUl3MEhFMkZoLTd5ak5nMlhVZFdsdnpuZERRcmxMdmRfQ3ZseWVtWl9kejQyZV9DLTZEWUJ3WjdzejVV?oc=5",
+            "source": "UrduPoint",
+            "sources": [
+              "UrduPoint"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-08T19:45:16.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE President receives Foreign Minister of Brunei - UrduPoint",
+            "originalTitle": "UAE President receives Foreign Minister of Brunei - UrduPoint",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjRmaGxybWNmdHIxVGc1dzF2TzNHZmd1WU5RazZlbFhOWm1aZ3JFQ2dmSm1NaEZnRU85NXlpRWVsUm5EQlNTT3JxSklnWjI5RW51TjNHMUU0ZndZSThfVHFQeU9GSWI5Rnh2T25fTXhkRzNuS0JvcDhhRVN1MGlONWFYYTExM3dZcUNCU2VwXzRESjJ3NzE0c3h4MkxNTVZJ?oc=5",
+            "source": "UrduPoint",
+            "sources": [
+              "UrduPoint"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-08T19:45:05.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "BBC新闻任命尼克·马什为中东商业记者",
+            "originalTitle": "BBC News names Nick Marsh as Middle East business correspondent",
+            "url": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-08T18:45:55.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
+            "originalTitle": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
+            "url": "https://c.newsnow.co.uk/A/1331849526?-15565:1965",
+            "source": "PR Newswire (Press Release)",
+            "sources": [
+              "PR Newswire (Press Release)"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-08T19:26:07.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜在Gitex 2026上发布14项人工智能创新成果",
+            "originalTitle": "Dubai unveils 14 AI innovations at Gitex 2026",
+            "url": "https://c.newsnow.co.uk/A/1331849177?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:21:33.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋宇航员表示，国际空间站90%的水得到回收利用，并呼吁在地球上采取本地解决方案",
+            "originalTitle": "UAE astronaut says 90% of water recycled on Space Station, urges local fixes on Earth",
+            "url": "https://www.khaleejtimes.com/uae/un-water-conference-uae-astronaut-water-recycled-space-station",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-08T15:39:49.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "按月支付租金，在线出售房产：迪拜在Gitex 2026上推出8项新的人工智能服务",
+            "originalTitle": "Pay monthly rent, sell property online: Dubai launches 8 new AI services at Gitex 2026",
+            "url": "https://www.khaleejtimes.com/uae/gitex-2026-dubai-land-department-ai-monthly-rent-online-property-sale",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-08T15:11:35.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "从15分钟缩短至5分钟：Dewa利用人工智能加快企业的发票处理速度",
+            "originalTitle": "From 15 minutes to 5: Dewa uses AI to speed up invoice processing for businesses",
+            "url": "https://www.khaleejtimes.com/uae/dewa-ai-speed-5mins-invoice-processing-businesses",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-08T14:30:25.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜警方在Gitex 2026上展示11项塑造警务未来的AI创新技术",
+            "originalTitle": "Dubai Police showcase 11 AI innovations shaping the future of policing at Gitex 2026",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-11-ai-innovations-future-policing-gitex-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-08T13:50:03.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "面对日益增长的需求，沙特数据中心高管将人工智能能力置于优先地位",
+            "originalTitle": "Saudi data centre executives prioritise AI capacity amid rising demand",
+            "url": "https://www.arabnews.com/business/saudi-data-centre-executives-prioritise-ai-capacity-amid-rising-demand-3015660",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-08T14:04:45.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "中东最新消息：阿联酋谴责胡塞武装对沙特天然气设施的袭击 - 《国家报》",
+            "originalTitle": "Middle East latest: UAE condemns Houthi attack on Saudi gas facility - The National",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T19:55:07.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装对沙特阿拉伯加油站的无人机袭击 - 《海湾时报》",
+            "originalTitle": "UAE strongly condemns Houthi drone strike on gas station in Saudi Arabia - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-condemns-houthi-drone-attack-gas-station-saudi-arabia-khamis-mushait",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T16:22:49.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋谴责伊朗在霍尔木兹海峡袭击卡塔尔液化天然气油轮",
+            "originalTitle": "UAE condemns Iranian attack on Qatari LNG tanker in Strait of Hormuz",
+            "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatari-lng-tanker-hormuz",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-08T15:57:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿拉伯国家、世界穆斯林联盟谴责胡塞武装对沙特哈米斯穆沙伊特天然气设施的无人机袭击",
+            "originalTitle": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility",
+            "url": "https://www.arabnews.com/middle-east/arab-states-mwl-condemn-houthi-drone-strike-on-saudi-arabias-khamis-mushait-gas-facility-3015698",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-08T17:45:29.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋居民最新消息：美国对伊朗的制裁、沙特加油站袭击事件、卡塔尔油轮袭击事件 - 《海湾新闻》",
+            "originalTitle": "UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmNvbGx0ZTRZM3BJY3ZDdVdzUUVaaG5rVGFfSV9CdXo0NWJJZ1Jobjl1dk5FVGwycFA1dkl1S1FsMkhDVTMyNFJXZDV6Szg3M0gyZEc5Vk1ocThxS1JLb1U5Y25QRkx2QXU2UElONnFLY0lfSDRhUjVMb1BlWFZIbDJyblFlNzA3QnJwM3RDaEtTWW9WSk10MnN6dlJBV3FtdmQzS2Z4QUdObGFDWW5WeGhLWjZJbUxDbDVpSENDOXk0Z9IB1AFBVV95cUxPNER0Z2hocUxrSWc0OTVKemxKVUp4QnVDSjI1NVpRU2xiRWJzV2ZHb3Q2SzFoaGZ0Qm5Oajg2OElRYS11eTFtVDNCMFFlbWgxdnh6LWIybEpXX3pJLXNCek0xMXBkVVZzSlNBMjJLVE1SYzFPcElIRmhyWmZ3OEdqaTVhaUg1Z2I3dW9hbmdqellhWnlPTWlZenAzUWwxazRwQVhOdVctc2NKajNMb2R6Q1ZSblRjZ19JbUJ3OU1LZ2JUeWtDQ2VGRDZfb2h6NGNNUXBfag?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-08T17:39:23.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋谴责胡塞武装对沙特加油站的袭击 - 海湾新闻",
+            "originalTitle": "UAE condemns Houthi attack on Saudi gas station - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjNxLVB2YjVmNXh5a1JLdE9IdE1McVMxN3I5RnVVMnkxTUJzSXNNY1JxQ256S0ZoWEJjUG1zOUZkbWR5ZEhTclNoX0o0d1NXRlhPS1dva0RzaUdmM2VIaG12RUkzNUczdHFQSXJLa2lUTmFzRVRPYk9lMVdrN0NaR3V1d1VIeVlSaFo3SGFybDh1MU5jdGxlTURZSdIBrgFBVV95cUxObEtyT3NpN3o5MDR4S0VEQTdWQm14ZmZaSWZsOUxYX1FIblo4NGFaVzJTNVlXNzNFUW5rYlY0NDM2Xy1oTXFvbWpNR09DY19pcmozNUJTcUt0dEx0cVg0UlVzcWJwX0k4cGF2VlVoTmlJcUw4NlNNNXFhSUxFV3ZERDdCN3VSdjJQZGpOZUo1QXhnMDZJMjBkUjRXcW53eFJfbUJ2TlY0VFF4dmI0UGc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-08T15:32:15.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿布扎比古根海姆博物馆在正式开馆前以无人机表演庆祝 - thenationalnews.com",
+            "originalTitle": "Guggenheim Abu Dhabi celebrates with drone show ahead of its public opening - thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDI0MW5tTGJOZjRoU09Vbk1FM2ZBUnRXczh5aFlrSkRCZlZSVUJZTE5lc2NaSWgzTHgzbDBkQzVBX0RZTFh0czBTMGw2UVIyRXd1LTE5T0Q2RUl1Tk9zSmVrLTdMWkc0SmNua2hXbzduMHFxaFJxNjZkeEdvR29CU1NzM2Y3OXJhNmpMOVlPZk8wVUt1bHUxSFNicGRTY1JiNXh6QkJ5TnVXX3ZPVWsxN3hkU3ZoY2NHaUY3X0dJSng?oc=5",
+            "source": "thenationalnews.com",
+            "sources": [
+              "thenationalnews.com"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-08T13:13:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装对哈米斯·穆沙伊特加油站的袭击 - 沙特通讯社",
+            "originalTitle": "UAE Strongly Condemns Houthi Attack on Khamis Mushait Gas Station - وكالة الأنباء السعودية",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QUI5cmJ4RkdCNm1Pc20yT0RMTHdRX0dJQkNoRW91SDJfX1FHOUtBd1MxVEIzQno2bFBzNDZNM0RXMlUxbndqRlJn?oc=5",
+            "source": "وكالة الأنباء السعودية",
+            "sources": [
+              "وكالة الأنباء السعودية",
+              "Sharjah24"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-08T18:52:42.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "中东战争：阿联酋居民今天（12月8日）需要了解的9件事 - 海湾新闻",
+            "originalTitle": "Middle East war: 9 things UAE residents need to know today, December 8 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkFVRjZoS05JQV9pTEdfeWhzaXNKRTRVal9MTnU5TVIwWFlBcmVfRmJjNXJ0bzJzU2x5eUtJMVU2SUIweUlMOFB6WURNYy1LQ3ZZem5OajFUYUhHQlR6MUQ2Zng4djB5aFZaSWRDUXhadzZKQzVmR29ObG11S3JXeFUxRE4tVUw4WkpwWTBiclRQZExscngyRlpQZ2VGSHQ0ZFdrMko0UzB2QU5RSDUtdEl30gHEAUFVX3lxTE5nckZPTE9xU0JWazhESEo2SnZSTFpLSmZLNXUtMThqT2ZFRm5sQTlyZ1JtNjZMYmItSGtpcWZfSUhPSEZEZUFNcGhweWtqTEQzMkpLT3VfZ1NmVHZKaS1XVGw4ZXBwZWR3WlRnc284QjlvWnJDZHBqU2FJVzhFd2RReUFya1BNTWJacnZiVFItTHdEU3R4Rnh6VEtyQXNrb3FseWx0T3VabHdnTlZLbXZfZ09xOG01VzBmYWJJVEtieDg5QUE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-08T09:20:37.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋每天面临多达25万起针对阿布扎比F1的网络攻击 - 《海湾新闻》",
+            "originalTitle": "UAE faced up to 250,000 cyberattacks a day targeting Abu Dhabi F1 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1o4MVFfeEsxOVhiMjZncHo0RXY1a2xndVVTbkNkQ1JGZ3lzbWd4VFFzYmZjNTdtMWJ0UU9MSjZRbGtVSHI0Y2NTU09nRG9nenBnX29jYm55SlVGdkRUOE5jX0k0S2pkSDE1S2xaNjRnLTE5elMyS0VYUFJ3aTY4VF9RZTdUSkN0S3VfZ1VtWlMxcmY4YTB5TmZOWXpmMFNxSWpOdVI5QVgzTXlvNzJ6Q9IBwAFBVV95cUxNVDJuZGhaMlB3NDBIWnZUQnZ1d1VLZHZGQ1BJM2YzZjFHNEZqZEJMb3hnN1lXWGRDeExmUmYxNVVRSnFBY3VQTDhYN3hILXJvOTVnR0JXVkRiMk5WY3NmcW5nT3hHT2dwZnRfSjZjY2pJSlNkLVBhUHJjMFh4RkljTlNWOE5LaXcwVGlKSTNxelpOSGFacHpaT0wwS3VCZlg1NV9LUEJHVExROThia0diVmE5UXBDM3V0VGRQVjRya0M?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-08T09:09:05.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "H.H. Sheikh Khaled opens Guggenheim Abu Dhabi - ARN News Centre",
+            "originalTitle": "H.H. Sheikh Khaled opens Guggenheim Abu Dhabi - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXY5b2d3OFQtbmptczMxVmN0d0dKWGFFZWVCUUlRYlNpMjdSTlAtM1ZhdXJzb0tfWHFObDhUOEdBYTE3RldhSGhHUUhfSnltZklUR2VIQkpRY3Z3OFZoUE1jR3B6SEV4MmU2NDNSRjkydFB5M1VlOGRJLTJRbndtRmJmVElSbm5DMFQ4?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-08T18:29:37.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "‘A Lot Of Love, In The Emirates’: Kim Kardashian Shares A Look Into Her Trip To The UAE - lovin.co",
+            "originalTitle": "‘A Lot Of Love, In The Emirates’: Kim Kardashian Shares A Look Into Her Trip To The UAE - lovin.co",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcXA1U09DTEtvVWNUN0R6SzI2VVJXYTB6cFFJNDFJTjNET3ZybEtXQmJHOHhoMjBib1NhbWRuSmR1QzZLQUlna2xPX2ltbS1ZVFdYZVBwTWJvS2p0OE9EeV9TZDlfVXJURVJEQ2E0RWU2LTB4VUxqWi11UFNRUy1RZVB6Y0ZCMHlQaElzVFBJM1JBYk9IVDZMTmdrcElkektITmNyY2lpU0FtMnUtMVUwR2thNkJmaGNSS3RCMw?oc=5",
+            "source": "lovin.co",
+            "sources": [
+              "lovin.co"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-08T12:01:21.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Isack Hadjar Breaks Silence After Going Viral For ‘Unacceptable’ Actions at Abu Dhabi GP - GiveMeSport",
+            "originalTitle": "Isack Hadjar Breaks Silence After Going Viral For ‘Unacceptable’ Actions at Abu Dhabi GP - GiveMeSport",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWFPWUdGSHlFT3E3TmpCTFV6ZTJCUjZqeDV0eUhKOGtHTDhVck02b0hOelFUYmFaVnZXcm14VlJpVEpPcUtzenlhd2Z3VXVsSVJGdUZSMXB0ZE55c1RkaUVDT2lONDBYRGNZbWl3ZlFpQVZEeW1sU3pWbm5Ta3NHTW9FYmNBQjk3V3ZzamprYWlCNHdnOVVF?oc=5",
+            "source": "GiveMeSport",
+            "sources": [
+              "GiveMeSport"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-08T16:52:54.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Alyzeh Gabol's 'Seven Deadly Sins' collection sells out at World Art Dubai debut - The Express Tribune",
+            "originalTitle": "Alyzeh Gabol's 'Seven Deadly Sins' collection sells out at World Art Dubai debut - The Express Tribune",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXBWVHpQQnVmT2JBYmtCcm4zWE9HMms0ZFBSbHV1SXloRXNtelF3TU1vQ2YwRGQ1Q0RtU3hyRlNmdGJKaGhXaXhQbG4zRm56VmJTSUFsRUVrWmUxQ1oxVjAtM1lmcUtvR1Z5bklTREh6R1l2aENZcng3MmxKZjZMSHdVTHVKalhVNXFibGhWOUhjYWFTSlU1b2hqX0laa0xzWk9rS2FEZGlETnlZV0drQWFyT2_SAbwBQVVfeXFMT1g0dlRMYndxc0FtLTRud1ItbTZzQjFQZVZPb1BoZnRIQ3VPY212NnNER25zcnVBbS0xWm5rWUd6Rmp4Tjk4dVRvaXRfX05KMWhaNF9sYVBVQy1GU05IWG5KZkxQZGtaVEhoTjRQYUdIZy0zRjFwdU5Zb0lyaW5KVzZwbElGWHJFQ21feXgyMjFtTkZrbFRqTDQxYXR6RXVEMy1qTmQ2UWdUZEtyWkFMNzlRZy1kZmJJeG14Q1A?oc=5",
+            "source": "The Express Tribune",
+            "sources": [
+              "The Express Tribune"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-08T16:34:49.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Why Is Rashmika Mandanna Trending After Abu Dhabi F1 Grand Prix? - The Daily Jagran",
+            "originalTitle": "Why Is Rashmika Mandanna Trending After Abu Dhabi F1 Grand Prix? - The Daily Jagran",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNVJTcVlFbzFiSTItaDY4M3E2ZjlHbDdGcmp3TS05QWZVdkNBeXlGRllqdjhYRG5admF6R2NsenlQTTY5S01MajBUN2FvZExaa0h2S2tTQ0dDX0UwMlU1TTk0STdGeUkwT0l5RFFGTzBOV3BfRHBPcEItazZoSGJSTFduVjVtUldGYk9mR29RMXZ6a2hRcG1NYm52RWpaMFZKRVIwM293ZVM5YUpwZG8xNWoxVGpsSTNUbG9wX3RZdnDSAccBQVVfeXFMTmJ3Mnh6ckp0eml6UU8wdGZtNTI3dU51RmdzNXJBRE1nX1RrTTdmSXZmRmw2aUFULXhZSG1sRUQ5b21hbDI4c21Ob3lmUEU5ZWxrd24wSk11ZGRaUlhjWHE4Nl9YUi0tQjAxWkVRWUlFYlRZRTF6dUtxWkphVUtRWmpLMTBoM2VNalNoak9GX085VzRCWXdiRUViUTVLNi1UTHBGaEtJbU1sclFpN0s2QmlRcDdnZk1MVFhDUjgwZk40V0k0b0RGMA?oc=5",
+            "source": "The Daily Jagran",
+            "sources": [
+              "The Daily Jagran"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-08T15:19:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "\"Viral tale of anti-capitalist flamingos\", Rama from Abu Dhabi: There is no agreement for the sale of Sazani - Balkanweb.com",
+            "originalTitle": "\"Viral tale of anti-capitalist flamingos\", Rama from Abu Dhabi: There is no agreement for the sale of Sazani - Balkanweb.com",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUFuVkYzdVVmRmhpMHE4VGE4UTBFVUJyR0I1d2FNQlYxWk02a01KMGJJWXp2bXZfS2hFNFNZRll3SEhNazh5U2E2SEs2c1NENkZFbTRiM1dUYmNnbVQ1bVBWc01mdXUzcmRjNVUtTEI0NTZrUXM5NURidTZlQUkwS3hLMGk0bU9ObGhMQTU2cDJzeW50ZndmX0Y4THg1Q0V0dDJHWmY1WS1Wc2hFY0lBSXZhOGkzTnRIMGR3c3Ywem1uZlF3YkE?oc=5",
+            "source": "Balkanweb.com",
+            "sources": [
+              "Balkanweb.com"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-08T15:19:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Rashmika Mandanna shares picture with Ranveer Singh after Abu Dhabi meeting - hungamaexpress.com",
+            "originalTitle": "Rashmika Mandanna shares picture with Ranveer Singh after Abu Dhabi meeting - hungamaexpress.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjN5OWUwZUpmRnNHREZ0MnJIS1B2M0NDNkVGWWVhVWRnSEJHdlZLdV91cUxqdVJUY2JRalVDQUoySC1oSEZRLTJZS2F4RU9xV1pKMURZN1F0QllYZnduSVVHX2d3Y1BpZzdTbjNDTVk5bEd3THE1M2hDRFdKeTNZVlpzd0tYYi1sc1IyZjlBMGwzNTcyS2RxYXhhWm0wTVlGUnFuZmRWenV2QkM1bk1GalRkaEFYOHdu?oc=5",
+            "source": "hungamaexpress.com",
+            "sources": [
+              "hungamaexpress.com"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-08T13:30:50.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "F1: Onboard Footage Showing Fernando Alonso's Actions After Abu Dhabi GP Goes Viral - GiveMeSport",
+            "originalTitle": "F1: Onboard Footage Showing Fernando Alonso's Actions After Abu Dhabi GP Goes Viral - GiveMeSport",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkVFa0xkblo0MVhVcUF1R1hZNVlKVDFuaS11c3h3emdPckszbUFjNjdIdmhvTXNSNzc0UlNOQnJlS0lvQ3NIbzR5X1B3eVd2Q1JkT2Y0VkxhVWd4c2dyTzM2RjZ1TGJySC1VWjRUU2VRRmZpOEFqT3BhN0ZiYVRNcWJVU2dJeG1MelhJ?oc=5",
+            "source": "GiveMeSport",
+            "sources": [
+              "GiveMeSport"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-08T11:58:52.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "The Kardashians' Kim Kardashian gushes about 'love' following Abu Dhabi outing with Lewis Hamilton - Chattr",
+            "originalTitle": "The Kardashians' Kim Kardashian gushes about 'love' following Abu Dhabi outing with Lewis Hamilton - Chattr",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmduU3dzQ1otQWxFa1R3ZjA2UTdua3lJUHNwck9rRGJ5Mm91QmRfX1NlZHc2VGltUjh1SXRycGEwTldwZWx6YkhIYzJjNmozalhSejJ4a2ZKdG1TVnhzZ1R6ZU1TX2UzZG8wS0NaVDl4TTFxYWJNNHNmUzZ3ekgzcS0ydThueWRLMGhneThtY21jVFl1Y2pPYmdBaXVWT1FYMDdCNkI5d3JVRGVhWU5BRnVnZ2lTcnV1c2IzRDl3U1k?oc=5",
+            "source": "Chattr",
+            "sources": [
+              "Chattr"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-08T11:18:40.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "In Pics | Ranveer Singh, Matt Damon; Stars Align At 2026 Abu Dhabi Grand Prix - Outlook India",
+            "originalTitle": "In Pics | Ranveer Singh, Matt Damon; Stars Align At 2026 Abu Dhabi Grand Prix - Outlook India",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYzZndlNhSk9yWlpJZUxNMkYzMkZfVHhkZGlwNTM2Rm5UMExjUE4ydHVmYW1wR0ltYXRlZl9LRHZ1OW1YTng5cDh0UUhNbkEwZXdYQVh3Uk9YSlZlOFl6cnRxNW5zMTktRk1vVm9JcUVueXZXQ0ZURm1zcUlTTWdGTFUtZ29ubTlrWlVUWlQyblFIcFBIRFEtNlZrRnRnRG5sRzk5VVVXQnZRakgtY1V1UUxOM3Y3ZzjSAcQBQVVfeXFMT2xtREJvbGY0U191SHNUNW8zY3pnTGthVTE1MG8ycDZXZFc5N2JwcE9mTm5uVVZQd3BVTWRLOHJBc0lRUi02ZWh1RTZlTEoydjRkbzhMOFVXcTl5YWJWcUtfRmEwUHZWdTVBZmdFcVRyYjZITGh5OEtvcWVKNVlOLTVpREZWRm9IU3NfdEZuQXg5M2FkeDZjclNzbS1peWp1S21MR0VUZ0JLMWszVnI4Vko4bXN2LTZBVnB6cDZNbk93ek96bA?oc=5",
+            "source": "Outlook India",
+            "sources": [
+              "Outlook India"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-08T11:09:06.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "هواوي تدعم إبداعات طلبة الجامعة الأمريكية في الشارقة خلال احتفالات عيد الاتحاد الخامس والخمسين - صحيفة الخليج",
+            "originalTitle": "هواوي تدعم إبداعات طلبة الجامعة الأمريكية في الشارقة خلال احتفالات عيد الاتحاد الخامس والخمسين - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMiwAZBVV95cUxNVTN6MlduYjBYeExseU5WNGpZZE1CbXkteDliWUEwcXdadVhmTmFZeFUzOENwX1J3VlMzcjlKb2Z6VjdQellVMVhybmN3MXNZMmZpOFJOLUtqWGhKYThxX1A3WWpmd1JndmJGWmkyRGNuMWVGM2JSVWl4YzRkSGswLUNxQzUzVmVWVUR1cWJ6WlVscmxOUmZyWUdDOURTT2lLcGRQNEtiTmEtUkR3LV9CZ1dCeTYtWTVFMHF3ZmMtZFc0cE1vOEd2QjdhU0pEa25fV0JLbUluaU9hWi1mR0hXRnIyeExPYnYzb0c0NXlvVGlzQVprcXI5N3dBZFdYaTdST1NBMkFTVUdZdTQwMjNlT09rdDdfLUlqaXI2M25MYV8xcnprME02VUVod3Q0cFRQTFRiUjExVDFkbUdnN21FTTA0X2JhdmNqWHNGdVJOVVpUZV8xZUNNR2hkQmJXRU96YnhIeXNId0ljLThSZTdEYnlmcnNtUVlHVGFNMXp6WHZ4QXpfcnI5em14TFU4VzVkTmhBazJNZkFQT3lwTEpMZ3hvN3RmSXpJT1JNbG1LSGZPZmJaOVI3RDI2ckVJd2ZDWUF3dkRCeXRIU3Y1UHcyaDJPTmFpSWYzX242U0Y2YUsyTW0xaGNzR2N6anNHNHloY25ONjhOZzFNOFhRLWxvRFR3b055YUdiOWU1cnNLUDBYcW1Hc0x3Xzl5ek5oSXdSYzRIRTh4Z19DZkVINGJUalQ0alVUZE1DM1pBS3RNR1JjOGplWGlzRlVORDdDR3pud0tDYzJMX1FmaURoV0xLQjgtU09wMjJPNENndS1ESURoT3hJc0ZJeU56ZGh1clJYSXNiUjdMckpnZnFMeDY1VEJJSFN4bG9fZjNjNTJPYXpHQUxXa2oyOXBvRWNrRGc4TEw1bmY5OUt2MlJTOVJfeUZkZzhtRnlLSXFTdEw5aEJ1Umw3SEhFVG53Ylh0czdxSDVuVWxrd0pvZGJfWFlYT1Bzdk11Z0o5SlRxbWR2N3ZqenBCRWdlS2UwbG5tcFVUTlRiZjhVbU8tOEJEeGpWMjFDMFhNdldjYXkwVUkxRGhrNWhUOHBWTndZQThVdHJ1?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-08T12:58:36.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE-China Investment Summit Is Held in Abu Dhabi - Yicai Global",
+            "originalTitle": "UAE-China Investment Summit Is Held in Abu Dhabi - Yicai Global",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWN4VnEyMlVyV2dwbmRxYkZwb0hOcTZQeVBJVFc5ZnZFVWhSa1BLWGM0b1doRXZIdUxxeUNQblFQeEY0dzVlYUg5UDBsX3Y2bzNNUHh1TDhKRkRyakM0UmJfdWRCUWx6Z1h5aE1WQ0ZtdUhUeFNFMkNXWjhMQUpDNUtOODNUaFh4?oc=5",
+            "source": "Yicai Global",
+            "sources": [
+              "Yicai Global"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-08T12:17:21.000Z"
+          }
+        ]
       }
     }
   }
