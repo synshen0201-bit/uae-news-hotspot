@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:25:37.525Z",
+  "updatedAt": "2026-12-10T07:56:00.846Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -59882,6 +59882,803 @@
             ],
             "heatScore": 60,
             "publishedAt": "2026-12-08T12:17:21.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "updatedAt": "2026-12-10T07:56:00.846Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装组织对沙特阿拉伯利雅得的袭击 - www.wam.ae",
+            "originalTitle": "UAE strongly condemns Houthi Group’s targeting of Riyadh in Saudi Arabia - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFRaSlVxNjJkbW9NNU5JRXZhYnNqdVJYNDk4NF8tMF9LQ2N0ZjFVLXVWOHhXbkRkaGpaU3NLSmoyTWc5bElGRUdRWEdFdkZ0MThtWS15ODY3VlE0Mjl6amIzUmJXbGZrdTVCUE1mdXFtN1NCSS01SzF0UGtJNUNreTJFazhTWGNIbmRuMUtuRDMxQWc5ZENUNEZGYlg2UUxN?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "Sharjah24",
+              "www.wam.ae"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-09T21:15:15.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋“试图胁迫”联合国调查员，因其与走私武器进入苏丹有关",
+            "originalTitle": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+            "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T06:00:20.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋雇主将从2027年3月起使用人工智能语音指令续签工作许可证",
+            "originalTitle": "UAE employers to renew work permits using AI voice commands from March 2027",
+            "url": "https://www.khaleejtimes.com/uae/uae-employers-renew-work-permits-ai-voice-commands-march-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T07:48:32.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋内政部网站的服务将于12月11日暂时下线",
+            "originalTitle": "Services on UAE Ministry of Interior website to be temporarily down on December 11",
+            "url": "https://www.khaleejtimes.com/uae/services-uae-ministry-of-interior-website-temporarily-down-december-11",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-10T07:29:05.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜的人工智能调查员？沙迦警察局（SPS）启用全新智能警务员，以加快报案流程",
+            "originalTitle": "AI investigator in Dubai? New smart police agent to speed up reporting process at SPS",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-sps-ai-investigative-agent-gitex-global-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-10T07:27:40.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "独家报道：随着个人人工智能代理的日益普及，Meta在该地区推出了Muse",
+            "originalTitle": "EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction",
+            "url": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-10T06:55:38.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "纽约大学阿布扎比分校将测试由海水淡化废弃物制成的建筑材料",
+            "originalTitle": "NYU Abu Dhabi to test construction material made from desalination waste",
+            "url": "https://c.newsnow.co.uk/A/1331989578?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T07:50:24.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜机场预计本月圣诞节假期高峰期将有700万名旅客",
+            "originalTitle": "Dubai airport expects seven million passengers this month in Christmas holiday rush",
+            "url": "https://c.newsnow.co.uk/A/1331989171?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T07:42:27.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "缪斯：Taghreed Almahmeed的人生感悟",
+            "originalTitle": "Muse: Life lessons from Taghreed Almahmeed",
+            "url": "https://www.arabnews.com/lifestyle/muse-life-lessons-from-taghreed-almahmeed-3015911",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T06:30:02.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "设计师在谈到埃勒麦纳拉时表示：“我们的意图是设计一个能够历经数百年而不朽的场所。”",
+            "originalTitle": "‘Our intention is to design a place that will be there for centuries,’ designer says of AlUla Manara",
+            "url": "https://www.arabnews.com/lifestyle/our-intention-is-to-design-a-place-that-will-be-there-for-centuries-designer-says-of-alula-manara-3015910",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T06:16:28.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋“试图胁迫”联合国调查员，因其与走私武器进入苏丹有关",
+            "originalTitle": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+            "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T06:00:20.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋内政部网站的服务将于12月11日暂时下线",
+            "originalTitle": "Services on UAE Ministry of Interior website to be temporarily down on December 11",
+            "url": "https://www.khaleejtimes.com/uae/services-uae-ministry-of-interior-website-temporarily-down-december-11",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-10T07:29:05.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜的人工智能调查员？沙迦警察局（SPS）启用全新智能警务员，以加快报案流程",
+            "originalTitle": "AI investigator in Dubai? New smart police agent to speed up reporting process at SPS",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-sps-ai-investigative-agent-gitex-global-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 94,
+            "publishedAt": "2026-12-10T07:27:40.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "纽约大学阿布扎比分校将测试由海水淡化废弃物制成的建筑材料",
+            "originalTitle": "NYU Abu Dhabi to test construction material made from desalination waste",
+            "url": "https://c.newsnow.co.uk/A/1331989578?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T07:50:24.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "缪斯：Taghreed Almahmeed的人生感悟",
+            "originalTitle": "Muse: Life lessons from Taghreed Almahmeed",
+            "url": "https://www.arabnews.com/lifestyle/muse-life-lessons-from-taghreed-almahmeed-3015911",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T06:30:02.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "设计师在谈到埃勒麦纳拉时表示：“我们的意图是设计一个能够历经数百年而不朽的场所。”",
+            "originalTitle": "‘Our intention is to design a place that will be there for centuries,’ designer says of AlUla Manara",
+            "url": "https://www.arabnews.com/lifestyle/our-intention-is-to-design-a-place-that-will-be-there-for-centuries-designer-says-of-alula-manara-3015910",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T06:16:28.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋冬季：哈伊马角杰贝勒杰斯山录得8.1°C的最低气温",
+            "originalTitle": "UAE winter: Lowest temperature of 8.1°C recorded at RAK's Jebel Jais",
+            "url": "https://www.khaleejtimes.com/uae/weather/records-lowest-temperature-december-10-2026-rak-jebel-jais",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T05:45:27.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋：经理因招聘失误是否会面临降薪？",
+            "originalTitle": "UAE: Can managers face pay cuts for hiring mistakes?",
+            "url": "https://c.newsnow.co.uk/A/1331988941?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-10T07:38:08.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿布扎比证券交易所（ADX）在阿布扎比首次上市比特币和以太坊ETF",
+            "originalTitle": "ADX lists first Bitcoin and Ethereum ETFs in Abu Dhabi",
+            "url": "https://c.newsnow.co.uk/A/1331988711?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-10T07:33:58.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "在迪拜哪里可以买到完美的圣诞树",
+            "originalTitle": "Where to buy the perfect christmas tree in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1331987389?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-10T07:07:24.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "美国国务卿卢比奥呼吁在苏丹立即实现90天的停火",
+            "originalTitle": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+            "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-10T02:00:56.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋援助机构与阿加汗基金会签署1000万美元协议，以加强阿富汗的水安全 - www.wam.ae",
+            "originalTitle": "UAE Aid Agency signs $10 million agreement with Aga Khan Foundation to strengthen water security in Afghanistan - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSS1wVjNCQ2w3ampjSjVsZFN1Y1dpZzk3M0MyRkNDd0s5Y191WHRiQU4taGkwS2RDRGJBQ09BN3RkZGpYV0NyNThJSmJYLWh1blJNUHVaVEM1WUE0ajJ2YmdvU0xtaVAxeFBERG9Jc1oxSDg0c09aNmkxdUNwT2ZiOV8xdldPeHRiSEgzekZLR01aZw?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "www.wam.ae"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-09T11:00:08.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋55年的团结为与南非建立更牢固的关系奠定了基础 - 《邮报与卫报》",
+            "originalTitle": "UAE’s 55 years of unity provide a foundation for stronger ties with South Africa - Mail & Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2M1M0tEb3hOS1NaZWpVcXBnT09wWkpDeDRxbkhKTG1IT2g0ejR0MTNRSDVuNzNHaWZBUDJ3eUxlQVZGSkZnbEhGanl1U1lVck1BeHRwSlk4b1dsQnVQN29wVjZoRjljQkxENXlrZzQwZUxNcEd6TjJRSzg3MFdaVUhxR3p5aHozckRVU1hob25VVnlLcDdzcEpsNndObmFiNWx3RWJ2UGpEbnZVZzRlSFN0VTZnSGNaS0tjZU96dEJ5VEZHNm9oOXprR002QVRteDVz?oc=5",
+            "source": "Mail & Guardian",
+            "sources": [
+              "Mail & Guardian"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-09T12:07:39.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿塞拜疆与阿联酋签署协议，加强人道主义排雷工作 - 里海邮报",
+            "originalTitle": "Azerbaijan, UAE Sign Agreement to Strengthen Humanitarian Demining Efforts - Caspian Post",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmk1YzBqcmZyeFVQWlRiVHc5T2hyODFKRWRHTmpaWUItWTJ3YkdtUlVSSkJ2bTVsQi1tQlQ2Q2Y2akZKTmlBZHd2aGJQbmpoUk10bGtCaU9kRW1NTkRIX1AySkpYcW5RdExReFRvMUtJeTNEWFktbTgwWlNiTWo0TEtXaUkyOGV6OUtKQ0RtaDhJYmVmN3pQZ2Rzd1dMa2ozYW12QTdPeVJNRDlz?oc=5",
+            "source": "Caspian Post",
+            "sources": [
+              "Caspian Post",
+              "Ednews.net"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-09T14:20:05.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "科威特埃米尔代表与阿联酋总统回顾双边关系 - 科威特《阿拉伯时报》新闻",
+            "originalTitle": "Kuwait Amir Representative, UAE President review bilateral ties - Arab Times Kuwait News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZENhdjFTbUFqWDhKMy1UNV9Ed2FlRTRvaWNEX0lOVDVWcGtDUXYxU0IwSFpOcmRXOU5KQVVybGxHQjFaYVJsNXVjSHJrRExMWmlFS3E1cTR5QlphclREMUxNNlRYdUx0UzFsN3ZHYk5KaFF1M3VwNURlT0ItUGtuazNhWjh0Y0NEOEwzTWNpUUd0MTZvQzBDYkNtN3U2R2otNnc?oc=5",
+            "source": "Arab Times Kuwait News",
+            "sources": [
+              "Arab Times Kuwait News"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-10T07:37:25.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "文莱与阿联酋商讨可再生能源合作",
+            "originalTitle": "Brunei, UAE discuss renewable energy cooperation",
+            "url": "https://c.newsnow.co.uk/A/1331982878?-15565:1965",
+            "source": "bne IntelliNews",
+            "sources": [
+              "bne IntelliNews"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-10T05:51:22.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋、塞舌尔领导人讨论水资源挑战和双边关系 | 《海湾今日报》- 报纸 - Magzter",
+            "originalTitle": "UAE, Seychelles leaders discuss water challenges, bilateral ties | Gulf Today - newspaper - Magzter",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDJoNGZQWndIUXZ1WnA2SHJNY05jSEJ6UTVBUjJWQ2N1a25QSDljYno3TFBwQTJPVjhjYloxd29tVE9wNVVkYVIxbjRxNEMxQmxVbnRoeVlIOEpCek1OcUlUMWg2dDVOVWFSc3pTNEZiZXBZMlRrQ3B5TkZYRFdUODBNbXdQOEhIbHR1YkpsdEw3dXlYN1JJVkJ6U3JkekhHN29WOTEtY0owRmg0czM1T0ZYeHZMUQ?oc=5",
+            "source": "Magzter",
+            "sources": [
+              "Magzter"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-10T05:28:36.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿塞拜疆与阿联酋签署人道主义排雷协议 - Aqreqator.az",
+            "originalTitle": "Azerbaijan, UAE sign humanitarian demining agreement - Aqreqator.az",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MWlVqa3g2dzhUelFhUXBJNVVhbDVJdzdRd2o1WnJSTnVPbkRHeDcwWTBpZGpmVTJ2YUo0dW1pT2Zwc1VJcW52OTFXQ2xxbmtMR2pabA?oc=5",
+            "source": "Aqreqator.az",
+            "sources": [
+              "Aqreqator.az"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-09T18:27:01.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋商业：福布斯医疗旅游峰会汇聚120多位演讲嘉宾 - 《海湾日报》（巴林）",
+            "originalTitle": "UAE Business: Forbes medical tourism summit hosts over 120 speakers - Gulf Daily News (Bahrain)",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UTR1ZGNCbXlWN2taN3p2aG5NNjQwekxtMlZ3R0hfLW4ycGo1SHFLdVlkMUp5Q0pwcERUbHFuMk1laG5GMVlpTTZ3cDFFX1Z1LVQ0?oc=5",
+            "source": "Gulf Daily News (Bahrain)",
+            "sources": [
+              "Gulf Daily News (Bahrain)"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-09T17:04:54.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋在联合国峰会上筹集430亿美元用于资助水务项目 - The Circuit",
+            "originalTitle": "UAE secures $43 billion at U.N. summit to finance water ventures - The Circuit",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2tqWTA2V0kwWmE1NXZIc0RvcDN4MUlhd293M2MweC04YWZ2MGhhcHhDYzYzV2tZUVMtSlBfMjJpc1VUR0NCb0pnUkwtYkM1NUNiWi0wTHpiNDV3NDZZVTF1b3ZXcm1kWFlVeGJycTNBM1FMVFJUdFpKYnN5V0FkZWVsakNJWkIta3BqRFd2NVNPVEJ0YWNneGhxYw?oc=5",
+            "source": "The Circuit",
+            "sources": [
+              "The Circuit"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-09T15:41:55.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜机场预计本月圣诞节假期高峰期将有700万名旅客",
+            "originalTitle": "Dubai airport expects seven million passengers this month in Christmas holiday rush",
+            "url": "https://c.newsnow.co.uk/A/1331989171?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-10T07:42:27.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜机场出行提醒：12月最繁忙的一天",
+            "originalTitle": "Dubai airport travel alert: December's busiest day",
+            "url": "https://c.newsnow.co.uk/A/1331987914?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-10T07:17:42.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋为迪拜金融市场和阿布扎比证券交易所的投资者推出统一的股市指数",
+            "originalTitle": "UAE launches unified stock markets index for Dfm and ADX investors",
+            "url": "https://c.newsnow.co.uk/A/1331986213?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-10T06:46:36.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "埃及的Nesma航空公司更名为flyplus，并宣布开通飞往阿联酋的新航线",
+            "originalTitle": "Egypt's Nesma Airlines rebrands as flyplus and announces new UAE flights",
+            "url": "https://c.newsnow.co.uk/A/1331983047?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-10T05:54:13.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋雇主将从2027年3月起使用人工智能语音指令续签工作许可证",
+            "originalTitle": "UAE employers to renew work permits using AI voice commands from March 2027",
+            "url": "https://www.khaleejtimes.com/uae/uae-employers-renew-work-permits-ai-voice-commands-march-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T07:48:32.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "独家报道：随着个人人工智能代理的日益普及，Meta在该地区推出了Muse",
+            "originalTitle": "EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction",
+            "url": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-10T06:55:38.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋转向人工智能和无人机来推进人工增雨技术",
+            "originalTitle": "UAE turns to AI and drones to advance cloud-seeding technology",
+            "url": "https://www.arabnews.com/middle-east/uae-turns-to-ai-and-drones-to-advance-cloud-seeding-technology-3015844",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-10T04:55:38.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜的Reech与越南合作伙伴签署了价值28亿美元的人工智能数据中心初步协议 - 路透社",
+            "originalTitle": "Dubai's Reech signs preliminary deal with Vietnamese partner for $2.8 billion AI data centre - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2pJRlBpa1ZpTnFxc0JPdm51a1B5VjVRNTFKb0VWVHdWOG5LTWNsenA2akktbDJ5OWY4N1o3elI3dmg1OUJQT0N5LXNSR241R25najFjTkoyMUtMenhYZS1JYVR5emUwTWNFUUhieThNbkcxaW16blF4cTdVU05YVFltNW1JZ3dITUhxNkNOTHJCRVZhb215d0EzOWN2b0tpcGRRWFQtWUVqUVFlbjdIaXBCMUVRWHJIX1otZTU0eHNxa280TkE4Zk9zNVY?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-09T06:25:17.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "高管预计，AI 代理在一年内最多可管理 20% 的旅游预订",
+            "originalTitle": "AI agents could manage up to 20% of travel bookings within a year, executive predicts",
+            "url": "https://www.khaleejtimes.com/uae/ai-agents-manage-travel-bookings-wego-ceo",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-09T13:37:15.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装组织对沙特阿拉伯利雅得的袭击 - www.wam.ae",
+            "originalTitle": "UAE strongly condemns Houthi Group’s targeting of Riyadh in Saudi Arabia - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFRaSlVxNjJkbW9NNU5JRXZhYnNqdVJYNDk4NF8tMF9LQ2N0ZjFVLXVWOHhXbkRkaGpaU3NLSmoyTWc5bElGRUdRWEdFdkZ0MThtWS15ODY3VlE0Mjl6amIzUmJXbGZrdTVCUE1mdXFtN1NCSS01SzF0UGtJNUNreTJFazhTWGNIbmRuMUtuRDMxQWc5ZENUNEZGYlg2UUxN?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "Sharjah24",
+              "www.wam.ae"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-09T21:15:15.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "全球村将节日季无人机表演和烟花表演延期至12月9日",
+            "originalTitle": "Global Village postpones festive season drone show, fireworks on December 9",
+            "url": "https://www.khaleejtimes.com/uae/global-village-festive-season-drone-fireworks-shows-postponed-december-9",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-09T14:22:49.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋、巴勒斯坦谴责胡塞武装对利雅得的袭击 - Big News Network.com",
+            "originalTitle": "UAE, Palestine condemn Houthi militia attack on Riyadh - Big News Network.com",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zS0JJR0lJTVcxcW5UU0hWaV9QTzZNMWVuclhuSUdaRmtic1RBX1d2VHBPM3k0d24ySWRSU19faGpudmE5MUFNenZ2dmFnakNS?oc=5",
+            "source": "سانا",
+            "sources": [
+              "سانا",
+              "Big News Network.com"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-09T21:06:39.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "港口、黄金和电力：阿联酋在非洲日益扩大的影响力——半岛电视台",
+            "originalTitle": "Ports, gold and power: Inside the UAE’s expanding role in Africa - Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGd2Q2VJdTcyeC1paTIzeXFJMW1sNE44STlnY3NTZnNkUmFfbXlNZ0FFSklDaURPSWRNQ2dRd3psLVJ6MGtxUFZxcFgxSEh0Q0oxOE1odkl5a1pVNFhidGJDWWZZWWpmZGlpQW9hRWdYSjlWdVZiQm5kZ0hLS2VUMzdrM3hGUjBNYmVXTG80NllKYXpwdGRYQ09pOUVzdGtsNkxXetIBqgFBVV95cUxORFp3MWIzeXVpM3J5cUp0SnVsdDBubFp6c21iZDY0ckFfTGNqNWpYNVBiUndVNmFWdlUzVlQxcVZCRHFlN3Z1dWtmVGUtR2dLYmtyQ2YyRk15c29UdVVSZkhIMUluZ0FZSktkSUhrQ1BEMEd2b3NDMzN5ME8yVjRwVzByd3hhSTFjSFZGTm1BVmZmRS02a0dvSU1Jd1pwSDFhaDhCdW5QTU8wQQ?oc=5",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-09T00:04:54.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "中东战争：阿联酋居民今天（12月9日）需要了解的7件事 - 海湾新闻",
+            "originalTitle": "Middle East war: 7 things UAE residents need to know today, December 9 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejJfTnRxTktPVHVPbEtLU1R5UEtyeVNyLUQ1VzJiaFdzdXpyZEpPd082ejlnZFdSRnpXRHFoT1k1d1JOM0w0bHJYNGxHbVdHTTJxWW9NWWdZLWJtcVpwbHNlMmMwV3VyZmU2M2pvSFNJWG1sMzNNaURZTkRIeU91TGtCRnpZYTU0SmFBS2NCS18tbHZTTE03M3JSYU9nQkxqTk9UUkQyQjhmbWU0ZzF0OFJn0gHEAUFVX3lxTE13N0lza0FFQ3B6STNRZmlvVXlLSzVGN1diSEc3dmZtdnoyMTF0MXJhTkE4X3B4Ulpzc05XaXVIRHUtM2gtWW5nZXNXUkJFSmt1SlhzN3lDNldOQ2VMU1IzRC1Zb2p2UktJaVU2dkZLV1MxdFdqUjhXbFdfWUFJMW9qVEpXeHZXSWk4WDVydms5SVJEbVB6dlNPLUI3LUZ4cDJhWThORnBiQUtjbXQ1QktkanpFNXRnbVhmQjFCZmtVQU5leHY?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-09T07:06:41.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "为什么阿联酋这个美国的关键防务合作伙伴要使用中国制造的喷气式飞机？- 现代加纳",
+            "originalTitle": "Why is the UAE, a key US defense partner, flying Chinese jets? - Modern Ghana",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VMWhZU1ppcDlKazdKazQyV3A1UWMydDB0clZvcUJMY3pocUNIMnR0QjVpay1DVXBkOS01SmZqckJGM2dYSEh2VmtUbWJhMC1IbUlIWUZjc09RRGtCYzQwQtIBXEFVX3lxTE1HX0tMemxyM3Z6NktfaXg2MVczM2Z3eDVpZzlkb1gyVWFXZ0xiam1jam9kNGQxOWhrd3kwNEE1ZHNxOEhZaWZuNHd0UUJ6Rm9weEctQVhpR2RuLW9y?oc=5",
+            "source": "Modern Ghana",
+            "sources": [
+              "Modern Ghana"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-09T22:40:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜环球村今晚无人机表演和烟花秀延期的原因——迪拜旅游",
+            "originalTitle": "Here's why Global Village Dubai postponed tonight’s drone show and fireworks - Travels Dubai",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDdETVBOR3JibWh5d0RXRHM2V0w1X205VlllS0dwZDZJVVhDbTROR1RCVXozajFwRXk3THNscXFVTUZJd1N0ZHdLUUtqM3VnS2I1TnVuckg5U1Y5RnItR2YydkZfSXhoTjE5WW5pVzFqOXFJTF96RElGQ3YtVjZ6NXludnJRZ0R0cG4zVzk2V2lkaWV5WmVoX3JNUEhaMU5fajVReldnam1fOWowaVE?oc=5",
+            "source": "Travels Dubai",
+            "sources": [
+              "Travels Dubai"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-09T18:49:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿布扎比王储表彰扎耶德军事大学优秀毕业生 - ARN新闻中心",
+            "originalTitle": "Abu Dhabi Crown Prince honours top graduates of Zayed Military University - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzR2d1pyNmUxS2dWQ1B3c2xoRzg0UGtydXhNM3pBa0VsZ0RzbTF2OGs4Q3lsR1lWLXFnbVQ4LU1TYTUzX0JpZW13Z2YyQl9Cc2lUeTdUdDE1RVN0VGt2MWNZYWtBTHdEbHJ5aVBENndLTmcyQmdTS0hINjJwQnVCYmxNRzl2b3hlZ0cxc1FHQXMwRUdQbkZqay1RTUwzTEpiWHB0dzhGaDZDWXRYMGMyaXZ3?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-09T15:52:21.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿布扎比：新古根海姆博物馆开馆 – 开幕式上的无人机表演 - 《共和国报》",
+            "originalTitle": "Abu Dhabi: the new Guggenheim museum opens – the drone show at the opening ceremony - la Repubblica",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUJkeVBEbHloRm5kOGlZS2pET0R3T3J1VjhUVGtIY2tYa0wxOWp1bnhNdWFKOGl1bDd5eGZPcEV0aGFta1BubmhzYVlBakdyTjd4LVlnLW5vSEdBc2hOaFpQZXZycWIybk9rNk95MTVvRHpTVS1BckNmdmVycXRza0VoNWtPM1VmQUJUeVRKdTM3d2hQM3lKQ2RBaWRpYnBjdkI3X3Z4MzhKMmNCTGJxUXZJWGRXZEVFQXdIZC03XzRqd0x0TVIxdHpYWE5pWWVoeWRQSlVYVEMwYmRTWDhv?oc=5",
+            "source": "la Repubblica",
+            "sources": [
+              "la Repubblica"
+            ],
+            "heatScore": 50,
+            "publishedAt": "2026-12-09T15:09:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿布扎比王储出席扎耶德军事大学毕业典礼 - 沙迦24",
+            "originalTitle": "Abu Dhabi CP attends graduation of Zayed Military University - Sharjah24",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tQTdXYlJhQ0RSLVhPcDJkRnZkS1VRWW55LVY0elVscXdGUFhBdURDOEF4dWVVRUw3R1c1M1h1TFUtZFpja2lNNURyalA4c2ZJN0hwbEtJbGdkdllM?oc=5",
+            "source": "Sharjah24",
+            "sources": [
+              "Sharjah24"
+            ],
+            "heatScore": 49,
+            "publishedAt": "2026-12-09T14:38:47.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "内马尔在阿布扎比F1赛后与舒布曼·吉尔分享特别的Instagram故事 - NDTV体育",
+            "originalTitle": "Neymar Shares Special Instagram Story With Shubman Gill After Abu Dhabi F1 Meeting - NDTV Sports",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajBramhNaWxUcG1SQWNNc0EwWkF6bXg3aTlyV3YyOUl4a01KOERpNDA4d1Uwb2daVC1EZWVOSllTeGlSVHVMbF9TTHpqVXo4SDRIVDJsa1BYR1B2dWFHb0FXSnZwUUdvUXhpZFdmQ1YyaE04T0V6bEExeDlaQkd0Zi1JYmlHc2ZmZnB5VkEzYVEtZlQwMThLSWYzcURHbHRpZmJZZUhrdE8zc2tLMC1aMnNENmVsRHloYVpjd1FaWDU?oc=5",
+            "source": "NDTV Sports",
+            "sources": [
+              "NDTV Sports"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-10T05:33:23.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "林赛·罗韩 (Lindsay Lohan) 身穿 Alaia 大衣式连衣裙亮相阿布扎比大奖赛 - Demokratis.co.id",
+            "originalTitle": "Lindsay Lohan Styles Alaia Coat Dress for Abu Dhabi Grand Prix - Demokratis.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxZ3NuMVVZdmFzT3lkdFdQeW5Cc0FreW1HM0VqN1ZIeXdUbVpyS1QxM0NCMENwMVZWVUc4WGhZWnNtdjMxSjhxbmpHeDJlTXRtdnlwVHVnUTUwMzJRQnBucGhuWERPcWlnelk4Yg?oc=5",
+            "source": "Demokratis.co.id",
+            "sources": [
+              "Demokratis.co.id",
+              "Peradaban.id",
+              "bsinews.id"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-09T02:11:38.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋居民被警告谨防提供18,000迪拉姆月薪的虚假招聘广告 - 《国家报》",
+            "originalTitle": "UAE residents warned against fake job ads offering monthly salary of Dh18,000 - The National",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX29HM1ktYXVtaFJTX1NKdGhBeWREV3RUR3AzdXowVmVyQ3R1UDN0cGExV1BGbEpIUmtFZ0JlTWlnNmZURWhPb2pzWUExQWh2NDBlRzhuV2hnYUtHUG0yRDNZS0JlRGhhbWVudnVxcF9hMkFObmN1NE5kcURoX1p2Mm5YQVhCMTRtQW9UNzhUd3hZRG0zMlJNdW5sOTdCY25fZjdQTm04U3U3SmtiRzJoeS1NbWsxeXpjRGs5dWZpYVJrNmJ5SHg0Yw?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-09T13:54:21.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "拉什米卡·曼达纳在阿布扎比的魅力攻势！黑色缎面、棕色奢华和引发社交媒体热议的拥抱 - indiaherald.com",
+            "originalTitle": "Rashmika Mandanna's Abu Dhabi Glamour Attack! Black Satin, Brown Luxury and a Hug That Set Social Media Buzzing - indiaherald.com",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFBHWk1VTUJ4bXNIZ0ZWaE5fNEhqRk83cjJrZjA1M0lWUENUWnJUUngwQlF6RjcwQVFCS1ljdlB3TVhIQXRrMFRtXy11UEx4NnZ2MHFZWXM4MzBkR2YyaTd1N3JtYkZxbVNiLVJwSndFRGd1VzQxS2M3b2tJRWJJY2VVQXZmMndxUHJtNnlLQWQ5NnNsWlVXZVFhTFlIODBaaGlMb1ZzeUFYbXptbVlja29rNTlNMjRhcjNjdVRuRHRNOXJKWGV1bnFRTXJXRU81alJVeS16SHZCUi1pVGtnejhtWlNZandDbVYzSUI5THRKQdIB8gFBVV95cUxNRFBHWk1VTUJ4bXNIZ0ZWaE5fNEhqRk83cjJrZjA1M0lWUENUWnJUUngwQlF6RjcwQVFCS1ljdlB3TVhIQXRrMFRtXy11UEx4NnZ2MHFZWXM4MzBkR2YyaTd1N3JtYkZxbVNiLVJwSndFRGd1VzQxS2M3b2tJRWJJY2VVQXZmMndxUHJtNnlLQWQ5NnNsWlVXZVFhTFlIODBaaGlMb1ZzeUFYbXptbVlja29rNTlNMjRhcjNjdVRuRHRNOXJKWGV1bnFRTXJXRU81alJVeS16SHZCUi1pVGtnejhtWlNZandDbVYzSUI5THRKQQ?oc=5",
+            "source": "indiaherald.com",
+            "sources": [
+              "indiaherald.com"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-10T06:52:19.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "图集：Ranveer Singh展示古根海姆阿布扎比博物馆内部首批照片 - 《海湾时报》",
+            "originalTitle": "In pictures: Ranveer Singh offers first look inside Guggenheim Abu Dhabi - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0dqUU85cldCTXFYYnBzcG5yTERYUEt0b3JQdnBJRENLdUhBOTRlaF9OWmZ6cTdmdDlNME1GUlJVMjE2S2pUM3UteWp0enNqQ29HY3NQTVh1UDVobDg2cGJfaVRUelVaMjZmcDl3Q2JMUjU1NllwaW5zZFMyVlU2VE8wV2RLc2F2NEVURG56clpPdDU5RHRTYnY0elA4TUhuUURR0gGjAUFVX3lxTE9jR2pRTzlyV0JNcVhicHNwbnJMRFhQS3RvclB2cElEQ0t1SEE5NGVoX05aZnpxN2Z0OU0wTUZSUlUyMTZLalQzdS15anR6c2pDb0djc1BNWHVQNWhsODZwYl9pVFR6VVoyNmZwOXdDYkxSNTU2WXBpbnNkUzJWVTZUTzBXZEtzYXY0RVREbnpyWk90NTlEdFNidjR6UDhNSG5RRFE?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-09T11:03:05.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "2026年阿布扎比MOTN音乐节：游乐设施、美食以及出行前需要了解的所有信息 - 《海湾新闻》",
+            "originalTitle": "MOTN Festival 2026 in Abu Dhabi: Rides, food, and all you need to know before you go - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlRaTkk4Y09TZGJEWElfc1ZfRTBEYzVrd2tIRXlnLVJSWXo5TGQ3V1lfLS1DdGItZUlrWGdGUkZ0b1o3TUcxOWlfcmw4b1ZBTlAwOWNCZWhrU29SYzFYZU5SVmVuMUJtcGZhOVg3M19CR2J4Slp3ZmpRblRjaWdhQTVIVjZ0WHItRkpFNDRKNjA5eHhKbnJ2R0tySHFLd1B5bnB6SFlQdVVhc1U5MWoyN3hraUI2WUU2VlR0ZFlkOTRUd9IB0gFBVV95cUxOeXZoR1dSQzQ2bkk2RmpKOXR4b0Y4eUhuc3NtcFlvMnNMOTNXYkN3LTZxWjdNelc1WUwycGxHbDJTNE5FREIyb2dpMHdxYlM3UkI4RFA2V0dpWmRGWWs4OTJsRzRzdm11WlVEYVdlUjc4MmNrTUl0bHBhckFHQkctcW85cVlzY3hGRmsyd2VBYzlvMzdMNTZEcEJ1bTZnSUhTMTNSVXZpOFd4MTZ5dlJyVXI3Q28xazdUdkQ2d0g1MmNNYkk1SE0zdnRVRGlpWDdFeXc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-09T07:23:54.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "“没人展示的迪拜一面”：一段视频爆火后，外来务工人员的生活条件引发网络热议——News18",
+            "originalTitle": "'The Part Of Dubai Nobody Shows': Migrant Workers' Living Conditions Divide Internet After Video Goes Viral - News18",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSXhLVmM0UjVRZFZMcklNZVVQaFZXVGd6SGNqVUlmOFRHUHZiLVpPTWFaaThYeGxNd0RxVHZRcW12NEZweUEzM0k3YUJqeHFzUnp4ZWh6YVA0WXE3Z2RxWGJhb09oeHAzSjhjVFYyazlsbXNPZTdTSm1QVXBxaEx0N3FNc2xTMllBcFZuc0xjNE5BT1dYNl9DMUdBSkVjeHc0dEVqemZLS1R4NktwZHVyMW4zY240UDRyQW9GTDRmcW9XRzE0eklaZC1qYkZXS0xsMjVHOHlLNVVjc1duT3VuLXhfdWVfSkHSAewBQVVfeXFMUDZGNVljOTlMclpPVk50VllVNEs3WkhwdGgycjZ1WGRreFZOclJtakZ2YXAxOGRqSUpqZ0dVeFQxNXlrZmZsZUhNdk1wSG1Jc19WaExXZ2JZZzl3M1FfVDJwRS1qTHUxenpvaGhBT0xZMmEtUTdnMHpzMGdiQWN3N3lpNUg0NWtlU01hQUhBLXcwRjN0UW1LN09veEtJWXF3Vjd2X3FaSU5lMDF1c0JFLTdDbXIyUGNzTEFiMG9aTGZIR0gxWmwySTBSaDZhcXRVS2gzUkFGdjl3V25acDVoalRmZ2VMRHJnVDFUWXA?oc=5",
+            "source": "News18",
+            "sources": [
+              "News18"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-10T03:45:42.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "金·卡戴珊在2026年阿布扎比大奖赛上身穿露背挂脖礼服，完美勾勒曲线 - AOL.com",
+            "originalTitle": "Kim Kardashian’s Backless Halter Gown Hugs Her Curves at 2026 Abu Dhabi GP - AOL.com",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGhiUlNYZUZWUjZNVmRPZFBJRWs2OEd3NVRacmtiTklvb0VwX1E2dkJwenpSTzV1U1RFZkhTZmJwVXd2SFZMQk1uU2V3aUVUbTM1N3NROW1LX3g4QUNzMXV0TkZxNXdjS0k0VFZvc2ZtYUpLRVZTcndrRkx5WmhuRFJ1SDdIZw?oc=5",
+            "source": "AOL.com",
+            "sources": [
+              "AOL.com",
+              "Reality Tea"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-09T10:39:44.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "迪拜劳工营的爆款视频引发了人们对生活条件的讨论。观看 - Moneycontrol.com",
+            "originalTitle": "Dubai’s viral labour camp videos spark debate on living conditions. Watch - Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbW0zTGdMcl8xMjdjaFIxeUdORjlKWTVGZGJweUJnWmowR280QVNLWDRWUTNCdnlGN0lwTklkem0yMDJrQTRZdVgxVkxUTGtQVGl5R3VZRWhhN1JhdERDczVXNzJja0JsSEdQQV9BbmJGUEtVYUhadU1hMnJhYkVzZmVhVzh0TFAwYjBoUDcwV2tjRlA1a0xNQU5JdmgzYmFWUE5sbUtTUmItTEdsWlg5elZTSDlTSDQxLWhwMTlaczlTTHZ4WWfSAcsBQVVfeXFMTXRMRmx0dGhWQUlPNEZ4ZTRoeFNFSE1CVXFia2xEa1dJLXZ3dlFDNXVxT1hfcGRKVUdRVUFRR0gxaVlpY0sxdm9uOGpIWEdTb2FPbXdVYjBmSThTaWQtMlhKUy02MmpUQWpMWV9yNjdoZnlQbWtfalNHWk5TeEs0VEluc091SDd4QWlvWG9fWDRaQzB1WEcwcWtTRmQydVZGWFlqYnN6TnM5bVRSOE5tYzYzQnJjZkxxSHVmallYX3YwYkpnc1FndTQ0Vm8?oc=5",
+            "source": "Moneycontrol.com",
+            "sources": [
+              "Moneycontrol.com"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-09T14:23:47.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜巧克力：谁发明了它，里面有什么 - 数字热潮",
+            "originalTitle": "Dubai Chocolate: Who Created It and What’s Inside - Digital Boom",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TS0JRbFF6OVBGQzNtR2tQMWZoMUNHZWJVVUFocmkzaHZZSkduZUxhajlOVUJhWFJhTlhYQlVJaGw3TmdkQXJhVXAxSUZDeVJmc2hoM05aNVBnNnRwTVE?oc=5",
+            "source": "Digital Boom",
+            "sources": [
+              "Digital Boom"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-09T16:41:17.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "“迪拜国际金融中心”是该地区最大的中国服务业集群——《海湾报》",
+            "originalTitle": "«دبي المالي العالمي» أكبر تجمّع لأعمال الخدمات الصينية في المنطقة - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxQamNLSkp0TV9yeW02eHA3SWZvc3dNRGJ3TmRGbmx0RmtPQWRNMTlpQW5HU3hlYXV5cW5vYW4zM3FWQlZCV0VOOHBiNlYwOFZaMDY5ZFFpSGg5ZGo4X3NuNmlnOERMTDdnT3JsZ3ktTGRZN0Y0YjlaSV9WWURCN2pnVGpFNHQxeldscE1pcGUwQXprM2VpTTJnc1JGcEhUNkNVN2ZDRVhBR2lVUzhFeHBGRlNxNUJaLTJ1NzU1LTRiMGt3V205d0hDMFJfbjBJY2ZBeUc5ZXotbTNINWREcXhZYnE0UmxvaUw0VF80OTZwdDZCa0l3TzB2S1NWcUJjeW03TUNfWC12ZXBkMmY2cnVHcm8tbUZJdnF4M2VDYkY5aklEd0dXVUJzNEkydDhiaUNXWDhXQmQ4Rmc5TjhLUF9YY255ajBEV01HRDhmUFRPWEk5enBVR0tvbTd1Tlg1bnozWUgyOVdrZndhMVJFU0dFMDhPSzR1S3VhY2FBZHE4cDBoMlQxQTNNX0xfSnRReFNRTHhUekpvLTBmSVhidkZqd2RNcWh1QXdhRUxyY0tacC1lU1l1STc5bk9XWG1OZmdOZVZNWHNKa1dWMFZBWXlhOXUzZXNQRTlNb3l2R1pQeUJGczZoNUIzZGEyRDhmTEFJVjk1OWFrUlgtazR6akhObXlLWTF6V0hFNGVKdGZ6UHA3YkJHTkM2TldMY1RwcklzVTlKdjNXTUs0ZWQzQ2twNjN0Z1pYMHZuQzJYZl91VUVnYkdSTzBfNml1dXhtOVNjMmx0Sk1VdGpCTlcwbnZlNEpnQ3Robkh6Sk83OGlhdFU4c2ZHM3BtQVBackxyQU40MnVYQ3E0TTFSNHk5QThlTGkxVmxqZlc0NHZ3UQ?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-09T20:01:40.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "为什么阿联酋这个美国的关键防务合作伙伴要使用中国制造的喷气式飞机？- 现代加纳",
+            "originalTitle": "Why is the UAE, a key US defense partner, flying Chinese jets? - Modern Ghana",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VMWhZU1ppcDlKazdKazQyV3A1UWMydDB0clZvcUJMY3pocUNIMnR0QjVpay1DVXBkOS01SmZqckJGM2dYSEh2VmtUbWJhMC1IbUlIWUZjc09RRGtCYzQwQtIBXEFVX3lxTE1HX0tMemxyM3Z6NktfaXg2MVczM2Z3eDVpZzlkb1gyVWFXZ0xiam1jam9kNGQxOWhrd3kwNEE1ZHNxOEhZaWZuNHd0UUJ6Rm9weEctQVhpR2RuLW9y?oc=5",
+            "source": "Modern Ghana",
+            "sources": [
+              "Modern Ghana"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-09T22:40:00.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜国际金融中心是该地区最大的中国金融服务业务集群 - 《海湾新闻报》",
+            "originalTitle": "مركز دبي المالي العالمي أكبر تجمّع لأعمال الخدمات المالية الصينية إقليمياً - البيان",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT2FGckhvQjVhU09fbG9JeWFLZThic0NaQWFQTjRlQWFWYW9SREstVjZWR1hwYVZnX05Wb09nWk9ZOXpzdDBhTzBlRmFrMVRhd0JuQU51b3pTNmRia1dXLUEzVzBGeTFwUVBJ?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-09T16:35:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜国际金融中心成为中国企业在该地区的主要业务中心 - https://emirates24.net/",
+            "originalTitle": "مركز دبي المالي العالمي يتصدر كمركز رئيس لأعمال الشركات الصينية في المنطقة - https://emirates24.net/",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hUkFtajR3QVFYZHJ0YnIwOTlwelB6Qm1lYVdxdzROcExodTFFcXNCYk1zTHJ4aW1ManBZT3FxSndaSVBzeHpFZEtZdXdvMmZ4aktN?oc=5",
+            "source": "https://emirates24.net/",
+            "sources": [
+              "https://emirates24.net/"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-09T20:42:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "2026 年阿布扎比文化峰会将展示中国在乡村发展方面的经验——Al Ain News",
+            "originalTitle": "قمة أبوظبي الثقافية 2026 تستعرض تجربة الصين في التنمية الريفية - العين الإخبارية",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aZDBsbXpwcWpYLTh0WnVWMzg0clBjUGVLRjdEWUdqWXpYb3BrYnBJV1dMZjZrZkZmSUtSWWVVdUtfbVh0azNDajFuaDdZUFZYelYxZHR3UDFDSWVzeVF3RFhWVlRpbWo3YzkySFd2aS0yTkRjZEpJNFo1TQ?oc=5",
+            "source": "العين الإخبارية",
+            "sources": [
+              "العين الإخبارية"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-09T16:31:38.000Z"
           }
         ]
       }
