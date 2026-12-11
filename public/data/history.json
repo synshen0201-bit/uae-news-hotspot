@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:56:00.846Z",
+  "updatedAt": "2026-12-11T01:03:23.771Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -60678,6 +60678,718 @@
               "العين الإخبارية"
             ],
             "heatScore": 51,
+            "publishedAt": "2026-12-09T16:31:38.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "updatedAt": "2026-12-11T01:03:23.771Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "消息人士称，由于英国坚决反对阿联酋，下一任联合国领导人的投票被推迟——路透社",
+            "originalTitle": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Internazionale.it",
+              "Reuters",
+              "The Straits Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-11T00:22:49.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "艾森科特罢免内塔尼亚胡后，阿联酋邀请以色列新任外交部长访问——《阿拉伯新闻报》",
+            "originalTitle": "UAE invites Israel’s new foreign minister to visit after Eisenkot ousts Netanyahu - Arab News",
+            "url": "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T21:59:20.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比迎来新古根海姆博物馆，目光聚焦中东",
+            "originalTitle": "Abu Dhabi welcomes new Guggenheim with eye on Middle East",
+            "url": "https://www.arabnews.com/art-culture/abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east-3016023",
+            "source": "Arab News",
+            "sources": [
+              "Arab News",
+              "France 24"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-10T20:17:10.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋外交部推出人工智能驱动的文书认证服务",
+            "originalTitle": "UAE's Ministry of Foreign Affairs launches AI-powered document attestation service",
+            "url": "https://www.khaleejtimes.com/uae/ministry-of-foreign-affairs-ai-powered-document-attestation-service",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-10T18:31:32.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋强烈谴责针对哥伦比亚总统的暗杀未遂事件",
+            "originalTitle": "UAE strongly condemns assassination attempt on Colombian President",
+            "url": "https://www.khaleejtimes.com/uae/uae-condemns-assassination-attempt-on-colombian-president",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-10T17:36:15.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋与马达加斯加签署经济技术合作协议，以拓展贸易和投资关系 - www.wam.ae",
+            "originalTitle": "UAE, Madagascar sign economic, technical cooperation agreement to expand trade, investment ties - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbG5zX2NJcC1MMnUydmp2ZWVMaXNPbEJvS3VzOTVPX2ZTcF9KVkxSZnFreC1WMUtDR1g3MTRZSGlkSmNzczBjeWRfZ2J6aEN2U1NMZmhna2RyVHZHanRDVHJBVGpkdDhZeDhIeXFSN3dGTmMwRjVhQ0hZS0F6aVNxc0xXM3NidnFyRk1DbDVGeDZGUQ?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "www.wam.ae"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T15:30:23.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "为3.5亿人提供服务的供水机构在阿布扎比携手合作",
+            "originalTitle": "Water organisations serving 350 million people join forces in Abu Dhabi",
+            "url": "https://www.khaleejtimes.com/uae/global-water-action-alliance-abu-dhabi-un-conference",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T17:02:47.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋-阿曼铁路项目已完成超过60%；前四台机车已准备就绪",
+            "originalTitle": "UAE-Oman railway project over 60% complete; first four locomotives ready",
+            "url": "https://www.khaleejtimes.com/uae/hafeet-rail-uae-oman-railway-project-over-60-per-cent-complete-trains",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:23:50.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "一个月内举办六大节日：迪拜公布哈塔冬季活动计划",
+            "originalTitle": "Six festivals in 1 month: Dubai unveils plans for Hatta Winter season",
+            "url": "https://www.khaleejtimes.com/uae/hatta-winter-dubai-festivals-fourth-edition-2026-to-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:10:05.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "走进阿布扎比古根海姆美术馆：游客将收获一颗珍珠和一个故事",
+            "originalTitle": "Inside Guggenheim Abu Dhabi: Where visitors can leave with a pearl and a story",
+            "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-what-to-see-lee-mingwei-pearl-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:00:18.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "消息人士称，由于英国坚决反对阿联酋，下一任联合国领导人的投票被推迟——路透社",
+            "originalTitle": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Internazionale.it",
+              "Reuters",
+              "The Straits Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-11T00:22:49.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比迎来新古根海姆博物馆，目光聚焦中东",
+            "originalTitle": "Abu Dhabi welcomes new Guggenheim with eye on Middle East",
+            "url": "https://www.arabnews.com/art-culture/abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east-3016023",
+            "source": "Arab News",
+            "sources": [
+              "Arab News",
+              "France 24"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-10T20:17:10.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋外交部推出人工智能驱动的文书认证服务",
+            "originalTitle": "UAE's Ministry of Foreign Affairs launches AI-powered document attestation service",
+            "url": "https://www.khaleejtimes.com/uae/ministry-of-foreign-affairs-ai-powered-document-attestation-service",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-10T18:31:32.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋强烈谴责针对哥伦比亚总统的暗杀未遂事件",
+            "originalTitle": "UAE strongly condemns assassination attempt on Colombian President",
+            "url": "https://www.khaleejtimes.com/uae/uae-condemns-assassination-attempt-on-colombian-president",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-10T17:36:15.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "为3.5亿人提供服务的供水机构在阿布扎比携手合作",
+            "originalTitle": "Water organisations serving 350 million people join forces in Abu Dhabi",
+            "url": "https://www.khaleejtimes.com/uae/global-water-action-alliance-abu-dhabi-un-conference",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T17:02:47.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋-阿曼铁路项目已完成超过60%；前四台机车已准备就绪",
+            "originalTitle": "UAE-Oman railway project over 60% complete; first four locomotives ready",
+            "url": "https://www.khaleejtimes.com/uae/hafeet-rail-uae-oman-railway-project-over-60-per-cent-complete-trains",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:23:50.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "一个月内举办六大节日：迪拜公布哈塔冬季活动计划",
+            "originalTitle": "Six festivals in 1 month: Dubai unveils plans for Hatta Winter season",
+            "url": "https://www.khaleejtimes.com/uae/hatta-winter-dubai-festivals-fourth-edition-2026-to-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:10:05.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "走进阿布扎比古根海姆美术馆：游客将收获一颗珍珠和一个故事",
+            "originalTitle": "Inside Guggenheim Abu Dhabi: Where visitors can leave with a pearl and a story",
+            "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-what-to-see-lee-mingwei-pearl-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T16:00:18.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "卡里姆·贾纳特在最后一球拿下6分，帮助迪拜首都队戏剧性地战胜海湾巨人队",
+            "originalTitle": "Karim Janat’s final-ball 6 seals dramatic Dubai Capitals win over Gulf Giants",
+            "url": "https://www.arabnews.com/cricket/karim-janats-final-ball-6-seals-dramatic-dubai-capitals-win-over-gulf-giants-3016019",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-10T19:35:17.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "视频：阿联酋男子在科尔法坎海岸发现5头虎鲸",
+            "originalTitle": "Watch: Emirati man spots 5 orcas off Khor Fakkan coast",
+            "url": "https://c.newsnow.co.uk/A/1332054981?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-10T19:22:53.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "艾森科特罢免内塔尼亚胡后，阿联酋邀请以色列新任外交部长访问——《阿拉伯新闻报》",
+            "originalTitle": "UAE invites Israel’s new foreign minister to visit after Eisenkot ousts Netanyahu - Arab News",
+            "url": "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T21:59:20.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋与马达加斯加签署经济技术合作协议，以拓展贸易和投资关系 - www.wam.ae",
+            "originalTitle": "UAE, Madagascar sign economic, technical cooperation agreement to expand trade, investment ties - www.wam.ae",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbG5zX2NJcC1MMnUydmp2ZWVMaXNPbEJvS3VzOTVPX2ZTcF9KVkxSZnFreC1WMUtDR1g3MTRZSGlkSmNzczBjeWRfZ2J6aEN2U1NMZmhna2RyVHZHanRDVHJBVGpkdDhZeDhIeXFSN3dGTmMwRjVhQ0hZS0F6aVNxc0xXM3NidnFyRk1DbDVGeDZGUQ?oc=5",
+            "source": "www.wam.ae",
+            "sources": [
+              "www.wam.ae"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-10T15:30:23.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋外交部长邀请新任以色列外交部长亚伊尔·拉皮德访问——《以色列时报》",
+            "originalTitle": "UAE foreign minister invites his new Israeli counterpart Yair Lapid to visit - The Times of Israel",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnNCV2dqSjh6NTNkYzlicTVSdzB1M1k0UlhWS2RWUjlKaDVfS19scDdxZGJ5Q1ZXb25OdVhyS2R0UkxLVktrU3I0U2ZQWlZsUm8zekpRNDU4Z2hZSVhoVktTNmxmdVplX2VDamZ3RERlb0U1Q3VyTlM3dEhMTExLRkphbU1fVlVzSl9IUjNpM2dyLUg3enNNXzR4RGtPaGVHMHdNTlpUNldaYXBxOHd5bHVEQXhZUUxzaXQ0UWc3WQ?oc=5",
+            "source": "The Times of Israel",
+            "sources": [
+              "The Times of Israel"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-10T22:09:03.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "塞浦路斯外交部长表示，塞浦路斯与阿联酋的关系达到“前所未有”的水平 - 《国家报》",
+            "originalTitle": "Cyprus ties with UAE reach ‘unprecedented’ level, Foreign Minister says - The National",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFU1QUs3OXNBUjJjVHZac0ZHR2xud1hBT3EzQkQ1S25wNTlCckJma0U4bmJLdDZKSW5KMjVYeFlvQ0pwcnVhWEdYOTNvdlk0NTczd2lleUxiU0Q0bkhqR2hGRjN4MUs2UDVjS2dOdEt4eVh6LVlpZExXemRjTHB1dENWM2p2a0tPNUoyZVlfX1h6aDc3TWlJalc3dzNWT2lUS3F4YlVsN3Rwb0VEM3VMS0tGUVZya1ZHek9VR3RpWQ?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-09T23:42:32.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "du 与 ZIWO 合作，为阿联酋中小企业提供人工智能语音代理 - Arageek",
+            "originalTitle": "du Teams Up With ZIWO to Bring AI Voice Agents to UAE SMEs - أراجيك - Arageek",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0JUZTF1djFxaUNmMEllUEtXOXZOSVVtbVJ0UmlHNjA1eGlZZU9fWGNEaUJvbERyaC1WZndKbk92d0lQNFJ2NUNsY2NPQnd3dW1nSGZMYzhBT0wtWjFYQlBuRVV1dVdzYUJtWlAzOFRndDZVTVpUdEphcHo0Y211bjRmVHNHQndIYTFmaUZR?oc=5",
+            "source": "أراجيك - Arageek",
+            "sources": [
+              "أراجيك - Arageek"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-10T20:21:39.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "欧盟就加快集团内部军事机动性达成协议 - 阿联酋闪电新闻",
+            "originalTitle": "EU reaches agreement to accelerate military mobility across bloc - برق الإمارات",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSC1aMTY2QmpHZkw2dVZLdW91bnJaX19sbktybUtRNlptS0ZjcEJPbE5XN2lvdnJXLU13cUpJbXJDdk5CQ1hCdzBrSzMtZ3hYMVM5Z1p0aGZUYlByYjY2aHdBaTlick5BZlB5UXdiY1FMSFNlVlNsRzNMMGRKS3V0aDhfejNFaEJ6WERGUVdqVnZ1dVd3X0pSaVVERmdLa2VzNzVRaw?oc=5",
+            "source": "برق الإمارات",
+            "sources": [
+              "برق الإمارات"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-10T19:54:33.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "外交部长与阿联酋同行讨论双边关系和地区局势发展 - 国家新闻局",
+            "originalTitle": "FM discusses bilateral relations and regional developments with UAE counterpart - الهيئة العامة للاستعلامات",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnlhY0NDV3NwU3J2YjgzaGVleUZxT3hMbVoxbWVRWDVRZHI1RjN3R210ZU5OTFEtM3l2Qnl4X0U1R283OUhNMlRoaG9CRzBBVFJWWXlRLUJSQzh2RGlyeTVuci1jMVJES29ieGlLdUhxYXZpeENLbVhFVGxFeEFQdjlfTDVpTUhXSDJWdkN3Sm5lQnl6ZnlsOHhCR05fWVNVYVNWcGFuRUpZN0FxLXBXQTlxenU4RVo2MXpwVw?oc=5",
+            "source": "الهيئة العامة للاستعلامات",
+            "sources": [
+              "الهيئة العامة للاستعلامات"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-10T19:44:58.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "索马里呼吁阿联酋在外交危机中重新考虑其政策 - 《新阿拉伯人报》",
+            "originalTitle": "Somalia calls on UAE to rethink policies amid diplomatic crisis - The New Arab",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEoxSlVTNUZKN3BTcTNidl9IdlBmcVJtXzRhRUQ1N012T3F0am92WGlSNVpkMU02dURTT25RSmRYM01IS3FVeXkwbXhLa1VBRFNSQkV6UWpxdGhFVDhjaFo3RWRhQUctVTRDalVobVMwWFZKYXBJNjctM2l6Ul9kWkhUV2RPeTQ3OTd0SW5BMWQwenPSAZgBQVVfeXFMTzlTZGFMMk8ybV95cXFSSWlOdWdGWjN5eFZaZU8wYWFUTDJUdkI3d2tVcGZKZUp3Ym5VYndmNEVhMWN1WW1MVE9QampPazJjeTZsem9WMHFIQUZsSk9IdHFoaXRva0Y1MHg5N3hrWUlZenJ3SWJIMndCbndfT0xZMzRfUTNmM0I3QmdjSVJyU2gxX1VvZGwwbVU?oc=5",
+            "source": "The New Arab",
+            "sources": [
+              "The New Arab"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-10T14:54:20.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋商业：阿布扎比文化峰会呼吁文化塑造发展议程——《海湾日报》（巴林）",
+            "originalTitle": "UAE Business: Culture Summit Abu Dhabi calls for culture to shape development agenda - Gulf Daily News (Bahrain)",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2RndhQ1pZR2VSSlZlT2xYaXVKQkhfQzVyM3dBWlBDeDloLUR0Q3owUmI5VUIweERDVlVFRlFZYTdFa0NteEEyNnA2OW1fSkNDTlBr?oc=5",
+            "source": "Gulf Daily News (Bahrain)",
+            "sources": [
+              "Gulf Daily News (Bahrain)"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-10T10:23:39.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋、塞舌尔领导人讨论水资源挑战和双边关系 | 《海湾今日报》- 报纸 - Magzter",
+            "originalTitle": "UAE, Seychelles leaders discuss water challenges, bilateral ties | Gulf Today - newspaper - Magzter",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDJoNGZQWndIUXZ1WnA2SHJNY05jSEJ6UTVBUjJWQ2N1a25QSDljYno3TFBwQTJPVjhjYloxd29tVE9wNVVkYVIxbjRxNEMxQmxVbnRoeVlIOEpCek1OcUlUMWg2dDVOVWFSc3pTNEZiZXBZMlRrQ3B5TkZYRFdUODBNbXdQOEhIbHR1YkpsdEw3dXlYN1JJVkJ6U3JkekhHN29WOTEtY0owRmg0czM1T0ZYeHZMUQ?oc=5",
+            "source": "Magzter",
+            "sources": [
+              "Magzter"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-10T05:28:36.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "2026年阿联酋与马达加斯加的非石油贸易额将激增115%，达到6.61亿美元 - 《海湾时报》",
+            "originalTitle": "UAE-Madagascar non-oil trade surges 115% to $661 million in 2026 - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFBCQWtsNTJMc245bVVVTHVPaWFiZF9GdVZnb0NGdS1DYTBiUXctR1Y4SnFqVGlQQUVNdG14Ri1yMFB3aU1JYUgtU1hLaWVTbzl3X1BFTWtxcm1UUHBfMDNtU25WM1Jhcy1jZEFTTTZuTlhBWndpb1BSLVZTaWx5REMxOU9LVWJnTlBKYTF3aEp0dXhiU055OUlCR0RHOU9pSlE1Z0c0TmRLQdIBqgFBVV95cUxQbFBCQWtsNTJMc245bVVVTHVPaWFiZF9GdVZnb0NGdS1DYTBiUXctR1Y4SnFqVGlQQUVNdG14Ri1yMFB3aU1JYUgtU1hLaWVTbzl3X1BFTWtxcm1UUHBfMDNtU25WM1Jhcy1jZEFTTTZuTlhBWndpb1BSLVZTaWx5REMxOU9LVWJnTlBKYTF3aEp0dXhiU055OUlCR0RHOU9pSlE1Z0c0TmRLQQ?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-10T17:26:47.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋与马达加斯加签署经济合作协议，以促进贸易和投资 - 《国家报》",
+            "originalTitle": "UAE and Madagascar sign economic co-operation deal to boost trade and investment - The National",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelFVSGFSd2VDa05EUEFBckJGV1Y3aTVQOVZnM2FzODN3ZDVHWlFwWXl0cEVsS3ZfRFZXM2FZSjItck5GTk9LZ0k0ZVJnR2xvTXdjZUZEajJDUUcxM2NOMHh1d25uRnc1cXVxLWJ4NjRsLW5DM2lkVXQ2UFVZWWNfTk1KbXdfNDZLWXNYTGoxQ2Jod3E5S2dJQUQtU1liR0tqM1RlWHV5Qi1YWWZlNXBQSzhrckxmTlRsN1p3dGF3VDluTW5BY3NMRVZaR0xaUQ?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-10T16:25:19.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋的Mubadala对吉尔吉斯斯坦的投资项目感兴趣——部长内阁",
+            "originalTitle": "UAE's Mubadala interested in investment projects in Kyrgyzstan - Cabinet of Ministers",
+            "url": "https://c.newsnow.co.uk/A/1332074046?-15565:1965",
+            "source": "Akipress",
+            "sources": [
+              "Akipress"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-11T00:32:35.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "SBI MF 投资 91.1 亿卢比于一只医药股。阿布扎比的主权财富基金又买入了一只",
+            "originalTitle": "SBI MF invested Rs 911 cr in one pharma stock. Abu Dhabi’s wealth fund bought another",
+            "url": "https://c.newsnow.co.uk/A/1332073609?-15565:1965",
+            "source": "The Financial Express",
+            "sources": [
+              "The Financial Express"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-11T00:22:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "VEON 数字金融集团与 ruya 探索在阿联酋的银行即服务 (BaaS) 合作关系",
+            "originalTitle": "VEON Digital Finance Group and ruya Explore Banking-as-a-Service Partnership in UAE",
+            "url": "https://c.newsnow.co.uk/A/1332069960?-15565:1965",
+            "source": "The Fast Mode",
+            "sources": [
+              "The Fast Mode"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-10T23:14:49.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "锡杜部长在阿拉伯联合酋长国推进加拿大的贸易、投资和可持续发展优先事项",
+            "originalTitle": "Minister Sidhu advances Canada’s trade, investment and sustainability priorities in the United Arab Emirates",
+            "url": "https://c.newsnow.co.uk/A/1332068156?-15565:1965",
+            "source": "NewsNow",
+            "sources": [
+              "NewsNow"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-10T22:40:40.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿布扎比将试用自动驾驶人工智能巡逻车和智能摄像头来保护下车点停车位",
+            "originalTitle": "Abu Dhabi to trial self-driving AI parking patrols, smart cameras to protect PoD bays",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-trial-self-driving-ai-parking-patrols-smart-cameras-protect-people-of-determination-bays",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-10T12:03:32.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋电信管理局更名，并将职责范围扩展至数据中心许可",
+            "originalTitle": "UAE telecom authority rebrands, extends mandate to licensing data centres",
+            "url": "https://www.khaleejtimes.com/business/telecom/uae-telecom-authority-rebrands-extends-mandate-to-licensing-data-centres",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-10T11:15:11.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜的Reech与越南合作伙伴签署了价值28亿美元的人工智能数据中心初步协议 - 路透社",
+            "originalTitle": "Dubai's Reech signs preliminary deal with Vietnamese partner for $2.8 billion AI data centre - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2pJRlBpa1ZpTnFxc0JPdm51a1B5VjVRNTFKb0VWVHdWOG5LTWNsenA2akktbDJ5OWY4N1o3elI3dmg1OUJQT0N5LXNSR241R25najFjTkoyMUtMenhYZS1JYVR5emUwTWNFUUhieThNbkcxaW16blF4cTdVU05YVFltNW1JZ3dITUhxNkNOTHJCRVZhb215d0EzOWN2b0tpcGRRWFQtWUVqUVFlbjdIaXBCMUVRWHJIX1otZTU0eHNxa280TkE4Zk9zNVY?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-09T06:25:17.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋将投资3.22亿美元用于数字化转型",
+            "originalTitle": "UAE to invest US$322m in digital transformation",
+            "url": "https://c.newsnow.co.uk/A/1332068152?-15565:1965",
+            "source": "NewsNow",
+            "sources": [
+              "NewsNow"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-10T22:40:37.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "随着富查伊拉的风险加剧，油轮班次正转向阿曼",
+            "originalTitle": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+            "url": "https://c.newsnow.co.uk/A/1332053865?-15565:1965",
+            "source": "gCaptain",
+            "sources": [
+              "gCaptain"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-10T19:08:57.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "艾森科特罢免内塔尼亚胡后，阿联酋邀请以色列新任外交部长访问——《阿拉伯新闻报》",
+            "originalTitle": "UAE invites Israel’s new foreign minister to visit after Eisenkot ousts Netanyahu - Arab News",
+            "url": "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 95,
+            "publishedAt": "2026-12-10T21:59:20.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "爆红的“67”梗在阿联酋2026年Google搜索趋势中超越了iPhone 18 Pro Max - 《海湾时报》",
+            "originalTitle": "Viral '67' meme beats iPhone 18 Pro Max in UAE's 2026 Google search trends - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/viral-67-meme-beats-iphone-18-pro-max-in-uaes-2026-google-search-trends",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-10T10:58:14.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "舒伯曼·吉尔在阿布扎比大奖赛上与巴西足球传奇人物内马尔、罗纳尔多会面，并在Instagram上获得特别点名——NDTV Profit",
+            "originalTitle": "Shubman Gill Meets Brazilian Football Legends Neymar, Ronaldo At Abu Dhabi GP, Gets Special Instagram Shoutout - NDTV Profit",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUVqaFBLWTdGV3FOTXBOT1BTZV9lR2xOd1d1QkhaWkdSNXRRb0NwNElNYXllbUltdlRlYXdBU3JNSUNZZTRreGYta2FXN2YwY1VPWWVjT1FMcFNYNVpDMFhzMmw4bnJRc0pLRUprMFFfRHJ1bjFrU1EyellKU2hNZTR3R3VGcklqQVdJaXlSQ3hWZ3pCcHFTRU1uSFR0bU9odGJDU0V4NTY5bUZ3a3lramI5QlJLYURGdGRad3ZCUTBQYkxSZmdUYnJQUndSOWw2QWloTlAtQVE2SG4xekhXZzVHVl92dw?oc=5",
+            "source": "NDTV Profit",
+            "sources": [
+              "NDTV Profit"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-10T15:58:02.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋居民被警告谨防提供18,000迪拉姆月薪的虚假招聘广告 - 《国家报》",
+            "originalTitle": "UAE residents warned against fake job ads offering monthly salary of Dh18,000 - The National",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX29HM1ktYXVtaFJTX1NKdGhBeWREV3RUR3AzdXowVmVyQ3R1UDN0cGExV1BGbEpIUmtFZ0JlTWlnNmZURWhPb2pzWUExQWh2NDBlRzhuV2hnYUtHUG0yRDNZS0JlRGhhbWVudnVxcF9hMkFObmN1NE5kcURoX1p2Mm5YQVhCMTRtQW9UNzhUd3hZRG0zMlJNdW5sOTdCY25fZjdQTm04U3U3SmtiRzJoeS1NbWsxeXpjRGs5dWZpYVJrNmJ5SHg0Yw?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-09T13:54:21.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜首次亮相耗资500万美元的恐怖惊悚片《#SLAY》 - 《海湾新闻》",
+            "originalTitle": "Dubai unveils first look at $5m horror-thriller #SLAY - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmlKQ0FGXzdGMTdwS1FUYWhsWkY5WkZsRUpXZVo1T0o3R3dJdFFrdS1LYzZnVWtqVmVSSEtDbVRnUDZSNmVlRmdJNndxVWpoclM5ZE1jQk83ZjhCdWVEUUJUNTBtbTNHbzN4cUt6R2xYZnlpSTRwT1VMZlp2QVRkRTh1b2tWZ0JVWk5nU0JobE9UbGxaNkVLRy1B0gGsAUFVX3lxTFB0NllGdGJiaXZydl9BN25YdWk4dnZGaGlLdGFPcGNocG5jeVdaWU5ONG9uNm9CTDQwdE9fTEx3NVRZM0xjeEhtcXFhelUxWVZJTjdVb0d4Vk5oWW1RY3JTYUNZdjZWdFcxMWNaeHhyT09BWkpaR251RElzOHdla2tMRXE0WUFWOGhTSExJRW9WbDRsdjVxc2lqWU5MbGdVYmZVY0ctb0ZFTTN3elU?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-09T12:43:42.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "迪拜酋长谢赫·穆罕默德向四名救下坠落孕猫的男子每人奖励5万迪拉姆 - 《印度时报》",
+            "originalTitle": "Dubai ruler Sheikh Mohammed awarded Dh50,000 each to four men who saved a pregnant stray cat from falling - The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOTU0yX3Jpdjd1UF9qaWhfd1BpbWt4WUQ3TWtZT0hEdXpUeENGUXRXZ1NFTm9wMVExb3lFWFVxbDBQaTN0YU8xU184WFpYSEVGNXNJeDIzeEhpRTVPOG96eWxnNk5YNzhrLVR1TkFoR3piWDZwel9RWGNlb250U1lBaGV4SkpfV2ZVbDNZek54eVFoYTZXSXNaTVJSODlUTEp0bU5ha1plTnlNYlAyZ200Y1R4MnMwd0g1V0FuVUZZSjhhMTJ0REZSOG84MVdCQjlUN0VhSnhMRS1wYU8zQ1BZejRTU213VUV4VThHT1JfSVkzbGxadlFyM1BFMGRzVmJUcG9LX3JNTUdRUEVvYXlWanUyeUZZWGMweUlNVDFLczlVQnpUUHFRUFp0eVBfQ1prWnlFVTJzUjM4d21QMTZoT1kzdXAwS1lvSWNqeGx4ajNzb21BWWo0blBLUkRrRVZ3ZllqbS1iRTBwSFFBTjRoMkNyX00xYXlNNExJdVp0Ql9FSDDSAYgDQVVfeXFMTUdwdjNUdTdlRVBEcWJmQUpHY0lEWUdJU085S2ptcDY5aE9IZzI4andlQ0hRMlZKT1RsSnBTbXhWd09ma3QtX1BxSllfWTRmUmpVSUZ6NGxtaFB4WGRKM21YMF82Wl9CQVZRZXM4VHZWWW9GQ0VQLWtGT2VlY1NuSnBwNWw2bUtxWGxZRFZrTlAwU25XMFl3SnVSV3FjZHc2QVJYekhjMGotSmY2Si11SjJUMkVZRVEwblpPLUFvODR4YWlZZW1GTE9GUF9sV2FoTjFQQURjOVZ4YzYwNnZ5Z2pKZXMwc2dCSW5oRG16bkZnWTl5eWJUZnQwdkNpbUpwZVBrallpYWJ6aW1RY0NHamM5X1hLUFZ2NWRWYzVIYlpqSFd2TEZnVEZlRktxa290MTZOSm45eGlyaWozanBiSFRydE1yekt1dTZ4bDFkSXJoZFBheTJPOEpEZ1NlZE5uYkNfaEdiM2FScXFSaUtpTHJhMnpoNWE3ajRGMFBLN3pqdUs2dTY1MlA?oc=5",
+            "source": "The Times of India",
+            "sources": [
+              "The Times of India"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-10T15:31:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "病毒式传播的视频显示迪拜移民宿舍拥挤不堪，观看量超过700万次 - NewsBytes",
+            "originalTitle": "Viral clips show crowded Dubai migrant dorms, over 7L views - NewsBytes",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmNNS3hrTlQxWGc5TmxZU0F5N0pMbk9vRzJpejUyalZtbWl6RzlHd2xDV1J3TjQzZEZ4MmdBeWl3cWxsR05JR1ZCRWtIOXl6OHFjWGFLeWUzSFBzYmxtRVRJZHNPYjBnSGtjc1VGYmhYT29XOElDb0ZwRTZsSHptdDE3YXpfT1owZEZBMjR6WGZVQXdQT0dPUDdyaTNOczMzRXBKR3hn?oc=5",
+            "source": "NewsBytes",
+            "sources": [
+              "NewsBytes"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-10T18:51:24.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜摄影师在85公里外捕捉到哈利法塔内落日的景象 - Madhyamam",
+            "originalTitle": "Dubai photographer captures Burj Khalifa inside setting sun from 85km away - Madhyamam",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1phVUJKUFlGU1pReURrN3pHbnJmRnZGWHZZZG14SWQwekdmUTVBdTQ3SkZmdW1RQ3BXdnd1cURFYlhNT193MlRJbVItV2kwVnQ3dVJxWVlJYW0yM3I2ZjdGXzdRZjFPZ0xUSVZsWENTd2ZQQWpiZW9URkdNcU5lTkNMb1RxRkhsbTRTUDFlckU0UlJ1U0ZGMmNCTU1VNXBPSkx5dzIwdnRkdmI1czdOMnZVMENTQTViTTRfeEZ2WmNyOWJj0gHKAUFVX3lxTE1ibEstZUNxZ2NUQV8zbTZOeFVzNHIwb09Pd01WUzN0RFNxTFlGNXV3d2dZNjRhTzJhc1JkSlk2WDNaRlpuQ25IYldnN3dud0Fxd0tUUGRrNjlIMnhFVDhFT0Y2M1lZUHJ4a3pFY3hFRWxkSnZrYnhaQmh4TU4wR2dNdmdCa3N5c3FvN3pCZzk2ckRKeFR5Y2pTdzFrNVNCcGhaNnpoUlRoQ1g5N1QxbXA3OFZJWVBUMGc3bUpJTkFsclByQXVUVjdCUGc?oc=5",
+            "source": "Madhyamam",
+            "sources": [
+              "Madhyamam"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-10T12:25:40.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋更名电信监管机构，加强数据中心监管 - ARN新闻中心",
+            "originalTitle": "UAE renames telecoms regulator, strengthens data centre regulation - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0Jsd184dTEyYW50Y1lvZ0tpam1HMmU4Y2szVWM4ZElCcFAxRjNYSFJleHJaSEQyMk84cEo4dHJTT0d6MXdyUE1CdVFGY08xdVBYOUdZcmxKemdNd2Ntc1N4enJvN200MVVMMGJmME1aeHd0cHBsUy02VEhCb01ZUkFHQ3cyeXBra1JtNGs3VUd5VEFHSUZpNVp3TVRzLXRUcjJ5MGFIbw?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-10T12:53:43.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Jon Rahm确认将参加2027年迪拜沙漠精英赛 - ARN新闻中心",
+            "originalTitle": "Jon Rahm confirmed for 2027 Dubai Desert Classic - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUU1sVmJDbVNTZHdBV0U3UTBzRVM1bWpiTVhOTWI4cXFSZllFTjVwaVFUY3lxN1d3c2lBZk9ycWxMYmV1SG9pUHdRVmdvbG5BdjNmUVRDal9Cb2ZIWVhxR0ZZZWo4dkR6aG9jVXpGNDJsMjR4VW1OaEkwaTdaTlNkNGFVTGZsQVcwUXR2QklZMS1meGVM?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-10T08:02:46.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "中国科技公司纷纷涌向迪拜的GITEX Global 2026",
+            "originalTitle": "Chinese tech firms flock to GITEX Global 2026 in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1332074500?-15565:1965",
+            "source": "People's Daily",
+            "sources": [
+              "People's Daily"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-11T00:44:18.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "中国“iFlyTek”加大在迪拜的扩张力度，押注多语言人工智能 - 《海湾新闻》",
+            "originalTitle": "«آي فلاي تك» الصينية تعزز توسعها في دبي وتراهن على الذكاء الاصطناعي متعدد اللغات - البيان",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tRURDUDV4eVVxMWphT2Y3Y0doaWhRQXZYaW9QWHFzZ0poaHlSV0ZaTUc0aldZUzhVcDE1djQxc21XM2E5bTdOWWNvOEc5QjNPWjdmNU0tajF4Nnk5TlZLNw?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-10T12:12:00.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋将参加2026年上海中国工业博览会 - 《湾报》",
+            "originalTitle": "الإمارات تشارك في معرض الصين للصناعة 2026 بشنغهاي - البيان",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Md09zNlZBRnh4M25lemFQcXEzMEJuQ2daVUd3WkV0eDQ1Q3JSMHMxX0xuU0FURkZtbXlGeDY0MzQ5aVhzYi11UDR1SHhGS0hh?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 50,
+            "publishedAt": "2026-12-10T03:02:32.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "“迪拜国际金融中心”是该地区最大的中国服务业集群——《海湾报》",
+            "originalTitle": "«دبي المالي العالمي» أكبر تجمّع لأعمال الخدمات الصينية في المنطقة - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxQamNLSkp0TV9yeW02eHA3SWZvc3dNRGJ3TmRGbmx0RmtPQWRNMTlpQW5HU3hlYXV5cW5vYW4zM3FWQlZCV0VOOHBiNlYwOFZaMDY5ZFFpSGg5ZGo4X3NuNmlnOERMTDdnT3JsZ3ktTGRZN0Y0YjlaSV9WWURCN2pnVGpFNHQxeldscE1pcGUwQXprM2VpTTJnc1JGcEhUNkNVN2ZDRVhBR2lVUzhFeHBGRlNxNUJaLTJ1NzU1LTRiMGt3V205d0hDMFJfbjBJY2ZBeUc5ZXotbTNINWREcXhZYnE0UmxvaUw0VF80OTZwdDZCa0l3TzB2S1NWcUJjeW03TUNfWC12ZXBkMmY2cnVHcm8tbUZJdnF4M2VDYkY5aklEd0dXVUJzNEkydDhiaUNXWDhXQmQ4Rmc5TjhLUF9YY255ajBEV01HRDhmUFRPWEk5enBVR0tvbTd1Tlg1bnozWUgyOVdrZndhMVJFU0dFMDhPSzR1S3VhY2FBZHE4cDBoMlQxQTNNX0xfSnRReFNRTHhUekpvLTBmSVhidkZqd2RNcWh1QXdhRUxyY0tacC1lU1l1STc5bk9XWG1OZmdOZVZNWHNKa1dWMFZBWXlhOXUzZXNQRTlNb3l2R1pQeUJGczZoNUIzZGEyRDhmTEFJVjk1OWFrUlgtazR6akhObXlLWTF6V0hFNGVKdGZ6UHA3YkJHTkM2TldMY1RwcklzVTlKdjNXTUs0ZWQzQ2twNjN0Z1pYMHZuQzJYZl91VUVnYkdSTzBfNml1dXhtOVNjMmx0Sk1VdGpCTlcwbnZlNEpnQ3Robkh6Sk83OGlhdFU4c2ZHM3BtQVBackxyQU40MnVYQ3E0TTFSNHk5QThlTGkxVmxqZlc0NHZ3UQ?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-12-09T20:01:40.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜国际金融中心是该地区最大的中国金融服务业务集群 - 《湾报》",
+            "originalTitle": "مركز دبي المالي العالمي أكبر تجمّع لأعمال الخدمات المالية الصينية إقليمياً - البيان",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT2FGckhvQjVhU09fbG9JeWFLZThic0NaQWFQTjRlQWFWYW9SREstVjZWR1hwYVZnX05Wb09nWk9ZOXpzdDBhTzBlRmFrMVRhd0JuQU51b3pTNmRia1dXLUEzVzBGeTFwUVBJ?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 46,
+            "publishedAt": "2026-12-09T16:35:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "2026 年阿布扎比文化峰会将展示中国在乡村发展方面的经验 - 阿尔艾因新闻网",
+            "originalTitle": "قمة أبوظبي الثقافية 2026 تستعرض تجربة الصين في التنمية الريفية - العين الإخبارية",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aZDBsbXpwcWpYLTh0WnVWMzg0clBjUGVLRjdEWUdqWXpYb3BrYnBJV1dMZjZrZkZmSUtSWWVVdUtfbVh0azNDajFuaDdZUFZYelYxZHR3UDFDSWVzeVF3RFhWVlRpbWo3YzkySFd2aS0yTkRjZEpJNFo1TQ?oc=5",
+            "source": "العين الإخبارية",
+            "sources": [
+              "العين الإخبارية"
+            ],
+            "heatScore": 42,
             "publishedAt": "2026-12-09T16:31:38.000Z"
           }
         ]
