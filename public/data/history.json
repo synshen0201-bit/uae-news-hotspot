@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T01:03:23.771Z",
+  "updatedAt": "2026-12-12T08:20:19.998Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -61393,6 +61393,716 @@
             "publishedAt": "2026-12-09T16:31:38.000Z"
           }
         ]
+      }
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "updatedAt": "2026-12-12T08:20:19.998Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "反映阿联酋在G20峰会外交的六个时刻 - www.thenationalnews.com",
+            "originalTitle": "Six moments that reflect UAE diplomacy at G20 - www.thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFvaG1KdzV1cUkzOGVyN3NrajRkWGdlX3Jkb1pSNFA0T0p0OFR6OTViLWdTTmhFLXp2WktLZURKdHBveDQya1duelAyZjJhdGc5Q2RraUlyYVpWcnE1dG5LN200c200RlVVaW5yUFhDRG5sT0lEdkpUOWtjN29yeWFKX1AxVkVQbkRPVTNZbmQ1QWdmaW9ab1pR?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "The National",
+              "www.thenationalnews.com"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-12T06:07:51.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "国际汽联主席推出“全球卡丁车”计划，旨在降低赛车运动的入门成本",
+            "originalTitle": "FIA president launches Global Kart in bid to lower motorsport entry costs",
+            "url": "https://www.arabnews.com/sport/fia-president-launches-global-kart-in-bid-to-lower-motorsport-entry-costs-3016180",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-12T08:05:44.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "塔拉·伊马德在《木乃伊》上映前签约美国经纪公司",
+            "originalTitle": "Tara Emad signs US deal before ‘The Mummy’ debut",
+            "url": "https://www.arabnews.com/art-culture/tara-emad-signs-us-deal-before-the-mummy-debut-3016116",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-12T07:42:58.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜公司将就未登记别墅退还416,466迪拉姆",
+            "originalTitle": "Dubai firm to refund Dh416,466 for unregistered villa",
+            "url": "https://c.newsnow.co.uk/A/1332181975?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-12T07:52:08.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿布扎比加紧无人驾驶汽车测试，行驶里程已超过300万公里",
+            "originalTitle": "Abu Dhabi steps up driverless car testing with more than 3 million km on the clock",
+            "url": "https://c.newsnow.co.uk/A/1332181957?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-12T07:51:28.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿布扎比用2.7亿朵鲜花点亮街道",
+            "originalTitle": "Abu Dhabi brightens its streets with 270 million blooms",
+            "url": "https://c.newsnow.co.uk/A/1332181641?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-12T07:41:59.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜空中出租车：2027年投入运营前将建成两个站点",
+            "originalTitle": "Dubai air taxis: Two stations completed for 2027 launch",
+            "url": "https://c.newsnow.co.uk/A/1332181480?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T07:37:34.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "巨型猎鹰、新月、烟花：利瓦节开幕，1万多架无人机助阵",
+            "originalTitle": "Giant falcon, crescent moon, fireworks: Liwa Festival opens with over 10,000 drones",
+            "url": "https://www.khaleejtimes.com/uae/liwa-festival-2027-opens-with-over-10000-drones-fireworks-show-tal-moreeb",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T04:16:13.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "以女性为中心的新生活时代正在迪拜南城成型",
+            "originalTitle": "A new era of women-centric living takes shape in Dubai South",
+            "url": "https://www.khaleejtimes.com/business/property/a-new-era-of-women-centric-living-takes-shape-in-dubai-south",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-12T03:02:56.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜警官拦停高速公路上的车辆，以营救受困的女子 - 《海湾新闻》",
+            "originalTitle": "Dubai officer stops highway traffic to rescue stranded woman - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlBIOUJ0RTBEeTQ5dzRLWXVmOWYwY0F4dnZQcDd1YU1ZVnJUYmxIenNOT2NSUVB4LVNzWDBLN0lYWkMwR2VSYmlFT3pRQkxVdnVrNUtrWGNHNHZ5WVZ1LW9ESnhxdFZZYTJQeVQ3NGFkZ3pvTHpJVmlNTGFrRHZ3V214VDZlTTl1TkJobzZmSWJpYV9mcjh4MFFLOWpZM0FSRXdkOXN30gG4AUFVX3lxTE9VSnZ0cnlVVGlKTl9vaER0QkhqUG1ZSWlMckg5c1dSVEE1alUtY1hUdmtnNFVraVNWTmd2UVlNcG1hLXdBM2J5M21fTkFvNjFwSzFudFpNbDdxVzRlYWpnTjZVSnB6NWZabFpkZGV0U3FtZEt2V3FXRUJTX2JPSkhfZFFiaXlzVUZZb19TS1JYd3BWNVo4LXlMdlVYRlhrUDd4MFZ1bk52QmZ3UHBpdUxpd3ZEVkhnZUs?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-12T05:50:04.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "国际汽联主席推出“全球卡丁车”计划，旨在降低赛车运动的入门成本",
+            "originalTitle": "FIA president launches Global Kart in bid to lower motorsport entry costs",
+            "url": "https://www.arabnews.com/sport/fia-president-launches-global-kart-in-bid-to-lower-motorsport-entry-costs-3016180",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-12T08:05:44.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "塔拉·伊马德在《木乃伊》上映前签约美国经纪公司",
+            "originalTitle": "Tara Emad signs US deal before ‘The Mummy’ debut",
+            "url": "https://www.arabnews.com/art-culture/tara-emad-signs-us-deal-before-the-mummy-debut-3016116",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-12T07:42:58.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜公司将就未登记别墅退还416,466迪拉姆",
+            "originalTitle": "Dubai firm to refund Dh416,466 for unregistered villa",
+            "url": "https://c.newsnow.co.uk/A/1332181975?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-12T07:52:08.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比加紧无人驾驶汽车测试，行驶里程已超过300万公里",
+            "originalTitle": "Abu Dhabi steps up driverless car testing with more than 3 million km on the clock",
+            "url": "https://c.newsnow.co.uk/A/1332181957?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-12T07:51:28.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿布扎比用2.7亿朵鲜花点亮街道",
+            "originalTitle": "Abu Dhabi brightens its streets with 270 million blooms",
+            "url": "https://c.newsnow.co.uk/A/1332181641?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-12T07:41:59.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "迪拜空中出租车：2027年投入运营前将建成两个站点",
+            "originalTitle": "Dubai air taxis: Two stations completed for 2027 launch",
+            "url": "https://c.newsnow.co.uk/A/1332181480?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T07:37:34.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "以女性为中心的新生活时代正在迪拜南城成型",
+            "originalTitle": "A new era of women-centric living takes shape in Dubai South",
+            "url": "https://www.khaleejtimes.com/business/property/a-new-era-of-women-centric-living-takes-shape-in-dubai-south",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-12T03:02:56.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜警官拦停高速公路上的车辆，以营救受困的女子 - 《海湾新闻》",
+            "originalTitle": "Dubai officer stops highway traffic to rescue stranded woman - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlBIOUJ0RTBEeTQ5dzRLWXVmOWYwY0F4dnZQcDd1YU1ZVnJUYmxIenNOT2NSUVB4LVNzWDBLN0lYWkMwR2VSYmlFT3pRQkxVdnVrNUtrWGNHNHZ5WVZ1LW9ESnhxdFZZYTJQeVQ3NGFkZ3pvTHpJVmlNTGFrRHZ3V214VDZlTTl1TkJobzZmSWJpYV9mcjh4MFFLOWpZM0FSRXdkOXN30gG4AUFVX3lxTE9VSnZ0cnlVVGlKTl9vaER0QkhqUG1ZSWlMckg5c1dSVEE1alUtY1hUdmtnNFVraVNWTmd2UVlNcG1hLXdBM2J5M21fTkFvNjFwSzFudFpNbDdxVzRlYWpnTjZVSnB6NWZabFpkZGV0U3FtZEt2V3FXRUJTX2JPSkhfZFFiaXlzVUZZb19TS1JYd3BWNVo4LXlMdlVYRlhrUDd4MFZ1bk52QmZ3UHBpdUxpd3ZEVkhnZUs?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-12T05:50:04.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "一位澳大利亚侨民如何在迪拜重塑自我",
+            "originalTitle": "How an Australian expat reinvented himself in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1332177123?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-12T05:39:45.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "尽管在阿联酋竞选联合国席位问题上立场明显一致，美国仍就苏丹问题抨击俄罗斯——路透社",
+            "originalTitle": "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXQyazFHbGZ3RXhJbmpvUnBHOXQxQ2pwQThkcmxiaTBFb1NmWEZOQ3MybWZpOHVTUTZnMTlPVGlYZm9PY1lURUlaUi1pdklvS2dhbGlPOGhNQktMRWoyWTJieERKR1FlTWRKOE9wakdYc0ZxOTMtYmdTRTFINU01YVlYamlOaGhhQWk3Rlo3Nndsd1dhRXBUZ0pDYTlYRVQyc0ZrdXdEWFVqb0lvc1VzSkJn?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-11T20:14:45.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "反映阿联酋在G20峰会外交的六个时刻 - www.thenationalnews.com",
+            "originalTitle": "Six moments that reflect UAE diplomacy at G20 - www.thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFvaG1KdzV1cUkzOGVyN3NrajRkWGdlX3Jkb1pSNFA0T0p0OFR6OTViLWdTTmhFLXp2WktLZURKdHBveDQya1duelAyZjJhdGc5Q2RraUlyYVpWcnE1dG5LN200c200RlVVaW5yUFhDRG5sT0lEdkpUOWtjN29yeWFKX1AxVkVQbkRPVTNZbmQ1QWdmaW9ab1pR?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "The National",
+              "www.thenationalnews.com"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-12T06:07:51.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿布扎比王储将率领阿联酋代表团出席G20峰会 - Dubai Eye 103.8",
+            "originalTitle": "Abu Dhabi Crown Prince to lead UAE delegation at G20 Summit - Dubai Eye 103.8",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-crown-prince-uae-delegation-g20-summit-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Dubai Eye 103.8",
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-11T14:03:23.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "哈立德·本·穆罕默德酋长将率领阿联酋代表团出席在迈阿密举行的G20峰会——《国家报》",
+            "originalTitle": "Sheikh Khaled bin Mohamed to lead UAE delegation at G20 Summit in Miami - The National",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVThzcHFmWE5VT3ZkOVFQMkdQWTBCdTM4LVpSdGkyU2gxSDN1dXp3aGpuNWFJWFo4Y1hZN1JPNWYzZFNzdnNTVUpfeUlFVXE1ZHlIV19EUEV1UXBWWW1ibVBPMzJBcVlUUTVYUnFqWXk5NDlhMXlORXFiS01idGQ2R0hKWUIxN1oxc29lS0VaNTZtdl9IU0ZPQVQtYTAyV2ZidFdQeXJ2Z1F5dDhnQWZPbUxyaGwyRUcxSmNpTzNnTl9Mdw?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-11T15:25:07.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比王储将代表阿联酋总统率领阿联酋代表团出席在美国举行的G20峰会 - 阿布扎比媒体办公室",
+            "originalTitle": "On behalf of the UAE President.. Crown Prince of Abu Dhabi to lead UAE delegation at G20 Summit in US - مكتب أبوظبي الإعلامي",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUWRrcE1uVVNKNmNMZm8tZ2dOdG91M05MR1ViTlVOckQ0Tm1rODVlMjJ4YURYS3BXbmszUTU1UkV5bGxyZ2FMVjJHWk5RcklWZGx6bnltQ3RQbllyMUxwQ2N1REkwQnhHUVdvQ1kyMnRZamVYVWVETGhGb2lUeGZxSW8waWpaQ0wzQjkyX3ZPcENOMVNiN0ZsdHRDYUpnTGUzU0YydXBReFd2N0cxY01GZ3FqdUhLQ1hHSHVITUtSSm1QbWVWbGhKaS1KblJ0OHlxaUtYOHRtRFdmTUxLUGlOei1nNHkxUFFTTmc?oc=5",
+            "source": "مكتب أبوظبي الإعلامي",
+            "sources": [
+              "مكتب أبوظبي الإعلامي",
+              "Emirates 24|7"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-12T00:20:56.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿布扎比王储将率领阿联酋代表团出席G20峰会 - 《海湾时报》",
+            "originalTitle": "Abu Dhabi Crown Prince to head UAE delegation at G20 summit - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlQwellMZGI2Z0tsMGF5cGNvRXJyRnlieTVLNHVrX3h1RnJYWVRJTTZ1Z2RGb245ZktxRkY1eTNLV21OQjNOcTZQUU1vQ3FUOHlsZ1FZX3J2ZFFDRHM3UTFNeVRqNmtVUXJtVkRGYnlHSXZMbW14REdhWGFMajlrbkZhbHlSR3Q2NUcxb25XQdIBlwFBVV95cUxPNzdSbHhBTl9LcGkxNGVVNTFXR2I0bkJteTBBMUJNSVpjUHpvTFpSOUxROUVCUFcxY01IY09RQzlJMmh4NjZ0Y2w2bUd0Q3hFUUk2RG1adXptdEFmTW9ab1NJUTI1VjZYN1lFakN3UzlWOFRtNm9KSmhjMEJPVUF0cTJxQjB2UnhxbkRQUGpWeE5RTF9CR0VB?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-11T13:09:45.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "谢赫·阿卜杜拉祝贺以色列新任外交部长，并邀请他访问阿联酋 - 《海湾新闻》",
+            "originalTitle": "Sheikh Abdullah congratulates Israel’s new foreign minister, invites him to UAE - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazB5WU1OME9Ja1B6Zk9TNV80WDJ0WWc4SGdOaDBKM3JHLTRpZ3Jxd2pVRkVnaXB0d2tjeFZIYWlTOHlrUnZrZU1sSkYweGd4eDllRFotMjhXQ0FIVXhzSm5FbU5JWk02cEJMRGdsRzZYbXpyc3RuanJEM1lzZHFQdjlxc3VKTGJRM2JkNjQzQ3VoMjlBSFZJc2tob25MXzktVjdpb3BuRjdyTDE0bTcxeXkzb3FmMkVKRnN0MV9yOTJ2cWfSAdYBQVVfeXFMTS1XYWp2ZkR1a0NnUlhkdkdIejlqLVhSczd2MzBuTDUyZHlZU3hDRFBrLV9QbWt0LTM5ZTRsSGRsQU1DY2M4c1dsZW45MW1sQW42b09OQ2hKOGhXdzNKMjU2NHp4MEJYTDRJYldidVg3dlZCaWxrTjYzbEN1TFZBWlE1SWZIQjdmVWcwLXNXUE9NeGtiNDU0c3lYQml1VENTMnR5MnZoZGk2eHMyaHRJRzNnX0FFeWlzenZ5YUxxaVlWM19SdHE4bGRLd0lFR3NkXzM2eVdxQQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-11T10:45:41.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "值双边关系建立55周年之际，阿联酋与俄罗斯的非石油贸易额飙升80%，达204亿美元——《海湾新闻》",
+            "originalTitle": "UAE-Russia non-oil trade surges 80% to $20.4 billion as ties mark 55 years - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzBzaE9zVVUzMHd2SVNWaEZBeW5iV3N2aGp5dVhGUXJJRFcwMXRIaWxxNDJqRW9UR2RkTU0wbkVrV1JkOGdvVldSMGxfNHZCXzdfdFVCaDVKaWs4bzBfYXdNNVdJd1Q2dWZvSHRTS1otSTlHcFhfYmk1RDJVbXhXWHcyb1hlRDRsSjFVNWpDTFFsUnpvN015cHRXTzlyVzVCT0lvVXo2MWk3RjdTcDdtaTRiRDBFa2VNVDZpbDk3R0tNTkZvdTlv0gHaAUFVX3lxTE5yVVlOTUs3bG4yQ09OcGxwY3dPSDlrbjdRdDNwRDNwaEVFVnA0OGJwdHVKdUVseGQyNVFPMzYxSFZTai1ONFBlTzFiRWNlU0diSm1Zb2FYTG9zZ2NyZHZfc2lmMmhfSmlNT0Z2eFNZVVZaS2xraDcxQU1qdXd2dmNlbzJUNWdqRE0ybWp5RjJFVV9lNk55RU1RbHZJM0EtVjBuUFNDejNMV0RReW12ekYwSGJTMHpnWThsd0tzYnVjbTRDX3hnQUYxOVBfTUtjNVJDYUJjLXBXdHlR?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-11T10:13:12.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿卜杜拉·本·扎耶德酋长邀请以色列新任外交部长亚伊尔·拉皮德访问阿联酋 - 《国家报》",
+            "originalTitle": "Sheikh Abdullah bin Zayed invites new Israeli Foreign Minister Yair Lapid to visit UAE - The National",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXRxWHg3bWdlOTZXTjI2WDJWT1ZxVFltdF9BQWNaX1FBZ052Sl9uc1dSVHUxV0FPaUstTGhRaHBtX2xtVGQ4V2lvUTAxa3lXYmxTdGppNm56UDhRTXpHSUtGWWNIRmFEajVRQmZtVU5ETDByZFdER0hOMlFJVGQwenhFUmoyVWFMZzlzRHB3NnNYWl9uZFZ0WDRGdzM5TnRwUzVoT0tYY0xxY0pLdWxOMHRKTmVhRzZtdTQ4U0tfZVpkbVdXeFZqM09FWDEwU1Y2SFhEVHFB?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-11T08:22:46.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋领导人祝贺以色列新总理——美国穆斯林",
+            "originalTitle": "UAE Leaders Congratulate Israel's New Prime Minister - US Muslims",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2JoSkFnb3FHQy1hNHFFYm8zWUoxSjNrZGlxUUowajFTcmsxTXFOS25fSUM3cENXUkl6M3VTQm9QV3AtVXJoT3ZRMXU4aFVIZEcwYmdHWENFd0RBbVNSMnZROWpVRlFBTjR5VUx6YnEwZ2YzTGIwWk4yeDdlZlg1cnVhU2t5UWptaVY5NXZ5aFRHUTjSAaMBQVVfeXFMTldMbnc3dmx6QlYyQ3Zhcnp6cF9Ga3lyUkwxd3RQWFFFZlp1am9GSFhtX1ppWTdpb1N4dEdZREFfU1FSVEZDT1dnMXV4SmozYnN1WUFUYno1MkEzM25jdGY3bUNCR3MxdzA0aVRyR1U1VUM3NldrZkNIaGhWbXp2RlJNTkcwZm8yaVBPZjUyOWpzZ1JvMFpaSi03c2FTT3dJaVJSVQ?oc=5",
+            "source": "US Muslims",
+            "sources": [
+              "US Muslims"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-11T19:27:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋向以色列新政府示好，伊朗欢呼，中东地区对内塔尼亚胡下台做出反应 - Al-Monitor",
+            "originalTitle": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit - Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3JKMHg5RUtfN1I4Z084c2NJNWRLcjlFQVRER2szdzB4aFowTG9JeDZiUGpWVmUtbkJhMDZzdTdiQUNPQ1MwYkc4SzU4QXYzbEVramNIUlZlZUNlak9TSHNvQm5qb0tLUjl6U2VHbl9jQkRHUUZsUlRnNDRvaWZIN3phQWlCMWdUTGZ2a200dm91d1NKNGkxaU1aVGVCenF3M1pFejktM1BtNUhJNTZub0R2bDBnX2wzdmpF?oc=5",
+            "source": "Al-Monitor",
+            "sources": [
+              "Al-Monitor"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-11T16:45:41.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋-沙特航班：一些航空公司恢复运营，但仍有航班被取消",
+            "originalTitle": "UAE-Saudi flights: Some airlines resume services as cancellations continue",
+            "url": "https://www.khaleejtimes.com/world/mena/uae-saudi-flights-some-airlines-resume-services-as-cancellations-continue",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋与马达加斯加签署协议，以拓展贸易、投资和技术关系 - Fast Company Middle East",
+            "originalTitle": "UAE and Madagascar sign agreement to expand trade, investment and technology ties - Fast Company Middle East",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTJPeXo0d0xVVXhGQUxZbkFYWEpwU0xBMTYxa0NfdGFiVVNpNGNwRFFVZ3I2NG4zSGlfcURBeFhDcC1fRUFBS3hadWgtSG5EQ0JGaVVndlp2bHAzVjZxU0dxbDJtVncwRjhQQ1diR2t6ZGppaHM5alZKZTVsMHo5U29meTJQS1FXak1kWFVlYVBOdHU2LXBta1doZEhOS0lBYzl2cXJkYWtiTF9zVk9DbnR3?oc=5",
+            "source": "Fast Company Middle East",
+            "sources": [
+              "Fast Company Middle East"
+            ],
+            "heatScore": 44,
+            "publishedAt": "2026-12-11T08:09:54.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋航天局发布首张阿拉伯卫星813号影像，并加入Space4Ocean联盟",
+            "originalTitle": "UAE Space Agency releases first Arab Satellite 813 imagery, joins Space4Ocean Alliance",
+            "url": "https://www.khaleejtimes.com/space/uae-space-agency-arab-satellite-813-imagery-space4ocean-alliance",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-11T18:31:29.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "移动课堂：阿联酋推出移动巴士，为学生提供人工智能和机器人课程",
+            "originalTitle": "Classroom on wheels: UAE launches mobile bus to bring AI, robotics lessons to students",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-bus-ai-robotics-lessons-students",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-11T17:31:19.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋青年转向人工智能和创业，为未来的工作做好准备",
+            "originalTitle": "UAE youth turn to AI and entrepreneurship to prepare for future jobs",
+            "url": "https://www.khaleejtimes.com/business/tech/uae-youth-turn-to-ai-and-entrepreneurship-to-prepare-for-future-jobs",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-11T11:33:08.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "IT专家对阿联酋的数字交易提出成本和数据保护方面的担忧",
+            "originalTitle": "IT expert flags cost, data protection concerns over UAE’s digital deal",
+            "url": "https://c.newsnow.co.uk/A/1332174146?-15565:1965",
+            "source": "NewsNow",
+            "sources": [
+              "NewsNow"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-12T04:22:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "美国和阿联酋商定建设5GW人工智能园区",
+            "originalTitle": "US and UAE agree 5GW artificial intelligence campus",
+            "url": "https://c.newsnow.co.uk/A/1332173552?-15565:1965",
+            "source": "Middle East Economic Digest",
+            "sources": [
+              "Middle East Economic Digest"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-12T04:01:00.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "巨型猎鹰、新月、烟花：利瓦节开幕，1万多架无人机助阵",
+            "originalTitle": "Giant falcon, crescent moon, fireworks: Liwa Festival opens with over 10,000 drones",
+            "url": "https://www.khaleejtimes.com/uae/liwa-festival-2027-opens-with-over-10000-drones-fireworks-show-tal-moreeb",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T04:16:13.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋军官从桑赫斯特皇家军事学院毕业 - 《国家报》",
+            "originalTitle": "Emirati officers graduate from Sandhurst Royal Military Academy - The National",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcm5CaHhKZEw2aUxKWkxrdEpTbVZuaU1oRkViN0xuck9FSENpcmhjTG9LRU9EYzJQQk1UQVB4VTZnVV9QZ0dNYkNtWlBSMXMwSDNSQUlienRQTGFkcG4wa3NrLTJReHRUYThreWNoN181VmZNNFRjSVBBNk5iMjZSUTRHZm1uWm9CMnkwM3BuS3A1NFNQd2MxZHBfRlZ1RW5xSkgzSTE1V290ZG9JTm9mSG1pbU9FUmJD?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-12T04:08:07.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜通过新的全球协议加强网络防御",
+            "originalTitle": "Dubai steps up cyber defence with new global deal",
+            "url": "https://c.newsnow.co.uk/A/1332172551?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-12T03:17:10.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "沙迦勇士队以6个 विकेट击败孟买酋长队，取得三连胜",
+            "originalTitle": "Sharjah Warriorz beat MI Emirates by six wickets to claim third straight win",
+            "url": "https://www.arabnews.com/cricket/sharjah-warriorz-beat-mi-emirates-by-six-wickets-to-claim-third-straight-win-3016162",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-11T21:44:56.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋在利瓦的军事盛会：关于迄今为止规模最大的“联邦堡垒”演习的所有须知——《海湾时报》",
+            "originalTitle": "UAE military spectacle in Liwa: All you need to know about the biggest Union Fortress yet - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaU1Ldl9nNlgxdThNbGdYMVRYeTJOMUctWkFEa1FVNTRyNmFOX3pqTG1XSFZTTS16WTRnTEFYaXVHVjkzVy1nanBpX09IeWRWaDViRjFzSVJEWUg0cmdrdGZQWlgtelk2czFjXzhubTFyaXdOU0ZWUER4Wm5sdTJPSFlxdGppT0xtaDdUU3dtZFJPMlFXc29Xem9vZU5uZ19kcjdlOGgxd9IBpwFBVV95cUxOaU1Ldl9nNlgxdThNbGdYMVRYeTJOMUctWkFEa1FVNTRyNmFOX3pqTG1XSFZTTS16WTRnTEFYaXVHVjkzVy1nanBpX09IeWRWaDViRjFzSVJEWUg0cmdrdGZQWlgtelk2czFjXzhubTFyaXdOU0ZWUER4Wm5sdTJPSFlxdGppT0xtaDdUU3dtZFJPMlFXc29Xem9vZU5uZ19kcjdlOGgxdw?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times",
+              "MENAFN.com"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-11T02:00:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋居民最新消息：沙特与胡塞武装的冲突升级、霍尔木兹海峡的担忧以及迪拜的旅游热潮——《海湾新闻》",
+            "originalTitle": "UAE residents' update: Saudi-Houthi escalation, Hormuz concerns and Dubai travel rush - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlNNblJoRmRBLVkzYWZxQkNfZHV3UGc3SmFaNnYyWlh2TGY5cDY1VE9nWGdHZXFLdFQ2RWNwc3FoUEhjS2xrSDNRd0MtdGNSWnhSYk9Pc29DeEhPUzFBUFhVR3RrVkY1bGk0OWNQRkZ0ZGIwaXpRcEtBUnBmZkJvUmdoUlRfOE9ETTJMdXRQTTRyUXB6NUZKdVBuaWx1emx0SmZCX1lyRkZFUEt3VW0yOUVSTHp5amxxWGhn0gHLAUFVX3lxTE9kQ0FxQXF5N19hM3RSdVkwejBTQ1lrTmhQNFJucEVRVWhMX3pKdlVKelRvUVhPUzBST2JUcVF4Q2FFOUZ5WFY5S3RiUjFuRTh4NHU0ZmlZWUx1eV9mTS05U3M5MmJqWHprYVBvSlBnemMwOWhpVHlLUjBEcFhuSVZkU0ZrOVlQSmZEWjdvOGtUMGEwcWhsQVpBMmE0UWhkTmZyVEhQQi16eTAtNVUzV3lsOXRIT21DcmhpdDFmckd6OFQ3cm5tdFZaSndz?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-11T15:32:16.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋学员从英国皇家军事学院毕业 - thenationalnews.com",
+            "originalTitle": "UAE cadets graduate from Britain’s Royal Military Academy - thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHFacG5PLWxJQmFtN19VVzJ1Y0pYZEMxczVEa1RMal8zbHVmWDZGNkZqOTVQdGhqTkRmaVozN3BMT1JRZXlLYTl4TjVVNWxvRGE1V1c1ZkJ6WFkxeFRScGJFamwwZ29TZWFpb2huNG91eDQ1QzN4Xy1KY0EwR3huQk5qaVJ4V0RVTUhtdW9pc0FyejNYOEVjRlZCZzVqMlNwdXlCcTA3dw?oc=5",
+            "source": "thenationalnews.com",
+            "sources": [
+              "thenationalnews.com"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-11T15:24:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "谢赫·穆罕默德·艾哈迈德·萨巴赫在迪拜荣获人工智能领袖奖",
+            "originalTitle": "Sheikh Mohammad Ahmad Al-Sabah wins AI leadership award in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1332174898?-15565:1965",
+            "source": "Kuwait Times",
+            "sources": [
+              "Kuwait Times"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-12T04:51:31.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装对利雅得的袭击 - 阿拉伯世界网",
+            "originalTitle": "UAE Strongly Condemns Houthi Attack on Riyadh - Global Arab Network",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHQxamw1dVpoTTcyQnJFWW1RbDRTa1d2RFRuZ3I3ZTNUaEl6alFJTS1uX0xUWjB4M3U3Q25iTEl1Z0FuNVVzenprcHhVT2RPTDYtVTliTTM5bnJMWlNnd2FGODVTdXIwSHNxVC1CM2tXbGl3SnpoTTJzYmFDdkhMMVRlYktXbVgxMGYzUUh3Y3RJM0t6a21MbjR6TQ?oc=5",
+            "source": "Global Arab Network",
+            "sources": [
+              "Global Arab Network"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-12T01:52:30.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "索马里：情报来源称与阿联酋有关的无人机袭击了NISA直升机 - Sunatimes.com",
+            "originalTitle": "Somalia: Intelligence sources allege UAE-linked drone attack on NISA helicopter - Sunatimes.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0Z0QlBTVDIyNFoxQ0xxUHg2YmtmUTdxU0otVHRKQmFRSURucWFwZWprS1U3eUgzVlJhS3pPeEpBd2RKRDJQanM0MjNNMjJSbXYwYjIxdHBnbGdQOHRhaWFITm00TTR2RTVqT2VwMHBRMVh4cTRXQ2xhNG8wYXYxeHNSYnR5OXQtTTVDWHpvajFzdmpRLWUydmE1Qm5CUWJ2akRXUDZzd3pWUjRwUVVWdFlLMnY?oc=5",
+            "source": "Sunatimes.com",
+            "sources": [
+              "Sunatimes.com"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-12T03:25:50.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋医生警告称，不停地刷屏可能会使人们更难专注于日常任务——《海湾时报》",
+            "originalTitle": "UAE doctors warn constant scrolling could make everyday tasks harder to focus on - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-doctors-warn-scrolling-tasks-harder-concentration",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Gitex 2026吸引了创纪录的人群；迪拜酋长宣布明年将举办2场全球科技展会",
+            "originalTitle": "Gitex 2026 draws record crowds; Dubai Ruler announces 2 new global tech shows next year",
+            "url": "https://www.khaleejtimes.com/uae/gitex-2026-record-crowds-dubai-ruler-2-new-tech-shows-next-year",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-11T14:04:02.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "世界杯、伊朗战争和《GTA 6》：2026年阿联酋人最常搜索的是什么？——《海湾新闻》",
+            "originalTitle": "World Cup, Iran war and GTA 6: What did the UAE search for most in 2026? - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2l3czR0eEVIMXBBOGxocW14Q1d6dFlYdHdaWWRjNHNBX3pZWkJrUTdZaVR6QjRQNzRHVGNoZG04azRSRTk3aXp1SVFBYkZzZzNvWHdyMlhzVHdyMmwxSTQ0OERnSno2a0ZKcWlwUHdNOWRRNHZjUHlVMnQyQ0lGOGxUX1c0R1poMVNRSElmS3RNSVVVdm1pWXM2Y2txbmQ4MUJkT0RDTWlnUdIBugFBVV95cUxPdVlybkxmaU1CVGxQMWUyWkVjZ1Q0UzZnelhrRkpselpJY3o1b2pRSE9OQUIzZlJEOThqZ3Q5MjZQWnR0TmpCWjU2cE9TZkRuSzFFWWJFelBPN2FfU1RPYUpfMDFwS25BQVhHYlA3N0tsTnpHeVdlTE5WWHRCWXlkcHhZQTZfRHkwQUZubkZmbWNyN0NvZ19Tb3BjckJEQ1gycWNVQ2I5Z1RXUTIyT0xSTER1enlzUmd2YlE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋宣布针对现金支付的新增值税规定 - Bloom Pakistan",
+            "originalTitle": "UAE Announces New VAT Rules for Cash Payments - Bloom Pakistan",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQUFCeFUzNUVnRllTSUhMX2p0SnlUcUZaTko5VTJ3QlN4V1k1ZEx5bkJyMWZ1OVhfbnJaYTVXNWdpTnBwb2pqSVI2NmVVejJteUlFN0dEZFBsVnpzYzNYUGV2MlN6b0JSaGlSc2cxZF92ME12bGF6SzBNMlI?oc=5",
+            "source": "Bloom Pakistan",
+            "sources": [
+              "Bloom Pakistan"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-12T05:28:20.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿布扎比媒体办公室称，阿布扎比沙赫油田大火系无人机袭击所致 - EnergyNow.com",
+            "originalTitle": "Fire at Abu Dhabi Shah Oil Field Caused by Drone Attack, Abu Dhabi Media Office Says - EnergyNow.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkN3QXgtckxxR2tTMG44TXZ5OGhRLWZRcEIxc3pVY0ZPemxSV0xJN3BiR1NXYTRvVTV4U2g4azlVVU1zOC1CS3Z1cTFTX0lsbHJzQjJtbnB4TklfSWQ5Wmg3TUtFS092RmJ1NjZ4d2RNc3RnSmphNzFRNWZxLUdaR1BvQWFZbjZfbU9DcUd6TkE2SUxULUtMTGJiaFlpNmo4YkJCbjREUV9fZl9lMXdFeTFzZVI?oc=5",
+            "source": "EnergyNow.com",
+            "sources": [
+              "EnergyNow.com"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-11T23:06:21.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "一名穆斯林男子因在迪拜街头做礼拜而遭到袭击？了解真相。| - FactCrescendo",
+            "originalTitle": "Muslim man was attacked for offering namaz on the street in Dubai? Know the truth. | - FactCrescendo",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkFuV3hoVUY2LVV2ck5ZXy1OTjdKdVp3ZlNzb3RscUd0T3hvaWJ3WnZ4ZWg3QXhLSlJwaFlIUG96MDEzWjBkWkhxSVNvS21uSW9PZVFFcUpQWnhtNEF4bnJvbFlMSVRidTNIQTlaRHp3RWFBaGgxM3ZpdHcxMkVDVGJTaE0zZUZHdGZGZ2tRS2VPTGNma2ZNSjZDVUFjdw?oc=5",
+            "source": "FactCrescendo",
+            "sources": [
+              "FactCrescendo"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-11T17:41:04.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "爆红的“67”梗在阿联酋2026年Google搜索趋势中超越iPhone 18 Pro Max | 《海湾时报》- 报纸 - Magzter",
+            "originalTitle": "Viral ‘67’ meme beats iPhone 18 Pro Max in UAE’s 2026 Google search trends | Khaleej Times - newspaper - Magzter",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnYyRERVcFoxTllnak1xYzBUTk9zQVJTV2RjVWZzVlZGcmdGUHBLV0x0YmpHbjNvZmdfWW8yZk5BNXUtQnhkTklfdUxSYlhRYlphR2t0RHc4eW1OaGNOR3Q0MmR3ZFAtWk9iRVJMNF9zbGZ1aDJlajVoaDhrOXBsYW11SjV3R0dXMkxhalc0cVRKaEFzMzBxdGVyOVlPZmJ2MTFrUVItdVFVQ0o1Vng2NjhwZERMMFNCMEtlWWNnQmJkTkkwd1E?oc=5",
+            "source": "Magzter",
+            "sources": [
+              "Magzter"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-12-11T05:59:20.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "舒伯曼·吉尔在阿布扎比大奖赛上与巴西足球传奇人物内马尔、罗纳尔多见面，并在Instagram上获得特别点名——NDTV Profit",
+            "originalTitle": "Shubman Gill Meets Brazilian Football Legends Neymar, Ronaldo At Abu Dhabi GP, Gets Special Instagram Shoutout - NDTV Profit",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUVqaFBLWTdGV3FOTXBOT1BTZV9lR2xOd1d1QkhaWkdSNXRRb0NwNElNYXllbUltdlRlYXdBU3JNSUNZZTRreGYta2FXN2YwY1VPWWVjT1FMcFNYNVpDMFhzMmw4bnJRc0pLRUprMFFfRHJ1bjFrU1EyellKU2hNZTR3R3VGcklqQVdJaXlSQ3hWZ3pCcHFTRU1uSFR0bU9odGJDU0V4NTY5bUZ3a3lramI5QlJLYURGdGRad3ZCUTBQYkxSZmdUYnJQUndSOWw2QWloTlAtQVE2SG4xekhXZzVHVl92dw?oc=5",
+            "source": "NDTV Profit",
+            "sources": [
+              "NDTV Profit"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-12-10T15:58:02.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋修订税收程序法 - ARN新闻中心",
+            "originalTitle": "UAE amends law on tax procedures - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUhQalBTempXaFh2cERUM3hZUVBFU01mMWE3NWlDMHNJV2tLU19xMHNnaWlkYjBGWlI4TFNvTWVwN3dDRS1NLUZqS2hNSUxCUngtbGsyZHByckRnRXpKVFpLZzIxVkJUUmtCUkVRZmpJb2loV1pKem9vNGlzcTk3YWxoVWpuQQ?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-11T11:09:55.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋-阿曼铁路网宣布已完成60% - ARN新闻中心",
+            "originalTitle": "UAE-Oman railway network announces 60% completion - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUG9GSGJZaXhSWjN4ckRHZ1lKSTZyLWhzLWlka2FRbm5vTGdVMUptUVR1R3FIaDBWTTM0Y2sxa1ZoUHVxaU0ydGh6R2F6cXJsaEhBSW45dFhEMjRqdGh5WGRJX1BwalBCUWt4SEwyVGhodTlzVk1HRzQyOGNjSTlLRl9OaFRGY1J6OF9lRVhsVGY?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-11T03:43:46.000Z"
+          }
+        ],
+        "china": []
       }
     }
   }
