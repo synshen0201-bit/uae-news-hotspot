@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:20:19.998Z",
+  "updatedAt": "2026-12-13T00:23:21.635Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -62103,6 +62103,766 @@
           }
         ],
         "china": []
+      }
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "updatedAt": "2026-12-13T00:23:21.635Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE launches programme to develop Emirati cybersecurity talent - ARN News Centre",
+            "originalTitle": "UAE launches programme to develop Emirati cybersecurity talent - ARN News Centre",
+            "url": "https://c.newsnow.co.uk/A/1332206208?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News",
+              "ARN News Centre"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-12T17:31:15.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
+            "originalTitle": "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
+            "url": "https://www.arabnews.com/middle-east/irans-khamenei-rejects-calls-to-act-as-top-shiite-muslim-authority-3016256",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-12T22:23:12.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "UAE launches initiative to prepare young Emiratis for careers in cybersecurity",
+            "originalTitle": "UAE launches initiative to prepare young Emiratis for careers in cybersecurity",
+            "url": "https://www.khaleejtimes.com/uae/uae-initiative-young-emiratis-careers-cybersecurity",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T18:45:46.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "UAE Lottery announces latest Lucky Day Draw results, one player wins Dh100,000",
+            "originalTitle": "UAE Lottery announces latest Lucky Day Draw results, one player wins Dh100,000",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-results-december-12-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-12T17:54:18.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Abu Dhabi Knight Riders scrape into ILT20 playoffs after one-wicket thriller against Vipers",
+            "originalTitle": "Abu Dhabi Knight Riders scrape into ILT20 playoffs after one-wicket thriller against Vipers",
+            "url": "https://www.arabnews.com/cricket/abu-dhabi-knight-riders-scrape-into-ilt20-playoffs-after-one-wicket-thriller-against-vipers-3016244",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-12T20:18:53.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Amazon executive says UAE data centre investments will continue despite regional conflict",
+            "originalTitle": "Amazon executive says UAE data centre investments will continue despite regional conflict",
+            "url": "https://www.khaleejtimes.com/uae/amazon-executive-uae-data-centre-regional-conflict",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-12T15:11:49.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Dh30m UAE Lottery: One winner takes home Dh100,000",
+            "originalTitle": "Dh30m UAE Lottery: One winner takes home Dh100,000",
+            "url": "https://c.newsnow.co.uk/A/1332207076?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-12T17:51:36.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Abu Dhabi Police issue safety rules for Liwa Festival",
+            "originalTitle": "Abu Dhabi Police issue safety rules for Liwa Festival",
+            "url": "https://c.newsnow.co.uk/A/1332197201?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-12T14:08:09.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Dh30m UAE Lottery: Did you make it to winners' list?",
+            "originalTitle": "Dh30m UAE Lottery: Did you make it to winners' list?",
+            "url": "https://c.newsnow.co.uk/A/1332206671?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-12T17:41:24.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE weather tomorrow: Partly cloudy conditions; Abu Dhabi temperatures to dip to 14°C",
+            "originalTitle": "UAE weather tomorrow: Partly cloudy conditions; Abu Dhabi temperatures to dip to 14°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-13-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-12T13:50:19.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
+            "originalTitle": "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
+            "url": "https://www.arabnews.com/middle-east/irans-khamenei-rejects-calls-to-act-as-top-shiite-muslim-authority-3016256",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-12T22:23:12.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE Lottery announces latest Lucky Day Draw results, one player wins Dh100,000",
+            "originalTitle": "UAE Lottery announces latest Lucky Day Draw results, one player wins Dh100,000",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-results-december-12-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-12T17:54:18.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Abu Dhabi Knight Riders scrape into ILT20 playoffs after one-wicket thriller against Vipers",
+            "originalTitle": "Abu Dhabi Knight Riders scrape into ILT20 playoffs after one-wicket thriller against Vipers",
+            "url": "https://www.arabnews.com/cricket/abu-dhabi-knight-riders-scrape-into-ilt20-playoffs-after-one-wicket-thriller-against-vipers-3016244",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-12T20:18:53.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Dh30m UAE Lottery: One winner takes home Dh100,000",
+            "originalTitle": "Dh30m UAE Lottery: One winner takes home Dh100,000",
+            "url": "https://c.newsnow.co.uk/A/1332207076?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-12T17:51:36.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Abu Dhabi Police issue safety rules for Liwa Festival",
+            "originalTitle": "Abu Dhabi Police issue safety rules for Liwa Festival",
+            "url": "https://c.newsnow.co.uk/A/1332197201?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-12T14:08:09.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Dh30m UAE Lottery: Did you make it to winners' list?",
+            "originalTitle": "Dh30m UAE Lottery: Did you make it to winners' list?",
+            "url": "https://c.newsnow.co.uk/A/1332206671?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-12T17:41:24.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "UAE weather tomorrow: Partly cloudy conditions; Abu Dhabi temperatures to dip to 14°C",
+            "originalTitle": "UAE weather tomorrow: Partly cloudy conditions; Abu Dhabi temperatures to dip to 14°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-13-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-12T13:50:19.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE skies set for Geminid meteor shower on Sunday night",
+            "originalTitle": "UAE skies set for Geminid meteor shower on Sunday night",
+            "url": "https://c.newsnow.co.uk/A/1332205120?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-12T17:10:48.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Dubai Basketball secure 11th EuroLeague win",
+            "originalTitle": "Dubai Basketball secure 11th EuroLeague win",
+            "url": "https://www.arabnews.com/sport/dubai-basketball-secure-11th-euroleague-win-3016209",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-12T17:02:22.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Dubai's JVT villas to get paid parking from December 15; one free permit per villa",
+            "originalTitle": "Dubai's JVT villas to get paid parking from December 15; one free permit per villa",
+            "url": "https://www.khaleejtimes.com/uae/dubai-jvt-villas-paid-parking-dec-15-free-permit-villa",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-12T11:59:33.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "FM, UAE counterpart discuss bilateral ties, regional de-escalation efforts - The Jordan News Agency - وكالة الانباء الاردنية",
+            "originalTitle": "FM, UAE counterpart discuss bilateral ties, regional de-escalation efforts - The Jordan News Agency - وكالة الانباء الاردنية",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNckN4TGh3cmJ0SjJ2eklHRTRjaFFEV3hWQWp3WmZ5RFFWMjB1RFNoUHVVLWY1WUMzUW5JTWtiZWNSWmtIZkYzbFZuc204TVF2OUV1bHJ6YmZqUS1PTEJNalplZ3JOS0hTT2xualVkc2laLUVSdHJmV0NBVHpVT0stb1p6ckFQU3dnT1JDeFBJUFFnV0Y2cmljYUhPU2dUUDVCQTRZ?oc=5",
+            "source": "وكالة الانباء الاردنية",
+            "sources": [
+              "وكالة الانباء الاردنية",
+              "Mena FN"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-12T17:41:46.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Six moments that reflect UAE diplomacy at G20 - The National",
+            "originalTitle": "Six moments that reflect UAE diplomacy at G20 - The National",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFvaG1KdzV1cUkzOGVyN3NrajRkWGdlX3Jkb1pSNFA0T0p0OFR6OTViLWdTTmhFLXp2WktLZURKdHBveDQya1duelAyZjJhdGc5Q2RraUlyYVpWcnE1dG5LN200c200RlVVaW5yUFhDRG5sT0lEdkpUOWtjN29yeWFKX1AxVkVQbkRPVTNZbmQ1QWdmaW9ab1pR?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-12T08:25:52.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Sheikh Khaled bin Mohamed to lead UAE delegation at G20 Summit in Miami - The National",
+            "originalTitle": "Sheikh Khaled bin Mohamed to lead UAE delegation at G20 Summit in Miami - The National",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVThzcHFmWE5VT3ZkOVFQMkdQWTBCdTM4LVpSdGkyU2gxSDN1dXp3aGpuNWFJWFo4Y1hZN1JPNWYzZFNzdnNTVUpfeUlFVXE1ZHlIV19EUEV1UXBWWW1ibVBPMzJBcVlUUTVYUnFqWXk5NDlhMXlORXFiS01idGQ2R0hKWUIxN1oxc29lS0VaNTZtdl9IU0ZPQVQtYTAyV2ZidFdQeXJ2Z1F5dDhnQWZPbUxyaGwyRUcxSmNpTzNnTl9Mdw?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-11T15:25:07.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Jordanian and UAE Foreign Ministers Discuss Bilateral Ties and Regional Developments",
+            "originalTitle": "Jordanian and UAE Foreign Ministers Discuss Bilateral Ties and Regional Developments",
+            "url": "https://c.newsnow.co.uk/A/1332210096?-15565:1965",
+            "source": "Jordan News",
+            "sources": [
+              "Jordan News"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-12T19:03:44.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Abu Dhabi Crown Prince to head UAE delegation at G20 summit - Khaleej Times",
+            "originalTitle": "Abu Dhabi Crown Prince to head UAE delegation at G20 summit - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlQwellMZGI2Z0tsMGF5cGNvRXJyRnlieTVLNHVrX3h1RnJYWVRJTTZ1Z2RGb245ZktxRkY1eTNLV21OQjNOcTZQUU1vQ3FUOHlsZ1FZX3J2ZFFDRHM3UTFNeVRqNmtVUXJtVkRGYnlHSXZMbW14REdhWGFMajlrbkZhbHlSR3Q2NUcxb25XQdIBlwFBVV95cUxPNzdSbHhBTl9LcGkxNGVVNTFXR2I0bkJteTBBMUJNSVpjUHpvTFpSOUxROUVCUFcxY01IY09RQzlJMmh4NjZ0Y2w2bUd0Q3hFUUk2RG1adXptdEFmTW9ab1NJUTI1VjZYN1lFakN3UzlWOFRtNm9KSmhjMEJPVUF0cTJxQjB2UnhxbkRQUGpWeE5RTF9CR0VB?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T13:09:45.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Sheikh Abdullah congratulates Israel’s new foreign minister, invites him to UAE - Gulf News",
+            "originalTitle": "Sheikh Abdullah congratulates Israel’s new foreign minister, invites him to UAE - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazB5WU1OME9Ja1B6Zk9TNV80WDJ0WWc4SGdOaDBKM3JHLTRpZ3Jxd2pVRkVnaXB0d2tjeFZIYWlTOHlrUnZrZU1sSkYweGd4eDllRFotMjhXQ0FIVXhzSm5FbU5JWk02cEJMRGdsRzZYbXpyc3RuanJEM1lzZHFQdjlxc3VKTGJRM2JkNjQzQ3VoMjlBSFZJc2tob25MXzktVjdpb3BuRjdyTDE0bTcxeXkzb3FmMkVKRnN0MV9yOTJ2cWfSAdYBQVVfeXFMTS1XYWp2ZkR1a0NnUlhkdkdIejlqLVhSczd2MzBuTDUyZHlZU3hDRFBrLV9QbWt0LTM5ZTRsSGRsQU1DY2M4c1dsZW45MW1sQW42b09OQ2hKOGhXdzNKMjU2NHp4MEJYTDRJYldidVg3dlZCaWxrTjYzbEN1TFZBWlE1SWZIQjdmVWcwLXNXUE9NeGtiNDU0c3lYQml1VENTMnR5MnZoZGk2eHMyaHRJRzNnX0FFeWlzenZ5YUxxaVlWM19SdHE4bGRLd0lFR3NkXzM2eVdxQQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T10:45:41.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "UAE-Russia non-oil trade surges 80% to $20.4 billion as ties mark 55 years - Gulf News",
+            "originalTitle": "UAE-Russia non-oil trade surges 80% to $20.4 billion as ties mark 55 years - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzBzaE9zVVUzMHd2SVNWaEZBeW5iV3N2aGp5dVhGUXJJRFcwMXRIaWxxNDJqRW9UR2RkTU0wbkVrV1JkOGdvVldSMGxfNHZCXzdfdFVCaDVKaWs4bzBfYXdNNVdJd1Q2dWZvSHRTS1otSTlHcFhfYmk1RDJVbXhXWHcyb1hlRDRsSjFVNWpDTFFsUnpvN015cHRXTzlyVzVCT0lvVXo2MWk3RjdTcDdtaTRiRDBFa2VNVDZpbDk3R0tNTkZvdTlv0gHaAUFVX3lxTE5yVVlOTUs3bG4yQ09OcGxwY3dPSDlrbjdRdDNwRDNwaEVFVnA0OGJwdHVKdUVseGQyNVFPMzYxSFZTai1ONFBlTzFiRWNlU0diSm1Zb2FYTG9zZ2NyZHZfc2lmMmhfSmlNT0Z2eFNZVVZaS2xraDcxQU1qdXd2dmNlbzJUNWdqRE0ybWp5RjJFVV9lNk55RU1RbHZJM0EtVjBuUFNDejNMV0RReW12ekYwSGJTMHpnWThsd0tzYnVjbTRDX3hnQUYxOVBfTUtjNVJDYUJjLXBXdHlR?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T10:13:12.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE and Guinea strengthen bilateral relations and cooperation - Sharjah24",
+            "originalTitle": "UAE and Guinea strengthen bilateral relations and cooperation - Sharjah24",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yMmdZUXREMUZzOUVEc2ZNYnRBT1ktZHFwbFRzT1JHcFVJdTRRMmV2LUFKYWxibXpidGh2aG1rUml3a3YwbjBXRVJmNERJU0ZBS21ZQ0ljOHNhT2tyQlE?oc=5",
+            "source": "Sharjah24",
+            "sources": [
+              "Sharjah24"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-12T14:40:23.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "On behalf of the UAE President.. Crown Prince of Abu Dhabi to lead UAE delegation at G20 Summit in US - مكتب أبوظبي الإعلامي",
+            "originalTitle": "On behalf of the UAE President.. Crown Prince of Abu Dhabi to lead UAE delegation at G20 Summit in US - مكتب أبوظبي الإعلامي",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUWRrcE1uVVNKNmNMZm8tZ2dOdG91M05MR1ViTlVOckQ0Tm1rODVlMjJ4YURYS3BXbmszUTU1UkV5bGxyZ2FMVjJHWk5RcklWZGx6bnltQ3RQbllyMUxwQ2N1REkwQnhHUVdvQ1kyMnRZamVYVWVETGhGb2lUeGZxSW8waWpaQ0wzQjkyX3ZPcENOMVNiN0ZsdHRDYUpnTGUzU0YydXBReFd2N0cxY01GZ3FqdUhLQ1hHSHVITUtSSm1QbWVWbGhKaS1KblJ0OHlxaUtYOHRtRFdmTUxLUGlOei1nNHkxUFFTTmc?oc=5",
+            "source": "مكتب أبوظبي الإعلامي",
+            "sources": [
+              "مكتب أبوظبي الإعلامي",
+              "Emirates 24|7"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-12T00:20:56.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit - Al-Monitor",
+            "originalTitle": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit - Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3JKMHg5RUtfN1I4Z084c2NJNWRLcjlFQVRER2szdzB4aFowTG9JeDZiUGpWVmUtbkJhMDZzdTdiQUNPQ1MwYkc4SzU4QXYzbEVramNIUlZlZUNlak9TSHNvQm5qb0tLUjl6U2VHbl9jQkRHUUZsUlRnNDRvaWZIN3phQWlCMWdUTGZ2a200dm91d1NKNGkxaU1aVGVCenF3M1pFejktM1BtNUhJNTZub0R2bDBnX2wzdmpF?oc=5",
+            "source": "Al-Monitor",
+            "sources": [
+              "Al-Monitor"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-11T16:42:57.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE-Saudi flights: Some airlines resume services as cancellations continue",
+            "originalTitle": "UAE-Saudi flights: Some airlines resume services as cancellations continue",
+            "url": "https://www.khaleejtimes.com/world/mena/uae-saudi-flights-some-airlines-resume-services-as-cancellations-continue",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Nestlé primed for multi-million Dubai investment manufacturing chocolate",
+            "originalTitle": "Nestlé primed for multi-million Dubai investment manufacturing chocolate",
+            "url": "https://c.newsnow.co.uk/A/1332210985?-15565:1965",
+            "source": "Confectionery Production",
+            "sources": [
+              "Confectionery Production"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-12T19:25:44.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Abu Dhabi wants Wall Street to bring more than just money",
+            "originalTitle": "Abu Dhabi wants Wall Street to bring more than just money",
+            "url": "https://c.newsnow.co.uk/A/1332194491?-15565:1965",
+            "source": "The Economic Times",
+            "sources": [
+              "The Economic Times"
+            ],
+            "heatScore": 55,
+            "publishedAt": "2026-12-12T13:04:27.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE launches programme to develop Emirati cybersecurity talent - ARN News Centre",
+            "originalTitle": "UAE launches programme to develop Emirati cybersecurity talent - ARN News Centre",
+            "url": "https://c.newsnow.co.uk/A/1332206208?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News",
+              "ARN News Centre"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-12T17:31:15.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE launches initiative to prepare young Emiratis for careers in cybersecurity",
+            "originalTitle": "UAE launches initiative to prepare young Emiratis for careers in cybersecurity",
+            "url": "https://www.khaleejtimes.com/uae/uae-initiative-young-emiratis-careers-cybersecurity",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-12T18:45:46.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Amazon executive says UAE data centre investments will continue despite regional conflict",
+            "originalTitle": "Amazon executive says UAE data centre investments will continue despite regional conflict",
+            "url": "https://www.khaleejtimes.com/uae/amazon-executive-uae-data-centre-regional-conflict",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-12T15:11:49.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "UAE Cyber Council, Q Mobility team up on smart mobility",
+            "originalTitle": "UAE Cyber Council, Q Mobility team up on smart mobility",
+            "url": "https://c.newsnow.co.uk/A/1332196345?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-12T13:47:56.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Emirati scientist at Oxford explores if AI can predict cells' behaviour in experiments",
+            "originalTitle": "Emirati scientist at Oxford explores if AI can predict cells' behaviour in experiments",
+            "url": "https://www.khaleejtimes.com/uae/emirati-scientist-oxford-research-ai-predict-cells-behaviour-experiments",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-12T09:37:04.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "UAE Space Agency releases first Arab Satellite 813 imagery, joins Space4Ocean Alliance",
+            "originalTitle": "UAE Space Agency releases first Arab Satellite 813 imagery, joins Space4Ocean Alliance",
+            "url": "https://www.khaleejtimes.com/space/uae-space-agency-arab-satellite-813-imagery-space4ocean-alliance",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T18:31:29.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Classroom on wheels: UAE launches mobile bus to bring AI, robotics lessons to students",
+            "originalTitle": "Classroom on wheels: UAE launches mobile bus to bring AI, robotics lessons to students",
+            "url": "https://www.khaleejtimes.com/uae/uae-launches-bus-ai-robotics-lessons-students",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T17:31:19.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "‘We live another day to dream’: Sikandar Raza on remarkable Sharjah Warriorz turnaround",
+            "originalTitle": "‘We live another day to dream’: Sikandar Raza on remarkable Sharjah Warriorz turnaround",
+            "url": "https://www.arabnews.com/sport/we-live-another-day-to-dream-sikandar-raza-on-remarkable-sharjah-warriorz-turnaround-3016211",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-12T17:02:42.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE residents' update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks - Gulf News",
+            "originalTitle": "UAE residents' update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU1WcFRNQlAyMUpyRTU5S1NoOVJRVkFmV2VaYmdBVWhsMjRUNU5VUWttTXR4UEo4Nmd2Wk82UEhPdUhfd2I2cTRBdTIxQU41OS1CNEdKaVVISFM3UEVmZzk3RG1QZm1KVTNBam9wYjVpZmVXeFNJaEJQNE4wQnhpQkJfbHp4dWQwN01WTjRFQXAyMFdaeDJfSGFJTUZZZzdnV0lLWm9PZ2kwUVJsUEhmWmZnQ1ROMkNyMjFwRzVBUHI?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-12T15:05:34.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Abu Dhabi explores AI drones to spot parking violations",
+            "originalTitle": "Abu Dhabi explores AI drones to spot parking violations",
+            "url": "https://c.newsnow.co.uk/A/1332194171?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-12T12:57:01.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+            "originalTitle": "News: #Egypt consults #Sudan, #US and #UAE over eastern border military buildup as Ethiopia allegations deepen regional concerns Addis Abeba — Egypt has intensified diplomatic consultations with Sudan, the United States and the United Arab Emirates (UAE) over escalating military developments along Sudan’s eastern border, as allegations of Rapid Support Forces (RSF) deployments inside Ethiopia deepen concerns that Sudan’s conflict could spill further into the Horn of Africa. Egyptian Foreign Minister Badr Abdelatty held separate telephone discussions on Thursday with Sudanese Foreign Minister Mohieddin Salem and Massad Boulos, US President Donald Trump’s senior adviser for Arab and African affairs, focusing on developments in Sudan, particularly in Blue Nile State and the reported military buildup along the country’s eastern frontier, according to statements from Egypt’s Foreign Ministry. https://addisstandard.com/?p=61931 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbEtobTY3dWxvdUlzNHE0MC1GMnJiRWI2V2UyX3VWVk1kdXpZU0ZUb013eHhsU0xpaVZHSlJscElrTVh1YWhNeWkwYWR3ek8yNjZOcFhvaTYwQVlyWUpLY3M4YS1JLWVXLVFBcm1TQ0ZjSmlFeFpNQTVOWVh6MzlTU3EyVTJVdDl6OHJweDRBblBuUjZyVXRNSHNGdXlPRWZmWWFrcGRla0FBVF9JQURHRVJ0ckg3VG5qbFlKZS0yQUFoUlR1WVBQNF9XVWlSYlluRGdnSGFzQnI4MzE3Tm1V?oc=5",
+            "source": "Facebook",
+            "sources": [
+              "Facebook",
+              "Addis Standard"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-11T12:34:54.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Giant falcon, crescent moon, fireworks: Liwa Festival opens with over 10,000 drones",
+            "originalTitle": "Giant falcon, crescent moon, fireworks: Liwa Festival opens with over 10,000 drones",
+            "url": "https://www.khaleejtimes.com/uae/liwa-festival-2027-opens-with-over-10000-drones-fireworks-show-tal-moreeb",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-12T04:16:13.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Emirati officers graduate from Sandhurst Royal Military Academy - The National",
+            "originalTitle": "Emirati officers graduate from Sandhurst Royal Military Academy - The National",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcm5CaHhKZEw2aUxKWkxrdEpTbVZuaU1oRkViN0xuck9FSENpcmhjTG9LRU9EYzJQQk1UQVB4VTZnVV9QZ0dNYkNtWlBSMXMwSDNSQUlienRQTGFkcG4wa3NrLTJReHRUYThreWNoN181VmZNNFRjSVBBNk5iMjZSUTRHZm1uWm9CMnkwM3BuS3A1NFNQd2MxZHBfRlZ1RW5xSkgzSTE1V290ZG9JTm9mSG1pbU9FUmJD?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-12T04:08:58.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "UAE residents' update: Saudi-Houthi escalation, Hormuz concerns and Dubai travel rush - Gulf News",
+            "originalTitle": "UAE residents' update: Saudi-Houthi escalation, Hormuz concerns and Dubai travel rush - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlNNblJoRmRBLVkzYWZxQkNfZHV3UGc3SmFaNnYyWlh2TGY5cDY1VE9nWGdHZXFLdFQ2RWNwc3FoUEhjS2xrSDNRd0MtdGNSWnhSYk9Pc29DeEhPUzFBUFhVR3RrVkY1bGk0OWNQRkZ0ZGIwaXpRcEtBUnBmZkJvUmdoUlRfOE9ETTJMdXRQTTRyUXB6NUZKdVBuaWx1emx0SmZCX1lyRkZFUEt3VW0yOUVSTHp5amxxWGhn0gHLAUFVX3lxTE9kQ0FxQXF5N19hM3RSdVkwejBTQ1lrTmhQNFJucEVRVWhMX3pKdlVKelRvUVhPUzBST2JUcVF4Q2FFOUZ5WFY5S3RiUjFuRTh4NHU0ZmlZWUx1eV9mTS05U3M5MmJqWHprYVBvSlBnemMwOWhpVHlLUjBEcFhuSVZkU0ZrOVlQSmZEWjdvOGtUMGEwcWhsQVpBMmE0UWhkTmZyVEhQQi16eTAtNVUzV3lsOXRIT21DcmhpdDFmckd6OFQ3cm5tdFZaSndz?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T15:32:16.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "UAE cadets graduate from Britain’s Royal Military Academy - thenationalnews.com",
+            "originalTitle": "UAE cadets graduate from Britain’s Royal Military Academy - thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHFacG5PLWxJQmFtN19VVzJ1Y0pYZEMxczVEa1RMal8zbHVmWDZGNkZqOTVQdGhqTkRmaVozN3BMT1JRZXlLYTl4TjVVNWxvRGE1V1c1ZkJ6WFkxeFRScGJFamwwZ29TZWFpb2huNG91eDQ1QzN4Xy1KY0EwR3huQk5qaVJ4V0RVTUhtdW9pc0FyejNYOEVjRlZCZzVqMlNwdXlCcTA3dw?oc=5",
+            "source": "thenationalnews.com",
+            "sources": [
+              "thenationalnews.com"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T15:24:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "How UAE's BrahMos and Drone Interest Could Unlock Lucrative Gulf Defence Market for India Amid Western Supply Strain - Defence.in",
+            "originalTitle": "How UAE's BrahMos and Drone Interest Could Unlock Lucrative Gulf Defence Market for India Amid Western Supply Strain - Defence.in",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmVqNi1BVVUtY2lDMXVIWEhwYkR0a2ltNVM2YmxKeFlrc2x1bUFteVJOUzB6aHJsbFZCMHJiUEJSSUFFa1dZLUdUU1Iya1V3ZFFnMi1SUG1JNFBZUzc0TFBJaFJWWE5ZYlNDemI3WmNSUFY3T2lKS3NYMVlOSTdhV3R3RGtGZ2JvTTBOdHVlOTN0Q2pEU21ScHpEcnFjSUcwSEFLUEt0UTRBbmluczBqZ0F0UzI0Y1JncDF1OUxUYlJSOWVjSXkwbTYzaWlXeGx3VnBzVjRnb3Btd2VDTTc5U2pjSQ?oc=5",
+            "source": "Defence.in",
+            "sources": [
+              "Defence.in"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-12T18:48:19.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Mauritania: Thomas Dietrich highlights the flaws in the denial regarding the UAE’s military presence - Maghreb Online",
+            "originalTitle": "Mauritania: Thomas Dietrich highlights the flaws in the denial regarding the UAE’s military presence - Maghreb Online",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVXNDeHNVTGc5RnU4aVlGSFNVbzR3V1paNnRYZzNDR0E4Wm1Sbk95R3BlQ3BNa1ZvZW1Fc01Rdkprd3pnNmFoQUpiUk1fSEdfaGpzZ1JJeWR0OEZNSm5fMmRSRTEybmUtTEpXWTlBR3ZKR2oyeVdHc0pnWk9JX1dMOFhIeEZCc1NodWlJMk52QUlJNHRaeWZ1UC1sLTZoU3ZiTDNpYlhkU194ai1TTldVZEc4WG8zZmk4WW9ieS1scExWcHJiT1E2THcxX25ERHVyNWQ0?oc=5",
+            "source": "Maghreb Online",
+            "sources": [
+              "Maghreb Online"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-12T14:44:10.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "From California to Dubai: YouTuber Michelle Khare's flying ‘Up’ house catches Sheikh Hamdan's eye - Gulf News",
+            "originalTitle": "From California to Dubai: YouTuber Michelle Khare's flying ‘Up’ house catches Sheikh Hamdan's eye - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1FIVnJIVTFSMzgySDVlUldLcS1pdjFDWGVRUDQ3MlZ3WjUxUlNkczZ6SG1NdnUzQ0J5eU1xUWd2NndkSkJDVVpHVF9QcjNBdjZGMkV5S21qLWZwSFl0c2s3RGJyaUxCaHVvNHBhdUZWQ1hvZjV0Y3hrQlVhaXhJakh2NHRtWDUwREp4RHBnbEw2cWg4LVcwem1WejVMRDBUMDhrTlJNdWVabzc2UDRuSG9LclhLaFpVbmhwcm8yeEZfUFRVVTBsbtIB2AFBVV95cUxPSGN1WWVNdUQ4MlZ6SWx2NGZwOGVtM0RMY2JPSlEtQkZ4aEdWV18yaTRKN2JXVjZJNFNReHhWWVNMazM4MzdpT1dubG92cnpNS00tZ3FBRkJhb1Z6Z0RDR1UtaWJLZDFOTVAwQjVJb1FoS2ZfTHJ4R2xVT2dLOHJfOGQyY3VMTWsyZEt2cUd0MXlvLWp6QU5TS0FUV2piZEthQjkySE40cm1EaVRYNmkwQzJSSkp5Mmg4dHRlZ3RBeV9FOUUwWFJHTFkyeVdZRXJlakRqTW90WkM?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-12T10:07:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE Google searches 2026: Top 70 trending searches of the year revealed - Arabian Business",
+            "originalTitle": "UAE Google searches 2026: Top 70 trending searches of the year revealed - Arabian Business",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlZTR3pvRi1aNXJKSmdWTTRmeXFNVnVaU0pCaFB0MHVOeTFOMUhxTWxtVzZiSVhnYm5PVnllUUZPTUdGUzk5UExTRVozcnc2RkxTcTBFY2tDbHFGRmlwU0pXcHd3UjBMdnJuMHdkRnRtakxrdEhKRnhmZjlVQ1R5cU8wQXpzbnZBcUdweUZJLVUzS0dWS2xJNDhCa29EWEIzT3R5VWNWam1xWWpPV3c?oc=5",
+            "source": "Arabian Business",
+            "sources": [
+              "Arabian Business"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-12T21:31:42.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+            "originalTitle": "News: #Egypt consults #Sudan, #US and #UAE over eastern border military buildup as Ethiopia allegations deepen regional concerns Addis Abeba — Egypt has intensified diplomatic consultations with Sudan, the United States and the United Arab Emirates (UAE) over escalating military developments along Sudan’s eastern border, as allegations of Rapid Support Forces (RSF) deployments inside Ethiopia deepen concerns that Sudan’s conflict could spill further into the Horn of Africa. Egyptian Foreign Minister Badr Abdelatty held separate telephone discussions on Thursday with Sudanese Foreign Minister Mohieddin Salem and Massad Boulos, US President Donald Trump’s senior adviser for Arab and African affairs, focusing on developments in Sudan, particularly in Blue Nile State and the reported military buildup along the country’s eastern frontier, according to statements from Egypt’s Foreign Ministry. https://addisstandard.com/?p=61931 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbEtobTY3dWxvdUlzNHE0MC1GMnJiRWI2V2UyX3VWVk1kdXpZU0ZUb013eHhsU0xpaVZHSlJscElrTVh1YWhNeWkwYWR3ek8yNjZOcFhvaTYwQVlyWUpLY3M4YS1JLWVXLVFBcm1TQ0ZjSmlFeFpNQTVOWVh6MzlTU3EyVTJVdDl6OHJweDRBblBuUjZyVXRNSHNGdXlPRWZmWWFrcGRla0FBVF9JQURHRVJ0ckg3VG5qbFlKZS0yQUFoUlR1WVBQNF9XVWlSYlluRGdnSGFzQnI4MzE3Tm1V?oc=5",
+            "source": "Facebook",
+            "sources": [
+              "Facebook",
+              "Addis Standard"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-11T12:34:54.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "World Cup, Iran war and GTA 6: What did the UAE search for most in 2026? - Gulf News",
+            "originalTitle": "World Cup, Iran war and GTA 6: What did the UAE search for most in 2026? - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2l3czR0eEVIMXBBOGxocW14Q1d6dFlYdHdaWWRjNHNBX3pZWkJrUTdZaVR6QjRQNzRHVGNoZG04azRSRTk3aXp1SVFBYkZzZzNvWHdyMlhzVHdyMmwxSTQ0OERnSno2a0ZKcWlwUHdNOWRRNHZjUHlVMnQyQ0lGOGxUX1c0R1poMVNRSElmS3RNSVVVdm1pWXM2Y2txbmQ4MUJkT0RDTWlnUdIBugFBVV95cUxPdVlybkxmaU1CVGxQMWUyWkVjZ1Q0UzZnelhrRkpselpJY3o1b2pRSE9OQUIzZlJEOThqZ3Q5MjZQWnR0TmpCWjU2cE9TZkRuSzFFWWJFelBPN2FfU1RPYUpfMDFwS25BQVhHYlA3N0tsTnpHeVdlTE5WWHRCWXlkcHhZQTZfRHkwQUZubkZmbWNyN0NvZ19Tb3BjckJEQ1gycWNVQ2I5Z1RXUTIyT0xSTER1enlzUmd2YlE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Dubai officer stops highway traffic to rescue stranded woman - Gulf News",
+            "originalTitle": "Dubai officer stops highway traffic to rescue stranded woman - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlBIOUJ0RTBEeTQ5dzRLWXVmOWYwY0F4dnZQcDd1YU1ZVnJUYmxIenNOT2NSUVB4LVNzWDBLN0lYWkMwR2VSYmlFT3pRQkxVdnVrNUtrWGNHNHZ5WVZ1LW9ESnhxdFZZYTJQeVQ3NGFkZ3pvTHpJVmlNTGFrRHZ3V214VDZlTTl1TkJobzZmSWJpYV9mcjh4MFFLOWpZM0FSRXdkOXN30gG4AUFVX3lxTE9VSnZ0cnlVVGlKTl9vaER0QkhqUG1ZSWlMckg5c1dSVEE1alUtY1hUdmtnNFVraVNWTmd2UVlNcG1hLXdBM2J5M21fTkFvNjFwSzFudFpNbDdxVzRlYWpnTjZVSnB6NWZabFpkZGV0U3FtZEt2V3FXRUJTX2JPSkhfZFFiaXlzVUZZb19TS1JYd3BWNVo4LXlMdlVYRlhrUDd4MFZ1bk52QmZ3UHBpdUxpd3ZEVkhnZUs?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-12T05:44:26.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "UAE doctors warn constant scrolling could make everyday tasks harder to focus on - Khaleej Times",
+            "originalTitle": "UAE doctors warn constant scrolling could make everyday tasks harder to focus on - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-doctors-warn-scrolling-tasks-harder-concentration",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-12T02:00:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Lance Stroll’s Girlfriend Yael Shelbia Stuns in a White Tank Top in Abu Dhabi Photos - MotorBiscuit",
+            "originalTitle": "Lance Stroll’s Girlfriend Yael Shelbia Stuns in a White Tank Top in Abu Dhabi Photos - MotorBiscuit",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVC1ybXQwNHJSZFAzZGo0Qm80NXdKbmNSaklseVZYbXhjTU1XdnFVaEVBcEhmcHJwcVFkVVFjdXk2U0hLUndrMHVMbXJydWg5ck1RV2FvbWtGMGc5X2dxM2thZ195VGFyeFVlNFdPVFpTUTU0NnR0WElFUXNTNWNMMF9yZXBvODV6LUwtdEVPUEZHS09RRjBmOENENFpSaG9hVkxFQ1pWM1VtenFhS0tuQkNTNA?oc=5",
+            "source": "MotorBiscuit",
+            "sources": [
+              "MotorBiscuit"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-12T21:17:54.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Israeli Model Yael Shelbia Posts 14 Abu Dhabi Grand Prix Race-Day Photos on Instagram - Wisevoter",
+            "originalTitle": "Israeli Model Yael Shelbia Posts 14 Abu Dhabi Grand Prix Race-Day Photos on Instagram - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNURQOVdpODdNLURNYkVKa1d4cWRHb1Q3a3ptanBuLXJGME1UUV9oeUFZVjdIVnFxaF9OWVZ6NkFwUTZLRUszNERtWlZWTGl5WHZtSzNaUlFSMTJ3eGhKbjJ5Nl9mSkVmZUp1NDZSUUE2NXZRcDZwamlqZE1BRjRSM1R2R2hmdw?oc=5",
+            "source": "Wisevoter",
+            "sources": [
+              "Wisevoter"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-12T21:30:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "'They were trying to eat dolphins': UAE fisherman's video of rare killer whales goes viral - Khaleej Times",
+            "originalTitle": "'They were trying to eat dolphins': UAE fisherman's video of rare killer whales goes viral - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFJsbkJjN29DdmxTdHZvd1hDdHRJdzF0anFqTHpXRlBxX3lscllDNklYTHU1MDZpb3NQTThPaDNPandHV09NZzZYdUo2d2VJcER6d0RCeFJ1cUNMUnVWc2hhOGUzVkNBOFg5NmlZOFhqM2YyR1NReDh3UHVPYllHOUJmd2RNck9QNUkzZVZhSUx0bzTSAZsBQVVfeXFMTm5odzdJbmo0NnVrX3FPcUF3M2xtcmxuVTJIR1UtTnptOHlpSDdCblRUbmY1bzZXaW5oWWZYc29fU2Q1WktiVHBNRzgyTGg3Wm5LY29fU2kxZm9SZHI3bEx6ek50eGw0WUxGYk5wMlRENWFhTFk4dmR0NlhwWUpOVGhJYlpQa1NKWkpHdmpSWDJTdDBuMzczbWRXTW8?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-11T11:05:10.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention | Trending - Hindustan Times",
+            "originalTitle": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention | Trending - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZ0pkaXpkaXJDekl0bHBoRWUxUkpxdlpYc2N5Wm1pNXI2YWFxQXZidTdPd0FYbzFYNE1PTDFzRV9ESDJfUUNaaDVaR3RubEdBR0ZRWHZXUXJGOGdZR3ZUY1JhbGZKSExHVFM0OUNXV1N1cV9MTHdCb3llREdpQzhNdGhZcDdIU1o2TzlCMl9BNTM0U1EyTHRWOWFJODZDZVpoN2czMlBGQ2pIbjV3TWZpZ2xXbjQyVzdxUVB6U0h6OHZJb3VIUU1WeVMzZGNlT0dzMVdHTEk5enBDWm1ac3FFWmMyUmRQOWF1bkRWOWVxcFY4LUdqYWtDU090bkJRNGdyYVNiRTFBUjA3dzRu0gGSAkFVX3lxTFBJb0hEdHctOFlYdFJmSk9kZUlOejNZdHVxekRyZkF0dm9vZW01U2o1TFRwVGJBNmhWSXJzZHBBMDRYYTk5SHA3VXBJM0Y3dzN4a21nTGNFbG5IZHJVMUdJMEZTV2U4RDBvc19yeGx6emFBRkhrc0JBZEF3djBUYzFHMjBua3pTWjZzRWh6QWg0Rm9SZmhOMHNKelJMSGFlOHp4ZGxSZWUyMFI2bFF5RWZuTW5YeE03QXNlUW42d29LUVRxVHZnUkpkd0Z4a3ZmQzhqNllydnBEZFFkNjZQaHV6WksyT0p1QmlIeWlPdkwtaFpNWnI0cU9mcWdHdFdWUkRyWVZpRVB3ZFdYaTdKbFFQdUE?oc=5",
+            "source": "Hindustan Times",
+            "sources": [
+              "Hindustan Times"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-12T13:52:15.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "هواوي Pura X Max يصل الإمارات: الطلب المسبق 23 ديسمبر - عالم التقنية",
+            "originalTitle": "هواوي Pura X Max يصل الإمارات: الطلب المسبق 23 ديسمبر - عالم التقنية",
+            "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxObDVqeTVyVlR3bTVLZ2dHMkRqOE9ibXg3TTVJbWdUTmdlLWhOV3VkTFlJc3FMcFphekVPWXc5Q2dYOUdvaTgxVkNXUmFrMnRfMzF1bC0ycHU4Z1FTMm9lUXhpWG81WVI4cTczUXZFZno5X1Z6VDdlamU0M1JGTmNOb1Nxc1U3VGhFWkdvUXBZWVMzRU1wdFFJam55NmNJcEo2bDFfNTNWR3EtVDRYZlI3SzZtRXh0QUpRUkxZVXJFOFYtY3lQeEwweWloNWZ5N3VmTUdUZDdXU0VmbXl4blVoQWhKaUFoUUJ2OGpmQ05ZSGl5a1p4S21zMjJyXy1vS1k5LThWQm1rZnY1Mmg5RFVLUWY0M2pERFo4eGVmSnFjRmRFTGhQREx1VERXeTloS2ZrbHd6al96d2MwMjNaRTJ3Qi1WWXhCZUlBOUVzSU5sWlpHSUVVTGZDdXhn?oc=5",
+            "source": "عالم التقنية",
+            "sources": [
+              "عالم التقنية"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-12T12:24:26.000Z"
+          }
+        ]
       }
     }
   }
