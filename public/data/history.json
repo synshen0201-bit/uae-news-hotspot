@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T04:38:32.349Z",
+  "updatedAt": "2026-12-14T21:39:58.529Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -63570,6 +63570,761 @@
             ],
             "heatScore": 42,
             "publishedAt": "2026-12-12T12:24:26.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "updatedAt": "2026-12-14T21:39:58.529Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "据称英国反对阿联酋外交官担任联合国最高职位，并表示将在G20峰会上坚持这一立场——路透社",
+            "originalTitle": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazBJZVFUZ2JSYlZUSG5xU21LcGswVDNubUhOTGt4amdldDl6WnhnTm1hX0l1SnpkTWFpeC0xdi01WWZXckVHQ1FtdTRRTkdhU2x6aW9WejlsMGU2U2laMmdLQjV3aDFFbEZ4bEthMFVlU2lyNjJ4bXVNSTV5ZHNLUHVaVTVkLUZiMXlfRy1GR1pFbGMtTUJDVnBlTnZoREdhalFDU0NDSWJmSnBLMnVoclJR?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "The New Arab",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-14T19:10:21.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋强烈谴责伊朗再次对科威特发动无人机袭击 - 也门在线",
+            "originalTitle": "The UAE strongly condemns renewed Iranian drone attacks on Kuwait - Yemen Online",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1RsbW9EYU9Zc3h6QVM3RFU2a2VhWEFRNDJ6WFFXYUhEeFpzczZyWGlPNW80VGktNEY5U2dKd0hfRi1xMEhLbGExdmZGejg5LUE4WlQ3U3V3Y0gxbHltdFdqWHctUThCV1dZRkRnSnN5elRLWXZkdHpXaTFwSlBnWU1BSlFmNlAxaFduc2d6QnA1NWdxaDItYjB3WU9SN2hSeGJScXNKeU9pZjBXd2NR0gHCAUFVX3lxTE9nQm10S3JKeVNBa0VEWEVrbWd3ZFhoYjk1RlZ4d0xZQ3lUcmcxRjNwTHRuOS0tcHE1NHExRFpxcE5JWkhEN0Fka1V4MldpX2hjd0JhZGtTdzFJRl82MllZdmoxT3BqRHFqUlZrYTJibmJUT2tTWEYxcmZyTDMxdUdHa1dSUFE5MmQzVGxjV3M2bjRQOEoycEpHTkJSckRqMUhwSE4wYlpCSmtfVXdiZkQ3bFE1QXB1S3RneHJoVk5qZFJB?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Yemen Online",
+              "Gulf News",
+              "Emirates 24|7"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-14T15:16:11.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋对针对国家媒体机构的宣传活动提起法律诉讼 - 《海湾新闻》",
+            "originalTitle": "UAE takes legal action against three over campaign targeting national media institution - Gulf News",
+            "url": "https://www.khaleejtimes.com/uae/uae-takes-legal-action-against-3-for-campaign-to-defame-national-media-institution",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Khaleej Times"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-14T10:03:06.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "前阿森纳球星沃尔科特谈迪拜青少年和梅西的请求",
+            "originalTitle": "Former Arsenal star Walcott on Dubai youngsters and Messi's request",
+            "url": "https://www.khaleejtimes.com/sports/football/former-arsenal-star-walcott-on-dubai-youngsters-and-messis-request-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-14T19:57:28.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜的超豪华房地产市场表现出韧性",
+            "originalTitle": "Dubai’s ultra-luxury property market shows resilience",
+            "url": "https://c.newsnow.co.uk/A/1332347640?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-14T20:01:14.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "迪拜警察领导力硕士课程仅有30个名额，却吸引了创纪录的1219名申请者",
+            "originalTitle": "Dubai Police leadership master's attracts record 1,219 applicants for just 30 places",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-masters-record-1219-just-30-places",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-14T17:19:24.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "印度称阿联酋船只在阿曼附近遇袭后有船员失踪",
+            "originalTitle": "India says sailors missing after attack on UAE boat near Oman",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-14T16:42:25.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋就中国发生造成至少62人死亡的致命地震向中国表示哀悼",
+            "originalTitle": "UAE offers condolences to China after deadly earthquake leaves at least 62 dead",
+            "url": "https://www.khaleejtimes.com/uae/uae-condolences-china-deadly-earthquake-over-62-dead",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-14T15:48:30.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "哈立德酋长在G20峰会上：阿联酋推动人工智能和经济增长",
+            "originalTitle": "Sheikh Khaled at G20: UAE pushes AI and economic growth",
+            "url": "https://c.newsnow.co.uk/A/1332345117?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-14T19:22:22.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋在国际人道主义实况调查委员会获得席位",
+            "originalTitle": "UAE secures seat on International Humanitarian Fact-Finding Commission",
+            "url": "https://www.khaleejtimes.com/uae/uae-secures-seat-on-international-humanitarian-fact-finding-commission-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-14T15:15:45.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "前阿森纳球星沃尔科特谈迪拜青少年和梅西的请求",
+            "originalTitle": "Former Arsenal star Walcott on Dubai youngsters and Messi's request",
+            "url": "https://www.khaleejtimes.com/sports/football/former-arsenal-star-walcott-on-dubai-youngsters-and-messis-request-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-14T19:57:28.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜警察领导力硕士课程仅有30个名额，却吸引了创纪录的1219名申请者",
+            "originalTitle": "Dubai Police leadership master's attracts record 1,219 applicants for just 30 places",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-masters-record-1219-just-30-places",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-14T17:19:24.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋就中国发生造成至少62人死亡的致命地震向中国表示哀悼",
+            "originalTitle": "UAE offers condolences to China after deadly earthquake leaves at least 62 dead",
+            "url": "https://www.khaleejtimes.com/uae/uae-condolences-china-deadly-earthquake-over-62-dead",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-14T15:48:30.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋在国际人道主义实况调查委员会获得席位",
+            "originalTitle": "UAE secures seat on International Humanitarian Fact-Finding Commission",
+            "url": "https://www.khaleejtimes.com/uae/uae-secures-seat-on-international-humanitarian-fact-finding-commission-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-14T15:15:45.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Joby 开通迪拜垂直起降机场之间的首条 eVTOL 航线",
+            "originalTitle": "Joby Flies First eVTOL Route between Dubai Vertiports",
+            "url": "https://c.newsnow.co.uk/A/1332344091?-15565:1965",
+            "source": "Aviation International News",
+            "sources": [
+              "Aviation International News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-14T19:08:36.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋明日天气：多云；阿布扎比、迪拜气温将降至19°C",
+            "originalTitle": "UAE weather tomorrow: Partly cloudy conditions; Abu Dhabi, Dubai temperatures to dip to 19°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-15-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-14T14:13:24.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜开始建设耗资47亿迪拉姆的穆罕默德·本·拉希德捐赠区",
+            "originalTitle": "Dubai begins construction of Dh4.7-billion Mohammed Bin Rashid Endowment District",
+            "url": "https://www.khaleejtimes.com/uae/dubai-mohammed-bin-rashid-endowment-district-construction",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-14T13:33:40.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "英国将反对阿联酋的拉娜·努赛贝赫竞选联合国秘书长",
+            "originalTitle": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+            "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-14T14:00:53.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋声援中国，并对地震遇难者表示哀悼 - 《海湾报》",
+            "originalTitle": "الإمارات تتضامن مع الصين وتعزّي في ضحايا الزلزال - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPSDJYZzg2d2tDYXJaNFdaeHMtd1YzRF9VZjNSYUVuU1Z1bFdfREduS1RsaG5jUjBJQi1wYmVTWU41VnBtajNIeGFUakRuQ25vZmRqLW5hREhDWGE0N21uVGxOeE9naEw4blNuVUtsNWNYdXpWSkk0bDFsMFVzZTdvOWZxQjg5M0F3UE1yVmwxTmZkXzlsMFhtMWpsaFpoNzFkalMtemdsekhjbWFTejhKRDYwdmNmSC11OHJ2X3lGVzloUDVwT1BwZG55aVVvOE5naEE0dXpTX0hHSlJ2X2QwekZrVWttTHU4NUhCRWlqdmpaaVN1VWI2T0Z3OENLRF9ST2hSUTlaSmFjbmpVZFloaW5Ydmh1VmY1c1pnMHR5TGpHZWVkaGwyWTNzb3dKeVE2WURKSWdRMWlDSndtYnFsTERVVy1ISjhGaTV6MEZFdU1McmkzRlhDaWhENXJRejhLRkhWTEpYWVNNa1J1dTQyOGNZbnBFakdUNDZoUW1vbngtYV9qNlV1N1g2aWpyb2huS3RqVW9neFdPaDRPLUI1MHQtM21meEcyRzVYR0hDdFRTMXdHNXRaalV5LTdGUzBlNnJZV0hPUHpORWFkTl91RGxpNWt6RTBnUnlRX09HOTlfX2luTTFCZlNmc1E5ZEFSdlVxcjgzb0VMRkdPM0VjbGZvOWhxX21lWk1DNldBV2hFMTVWeFAyWUlOTVJoMlBGQmJYMU93enAzdw?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج",
+              "البيان"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-14T16:13:51.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "沙迦酋长下令为170起案件清偿超过6000万迪拉姆的债务",
+            "originalTitle": "Sharjah Ruler orders settlement of over Dh60 million in debts for 170 cases",
+            "url": "https://www.khaleejtimes.com/uae/sharjah-ruler-debt-settlement-over-dh60-million-170-cases",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-14T10:57:19.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "据称英国反对阿联酋外交官担任联合国最高职位，并表示将在G20峰会上坚持这一立场——路透社",
+            "originalTitle": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazBJZVFUZ2JSYlZUSG5xU21LcGswVDNubUhOTGt4amdldDl6WnhnTm1hX0l1SnpkTWFpeC0xdi01WWZXckVHQ1FtdTRRTkdhU2x6aW9WejlsMGU2U2laMmdLQjV3aDFFbEZ4bEthMFVlU2lyNjJ4bXVNSTV5ZHNLUHVaVTVkLUZiMXlfRy1GR1pFbGMtTUJDVnBlTnZoREdhalFDU0NDSWJmSnBLMnVoclJR?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "The New Arab",
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-14T19:10:21.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "哈立德酋长在G20峰会上：阿联酋推动人工智能和经济增长",
+            "originalTitle": "Sheikh Khaled at G20: UAE pushes AI and economic growth",
+            "url": "https://c.newsnow.co.uk/A/1332345117?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-14T19:22:22.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋在G20峰会上：阿布扎比王储强调人工智能、商业发展和全球合作伙伴关系 - 海湾新闻",
+            "originalTitle": "UAE at G20: Abu Dhabi Crown Prince highlights AI, business growth and global partnerships - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjBEUGxzcjdrQkI0NllROUpIeG93THZ4dEF4MU5KVjkwQTJUdDhzTlQyOG9WZTV1V000YkhiQWwxLWtxUmZkNzQyb080LVJhOHAwTkRVWGU4ZWhFNXIwU3l6cy1wOGVEVENkTmVHTjRlR1dLTElkS01VOXJQclBJcFN0MXprWmdqYzJ0MVdkc2dESG5ubFFqRXB4S1A4Ny01UXZPem5mZHlTY20wWEppdV91ZTJQQQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-14T19:22:07.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比王储在迈阿密举行的G20峰会开幕式上发表阿联酋致辞 - 阿布扎比媒体办公室",
+            "originalTitle": "Crown Prince of Abu Dhabi delivers UAE address at opening session of G20 Summit in Miami - مكتب أبوظبي الإعلامي",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFQtM2hoX1doYTRPTTZILVl6SXNZOWxqV3lRaDV6WDdLWGdFUldmeW5Wa3h4MlFBOEFidjZrZ0lWMU1yd0hwUl9lcXc0enc5ZVZmUXFIUjd0OGZaR19XTnM3U0paV2xMLUdHV3ozQTB5blJZblZMN2ZTYlBfY3VaRllsaVRlbzc1OWp0MGg2Tk1kZ0VnVGpjVlMzamZ4aUs1ZmVLN0paUHFXZw?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8",
+              "مكتب أبوظبي الإعلامي"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-14T19:33:47.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "哈立德酋长抵达迈阿密，率领阿联酋代表团出席G20峰会 - 《国家报》",
+            "originalTitle": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit - The National",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm1URWlEV2RvY2lydHZJM3hDREdRVW9SWllNaHJQTElwT0NTdTktTk8ybEQ1aWRLVmsxUlBfTE0wdzlXQkJudjVZeUdLWXJzaG1wcjhTd0hjRDVraVl3eEIxWWF0TjdqQ0U1cjZ4R0w5Z21zN0RnNEJDcjJzZGRvMG5HdGNkUDc2UzR2S0JmTWJXajFzc2dKcS1XaXQwUnJMaWlxN3FIeHgtNXlHa1h1bWVDcUFhTnlCX3dKXw?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-14T05:58:14.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "和平委员会本周将在阿布扎比与以色列举行加沙问题会谈",
+            "originalTitle": "Board of Peace to hold Gaza talks with Israel in Abu Dhabi this week",
+            "url": "https://c.newsnow.co.uk/A/1332352242?-15565:1965",
+            "source": "The New Arab",
+            "sources": [
+              "The New Arab"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-14T21:13:07.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿布扎比王储Sheikh Khaled bin Mohamed抵达迈阿密参加G20峰会 - 《海湾新闻》",
+            "originalTitle": "Sheikh Khaled bin Mohamed, Crown Prince of Abu Dhabi, arrives in Miami for G20 Summit - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2FCczdraEt0cUV5cFZkU3dXdmZMU2JJTlRNMmlxTzRuODJmLTZYekZyX1ZaOVAtZUhMTEE4TldPM3d2NElTQ1lPTEJ6eUFWclZDRVItWlVHcWViR2xLUnAtTUxhQXJnczRma29yWWZVa3lBVHg4emxSSnZZRlMyZ2pHcWI1T2lZVXB1TW9xSlltdkRFTTdkQ3hwWlVaT25SSFRIVjR4SmNqX0EzQ3NKYlZ4WTJOYWRCNG1yTtIBzAFBVV95cUxQdzdhLUVBZlVyYXpOMUQyR25aMnViT0o4aHlPTFdGZGUzZndwLTFudTIyNjNXb3l2VUlsekhObzJfcTJqNHFMdE9FR3VrdFltbDd0NVdGZEhrUnlsbEhPRUk4NEhrZTdEQk53UTNsZmptN0FCWW1aTFNfaW1tWjZxUzhHQXBtZzdkTVd4cEk3WUZhWWc1b3M3Mm02LTl2LXlMOE1LREJwQ2dGVlNfME1TaDd6OGVLeUREc1FZYjNHUnlrNFNQRlpsQV9haHc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-14T03:29:36.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "哈立德·本·穆罕默德在迈阿密举行的G20峰会上发表阿联酋讲话 - 沙迦24小时新闻网",
+            "originalTitle": "Khaled bin Mohamed delivers UAE address at G20 Summit in Miami - Sharjah24",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90WlRFd1JQTUdwWUtFeUthVEtPUkpWLTlBSENqVnZhTzZfSll6QzRxaTcyT2l6RzB6LUFoUHRhTlZvVTk3a1ZrSnlrUFB1N1F0ZERRZEpnT3JtNnhf?oc=5",
+            "source": "Sharjah24",
+            "sources": [
+              "Sharjah24"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-14T19:47:58.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋寻求与G20合作伙伴开展更紧密的合作，以促进贸易和投资",
+            "originalTitle": "UAE seeks closer cooperation with G20 partners to facilitate trade, investment",
+            "url": "https://c.newsnow.co.uk/A/1332345780?-15565:1965",
+            "source": "Anadolu Agency",
+            "sources": [
+              "Anadolu Agency"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-14T19:32:18.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿卜杜拉·本·扎耶德与科威特外交部长通电话 - www.uaebarq.ae",
+            "originalTitle": "Abdullah bin Zayed holds phone call with Kuwaiti Foreign Minister - www.uaebarq.ae",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0xmT201OURxMVdKbHoyLU1BQWcxUzFILW1vZ2NaVUVzem9abzh6UVZlNFU1RVFoUkZfYjV2ZFNBdVh3MkVKS2h0M0luZU1KeGVlUG8tMVUwV3d5Z0FlRllmaDVOcG5obEFsTWwtZ2d2RmRDMFM1VGszNmEtUjc0cFllc3ZIbnJrdEV1czRuSEZQUi0ydnNJX0o2ZWRCUmdhTTdrYkVHY0o?oc=5",
+            "source": "www.uaebarq.ae",
+            "sources": [
+              "www.uaebarq.ae"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-14T18:29:34.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "迪拜的超豪华房地产市场表现出韧性",
+            "originalTitle": "Dubai’s ultra-luxury property market shows resilience",
+            "url": "https://c.newsnow.co.uk/A/1332347640?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-14T20:01:14.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "迪拜空中出租车在试飞中飞行机场至迪拜码头的航线",
+            "originalTitle": "Dubai air taxi flies airport-to-Dubai Marina route in trial flight",
+            "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-14T10:32:40.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "新《民法典》颁布后的阿联酋房产销售：卖方在签约前必须披露哪些信息？",
+            "originalTitle": "UAE Property Sales After the New Civil Code: What Must a Seller Disclose Before Signing?",
+            "url": "https://c.newsnow.co.uk/A/1332347597?-15565:1965",
+            "source": "JD Supra",
+            "sources": [
+              "JD Supra"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-14T20:00:34.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "2026年1-9月，哈萨克斯坦向阿联酋的燃料油出口量激增十五倍",
+            "originalTitle": "Kazakhstan's fuel oil exports to UAE surge fifteenfold in Jan-Sept 2026",
+            "url": "https://c.newsnow.co.uk/A/1332345942?-15565:1965",
+            "source": "Trend News Agency",
+            "sources": [
+              "Trend News Agency"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-14T19:34:30.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋的阿联酋电信公司将收购伊拉克电信公司iQ 25%的股份，以提升区域连接性——路透社",
+            "originalTitle": "UAE's etisalat to buy 25% of Iraqi telecoms firm iQ to boost regional connectivity - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUN1STMwWnZqZ2NGMzVZTHZ2dmFNOHRZeHZmRW40RDdMZG9zdDBvU2FZTW80ZGp2UXBuQnRNREVlX0FrZjV5N3U5aVY4ZWt6anZINDBtVmdfWWQ1YXRTeVEycWk1dXB6REdheEhGZzZtOV9hWHVUVEJLWnl6cDBzSjU1MGloQzRPaWtZU1hScFlaM1pldnRpaXdNcDA4a0Jac3FrZG5fcjN5anpKOUJ4YksxWlViQnByY2V1b3Z2UERDeHM?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-14T06:41:43.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋的网络犯罪调查：投诉或逮捕后的应对措施",
+            "originalTitle": "Cybercrime Investigations in the UAE: What to Do After a Complaint or Arrest",
+            "url": "https://c.newsnow.co.uk/A/1332343425?-15565:1965",
+            "source": "JD Supra",
+            "sources": [
+              "JD Supra"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-14T18:59:44.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "维珍银河将考察在阿布扎比开展太空飞行业务的潜力",
+            "originalTitle": "Virgin Galactic to examine potential for spaceflight operation in Abu Dhabi",
+            "url": "https://c.newsnow.co.uk/A/1332341321?-15565:1965",
+            "source": "FlightGlobal",
+            "sources": [
+              "FlightGlobal"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-14T18:30:50.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋强烈谴责伊朗再次对科威特发动无人机袭击 - 也门在线",
+            "originalTitle": "The UAE strongly condemns renewed Iranian drone attacks on Kuwait - Yemen Online",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1RsbW9EYU9Zc3h6QVM3RFU2a2VhWEFRNDJ6WFFXYUhEeFpzczZyWGlPNW80VGktNEY5U2dKd0hfRi1xMEhLbGExdmZGejg5LUE4WlQ3U3V3Y0gxbHltdFdqWHctUThCV1dZRkRnSnN5elRLWXZkdHpXaTFwSlBnWU1BSlFmNlAxaFduc2d6QnA1NWdxaDItYjB3WU9SN2hSeGJScXNKeU9pZjBXd2NR0gHCAUFVX3lxTE9nQm10S3JKeVNBa0VEWEVrbWd3ZFhoYjk1RlZ4d0xZQ3lUcmcxRjNwTHRuOS0tcHE1NHExRFpxcE5JWkhEN0Fka1V4MldpX2hjd0JhZGtTdzFJRl82MllZdmoxT3BqRHFqUlZrYTJibmJUT2tTWEYxcmZyTDMxdUdHa1dSUFE5MmQzVGxjV3M2bjRQOEoycEpHTkJSckRqMUhwSE4wYlpCSmtfVXdiZkQ3bFE1QXB1S3RneHJoVk5qZFJB?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Yemen Online",
+              "Gulf News",
+              "Emirates 24|7"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-14T15:16:11.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "印度称阿联酋船只在阿曼附近遇袭后有船员失踪",
+            "originalTitle": "India says sailors missing after attack on UAE boat near Oman",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+            "source": "Al Jazeera",
+            "sources": [
+              "Al Jazeera"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-14T16:42:25.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "沙迦民防局在人工智能研究方面树立了新标杆",
+            "originalTitle": "Sharjah Civil Defence sets new benchmark in AI research",
+            "url": "https://c.newsnow.co.uk/A/1332345116?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-14T19:22:22.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "沙特袭击事件与阿布扎比形成鲜明对比 - 彭博社",
+            "originalTitle": "Saudi Attacks Attacks Lay Bare Contrast With Abu Dhabi - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnBWUFV3a0ludmJwbXMzUlI1Z0s5a3pLVWRMbHR6T2ZzWkttWE9iWkNMS0xNeEM1aElIVkpReGhPNExfTzNRakhjUzVjMlNabHZJMUR3ZkJnbUJNMGpBSFh6aVJLb3pscVNibUZET2Z4OUpYcEhkaE8wbnVnZjFhRjF6NGRSVktZZERIYVRrU0xNWGVRd2Z0THlKWG9mbUU3OHp6Wkx1YnBlNTY1WUNMelM0SUxkX2pRZmxmbjBESkkxUmpPYVhSNHRVOEtWZw?oc=5",
+            "source": "Bloomberg",
+            "sources": [
+              "Bloomberg"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-14T10:25:56.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋对12月14日伊朗再次发动无人机袭击表示声援科威特——《海湾时报》",
+            "originalTitle": "UAE expresses solidarity with Kuwait after renewed Iranian drone attack on Dec 14 - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-solidarity-kuwait-iranian-drone-attack-dec-14",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-14T12:19:23.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "2027年阿联酋新年：在阿尔瓦特巴上演70分钟烟花秀、7000架无人机、7项纪录挑战",
+            "originalTitle": "New Year 2027 in UAE: 70-min fireworks, 7,000 drones, 7 record attempts at Al Wathba",
+            "url": "https://www.khaleejtimes.com/uae/new-year-2027-in-uae-70-min-fireworks-7000-drones-700000-balloons-over-al-wathba",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-14T09:56:16.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜环球村将在2027年一晚之内上演7场烟花和无人机表演，以迎接新年的到来",
+            "originalTitle": "Dubai's Global Village to ring in 2027 with 7 fireworks, drone shows in one night",
+            "url": "https://www.khaleejtimes.com/uae/new-year-2027-dubai-global-village-fireworks-drone-shows-7-celebrations-countries",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-14T06:33:23.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "烟花、无人机、36束激光：迪拜之框将举办迄今为止规模最大的跨年夜表演",
+            "originalTitle": "Fireworks, drones, 36 lasers: Dubai Frame to host its biggest New Year's Eve show yet",
+            "url": "https://www.khaleejtimes.com/uae/fireworks-drones-36-lasers-dubai-frame-biggest-new-year-eve-show",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-14T06:12:42.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "导弹袭击导致在阿曼海岸的迪拜注册船舶起火，2名印度船员失踪 - Moneycontrol.com",
+            "originalTitle": "2 Indian sailors missing after missile strike sets Dubai-registered ship ablaze off Oman coast - Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd21ESnRxcHhjSDh3Q05ZVlJOU0EyMGZ3Wmh3UU5tUHJiOVpLc0dXZDh6VmljQ2tKWWJmNExRSnlwUVZGODk1by1IRWZRUG5FZlVMMm1IanIySFNONGhUMHR0bFdmUzNFa2Fmb1hzQVZuemRiXzBVamhUN0RFb0FJaVNITjVvRzF3WHJhMmRubjNHa2JXMXF1cWs4MVVNaDdEZV9QeWVDTU9YeVFKTG0xMVZncERrT0V2QnItbTd1eGh6WnktTGpyOVNsSk44QkpOX1hXLW12UTVUZzZmTmRNUHVLN043Z9IB6wFBVV95cUxPUTdiVmsyWFpQS3otd3Y1Nkh6anMxRlRTdTNkdTlzRHRTcmg4ZF9GV2hmdm5zakI2YmNWNFdpUEJFX1R4NmRkRTFsWG0zSU9pYlhERXRkODR0Q1hqWEh1a0NhalRuSDd4eG12cXM0Q3VCM0x4UEpoNlpyZ2hNZ2tTcHV4WjMzTUVvWkVEZkN1MGtwQ0R1SGxLdkFJY0cxM3hZc2d0NDdrR1FGOTBXa1VKYW1tSEl4cXBfXzVHV0ZoU3hTdFFwMl9OU3FmTFVRcElBZFVoYmJuX0h4VXF4TmhkcERFMEk4SlBWa3I4?oc=5",
+            "source": "Moneycontrol.com",
+            "sources": [
+              "Moneycontrol.com",
+              "Indiablooms"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-14T11:55:35.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "2027年阿联酋利瓦节指南：免费入场、6000架无人机表演、露营、烟花",
+            "originalTitle": "UAE’s Liwa Festival 2027 guide: Free entry, 6,000-drone shows, camping, fireworks",
+            "url": "https://www.khaleejtimes.com/uae/uaes-liwa-festival-2027-guide-free-entry-6000-drone-shows-camping-fireworks",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-14T02:00:00.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋对针对国家媒体机构的宣传活动提起法律诉讼 - 《海湾新闻》",
+            "originalTitle": "UAE takes legal action against three over campaign targeting national media institution - Gulf News",
+            "url": "https://www.khaleejtimes.com/uae/uae-takes-legal-action-against-3-for-campaign-to-defame-national-media-institution",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Khaleej Times"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-14T10:03:06.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Anirudh Ravichander明年将在阿布扎比演出 - 《海湾时报》",
+            "originalTitle": "Anirudh Ravichander to perform in Abu Dhabi next year - Khaleej Times",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYl8yQkJNN2FaeWJSQml5S1duMGNkeXEyaktsRmtXcml4cGxpQ21aM05QT2F4YkY3Q1FZOFBWby1PdHI5OVdYQnJZN25YU3N0VWtoSHpZMlpjeGdidm4xYjJpSExKREo0V09Fd1M1Rm9lTWRuVnhlMmpGV1B2Vnpmc0pIZnhIZ1JtU1V6RTliOUFkb2ZjSDUtbVoxNXDSAaQBQVVfeXFMUEw5RGdNOGxza0pzN3YwcTR1enNMVlRQdHg4YXNZWERTM0owWnVIR0V3eHlUUV9lVUM2Y1FRZFJtTmxZUkh2OWU2UXdQLVZiWDhNMzNjT3NxNldCVDNWNnVDMHBhOVh5aW94a2pEbURjQkdudWRWUDRJRTBfTUJSeXRrVW5QdV9abzFSUkZ1RkMyTVpycGduS3psMmF0ZEFVWDdzSEw?oc=5",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-14T14:17:53.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Diljit Dosanjh原定于阿布扎比举行的跨年演唱会延期至2027年11月27日 - Big News Network.com",
+            "originalTitle": "Diljit Dosanjh's concert on New Year's Eve in Abu Dhabi postponed, to be held on November 27, 2027 - Big News Network.com",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkR0bmhDdTZ4OGF3ZDl5LS0tdkpFZHJjLTh6QU0wLTJuU0k4LUxPUkJBbnBOY1AxakhaeElxUjAxNURPei11bGdWTzl2ck5idGhQTGNBa3U5V3d4U08xSHQwTmdINTlKbUVIdE5xajhlNWlGVzBkTUxlN1M2QUtIS2xKaGw2SHJvWEZfUGVOSVRfQTI4Rkk2QmQ4QXlWZzRLSk1GMWgweG9EX3ltdWFXT0QxTDJ3MkFTbVRxTWllWW9oNUpic3N1RjVCQmRfQi1FeVl2eQ?oc=5",
+            "source": "Big News Network.com",
+            "sources": [
+              "Big News Network.com",
+              "NDTV"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-14T18:58:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Sheikh Hamdan分享迪拜空中出租车试飞视频 - thenationalnews.com",
+            "originalTitle": "Sheikh Hamdan shares video of air taxi test flight in Dubai - thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQm84T2o5eFowWDJZcDBjSV9XY3Y0aVVCZ1g2Z3lkems5UEhFZURwX1ZVMGp2SGdvSGREeTd4QkZHVlh1MVhyTlNod2xSZVRiTG5TMWZYWGtBcmdJQ202a0tKa2xfcU03NW1KVlRTUlk0aVJMaDlSMm5ncEU5UlRjczBRclFONWNYRVhYQnpEMnpCcVR0ZTRoNGw0Z0UwcGpqaVBrNENiZWQzNWNwMkZGLTRR?oc=5",
+            "source": "thenationalnews.com",
+            "sources": [
+              "thenationalnews.com"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-14T10:08:38.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜王储乘坐直升机跟随电动空中出租车，分享令人惊叹的空中影像 | 热点 - 《印度斯坦时报》",
+            "originalTitle": "Dubai Crown Prince follows electric air taxi in helicopter, shares stunning aerial footage | Trending - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkZCaFB6dWRvYnhyOFpHczZ0Q256a0JtMjkzZ09ZVWVOdTRfNUs3aXI3X1hPeGs1WDZ1SEtwTzJYZUJvcTlzeGdWbVNfQVd4bTBGRWkzdmxpYlYzSFRlTmw2MzU5U0hvWmxMNE5MRENyZFdEMHltZ09zOUhNYkwydFRmYzFJNmZxZVJKNnYxQTc1cVo5VXl4RWx5Tjh1ZUdsQzFTT2hRS1lTNVBxLS1jb1NWLVhMZ25kdnZ1bDBXLXlZRERQWjBkRjMtUzFxZ0RoSy1JLXEwYjA1NzN5T3M4TjBob1M?oc=5",
+            "source": "Hindustan Times",
+            "sources": [
+              "Hindustan Times"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-14T16:13:10.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "锡杜在迪拜会晤期间向巴伯·阿扎姆（Babar Azam）真诚建言——《巴基斯坦观察家报》",
+            "originalTitle": "Sidhu gives Babar Azam heartfelt advice during Dubai meeting - Pakistan Observer",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXRHcGM4cDlXLUI3VEtCRlFHY1NFaUk4RENWU3U3WGR5YUlpMGVJeDR5S1JlQ1VFeE83UDM4ZGZvYXVqTE8xSDlFWVE4NmtQazZYUjlhNThZYUMyT3Bwb003SGhPczdOUG15V2xkREFQNEhZd001dmVQVWJ4M3VVcGpleXZYbU5GcGNOOENn?oc=5",
+            "source": "Pakistan Observer",
+            "sources": [
+              "Pakistan Observer"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-14T18:47:50.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "随着WhatsApp、Instagram和Facebook服务在全球范围内恢复，Meta服务中断结束 - Travels Dubai",
+            "originalTitle": "Meta outage ends as WhatsApp, Instagram and Facebook services recover worldwide - Travels Dubai",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzVYZi1rVzF4MjhlYmdpS2dIVmJZa0RzcmhKLTRoTnNDY2hkTGpuWklsNWROYWJTT25iOXRSZWNEOWpRUEpLQVFkaEdWb1pWdkJtTFBZVVBmdENTOFRRTnJJeHpNS3U4SVV5ZFQ0LWplcl9zdFVCVkRxaGZQMnduZ0xDNVNLbzNmNXFvZmxzVGNwQldqNTA3ZjBwQ0lLeDlsdU9WaFQ3UnFDQW5vbjFTOUNB?oc=5",
+            "source": "Travels Dubai",
+            "sources": [
+              "Travels Dubai"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-14T18:07:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "迪拜成功进行首次飞行出租车试飞 - WE News中文版",
+            "originalTitle": "Dubai Conducts Successful First Test Flight Of Flying Taxi - WE News English",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVpVRGRuYWlaaW1kZnFjZ2wwUm9XaDlaVDJpdlFRUFQxOVh2dWxueXU0ay1vWW03ZmdXdWxucnctOFdFbk0wSTh1eThrU0xTN2gxejhETHotMVA3RzFYVE9lZmxMVTJwZlVLMm8xcVBlaUZqdEU5MG9iZERJdEJKVkZJRXpaLWZ6TE9mSGZB?oc=5",
+            "source": "WE News English",
+            "sources": [
+              "WE News English"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-14T17:33:17.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "迪拜成功试飞电动飞行出租车，计划明年投入商业运营 - Ratopati",
+            "originalTitle": "Dubai Successfully Tests Electric Flying Taxi, Commercial Service Planned for Next Year - Ratopati",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGxybUJPUDVQMHpBa0xiVUxOT3J0UVprVTdwM1dnTEFLM0VyZ0FKemYtcVhNeFdPT3lBc3NtdXA3am52V1ZsYWJuSFJZMy1MTkpQRklTUURkM1pZU2lFaEV5U05Xa0ZreGRCdXJ2WnJ2TUZ2YWFWSVJsUHR3ejFUN0NObGNjZHVxLWEyYTJBSHpPSFNObzUxVXV0c3I5TlBvd3c?oc=5",
+            "source": "Ratopati",
+            "sources": [
+              "Ratopati"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-14T16:46:58.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜王储分享了首个从机场到滨海区的空中出租车试飞视频；预计行程将不到10分钟 | 热点新闻 - 《印度斯坦时报》",
+            "originalTitle": "Dubai Crown Prince shares video of first airport-to-Marina air taxi trial; journey expected to take under 10 minutes | Trending - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUlBXaWdMMG9FRjdCblA2QzBTLXJrWG03Mm5CQk1FRGFNeGJlVnpqSkIyXzVZVVRHeVZLdTBwRmdVTk01MzFRVWhCV1FqM1dsb29yM1Z1SjBnR2UzNG54Mnd4YTV6cmQzU2FYTGlaSnZSZ3JPU01Cdlk2TDJSZXdjWGhZN1VjeHA3UTBocUE0X05jT1JCZ1VqMzY3aWtzYnFlOVZZRGJKTEFRSHdXdEdoMWpnSUg3NUt1RGRXVjlPd3dzLXN2UnVRT0JNT3JKRF9JSE5oVGpjczQ3OVhlSWxDOHdLNXJCRmVjYnNXMzV0RGdYMmd0aU5NZndlcDhuV29tbXBadC1jMNIBjAJBVV95cUxOQkp5Rm11WU5WbUI0UGl2cHF1NEkwamxVNGZWdE1GT3dwWk4xbWZ0Zl9wU2std3RFQmxfdldOdGNfdlRWYU1sZjZjamlKdkVLRGV5TzZaVmdoelRiMmJUTWZMenN4QU90SEJPeGRnU2JTRGlLeUtiQ2I2RUJBZklxbVdJeGtLR2tpY1MwWHVvZjBKSzRGU0F1VHlVMjE1TE5qMzM5YVk5dVJYck5vZDdfdXJPUldHaENmcGhxTlMtUnVOVXpZc19KNEhFZWVUVW05Q05Ed3BkWHB6TUFNSGNwZ09qMUh2SE5CdkdpS185UFFmUDFrZWEzVGpQUENtUlUwU1ZnZjVvQ29kdzl0?oc=5",
+            "source": "Hindustan Times",
+            "sources": [
+              "Hindustan Times"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-14T12:45:04.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋就中国发生造成至少62人死亡的致命地震向中国表示哀悼",
+            "originalTitle": "UAE offers condolences to China after deadly earthquake leaves at least 62 dead",
+            "url": "https://www.khaleejtimes.com/uae/uae-condolences-china-deadly-earthquake-over-62-dead",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-14T15:48:30.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋声援中国，并对地震遇难者表示哀悼 - 《海湾报》",
+            "originalTitle": "الإمارات تتضامن مع الصين وتعزّي في ضحايا الزلزال - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPSDJYZzg2d2tDYXJaNFdaeHMtd1YzRF9VZjNSYUVuU1Z1bFdfREduS1RsaG5jUjBJQi1wYmVTWU41VnBtajNIeGFUakRuQ25vZmRqLW5hREhDWGE0N21uVGxOeE9naEw4blNuVUtsNWNYdXpWSkk0bDFsMFVzZTdvOWZxQjg5M0F3UE1yVmwxTmZkXzlsMFhtMWpsaFpoNzFkalMtemdsekhjbWFTejhKRDYwdmNmSC11OHJ2X3lGVzloUDVwT1BwZG55aVVvOE5naEE0dXpTX0hHSlJ2X2QwekZrVWttTHU4NUhCRWlqdmpaaVN1VWI2T0Z3OENLRF9ST2hSUTlaSmFjbmpVZFloaW5Ydmh1VmY1c1pnMHR5TGpHZWVkaGwyWTNzb3dKeVE2WURKSWdRMWlDSndtYnFsTERVVy1ISjhGaTV6MEZFdU1McmkzRlhDaWhENXJRejhLRkhWTEpYWVNNa1J1dTQyOGNZbnBFakdUNDZoUW1vbngtYV9qNlV1N1g2aWpyb2huS3RqVW9neFdPaDRPLUI1MHQtM21meEcyRzVYR0hDdFRTMXdHNXRaalV5LTdGUzBlNnJZV0hPUHpORWFkTl91RGxpNWt6RTBnUnlRX09HOTlfX2luTTFCZlNmc1E5ZEFSdlVxcjgzb0VMRkdPM0VjbGZvOWhxX21lWk1DNldBV2hFMTVWeFAyWUlOTVJoMlBGQmJYMU93enAzdw?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج",
+              "البيان"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-14T16:13:51.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋巩固与中国的军事关系，以实现合作伙伴多元化 - 中东在线",
+            "originalTitle": "UAE consolidates military ties with China to diversify partners - Middle East Online",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaVdJdTdOazRsdDVVRFRiZHp1MDBMbkg1cW5ZeWhkSVlfN2FScHRSeVo1QTVmUERGc0xDZkQ4ZFhnSXpwRHYtRXUtOGhqb3ZQbUxxR1p6aDZsQ252dGNIVTFNRm55eVo0UVVQS2t3OE44Q0dqX2ZVVHNZU3prdmhIZUd3VloxTW9WX0ZXRnl5dmtSbTQ?oc=5",
+            "source": "Middle East Online",
+            "sources": [
+              "Middle East Online"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-14T19:16:37.000Z"
           }
         ]
       }
