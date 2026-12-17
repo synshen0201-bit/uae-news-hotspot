@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:28:23.965Z",
+  "updatedAt": "2026-12-17T22:30:24.380Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -65732,6 +65732,721 @@
             ],
             "heatScore": 42,
             "publishedAt": "2026-12-15T20:45:17.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "updatedAt": "2026-12-17T22:30:24.380Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋外交部长会晤以色列外长，表示支持特朗普的加沙计划 - 《海湾时报》",
+            "originalTitle": "UAE foreign minister meets Israeli counterpart, voices support for Trump's Gaza plan - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-foreign-minister-meets-israeli-counterpart-yair-lapid",
+            "source": "Khaleej Times",
+            "sources": [
+              "ARN News Centre",
+              "Khaleej Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-17T18:42:24.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋发起第七届“全球最酷冬季”活动，将七个酋长国 объединив为一个家庭旅游目的地 - 《海湾新闻》",
+            "originalTitle": "UAE launches seventh World's Coolest Winter campaign, uniting seven emirates as one family destination - Gulf News",
+            "url": "https://www.khaleejtimes.com/uae/uae-launch-worlds-coolest-winter-campaign-family-experiences",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Khaleej Times"
+            ],
+            "heatScore": 97,
+            "publishedAt": "2026-12-17T17:28:54.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋特使在索马里兰递交国书，引发索马里谴责",
+            "originalTitle": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
+            "url": "https://c.newsnow.co.uk/A/1332653415?-15565:1965",
+            "source": "Somali Guardian",
+            "sources": [
+              "Somali Guardian"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-17T20:03:30.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "20万颗水晶，迪拜湖泊变身舞台：Emaar 2027年跨年秀一瞥",
+            "originalTitle": "200,000 crystals, lake turned into stage in Dubai: Glimpses into Emaar's NYE 2027 show",
+            "url": "https://www.khaleejtimes.com/uae/dubai-emaar-new-years-eve-show-burj-khalifa-lake-cirque-du-soleil",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-17T17:23:44.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜连续第七年被评为全球最干净的城市；位列全球前10名",
+            "originalTitle": "Dubai ranked as world’s cleanest city 7th year in a row; stays in global top 10",
+            "url": "https://www.khaleejtimes.com/uae/dubai-worlds-cleanest-city-again-and-stays-in-the-global-top-10",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-17T16:21:02.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋外交部长在与以色列新任外长会晤时敦促在特朗普的加沙和平计划方面取得进展 - 阿拉伯新闻",
+            "originalTitle": "UAE’s foreign minister urges progress on Trump’s Gaza peace plan in meeting with new Israeli counterpart - Arab News",
+            "url": "https://www.arabnews.com/middle-east/uaes-foreign-minister-urges-progress-on-trumps-gaza-peace-plan-in-meeting-with-new-israeli-counterpart-3016889",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-17T18:01:35.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "10部入围影片获选角逐10亿粉丝峰会AI电影奖",
+            "originalTitle": "10 shortlisted movies announced for AI film award by 1 Billion Followers Summit",
+            "url": "https://www.khaleejtimes.com/uae/shortlisted-movies-ai-film-award-1-billion-followers-summit",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-17T16:13:48.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "米林科维奇-萨维奇成为英雄，帮助利雅得新月队击败阿卜哈队，重夺沙特职业联赛榜首位置",
+            "originalTitle": "Milinkovic-Savic the hero as Al-Hilal beat Abha to reclaim Saudi Pro League top spot",
+            "url": "https://www.arabnews.com/sport/milinkovic-savic-the-hero-as-al-hilal-beat-abha-to-reclaim-saudi-pro-league-top-spot-3016892",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T19:53:48.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋明日天气：阿布扎比、迪拜、沙迦气温下降，可能有雨",
+            "originalTitle": "UAE weather tomorrow: Chance of rain as temperatures fall in Abu Dhabi, Dubai, Sharjah",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-18-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T15:52:32.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜港游艇突发火灾，暂未有人员受伤的报告",
+            "originalTitle": "Fire breaks out on Dubai Harbor yacht; no injuries reported",
+            "url": "https://www.khaleejtimes.com/uae/emergencies/fire-breaks-out-on-dubai-harbor-yacht-no-injuries-reported",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T15:41:06.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋发起第七届“全球最酷冬季”活动，将七个酋长国 объединив为一个家庭旅游目的地 - 《海湾新闻》",
+            "originalTitle": "UAE launches seventh World's Coolest Winter campaign, uniting seven emirates as one family destination - Gulf News",
+            "url": "https://www.khaleejtimes.com/uae/uae-launch-worlds-coolest-winter-campaign-family-experiences",
+            "source": "Khaleej Times",
+            "sources": [
+              "Gulf News",
+              "Khaleej Times"
+            ],
+            "heatScore": 97,
+            "publishedAt": "2026-12-17T17:28:54.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋特使在索马里兰递交国书，引发索马里谴责",
+            "originalTitle": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
+            "url": "https://c.newsnow.co.uk/A/1332653415?-15565:1965",
+            "source": "Somali Guardian",
+            "sources": [
+              "Somali Guardian"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-17T20:03:30.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "20万颗水晶，迪拜湖泊变身舞台：Emaar 2027年跨年秀一瞥",
+            "originalTitle": "200,000 crystals, lake turned into stage in Dubai: Glimpses into Emaar's NYE 2027 show",
+            "url": "https://www.khaleejtimes.com/uae/dubai-emaar-new-years-eve-show-burj-khalifa-lake-cirque-du-soleil",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-17T17:23:44.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜连续第七年被评为全球最干净的城市；位列全球前10名",
+            "originalTitle": "Dubai ranked as world’s cleanest city 7th year in a row; stays in global top 10",
+            "url": "https://www.khaleejtimes.com/uae/dubai-worlds-cleanest-city-again-and-stays-in-the-global-top-10",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-17T16:21:02.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "米林科维奇-萨维奇成为英雄，帮助利雅得新月队击败阿卜哈队，重夺沙特职业联赛榜首位置",
+            "originalTitle": "Milinkovic-Savic the hero as Al-Hilal beat Abha to reclaim Saudi Pro League top spot",
+            "url": "https://www.arabnews.com/sport/milinkovic-savic-the-hero-as-al-hilal-beat-abha-to-reclaim-saudi-pro-league-top-spot-3016892",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T19:53:48.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋明日天气：阿布扎比、迪拜、沙迦气温下降，可能有雨",
+            "originalTitle": "UAE weather tomorrow: Chance of rain as temperatures fall in Abu Dhabi, Dubai, Sharjah",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-18-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T15:52:32.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "迪拜港游艇突发火灾，暂未有人员受伤的报告",
+            "originalTitle": "Fire breaks out on Dubai Harbor yacht; no injuries reported",
+            "url": "https://www.khaleejtimes.com/uae/emergencies/fire-breaks-out-on-dubai-harbor-yacht-no-injuries-reported",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-17T15:41:06.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "沙迦加强卡车安全检查，敦促驾驶员合理休息",
+            "originalTitle": "Sharjah steps up truck safety checks, urges drivers to take proper breaks",
+            "url": "https://www.khaleejtimes.com/uae/sharjah-police-truck-driver-safety-awareness-campaign",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-17T14:19:48.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "“为国奉献一生”：阿联酋广播员Ailabouni安葬，社区哀悼",
+            "originalTitle": "'Devoted life to country': Community mourns as UAE broadcaster Ailabouni laid to rest",
+            "url": "https://www.khaleejtimes.com/uae/community-mourns-uae-broadcaster-khalil-ailabouni-funeral",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-17T13:38:17.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "独家报道：锡杜谈沙迦如何促成印度和巴基斯坦的合作",
+            "originalTitle": "Exclusive: Sidhu on how Sharjah brought India and Pakistan together",
+            "url": "https://www.khaleejtimes.com/sports/cricket/exclusive-sidhu-on-how-sharjah-brought-india-and-pakistan-together",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-17T10:21:41.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋外交部长会晤以色列外长，表示支持特朗普的加沙计划 - 《海湾时报》",
+            "originalTitle": "UAE foreign minister meets Israeli counterpart, voices support for Trump's Gaza plan - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/uae-foreign-minister-meets-israeli-counterpart-yair-lapid",
+            "source": "Khaleej Times",
+            "sources": [
+              "ARN News Centre",
+              "Khaleej Times"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-17T18:42:24.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋外交部长在与以色列新任外长会晤时敦促在特朗普的加沙和平计划方面取得进展 - 阿拉伯新闻",
+            "originalTitle": "UAE’s foreign minister urges progress on Trump’s Gaza peace plan in meeting with new Israeli counterpart - Arab News",
+            "url": "https://www.arabnews.com/middle-east/uaes-foreign-minister-urges-progress-on-trumps-gaza-peace-plan-in-meeting-with-new-israeli-counterpart-3016889",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-17T18:01:35.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "拉皮德结束了作为外交部长对阿联酋的首次访问 - 克利夫兰犹太新闻",
+            "originalTitle": "Lapid concludes first trip as foreign minister in UAE - Cleveland Jewish News",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQy15emZJNDN5UmJuUjBPOXVsc2RFZkhObno2ZE1nTlRvaXlYOWc4LVlZcjVJMlhTRnJET252a1QtdEpfM2g3c2RiRTZvMGZENzllX29ZLUJJTDgxTjl2U1hEWU5LeFRzb1JFczQ0akdrSW9oSE0yUUZLOXRPWkhHMm1uYm1XVHk1b1M2blZhRHhKQzdZ?oc=5",
+            "source": "JNS",
+            "sources": [
+              "JNS",
+              "Cleveland Jewish News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-17T18:18:41.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "拉皮德外长在与阿联酋外长会晤后结束对阿联酋的首次外交访问 - 《耶路撒冷邮报》",
+            "originalTitle": "FM Lapid concludes first diplomatic visit to UAE after meeting with Emirati counterpart - The Jerusalem Post",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lNUo1MUNqZzdzSWZlblp2RVk5TWJNb2RHU1ltX19kRm5UdHZnbmtKcV9YTC1uWUdoa21hSVIxRzd2VE5ZZ3otWFRmVTVaM1pRSWl2d3ZRQzg4ZW1s?oc=5",
+            "source": "The Jerusalem Post",
+            "sources": [
+              "The Jerusalem Post",
+              "Jerusalem Post"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-17T17:44:50.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "亚美尼亚与阿联酋即将签署防务合作协议 - 里海邮报",
+            "originalTitle": "Armenia, UAE Set to Sign Defence Cooperation Agreement - Caspian Post",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ZxbW1mc1JDTzFMM2VuS19NaE1KU3l0QnNZaXJUaTBWREpFUTJUVkZEeWUwV0QtRXN0R2pJQXlObHZOYThBbHU4V002V3U3d1o1NjRXNHdaMkpIcEVLODJoSjNIRVlmcHZfeHJjRU5mQ3Ixc21OajczajMzdVJFbnp5NU1HNVV3UjVhT3J3?oc=5",
+            "source": "Caspian Post",
+            "sources": [
+              "bne IntelliNews",
+              "Caspian Post"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-17T17:37:39.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "拉皮德首次以外长身份出访阿拉伯联合酋长国 - Haaretz",
+            "originalTitle": "Lapid Visits the United Arab Emirates in First Trip as Foreign Minister - Haaretz",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSk9KTE16aXFIVkUyWnB2SzVrS29xRzJjVkpVZklmb0xGUVd1RXJxdmcyY3ljX2VPd2p0MTNZSjNXUnZZcnRyY0lTaC00eXdOcDlMTWI5M3ZJclZ5Y0JoVGtTVERhajR3cnBBeGFsWE9iY21aWElkRkZpZFhMR3g3ejFaenExNGdfTjlBUi14cVlrWVh1cDRmX2VmZy12OEo4TDl1NVhRekZqLXlZa2x4RlNRLUt6VDlyMU13MnZNYmw5eUs3aWdUQTdXOFUzaDFhWjlSNXFuQk56ZGh5d2dGdGxJcHdnRHd6NHpCY3dpYm10bzdEcHJ4cG5EdkVMNm9wRDUxS0NR?oc=5",
+            "source": "Haaretz",
+            "sources": [
+              "Haaretz"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-17T17:18:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "从摩加迪沙到哈尔格萨：阿联酋的外交支点 - 以色列时报",
+            "originalTitle": "From Mogadishu to Hargeisa: The UAE’s Diplomatic Pivot - The Times of Israel",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTFScFpxeDgwQlNVaTVabzA5N0ZnV2dzb3pPTzB4WjZKOEctZVFDdGRJY3FqUUtFYktDa01GZmZLWnJmQzhkTnIwY1Zqd19DTmREbzV1a2R3MEluU194UGNqSGE2RmFaM1MydHFxcU95VThQNWZkclh4MVlYcTduMWNmNnU2THhWNkJSXzlB?oc=5",
+            "source": "The Times of Israel",
+            "sources": [
+              "The Times of Israel"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-17T21:30:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "索马里兰总统接见阿联酋新任代表，承诺加强双边关系 - Hiiraan Online",
+            "originalTitle": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T19:35:38.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "以色列外交部长拉皮德秘密访问阿联酋，商讨加强两国关系事宜 - 雅法新闻网",
+            "originalTitle": "Israeli Foreign Minister Yair Lapid Makes Secret Visit to UAE to Discuss Strengthening Relations - شبكة يافا الإخبارية",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBTExnc3ZtZTBCZURDak0zMXh4T3JpNDNuLVFERTZxUzFmdUp6d3ExY1FMWjhJN0w3ZEpCQXdBOHladXFISGczcVQ1LWNhMjh1?oc=5",
+            "source": "شبكة يافا الإخبارية",
+            "sources": [
+              "شبكة يافا الإخبارية"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T19:19:33.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "索马里就阿联酋任命索马里兰特使一事威胁采取外交和法律行动 - Hiiraan Online",
+            "originalTitle": "Somalia threatens diplomatic and legal action over UAE’s appointment of envoy to Somaliland - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeEVOa1Z4OXNjd2toeElNelZ1OF9QWWV1ZTEwMFNOVEp4c3hWQndZbWM0TUljZTBIa2pvcUwwaVJZWWRVTVpKOE14cXlLX1FYSU5qSlJSOWRVcXREM3BNN2gzYTdGSlNlOTZ5SGpYeG1IOU9VQVltY0lmemNYbWZKYW0xUVRpNFhnSVROcC1hdFM1MXA1dzdFSmhlYnNDQ3BGR3JNQzc2N3dGM2RwbUdBYnh0S0ZmbUlfRUpka0VDU2hDWmhadHo2OGN4X2JxTmcxdVRlMGxoako?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T18:37:18.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "BALANCE 迪拜商会波兰贸易代表团",
+            "originalTitle": "BALANCE Dubai Chambers trade mission to Poland",
+            "url": "https://c.newsnow.co.uk/A/1332657291?-15565:1965",
+            "source": "TheNews.pl",
+            "sources": [
+              "TheNews.pl"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-17T21:07:29.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "ADNOC宣布赞助阿联酋赛车手",
+            "originalTitle": "ADNOC Announces Sponsorship of Emirati Racing Driver",
+            "url": "https://c.newsnow.co.uk/A/1332653499?-15565:1965",
+            "source": "Rigzone",
+            "sources": [
+              "Rigzone"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-17T20:04:23.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜金融服务管理局（DFSA）计划将交易商的基准资本削减75%，但一些经纪商面临60%的费用上调",
+            "originalTitle": "Dubai’s DFSA Plans 75% Cut to Dealers’ Base Capital, but Some Brokers Face 60% Fee Hike",
+            "url": "https://c.newsnow.co.uk/A/1332645796?-15565:1965",
+            "source": "Finance Magnates",
+            "sources": [
+              "Finance Magnates"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-17T18:13:09.000Z"
+          }
+        ],
+        "technology": [
+          {
+            "rank": 1,
+            "translatedTitle": "随着开放式耳机日益普及，华为FreeClip的全球出货量已突破1000万台",
+            "originalTitle": "Huawei FreeClip crosses 10 million global shipments as open-ear earbuds gain popularity",
+            "url": "https://www.khaleejtimes.com/business/tech/huawei-freeclip-crosses-10-million-global-shipments-as-open-ear-earbuds-gain-popularity",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-17T13:37:05.000Z"
+          }
+        ],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "4000架无人机将在除夕夜点亮哈伊马角的天空，该酋长国旨在创下新纪录",
+            "originalTitle": "4,000 drones to light up RAK sky on New Year's Eve as emirate aims to set new record",
+            "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-new-years-eve-drone-fireworks-show-world-record-2026-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-17T14:23:13.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "以色列与阿联酋同意努力重振区域合作论坛 - 阿纳多卢通讯社",
+            "originalTitle": "Israel, UAE agree to work toward reviving regional cooperation forums - Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3FxZ01vTEVSZzRhajlNdlhJYV9uV2g2MXM5ZTJuOEFzWGtkMDh3bXdXWUNqSUFDSjRZM3B0aDN5dTZZQ3RQS2lXUC04UF94Y0xyd20weHlWZWFzSUczQ25VeTNKbWVFT2N4TU1iQnQ0ODJVMWhRWFAxeDlMYzV6QkE4S01QVzF3cUJKdEtfcHBLMFdpeWN2NUh0a0syNUgxTFo4YWkxSUtEYXJyNzF3MEMwUQ?oc=5",
+            "source": "Anadolu Ajansı",
+            "sources": [
+              "Anadolu Agency",
+              "Anadolu Ajansı"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-17T17:41:30.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋谴责以色列袭击造成叙利亚四名联合国维和人员丧生",
+            "originalTitle": "UAE condemns Israeli attack that killed four UN peacekeepers in Syria",
+            "url": "https://www.khaleejtimes.com/uae/uae-condemns-israel-strike-un-facility-syria",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-17T12:02:07.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜将使用无人机在医院之间运送紧急医疗用品 - 海湾新闻",
+            "originalTitle": "Dubai to use drones to deliver urgent medical supplies between hospitals - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlUxd2h5WnpwczJmY3I5bjN3VnVIS2V1anJ1U0gwbFNLSHBwYTF6X1hUQ2lJaFVNaXdkd1VTSV82M0tfUTB1XzZHZFBFZjI2YVdybmxYanRVSmxhaTBiYjJqQXBWRUZjUDhnbjVXSEZ1cU9uNi0yalZpR1RWa0QyS3o1N211ZExKVmNVTHUzZVF4eENlYlA0d0FOQkVHaTBubzNWM1o3TW82QXV0SWdVX3Q5dGY0UTTSAcoBQVVfeXFMTXQ5cE5xNnVyemhMa2p6S0M4V2laMEdZaG8wYVk5dmRlT3h6czNzWi1OaGtuMHFNMzU3S0RBZGM5djRyRl90QWVuOTlKNlo1YmYxZTNEMGFLek5YVGxxMkxfTUw4WWNpNDBhdUJTSFFqbk5ISl9NVklaYlNfcEtYdlNCa1Flc0dNeE1veGFxUkoxMzJxUHE1eHhEYU9LSjRCQkoyMzFET3Z2eFNQOWlEX0ZXWlhDejNwUHo4OVJfSk1QTWoxWG9oa0hqZw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-17T07:28:34.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "英国外交官呼吁发布联合国关于阿联酋在苏丹内战中作用的报告",
+            "originalTitle": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+            "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-16T16:31:39.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "美国/以色列-伊朗战争：阿联酋居民今天（12月17日）需要了解的信息 - 《海湾新闻》",
+            "originalTitle": "US/Israel-Iran war: What UAE residents need to know today (Dec. 17) - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEs0NGFFUWM5SXJ6NmUxYV9TQWgyb0xJOXM5WHludTVFQ0JUaTc1YTRrT3pnMmwzQTNaU2l0RVFPUnRJWDZuSHlKYTdsS21wOTdfRHJHeDJveHRPa01DRjdGMVNxck12TzJiaTR0ZUgzUHNER2x6NHUySllLRTZvOHV6enU1akpRN3NwbDdQQl9pbFctOWJNYXZ4Yy1lY2xVaGNEYmtoT2ZJd9IBvAFBVV95cUxQT3QwOWY2TUdmY0docEJnb3BNNFE3SE1maTdRLU1BQTFDZ0s2QzZNZlRxaS1TeU5mdW1HZHozcHY5TDFMTW9jRTNrOVRiWDFpMXEyMlZHUFV0UEw0WVlWYzBOdk5JZ2NpdnczY1NMVWNJRWp0UVVud0llc2tpUTNZc0hmR1E0RzhZR2xYdXdqN185TUJjMG5OU2tGY21BSFNjMWd0LVZHc0RtOUlfVFBxTTZzTUluY0stQ0hMWg?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 67,
+            "publishedAt": "2026-12-17T04:47:16.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "随着更多油轮在霍尔木兹海峡、巴士拉和富查伊拉的袭击中被点名，中东局势陷入混乱",
+            "originalTitle": "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks",
+            "url": "https://c.newsnow.co.uk/A/1332652592?-15565:1965",
+            "source": "TradeWinds",
+            "sources": [
+              "TradeWinds"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-17T19:50:35.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "亚美尼亚和阿联酋将签署防务合作协议 - 1News.az",
+            "originalTitle": "Armenia and the UAE to sign a defense cooperation agreement - 1News.az",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmRZaGZuRTNnaWVvdGs2Smg4NlhEQU9rNXBYQXRyYTVaVTZZUTZyZ2J2b2FIbXhVN01QQkJNbFlVR3k3Sk10bGJEdkRESlN4Q211cUVVYjNjbTFiSjBIN2VydzBxZWx0RlgyNlJMbGxMRnJKbkxKamVJYmJ5TU40NFRXS21teDM1ejBtRVVGVFFDdllPZWhDd2VUY1h6Y0c0OTNRZA?oc=5",
+            "source": "1News.az",
+            "sources": [
+              "1News.az",
+              "Tert.am"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-17T07:37:38.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "暂停所有对阿联酋的澳大利亚军品出口 - 大赦国际澳大利亚分部",
+            "originalTitle": "Suspend all Australian military exports to the UAE - Amnesty International Australia",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVduZUd4dHdVcTA5bVVNM2p5RnZEQUE1aURuNWhqWDFWMGI2ZnZoX1oyUUVlQ0FOeFVwdGw2UFFFNWQwd0dMdmtfSjBYbkJUVk9pNWZxSVNpNTlYZDhIZTg4NXg4Q0xqblRkMHFTdWFxUFZNUGRBeG9weVBnVm1hYXB5R3c?oc=5",
+            "source": "Amnesty International Australia",
+            "sources": [
+              "Amnesty International Australia"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T00:45:26.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋否认HIMARS发射指控，伊朗发布港口疏散警告 - DD News",
+            "originalTitle": "UAE denies HIMARS launch allegations as Iran issues port evacuation warnings - DD News",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUVYODdyTUhRNjJFZWVWV0RmcTBXdXhjazlJQkFOTVZvWmFKSWpIY2tGM3VLUmpnS184STNzOWtCSTBiUGdHV09FNmZkaU5wdHhXUHFOdGsyTDc2TFV3TFJ1Mks0ZFg1bnRaS1gxNVNBMl93OF90dUsyZUVNZWhCVHhKZE55OVJySDVibzRrdGtQNnUwSE45M3R3SVEtWW8xay1oag?oc=5",
+            "source": "DD News",
+            "sources": [
+              "DD News"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T18:51:43.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "10部入围影片获选角逐10亿粉丝峰会AI电影奖",
+            "originalTitle": "10 shortlisted movies announced for AI film award by 1 Billion Followers Summit",
+            "url": "https://www.khaleejtimes.com/uae/shortlisted-movies-ai-film-award-1-billion-followers-summit",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-17T16:13:48.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "加尔加什向宣布阿联酋成立的广播员致敬 - www.thenationalnews.com",
+            "originalTitle": "Gargash leads tributes to broadcaster who announced formation of UAE - www.thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnBwMjNtQ1h4dWN4WWhzUi0zNnpMYUF4NHotM0tuQllDVTFONnN3RV9lQlp3cUFvSXBITUduR3JydDJ2UklPMTFDNnNQYnZUTW5OVHZvS0VNR0FSTV9IaEM1TjkybENQTTVHcWNOQWdzbFpBWGk1ODN5R1hRQjRmdkYzTnNzVFpRQktlTG5ETkZjRU9ieDFoZ0NqYjEzMkhtWmcyNEdWMk1ZSzdqVjlqaXozNmNNc0VsZTdiZ3BB?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "www.thenationalnews.com"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-17T10:06:18.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "赛百味 x 火鸡面在阿联酋推出辣味菜单和护目镜 - ContentGrip",
+            "originalTitle": "Subway x Buldak launches spicy menu and goggles in UAE - ContentGrip",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0OTFJS2dCMzJKUEg3Y3lTMVR5WUZ6SG9ZUXIyaEN5WEdkcW00Wmtqc09EU2F1aTRubkpZSlFlS1RnMTREQnhuR09ONkpWY3VLbmNGa19rYjc2SFR1V19UUVY1UnYzVUk?oc=5",
+            "source": "ContentGrip",
+            "sources": [
+              "ContentGrip"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-17T15:21:39.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "丰田阿联酋将日常驾驶变为“丰田宾果”游戏 - Campaign Middle East",
+            "originalTitle": "Toyota UAE turns the daily drive into a game in \"Toyota Bingo\" - Campaign Middle East",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYVdob2dmaUhDV1ZZTjRORGoxV3JzTHhFYlZLc0FmNGo3VERoT1JQOTc2TkgwbjVCT292bXc5Nkc4QzQybkc1RXozYUk5LXN0a01SNmRHTVVDZDd2ZEwwYWVrSXJyV2RQMWhzSURDR0xoMDVaQXp2TVozN3dWWmNVcElGOHNpR051aUF6cg?oc=5",
+            "source": "Campaign Middle East",
+            "sources": [
+              "Campaign Middle East"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T17:11:20.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "英国军方报告称，阿联酋富查伊拉锚地的船舶被坠落的碎片击中 - 阿拉伯新闻",
+            "originalTitle": "Vessels at UAE's Fujairah anchorage hit by falling debris, UK military reports - アラブニュース",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFhiMGZNM0tjMzQ4MGRBVEF5Yy1FTnFScnB4S0J4VGRHTWQwc1VqOG9ralZmc1FqbXlzd1NBeFloNGFTb3ZBaW1QdXR3REhhTVdrTHk0c1lKWFExbTcxUTg5UDNzWGkydkwtOXdWRDN1azBtUkNua1E4OHBkcVNZMThzb0Izc1dDQUpjcFJNSktLZUNWMFowSTk0T0JNX3FURVo1STBGZ21kZ1MwR1ZyT0ktclFzdk5nQmpFSnlwQnQ?oc=5",
+            "source": "アラブニュース",
+            "sources": [
+              "アラブニュース"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-17T12:40:52.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋对虚假企业主处以最高100万迪拉姆的罚款 - Dubai Eye 103.8",
+            "originalTitle": "UAE imposes fines up to AED 1 million on fake business owners - Dubai Eye 103.8",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWZlOE0xQXB6VnFaR0lKY0FxbjJ6TDBjeTNKaVpsOEk2SElxUlZoUE5Rc1RwcnlMYjZ6a2Z5REl5ZzB1b3hQOUV2SF9GZGpqaEJ3clVWS3JYZjY3QTlEQU1WcklFWGhhSDZ2VUlmQk0xN2k2R1VDWDVqMGFvWl9KVVNDWEdPdE9KeHBZV3RyTGpJbE5Md1FVWlBVbEdaalZvYW1OZA?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-17T17:58:00.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "利雅得季农贸市场开市，迪拜赛马俱乐部举办欢乐周五活动；为您奉上 5 条海湾合作委员会国家最新资讯 - Curly Tales",
+            "originalTitle": "Farmer’s Market Opening For Riyadh Season To Festive Friday At Dubai Racing Club; 5 GCC Updates for You - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckwtY0djZlVIM2duMnVNVzc2clpvRGFvd3VUMm9QM1dfOE96bDdRNDYzRWFnNzhVaFoxUjhxQUVNdUlibHl5QnBpNWhMZHNJSlB3dk5nVmpQdjRCZ2hrQXVnWE80anpnTWtPcklBU20yeWxjdWQ0ZUFpUWRIOXlueE1hY2NXZjlVbzB5R2tEMnVlNEIzZTl5eG9Ga0lzc0ZyT0l3OUdEWC0yUEZIWmU1bW9DZ3dORjNpTUhhbU50cmxlZTVkR0ZCSG5GalYta2d5cnN6X0dhU0VaamJq0gHiAUFVX3lxTFBZc2JrMy1oRFJsV2E2NHcxSjIwZHpETG5VbzZYUmNrbW15TVFKOHJ4RkpIZi1BVTlDUXFubEFvX0dDaUxlZ2ZQcmNtWDhtM3dod0J2WmRpa056QXNKUVd5cHV5cWxpZ29sTlRYbU1YcW1JT21hdHVBc2Q5WjN3dmNwaTJrQjRibE85TjV0WE9na2xIYUFfWXUzM3luWjJCRE1pUjRNYTVNZFZVdEQzVG9kWXFLRmdScHRBVlk2anIyUGV5Qk9TcEl2OWEzTVRkcUdqN0VIZjJPWWU3eHJqQ1Flemc?oc=5",
+            "source": "Curly Tales",
+            "sources": [
+              "Curly Tales"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-17T14:51:13.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "shobhitta.realestate.dubai - Howl.Link",
+            "originalTitle": "shobhitta.realestate.dubai - Howl.Link",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5kY2x2ejVIT24wN1owOHdSUUxBSmktZ2phWHBDR3JZUThGd3FvU1o1dmx5Y3JadFhDNjlV?oc=5",
+            "source": "Howl.Link",
+            "sources": [
+              "Howl.Link"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-17T14:44:20.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "2027年3月起，迪拜道路将取消20公里/小时的缓冲速度，实施新的限速规定 - ARN新闻中心",
+            "originalTitle": "No 20kmph buffer, new speed limits on Dubai roads from March 2027 - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLUtLeDJNMURVYTFxTUJGLU51cHRnS1lvU2xZZzlJbEw2Yks1QzZkT0EzWml5NGh6S0V3bTlGYmFZX01Ld2xqRWR2V0xBdEFNc1c2bUxZOFBFaUhnZ1ltd3I4ZDRleXl0TVlwQnUyUGF1Vk9RNllhcWxUUENqOWdqR2kxUnRGSDMxZlNVbFJBMW5DdmZs?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-17T13:31:34.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "您住在阿联酋吗？这12项新法律可能会对您产生影响 - Time Out Dubai",
+            "originalTitle": "Live in the UAE? These 12 new laws could affect you - Time Out Dubai",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yUU1WZjNycl8tMFFmdjExUC1wVlFTQ09RZ2E1TE5WREVHUjlxMW5mbUxUenlpNjJUVG02ZUM2V3lQSFpVdWdXYm5HV2dfelBicjBqSXJRRFJGc1o0R0lSMTJjaVUyM2x0WHFv?oc=5",
+            "source": "Time Out Dubai",
+            "sources": [
+              "Time Out Dubai"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-17T12:58:03.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "随着开放式耳机日益普及，华为FreeClip的全球出货量已突破1000万台",
+            "originalTitle": "Huawei FreeClip crosses 10 million global shipments as open-ear earbuds gain popularity",
+            "url": "https://www.khaleejtimes.com/business/tech/huawei-freeclip-crosses-10-million-global-shipments-as-open-ear-earbuds-gain-popularity",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-17T13:37:05.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "在迪拜的“吉席全球科技展”上，华为如何勾勒出代理人工智能时代的轮廓？- CNN阿拉伯语频道",
+            "originalTitle": "في \"جيتكس جلوبال\" بدبي.. كيف ترسم \"هواوي\" ملامح عصر الذكاء الاصطناعي الوكيل؟ - CNN Arabic",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbF96OFY4dzBoRHVNQ3dnZU5XYzRiS0FQZ1IwbDNKcURveXdFR3N0YThfWmM5WFV2T2t4bzhqZ3dJdl9xcmFzNmVCR0tlUGdGa3BtZEVJWm40SzY1OFhNd3ZITUhKaDhYdWFPNG1WMGNLbU9WMnZ3dTcwMUxibkVuRlNKVldialdBN1JCT29vTVRCQU4zVGRLYUU4N0Z0MzRaQ3ZOcg?oc=5",
+            "source": "CNN Arabic",
+            "sources": [
+              "CNN Arabic"
+            ],
+            "heatScore": 62,
+            "publishedAt": "2026-12-16T13:56:35.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜游泳运动员在北京举行的世界锦标赛上打破15项纪录 - 海湾报",
+            "originalTitle": "سباحو دبي يحطمون 15 رقماً قياسياً ببطولة العالم في بكين - صحيفة الخليج",
+            "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQMlVVUG9qVUpuWDB4dGN6M2pBWHdHREthU2VDQ2xFN0NaMnBsWGFWSnBzUW1YTHZhQTByNnFrODdKMWM5UXRVVGpkSWJvQk5kbHFKUXRyOFZWT3hyTnlYUndpeDZTcnhwN2tiZXJIOTJGUGZPb2R5TnE2WC1SdGZYM3o1bGt5eTJrNXVMMzV1aVRTeGZfcUhMdGdiQWxlX0g3azNzeHV0bGJHLXo3NFJ5cGhSdnhOZmJVZElrWThZYTIzR2RCOWlmM2hmR0czRTN2OHc0X1RsVkY0VjhrOW9hdGdUUS01TXRzc3hGRmVtMTJnMHVORjMzVVpKWldxR25FWnNSRlhYZFhGVkh2dmpOQmZESjJuR1dGX3p0SXlXQkVHbWx5cUR1TXp6VVBYUktFZm80dTBnNkcyTng1LU02ZzA5NVc2eWlWR2pZYnR0UVNmeDVNU3BfZjhVcDItQ21uVmRfd25qbE1oeXVEQmpYdmZWcmt4Q2NvY3RkUk9KR3k2eHo4NTdiQnk2VEVGVVg4b2xhNjdqOEpxRTlqMDFlNkRiVGhIZWNXbHJiOWtDNFVpR0dVaTBpbFZKRTNGakcyeXREZ3l6dVk5c2JmQU1jOUlia2dZSkJsLUFUZlJNb25XMHF3UEdmaUNlTzd6REp4TFdadHdtb0JkOUN5b1JmM21VZWI4RG5JRjN1dWNsZkl1RDZoZXZKNWRoU08zNEZyRmx2WjRfWWF2eHFCdnlLT1RCVXc2b1hHT2J2bnJ3MA?oc=5",
+            "source": "صحيفة الخليج",
+            "sources": [
+              "صحيفة الخليج"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-17T12:31:02.000Z"
           }
         ]
       }
