@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:27:16.281Z",
+  "updatedAt": "2026-12-19T20:26:07.498Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -67212,6 +67212,707 @@
               "إرم بزنس"
             ],
             "heatScore": 60,
+            "publishedAt": "2026-12-18T12:00:26.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "updatedAt": "2026-12-19T20:26:07.498Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋谴责胡塞武装对沙特吉赞地区发电厂的袭击 - 《海湾时报》",
+            "originalTitle": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan region - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/world/gulf/uae-condemn-houthi-attack-power-plant-saudi-arabia-jazan",
+            "source": "Khaleej Times",
+            "sources": [
+              "Sharjah24",
+              "Khaleej Times",
+              "Mena FN"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-19T20:15:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "加尔加什博士表示，以色列外长对阿联酋的访问传递了“积极的信号” - ARN新闻中心",
+            "originalTitle": "Dr Gargash says Israeli Foreign Minister's UAE visit carries 'positive signals' - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU1ZKM29tcDRlc1dweFRUSGt3dzVic0laSXk4UUg0QmRkMFMyN2Z1enRwdE80NkVDRTdXYWNpRG80dDcwLUFJd1VkNHdib0tHUklPdW1ib0ZqSWY5aDVjMGJMU2F6cTNLQU15NllGR2owbi1mUWtVcENfS1FacUZKOG5tQ1I1U1FyY0VBZEl0V2dWR0dOQmEwb3gweDN6Skg4cVBuLTNXVnpHVDd6aHRaNEt4SWFqa19TMWVNdE01d2owY1hfZ2NuTEtkMkJYdjjSAeIBQVVfeXFMUGMyYTR0b3dYaThqVVRyLWxUSGxjcVBDZ1JoUlh6NDVQLS04MDJJM1NTcEVFQWtKc0VZUndQeWtwM0h3TGxONEg5R1hGMGFVR1l2dzQ5UTN4bXRLc2FhU0JJcklOQXFYRDJ4Z1UtbUlMbFB6RzhEZDVWbmhGVXZ2VGpoUnBTbmVFWGdIaGdtRHplcjdXZ0RlY1lQaW5faE1SbUtKeWRSUzVldTc0RE1iUnd1TXYzS2lTYVFVcnFzaE1BaVloM2RUOEpCMUtrcGtNVG5CeVdtRnJsSk9wT2FhRFdjdw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News",
+              "ARN News Centre"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-19T12:26:45.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋总统出席“联邦堡垒”展览，赞扬武装部队在保卫国家方面所发挥的作用",
+            "originalTitle": "UAE President attends Union Fortress show, praises Armed Forces' role in protecting nation",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-union-fortress-2026-forces-protecting-nation",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-19T19:12:37.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋彩票：三名玩家在最近的幸运日开奖中赢得10万迪拉姆",
+            "originalTitle": "UAE Lottery: Three players win Dh100,000 in latest Lucky Day Draw",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-results-december-19-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-19T18:27:14.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "迪拜警方研究探索自动驾驶车辆如何提高安全性和效率",
+            "originalTitle": "Dubai Police study explores how autonomous vehicles could improve safety, efficiency",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-autonomous-vehicles-safety-efficiency",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-19T18:02:44.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋3000万迪拉姆彩票：三名玩家每人中奖10万迪拉姆",
+            "originalTitle": "Dh30m UAE Lottery: Three players win Dh100,000 each",
+            "url": "https://c.newsnow.co.uk/A/1332797594?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-19T17:57:53.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "珠峰探险家、14岁少年跻身30名骑手之列，完成852公里阿联酋骆驼穿越之旅",
+            "originalTitle": "Everest adventurer, 14-year-old among 30 riders to complete 852km UAE camel trek",
+            "url": "https://www.khaleejtimes.com/uae/pilot-everest-14-year-old-30-riders-complete-852km-camel-trek",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-19T17:43:04.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋3000万迪拉姆彩票：您的幸运日号码已出炉",
+            "originalTitle": "Dh30m UAE Lottery: Your Lucky Day numbers are out",
+            "url": "https://c.newsnow.co.uk/A/1332797244?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-19T17:47:44.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "2027年迪拜跨年夜：居民可乘船游览地标建筑，在水上巴士上观赏烟花，票价150迪拉姆",
+            "originalTitle": "NYE 2027 in Dubai: Residents can sail past landmarks, watch fireworks from abra for Dh150",
+            "url": "https://www.khaleejtimes.com/uae/nye-2027-dubai-abra-ferry-water-taxi-rides-fireworks",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-19T12:24:03.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "据报道，特朗普政府正着手向以色列提供价值70亿美元的进攻性武器",
+            "originalTitle": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+            "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-19T15:55:16.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋总统出席“联邦堡垒”展览，赞扬武装部队在保卫国家方面所发挥的作用",
+            "originalTitle": "UAE President attends Union Fortress show, praises Armed Forces' role in protecting nation",
+            "url": "https://www.khaleejtimes.com/uae/uae-president-union-fortress-2026-forces-protecting-nation",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 83,
+            "publishedAt": "2026-12-19T19:12:37.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋彩票：三名玩家在最近的幸运日开奖中赢得10万迪拉姆",
+            "originalTitle": "UAE Lottery: Three players win Dh100,000 in latest Lucky Day Draw",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-results-december-19-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-19T18:27:14.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "迪拜警方研究探索自动驾驶车辆如何提高安全性和效率",
+            "originalTitle": "Dubai Police study explores how autonomous vehicles could improve safety, efficiency",
+            "url": "https://www.khaleejtimes.com/uae/dubai-police-autonomous-vehicles-safety-efficiency",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-19T18:02:44.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋3000万迪拉姆彩票：三名玩家每人中奖10万迪拉姆",
+            "originalTitle": "Dh30m UAE Lottery: Three players win Dh100,000 each",
+            "url": "https://c.newsnow.co.uk/A/1332797594?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-19T17:57:53.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "珠峰探险家、14岁少年跻身30名骑手之列，完成852公里阿联酋骆驼穿越之旅",
+            "originalTitle": "Everest adventurer, 14-year-old among 30 riders to complete 852km UAE camel trek",
+            "url": "https://www.khaleejtimes.com/uae/pilot-everest-14-year-old-30-riders-complete-852km-camel-trek",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-19T17:43:04.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋3000万迪拉姆彩票：您的幸运日号码已出炉",
+            "originalTitle": "Dh30m UAE Lottery: Your Lucky Day numbers are out",
+            "url": "https://c.newsnow.co.uk/A/1332797244?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-19T17:47:44.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "2027年迪拜跨年夜：居民可乘船游览地标建筑，在水上巴士上观赏烟花，票价150迪拉姆",
+            "originalTitle": "NYE 2027 in Dubai: Residents can sail past landmarks, watch fireworks from abra for Dh150",
+            "url": "https://www.khaleejtimes.com/uae/nye-2027-dubai-abra-ferry-water-taxi-rides-fireworks",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-19T12:24:03.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋冬季将于12月22日开始；气温将在12°C至25°C之间",
+            "originalTitle": "UAE winter to begin on Dec 22; temperatures to range between 12°C and 25°C",
+            "url": "https://www.khaleejtimes.com/uae/weather/uae-winter-to-begin-december-22-astronomical-calculations",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-19T11:46:18.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "瓦西姆·阿克拉姆赞扬印度的苏里扬希和阿联酋的ILT20年轻球员",
+            "originalTitle": "Wasim Akram hails India's Sooryavanshi and UAE's ILT20 youngsters",
+            "url": "https://www.khaleejtimes.com/sports/cricket/wasim-akram-hails-indias-sooryavanshi-and-uaes-ilt20-youngsters",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-19T15:43:36.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Sheikh Hamdan率领阿联酋队在2026年阿布扎比耐力锦标赛上夺得世界冠军",
+            "originalTitle": "Sheikh Hamdan leads UAE team to world title at Abu Dhabi 2026 Endurance Championship",
+            "url": "https://www.khaleejtimes.com/sports/sheikh-hamdan-uae-team-win-abu-dhabi-2026-endurance-championship",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-19T14:42:24.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "加尔加什博士表示，以色列外长对阿联酋的访问传递了“积极的信号” - ARN新闻中心",
+            "originalTitle": "Dr Gargash says Israeli Foreign Minister's UAE visit carries 'positive signals' - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU1ZKM29tcDRlc1dweFRUSGt3dzVic0laSXk4UUg0QmRkMFMyN2Z1enRwdE80NkVDRTdXYWNpRG80dDcwLUFJd1VkNHdib0tHUklPdW1ib0ZqSWY5aDVjMGJMU2F6cTNLQU15NllGR2owbi1mUWtVcENfS1FacUZKOG5tQ1I1U1FyY0VBZEl0V2dWR0dOQmEwb3gweDN6Skg4cVBuLTNXVnpHVDd6aHRaNEt4SWFqa19TMWVNdE01d2owY1hfZ2NuTEtkMkJYdjjSAeIBQVVfeXFMUGMyYTR0b3dYaThqVVRyLWxUSGxjcVBDZ1JoUlh6NDVQLS04MDJJM1NTcEVFQWtKc0VZUndQeWtwM0h3TGxONEg5R1hGMGFVR1l2dzQ5UTN4bXRLc2FhU0JJcklOQXFYRDJ4Z1UtbUlMbFB6RzhEZDVWbmhGVXZ2VGpoUnBTbmVFWGdIaGdtRHplcjdXZ0RlY1lQaW5faE1SbUtKeWRSUzVldTc0RE1iUnd1TXYzS2lTYVFVcnFzaE1BaVloM2RUOEpCMUtrcGtNVG5CeVdtRnJsSk9wT2FhRFdjdw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News",
+              "ARN News Centre"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-19T12:26:45.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋总统与波斯尼亚的Željka Cvijanović讨论双边关系 - Dubai Eye 103.8",
+            "originalTitle": "UAE President, Bosnia's Željka Cvijanović discuss bilateral relations - Dubai Eye 103.8",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWNkaU1PWG9wdDloOWhqZUdfRUEtU2ZGajBianJnQXdzLUl2RVR3eVFXVmgtbXVIU2ZVZ2o4MGZ3N0gtWGNKTHh3eDN6TlBQcHZ4N1BfVVA1MFBVT0hLMnZpYmFQMDV2bXZQTVRyb2tzSkpxRFJYT1p4VV9UN0VZT3hEUHVrR1I1MUs1WXNQSFNaaEVMZGVxSm1feVBsZ1ZBd2RXbjFKbW1ZOUdk?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8",
+              "ARN News Centre"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-19T11:29:08.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "索马里兰总统接见阿联酋新任代表，承诺加强双边关系 - Hiiraan Online",
+            "originalTitle": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-19T05:28:37.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "伊朗称有4艘油轮在霍尔木兹海峡触雷；阿联酋不会对侮辱做出回应：今日要闻 - 《海湾新闻》",
+            "originalTitle": "Iran says 4 tankers hit mines in Hormuz; UAE won't respond to insults: Today's key updates - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOazI0dDYzNng4cGwtZFlrQ0w1dHJHem5sS3cyYVRMZWNlaDFZdUc4dTRwLXVCd2JBMEtuR3dac1NxaDE3YXFIM1M5Ulc3d251TFNQZ2U0dTI0MVhOTHFSemxGUWhpb3czaXRuVlVEY2paLXdPWjJJdFdOU2VGVTBRcGZOUVVvV1luX3kzT083NDFsQlVMU1RUS2tqeVE4azVYalRsQlVobEwweHVGM1dkM1R4b0RqUkh5ZnBWVGNyR1rSAdABQVVfeXFMTjlUZmtHRFVuekswS0VWMC1IVUxHYmdzUjQ3ZzlzSWRLaEpkaTRHOXpzd1g5a0xEQ0JFSXJmcXRHT3ZoRWZFNzU4N0lRQVF2QXBvVndVcmxlTUl3Um5IV3VJT1JwQ2NSdURPdzFQRFMtR1YzdTM3OGx5Zl9Ga2FKcVpFdWZZbVJ4MlcyN3JGQURBRG80Zjd2YlFpT19iRG9XTElaSW5QMklwRXhoTjZoemdnMU1JY3VucXoxczRWVm9lc1R3X1JnRmFWaHpBZThEag?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-18T15:23:33.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "加尔加什：阿联酋将不屑于回应侮辱，并期待最终的道歉 - 《海湾新闻》",
+            "originalTitle": "Gargash: UAE will rise above insults, expects eventual apology - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUxpMU1HMk1naW5HYVhrYmptV1B2NlgyWUZ4M29qMThuUzZsSHgtRG1CeGpMbF9GLXlJeTNMeW0yTlN0dGJENDNVRUZwVGFKZ1R6TDZaTzZGaEY4UnZNbVh4UWtvcHBHdzJlUDZUaHZpRW9VV3R2QVlEMElUVTlscDFMbXNBN3pzVXU5c25abVJXblJJRnRnb3RyNy05d9IBrgFBVV95cUxQbmtuMzZpM25CZG5WSnhocEhDeTNOZTFmLVh3TmVHbFFvdGl3OEJwMG9jZWprTWhnZU04OU5scWRlaXVvZHcwU2ljdVkwUjAzWHlnNVBqdmdzRF9lOWhOdjRRR0hFNU9ZVGcyM1ZXVEQzcFRjNmtXdVVpVlliVmltSGU4T1lqeVZzVUNRYTl3VTdQMDhDaEY1Z0xlekI5YlVNTzN5ZFhVQ2FJWHlHcWc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-18T06:40:55.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "加尔加什博士表示，以色列外长对阿联酋的访问传递了“积极的信号” - Dubai Eye 103.8",
+            "originalTitle": "Dr Gargash says Israeli Foreign Minister's UAE visit carries 'positive signals' - Dubai Eye 103.8",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODFNd2VFYkdKSXdfb254LWx3U21SMHpxMnhVcHljTncyZlBfWTNUamR0cHYtbXZTODNDXy1GdXpRdmwwZW1BcUc0eDZVX0xTM1BQMlYzdFVDblZrVzJvRXJLSkJJR0luOHd6UmZsZ3FvUW9GV1FvNk1mNVA0XzRKbGdBTUdySDdwWEgwY2lVZTgxUWREQy1HUFJDMFlOYjA4SjNhd0hyOE95UUIwaV85VEJwQV9xd2NK?oc=5",
+            "source": "Dubai Eye 103.8",
+            "sources": [
+              "Dubai Eye 103.8"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-19T11:29:08.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "DMRC签署阿联酋地铁和基础设施协议 - 新闻和统计数据 - IndexBox",
+            "originalTitle": "DMRC Signs UAE Metro and Infrastructure Agreement - News and Statistics - IndexBox",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm9ENjIyalJHczB0WGF4NTd0ZkpKMjB0Y2Rpajd4ZFl5TWVRWXlXZXJ1bVo1d3JtcW9mdlh6VGVURGx3WF80NXRqbmtocnBvdVkyaHdRYW02OGxnWVVvVVdEcDVDVFFsdEZ5cWI4QnZaWnhOSjZjTW8zeXRGdkoyNC1LcktocGNRT1c5QmtodklNQjV5?oc=5",
+            "source": "IndexBox",
+            "sources": [
+              "IndexBox"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-19T08:32:28.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "尽管中国和沙特阿拉伯发出警告，但阿联酋仍向分离主义地区派出了特使，与此同时，索马里兰获得了以色列旅游签证，而美国支持的索马里则予以回击——《商业内幕》非洲版",
+            "originalTitle": "Despite warnings from China and Saudi Arabia, UAE sends envoy to breakaway territory as Somaliland gains Israeli tourist visas and U.S.-backed Somalia hits back - Business Insider Africa",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbkkyblEtZ3FhYmduZ3ZDX0hxZDNfZVFZeENKMk5zNnQxODFFM09wM3FodmNYcHBWN0tnazVULTNMaWZzQUlFdElXbWFrTHp5TmxLVC1MdmNsMlRJaUUySXBKMGJ2bWVsZnQ5WWV6UFRPbWhtdERDVVk3SGtaVndxWlRpczVWSXExa3ZVVUM4V0M5OWhwNkRvT2JLWjI4SEZBR2tRZzRNNjQzbEVlM3hjb2tKM1MtcGZBTGtWeThQNHFNcGl3WjhyUjF5TkJ3YU5GeUZsb3hsWmU?oc=5",
+            "source": "Business Insider Africa",
+            "sources": [
+              "Business Insider Africa"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-18T19:58:14.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋欢迎以色列新任外交部长，与此同时，加沙一名巴勒斯坦婴儿被冻死 - Middle East Eye",
+            "originalTitle": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWpndk93WFZSMzVlUzNSTkhBeElhOHJWSGNTZmI4S2V2MWhkdlhhcUtRcE9LSWdJcjZ5eURvM1J1TG5IZXBfYkRHdzNGNEtmaVItVmQyM291cVB4NkhWaHRQa3hQaUpnN3dOV0RJMTZiUEFLY2wxVnZySnpoM2EtSHloQ3JxLXFSRFNIYVNtZm5ueWp0b3pOc0R2ZWdNOExWa0V2VGlUMTVFYVVRR2cyMg?oc=5",
+            "source": "Middle East Eye",
+            "sources": [
+              "Middle East Eye"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-18T12:44:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Yair Lapid首次以外长身份访问阿联酋 - 《犹太纪事报》",
+            "originalTitle": "Yair Lapid visits UAE in first trip as foreign minister - The Jewish Chronicle",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFNDaDdXTE0xM21fS2VPbmtLd2dfR3pKUE0xUHFNcklZdzlqSFhKTWcxcUlVSkVxMFJobmRxak5VUzB5Q3dKLUk2QW1ybFkxMDFwY0s4YXNMdTZqYVVoNHNDdkFzRzRQdXFUNG4wYldidVdqa2l5ekJQQXp3Skt5a2swaTc3enY1QUN0YVFmTnNDSm5ucG9NN1NjQmVCMU0?oc=5",
+            "source": "The Jewish Chronicle",
+            "sources": [
+              "The Jewish Chronicle"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-18T09:48:51.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "土耳其表示，随着贸易和投资的增长，土耳其与阿联酋的关系正处于“最具活力的时期”",
+            "originalTitle": "Turkey says UAE ties are in ‘most dynamic era’ as trade and investment grow",
+            "url": "https://www.khaleejtimes.com/uae/turkey-uae-ties-most-dynamic-era-investment-grows",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-19T13:10:02.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "6名涉嫌参与银行卡欺诈的团伙成员在迪拜被捕",
+            "originalTitle": "Six suspected gang members arrested in Dubai over bank card fraud",
+            "url": "https://www.khaleejtimes.com/uae/crime/six-suspected-gang-members-arrested-in-dubai-over-bank-card-fraud",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-19T10:15:27.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋股市下跌，原因是伊朗袭击油轮并否认与美国进行严肃谈判——路透社",
+            "originalTitle": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-18T13:34:39.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋主要银行刚刚开始使用Ripple (XRP)进行实时交易",
+            "originalTitle": "Major UAE Bank Just Went Real-Time With Ripple (XRP)",
+            "url": "https://c.newsnow.co.uk/A/1332787363?-15565:1965",
+            "source": "Times Tabloid",
+            "sources": [
+              "Times Tabloid"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-19T14:00:33.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋谴责胡塞武装对沙特吉赞地区发电厂的袭击 - 《海湾时报》",
+            "originalTitle": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan region - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/world/gulf/uae-condemn-houthi-attack-power-plant-saudi-arabia-jazan",
+            "source": "Khaleej Times",
+            "sources": [
+              "Sharjah24",
+              "Khaleej Times",
+              "Mena FN"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-19T20:15:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "据报道，特朗普政府正着手向以色列提供价值70亿美元的进攻性武器",
+            "originalTitle": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+            "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-19T15:55:16.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "视频：阿联酋总统出席在利瓦举行的有史以来规模最大的“联邦堡垒”军事阅兵式 - 《海湾新闻》",
+            "originalTitle": "Watch: UAE President attends largest-ever Union Fortress military parade in Liwa - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFZTc0UyNkZ3ek4xaDRFY19jbGEtMEpxdmhrNVBpQy1jMU1lUHlybk1SQnlPN0h0cFZYc0ZiM3VlLWVTcDVFOUZYWGRIRnYtMXhRbmdEVXZza2s5b1d1Vk9DZlB4RnNfbjlmdnlXNmhYNkowcXUtLTNQMXI2UmpEbFlXaEpIeXg2Zl9aNEVhV0FjUkl0MjNoXzAtVVBQeHJYWW1XRFZ2NVdPejFFOXI1enRBa2JudFdJdk1nUUJGOGhQYnZWSWfSAdgBQVVfeXFMT0RiTXhWcGdmQXFEMXJybEhQNFNnM3FnOUh6YTNuLW1xVVc5Mjc4SExzWE5vb21XemtWdjhnaHB5SUk5VDhaVVdSUWtiQm5rQTZ4eGJETDlYQ3dpcjc2YWs3bjNmdVhZXzZlU2Fkem9rWllINnUwUFBVZWJpOG1zdnA4YmMtb0REQkRuamdRV2x0d3AwMUVTRmVzVzFGNTE1SkVhMm1zYkMtV2I1dUZOWUV5MkhpMVNreDJuMHhEOTdSWThjdlJwbXhyMHlUSFFyMWRadTU1clZt?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-19T14:48:47.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装对吉赞沙特发电站的袭击 - 海湾新闻",
+            "originalTitle": "UAE strongly condemns Houthi attack on Saudi power station in Jazan - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQndyOGhYNlVMX284VlhBcnpNZ3Vpc1JxOC0tVnpiSnUwZ0VmZjItSjdFZWY0SjYzUGVGMEhSeTlGMENpSXkyOTdhWWlnZGtIb3BGQXYxTnFQaEx6UzNyNE82RVZtU3dycVRGMkFoZ0RkMDhVVGdQaF9nTEI0WTY1a3ByNUJBUzFtbjBEQ3c4d3Z6UmFqMWJrSkZobTF5UjFUcHdYOHVIVmFPVld5RXVlTG5YM0pyZ9IByAFBVV95cUxNZEhJcVd6UXVYZWkxVzNuUm1vVW5GM3F4WjFhTW1RSFNLaFROSWdKdFhGdmtMZlg3QnNlZ0FsS2FqSzdKekNkS000N1FIYTg0azgyNEJkMU9rbUNqT05mRUtPU21LWU9CWXd3Tk52aXpTdHd4a1dJRndSVkNSLUZHZWxqbFhLVDNrdmhFUVRLZmdUVG5tZS1qOUVVbjM0VkJCczZRNTVacUZfU3NnV0tneGN6akhycVAtMEctT29ZbEtOb1IwajRZYQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-19T12:05:20.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋谴责胡塞武装袭击沙特阿拉伯发电厂——《海湾今日报》",
+            "originalTitle": "UAE condemns Houthi group’s targeting of power plant in Saudi Arabia - Gulf Today",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGJzYU5ocEgxS0xMS2MtTmVDVEwzd2tHUnhiczdkQUV4QUZLR3ZXMDM0QnlBT1BfTGlvV3ktcUJOLWJ2NnFvMTVwaXlaQzh6elJfUmZua0x5U2hvdHZDYmZkdEZvX1FTR3lwVFVmOS1ydUFxdW5SWWlsVk1wVl9GUlU3azJidXdYeDMwMnZqU3FTWEdxWWluaFlYSUFqVWlZdnBWX3NQWFJIckFv?oc=5",
+            "source": "Gulf Today",
+            "sources": [
+              "Gulf Today",
+              "Emirates 24|7"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-19T15:05:30.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋总统出席“联邦堡垒11”军事演习——沙迦24小时新闻网",
+            "originalTitle": "UAE President attends Union Fortress 11 military show - Sharjah24",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZnN5WWVyS29KT1NscDA5Q1R6bWVmX0RLMGphVHBfdURzX00zUk5rY0xCUkFyZGV5VUdWWW53eldrRjN0TUhlbjc2Wnh5TUlFRmFOU0VWUEtURG8?oc=5",
+            "source": "Sharjah24",
+            "sources": [
+              "Sharjah24"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-19T20:11:33.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "总部位于阿联酋的RMP Avia集团接管了三架停飞的安-124“鲁斯兰”背后的伏尔加-第聂伯公司：我们对这笔交易的了解",
+            "originalTitle": "UAE-Based RMP Avia Group Takes Over Volga-Dnepr Company Behind Three Grounded An-124 Ruslans: What We Know About Deal",
+            "url": "https://c.newsnow.co.uk/A/1332797970?-15565:1965",
+            "source": "Defense Express",
+            "sources": [
+              "Defense Express"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-19T18:05:49.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋、卡塔尔、科威特谴责胡塞武装袭击沙特吉赞地区的发电厂 - ANI新闻",
+            "originalTitle": "UAE, Qatar, Kuwait condemn Houthi group's targeting of power plant in Saudi Arabia's Jazan region - ANI News",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGViR0NubnJQT0JqVE1wbENRR0Raajgtd2dmTVR6VWtybnFnVDdlRlluNG9oZ0F5QXNWb3FzTFdlcmt3aTU5eTAyekcwQjA1MElCWWktcE9OMTNDQVRfNE1LcHA0eUxUdUFJNmNBWllYY214SGpjNnpNVFVrNklQUjhvT1NpSFZ5TlNxWlI4Rk5yMU5VUjNVV25fa2JCZTcxQVM3MXplSnJoMFh6ZWM1QmdtdVBBNmJiWlAtTExYZEo5T29vci1JLWN4NVllOVVYYmdma1hjUUlqTkh6cDM1VnI1X3dwaTV5TUE?oc=5",
+            "source": "ANI News",
+            "sources": [
+              "ANI News"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-19T15:08:00.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋强烈谴责胡塞武装对吉赞地区配电站的袭击 - 沙特通讯社",
+            "originalTitle": "UAE Strongly Condemns Houthi Attack on Electrical Load Distribution Station in Jazan Region - وكالة الأنباء السعودية",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jNFR0U3NjUGVldll6UG5mcTFwb1lZQjNZQkUtMnRSeENFVGpIdngyN3lKazExbUhMOWdtc0VfV09CM204V2lRb1VB?oc=5",
+            "source": "وكالة الأنباء السعودية",
+            "sources": [
+              "وكالة الأنباء السعودية"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-19T14:48:07.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋谴责胡塞武装对沙特阿拉伯配电站的袭击",
+            "originalTitle": "UAE condemns Houthi attack on electrical load distribution station in Saudi Arabia",
+            "url": "https://c.newsnow.co.uk/A/1332786956?-15565:1965",
+            "source": "Middle East News Agency",
+            "sources": [
+              "Middle East News Agency"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-19T13:48:25.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "2027年阿联酋新法律法规：您需要了解的15项重大变化 - 海湾新闻",
+            "originalTitle": "New UAE laws and rules in 2027: 15 major changes you need to know - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1JMSFBIZXY0T2lweS1GYnRvaTFMaGEzN3pXa3VQNlJMb041YzFaMXdfdVFNRlJucEV4eDBwd0xIX2N0MHJUT2lQaEZRdDZudmJEZTExLWhIaXdvdkpUd0I3eW90VHo4Rk1GR2NURGh1OHFyY3EtTlVsV2Mxc0hvZHNoNWdrSW5GQ2dFc0xFcGdKNHc0eDdsVk1uc9IBqwFBVV95cUxOdmJRRzdjejBkeXhIbVl6LTdMb0h5cGNyZ0lRaW1TUVc1UzlYR2Q1Vk8wUmQzampLaFVldm9jRE9ZYWQ1ZFFMV1FERW5wUG5QcXYyNC1KVnVia1RDZWVqVVBJb0JYRWdmcFZNSXlpV01hZlZFbTREenpCb25lZXpWV2djZGc5cWJfdFVIS1dfN19CcEhJYU52XzVaTFRSTkM0RTJETFZRWFYyakE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-19T11:15:30.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "谢赫·扎耶德大清真寺推出古兰经应用程序和朗诵直播YouTube频道",
+            "originalTitle": "Sheikh Zayed Grand Mosque launches Quran app, live YouTube channel for recitations",
+            "url": "https://www.khaleejtimes.com/uae/sheikh-zayed-grand-mosque-launches-mobile-app-live-youtube-channel-holy-quran",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-19T11:02:21.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "随着哈尔格萨扩大其外交关系，阿联酋向索马里兰派遣特使 - 亚洲每日之声",
+            "originalTitle": "UAE sends an envoy to Somaliland as Hargeisa widens its ties - Daily Voice Of Asia",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUm9EVUVfcEQtbW14UGw4V01DWVV0VmF1U19SX0ZhbE9mSGtOWF9OUDBobmhYLTNDVEU5b2wyRWlTbkZNbVFya21pQ1FCTTdYd3dtRUdVRm9HMW9rdjBTVlR1Q2Z6ZDdoTUtULXN3TV9NY0hORng4MDRXMGd1Ylhlb3pBNmxoZEg5dTl0OEU0QUJXVU5Wc2NrWTYtODY2ME0?oc=5",
+            "source": "Daily Voice Of Asia",
+            "sources": [
+              "Daily Voice Of Asia"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-19T17:56:38.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋任命索马里兰特使引发索马里强烈不满",
+            "originalTitle": "UAE envoy appointment to Somaliland sparks Somalia backlash",
+            "url": "https://c.newsnow.co.uk/A/1332797197?-15565:1965",
+            "source": "The New Arab",
+            "sources": [
+              "The New Arab"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-19T17:46:12.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "社交媒体如何影响您在阿联酋的离婚案件 - Legal 500",
+            "originalTitle": "How Social Media May Affect Your Divorce Case In The UAE - Legal 500",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSHpsLWFENV9iZUJqaVJWTGFQaEVOMDhxb3VmQ1hBbmVWWGUyN3JhdHY2QmlCaDJQeWNNdVI0bUkzbldnQ2xEVXhoallfaDh0cnFFcnRiRVczS1JVYTdWNl93b1JvYWt4UGRxZ0I0WGdINm0tU1pZRFZ1UkZUWjk0ZmZpek00MzdJeFVMaE9UMEFVbmYtM1pxVjY0cTBJR3p0LXkxandHT2V4Zm1jVWZydURIZFQyRjF4RFIxMUNGeXAtWm8zNXVrQ0FTRnRJZEpqTGlGOQ?oc=5",
+            "source": "Legal 500",
+            "sources": [
+              "Legal 500"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-19T15:41:26.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "您的情谊令人感激：印度感谢阿联酋对西孟加拉邦矿难表示声援——《论坛报》",
+            "originalTitle": "Your sentiments are appreciated: India thanks UAE for expressing solidarity over West Bengal mine tragedy - The Tribune",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeFNtWXhLYm1CcnI5eXBTOUR0YVdnRDRkUURsRXdvU2x5STRGdmVKaWdkRTlJUThxd1NIbjZVSXh6Q2V0WW1OSHI1ZmtvOTJGSUJ3dzI5LVA1bmp4NW9feGd1V0lLNXdnbnRnUW5qMURCZE11cG9faF95LVdhaDJXSzEzWUJtdFhnUHh4MDNoRS01Z09Xc251TjlWMU5kZ1J1dEVHY0RwTU9qU0NPZnV3VS0xOGprcERyZWJUbkFtN05YWGdvSW5rMFJDRWpta0I0U1BWZGowcmRyUGVoRW5QdmFKS0NDNHhXUk96aGpRdVJ2RWhiOXhBX3QtazFnUdIB_gFBVV95cUxQeFNtWXhLYm1CcnI5eXBTOUR0YVdnRDRkUURsRXdvU2x5STRGdmVKaWdkRTlJUThxd1NIbjZVSXh6Q2V0WW1OSHI1ZmtvOTJGSUJ3dzI5LVA1bmp4NW9feGd1V0lLNXdnbnRnUW5qMURCZE11cG9faF95LVdhaDJXSzEzWUJtdFhnUHh4MDNoRS01Z09Xc251TjlWMU5kZ1J1dEVHY0RwTU9qU0NPZnV3VS0xOGprcERyZWJUbkFtN05YWGdvSW5rMFJDRWpta0I0U1BWZGowcmRyUGVoRW5QdmFKS0NDNHhXUk96aGpRdVJ2RWhiOXhBX3QtazFnUQ?oc=5",
+            "source": "The Tribune",
+            "sources": [
+              "The Tribune"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-19T17:22:14.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "2027年阿联酋的十项新法律，人人皆应知晓——《国家报》",
+            "originalTitle": "Ten new UAE laws in 2027 that everybody should know about - The National",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0J5NGlTS1R4eTZkQ1g2WmcxUDRoOU9WSjZCbkVmd3ZNTXdXVEdLVFJ2WG9jMXBlMmtKb2p5UGlxSUUzSEhsNjJtNFE2NXhaX3dLMXVjVVV6R2p1cy1yTFU4LXRMbGFlVHg4RFBzNW82VklFUHJYcDBVMlktaGtKX3VDRlMtc1FvUzVEd1hCTmwwd0VWaFZOMjUxVHNGZ0M1eS0xcUZlSmM3R2lRVWNz?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-18T17:49:07.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "沙鲁克·汗鼓励女儿苏哈娜·汗在迪拜国王活动上向粉丝问好，温馨视频流出 - 《自由新闻报》",
+            "originalTitle": "Shah Rukh Khan Encourages Daughter Suhana Khan To Greet Fans At Kings Dubai Event, Heartwarming Video Goes - Free Press Journal",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOUF5SXRXQzRZUFdFLWpGVmtoVy1DTUN0YlA5WkEyVGFMU1lmSzhyLWZsS1d5M1NtanBzVXVuY3d2VUNycVlCbEZuQXY2aThzZWRGMmZxb3Vvd1J1dDlwektLbTQySldfczFXU0tlYzE2dmNJUktrOUc1UnBfLXo0QXNJajg1R1ZOTWUyblhfMmN2QjE3RXlveXo2RnFSMW5iUnVkQklmUWZyVTJjeWQ1NGk5WnpmV2FrdjNrQ1pMLW9LNUFqcHI5TmdSTUM0OEpfRVVIT1NZcHp5a0l1RlFwbVZsQ0FiOHFBTEUyZ3gtLXRIT2ZjbXfSAfsBQVVfeXFMTU1aejItWUMtd2RlZllwQkVHWmRtVzV5RklOejU0aElvRkp3OFBvejBfYlZ6cGpMTDJ6Nk5Ha25wUmo2blgzUE9qVk1zaEVTYjluVHp1bjd0dFhYTXdackNKTUo2eGZ5alJzeW92MXhQTUV3MEQ4aVlhNzQtQlpyOWxibDJEOXVCUkd6YlZST3Nkb0hwd0RFX2FKM2dMQXBnMEFCQWFDM0lVaHlBMkZPc0owRkhFZDRibC1ucXZ3cGM2WFZYMmdYeHdMNWJUVWhYcXV6RG9xLTFsVXVBdEJVa3AyaV83X3JhRlA3U2FDaURYWFhrbHBqR0N3NTQ?oc=5",
+            "source": "Free Press Journal",
+            "sources": [
+              "Free Press Journal"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-19T16:30:35.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "索马里兰总统接见阿联酋新任代表，承诺加强双边关系 - Hiiraan Online",
+            "originalTitle": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 60,
+            "publishedAt": "2026-12-19T05:28:37.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "为什么越来越多的阿联酋员工在30多岁和40多岁时申请人寿保险 - Mid-Day",
+            "originalTitle": "Why More UAE Employees are Claiming Life Insurance in Their 30s and 40s - Mid-Day",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzdBeUtFTEpHMWF3b3BaWHBfYWl0QzRVajlLby1PRnJaYm9Kc1ZZQVkzWkQyX09GZVZycUZ1QWlPRVRMZzA3eWVhNklLMXVkU09uNnIwWURkWVJDU2NEZ1FFOFQ1b3IzUWh0VWstbHZaaHFwQTZoTm5OLXQwUlBnZl9FVmJjZk1lMjh5NHpTV2lKLVpVQVRiNjV0UzNTbDlnQV8yc3Nnc0xkd2VnakR2OEo5RG8?oc=5",
+            "source": "Mid-Day",
+            "sources": [
+              "Mid-Day"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-19T12:48:00.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "尽管中国和沙特阿拉伯发出警告，但阿联酋仍向分离主义地区派出了特使，与此同时，索马里兰获得了以色列旅游签证，而美国支持的索马里则予以回击——《商业内幕》非洲版",
+            "originalTitle": "Despite warnings from China and Saudi Arabia, UAE sends envoy to breakaway territory as Somaliland gains Israeli tourist visas and U.S.-backed Somalia hits back - Business Insider Africa",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbkkyblEtZ3FhYmduZ3ZDX0hxZDNfZVFZeENKMk5zNnQxODFFM09wM3FodmNYcHBWN0tnazVULTNMaWZzQUlFdElXbWFrTHp5TmxLVC1MdmNsMlRJaUUySXBKMGJ2bWVsZnQ5WWV6UFRPbWhtdERDVVk3SGtaVndxWlRpczVWSXExa3ZVVUM4V0M5OWhwNkRvT2JLWjI4SEZBR2tRZzRNNjQzbEVlM3hjb2tKM1MtcGZBTGtWeThQNHFNcGl3WjhyUjF5TkJ3YU5GeUZsb3hsWmU?oc=5",
+            "source": "Business Insider Africa",
+            "sources": [
+              "Business Insider Africa"
+            ],
+            "heatScore": 52,
+            "publishedAt": "2026-12-18T19:58:14.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "“阿布扎比第一银行”通过“熊猫”债券吸引中国流动资金 - Erem Business",
+            "originalTitle": "«أبوظبي الأول» يستقطب السيولة الصينية عبر سندات «باندا» - إرم بزنس",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PZ3Rib3dmRnBqRlNvR1BOVWZzNnZicDdDbWVDTGdLY1Zac0U4Q25lYnA1c0RHUGdHQzh4c204c3RIc3hBNVFmWWNrMDhEaTVlanIyelhYQmRrZw?oc=5",
+            "source": "إرم بزنس",
+            "sources": [
+              "إرم بزنس"
+            ],
+            "heatScore": 42,
             "publishedAt": "2026-12-18T12:00:26.000Z"
           }
         ]
