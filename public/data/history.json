@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T20:26:07.498Z",
+  "updatedAt": "2026-12-20T22:06:17.728Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -67914,6 +67914,763 @@
             ],
             "heatScore": 42,
             "publishedAt": "2026-12-18T12:00:26.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "updatedAt": "2026-12-20T22:06:17.728Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE president, Israeli PM discuss bilateral ties in phone call - The Straits Times",
+            "originalTitle": "UAE president, Israeli PM discuss bilateral ties in phone call - The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNG5QTzhEOFpYazNaX2ZGU1dxY2ZOX1QxcnJFcWY4Q1FvOVNDZ3ZlS1BfdG5aMUhpYVE3Qlk0aWk5U19iMFlPckVQaUM0N2VMTk5NS01JQ19FR2RYWWNINlRJVUZyc3ZSNG42cnNGbXpwTlZwajY1UVBIWmN3OVlJX3F2UjJqUzY1bW4yTXFjV1RTOUJDbHlMZlFqUnY1ZmoxRTB3M3VJWHVwMkhsUktSYkFn?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Middle East Online",
+              "The Straits Times",
+              "Reuters",
+              "Al-Monitor"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-20T08:05:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE president and Israeli prime minister discuss bilateral relations in phone call - Middle East Eye",
+            "originalTitle": "UAE president and Israeli prime minister discuss bilateral relations in phone call - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFBlbmJZRjlmaS1MSnZOZS1Nek4yaUVpajRjbzhKR2Jnck5OMUZBZjh5VU1lWTNJUW5SYko1MWV4Y3pvM2kzTHp4ZW5TMWJ5UGxrZ3dpOHIzVzYzdG9hOW4yeGJqSmpPa256SGhvLVVabWNBRUFjVTR6SGJVTVdTUHZpcHBtUVhVRWhjMDVrYTE4OFV4bHZabEp1TV81MWtzUjFxQkxGbXNURy1oSmVB0gG_AUFVX3lxTE0weExXbFNmTk9KTk1ISGxxOXdyaEFxNWRwSXlnRGpFbXpuUllfWk13cG9BbV9XS01uVmdIUHBVdkx3d3h0UWJFbUlqbklJUjlaMXdTaDhKdDNWTklOTUphRmRaWWR5T2RZTFdCdXFyV3c4Y1VNWV9qZGNjNkl3UkhyT3JtTVN4NVFwTW9oQnlOVXdWM29Sa0NpSWhqUE9lcHVwa2EtNkJqX3doREJwQ1lwWnNJLUN1b0J3UHppN3BF?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "mohamedbinzayed.ae",
+              "Gulf Today",
+              "Gulf News",
+              "Middle East Eye"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-20T08:52:45.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "UAE President Attends Union Fortress 11 In Liwa, The Biggest Edition Of The Military Show Yet - Curly Tales",
+            "originalTitle": "UAE President Attends Union Fortress 11 In Liwa, The Biggest Edition Of The Military Show Yet - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbk14YjZQZHJOVlBPVWplejFIVldoZFBaZTRLUlhSX1M4bEZ6b1NhRDlzQWRuY3pXREZRSF9DYVJRckt5bUNGOU9FY1RUaWFOUEhfRTZ0cGJ3Nk9GT1VvRm5FcUFhejRjUnlGWnlSdjgxN0hQRV9haGFfRS1MVE5iSzF6b2lRNGwtN0J3MDNSbmlMRlJ0Vk9PYzlfVWs5NWhBUU5fWi1CZllsV1ZkY0dXZnZHQno4WUJxTGhTN1Z5Yw?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "www.thenationalnews.com",
+              "Curly Tales",
+              "Emirates 24|7"
+            ],
+            "heatScore": 97,
+            "publishedAt": "2026-12-20T09:36:47.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Narine magic and Allen-Fletcher partnership fire Knight Riders to maiden ILT20 title",
+            "originalTitle": "Narine magic and Allen-Fletcher partnership fire Knight Riders to maiden ILT20 title",
+            "url": "https://www.arabnews.com/cricket/narine-magic-and-allen-fletcher-partnership-fire-knight-riders-to-maiden-ilt20-title-3017212",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-20T21:18:05.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Brazilian police chiefs praise Dubai’s smart policing",
+            "originalTitle": "Brazilian police chiefs praise Dubai’s smart policing",
+            "url": "https://c.newsnow.co.uk/A/1332849723?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T19:55:07.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Self-driving cars could reshape policing in Dubai",
+            "originalTitle": "Self-driving cars could reshape policing in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1332848650?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T19:24:31.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Dubai Customs returns over 200,000 riyals left behind at airport in less than 5 hours",
+            "originalTitle": "Dubai Customs returns over 200,000 riyals left behind at airport in less than 5 hours",
+            "url": "https://www.khaleejtimes.com/uae/dubai-customs-over-sar200000-airport-less-5-hours",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T16:05:53.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Abu Dhabi Knight Riders win maiden ILT20 title",
+            "originalTitle": "Abu Dhabi Knight Riders win maiden ILT20 title",
+            "url": "https://c.newsnow.co.uk/A/1332847425?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-20T18:54:06.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "UAE weather tomorrow: Chance of rain, temperature to reach 22°C in Abu Dhabi, Dubai",
+            "originalTitle": "UAE weather tomorrow: Chance of rain, temperature to reach 22°C in Abu Dhabi, Dubai",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-21-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-20T14:38:14.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "flydubai pilot Smit Machchhar visits Abu Dhabi temple",
+            "originalTitle": "flydubai pilot Smit Machchhar visits Abu Dhabi temple",
+            "url": "https://c.newsnow.co.uk/A/1332845270?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-20T18:02:54.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "Narine magic and Allen-Fletcher partnership fire Knight Riders to maiden ILT20 title",
+            "originalTitle": "Narine magic and Allen-Fletcher partnership fire Knight Riders to maiden ILT20 title",
+            "url": "https://www.arabnews.com/cricket/narine-magic-and-allen-fletcher-partnership-fire-knight-riders-to-maiden-ilt20-title-3017212",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-20T21:18:05.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Brazilian police chiefs praise Dubai’s smart policing",
+            "originalTitle": "Brazilian police chiefs praise Dubai’s smart policing",
+            "url": "https://c.newsnow.co.uk/A/1332849723?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T19:55:07.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Self-driving cars could reshape policing in Dubai",
+            "originalTitle": "Self-driving cars could reshape policing in Dubai",
+            "url": "https://c.newsnow.co.uk/A/1332848650?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T19:24:31.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Abu Dhabi Knight Riders win maiden ILT20 title",
+            "originalTitle": "Abu Dhabi Knight Riders win maiden ILT20 title",
+            "url": "https://c.newsnow.co.uk/A/1332847425?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 81,
+            "publishedAt": "2026-12-20T18:54:06.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "UAE weather tomorrow: Chance of rain, temperature to reach 22°C in Abu Dhabi, Dubai",
+            "originalTitle": "UAE weather tomorrow: Chance of rain, temperature to reach 22°C in Abu Dhabi, Dubai",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-21-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-20T14:38:14.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "flydubai pilot Smit Machchhar visits Abu Dhabi temple",
+            "originalTitle": "flydubai pilot Smit Machchhar visits Abu Dhabi temple",
+            "url": "https://c.newsnow.co.uk/A/1332845270?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 79,
+            "publishedAt": "2026-12-20T18:02:54.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Dubai passenger loses SR250,000, gets it all back",
+            "originalTitle": "Dubai passenger loses SR250,000, gets it all back",
+            "url": "https://c.newsnow.co.uk/A/1332842179?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-20T16:51:46.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks",
+            "originalTitle": "Dubai opens 7 new community parks in Al Khawaneej with 15 play areas, jogging tracks",
+            "url": "https://www.khaleejtimes.com/uae/dubai-opens-7-new-community-parks-in-al-khawaneej-with-15-play-areas-jogging-tracks",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-20T13:23:08.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Dh500 permit: Dubai to regulate filming for wedding, public events from Jan 1, 2027",
+            "originalTitle": "Dh500 permit: Dubai to regulate filming for wedding, public events from Jan 1, 2027",
+            "url": "https://www.khaleejtimes.com/uae/dh500-permit-dubai-to-regulate-filming-for-wedding-public-events-from-jan-1-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-20T12:24:38.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE SWAT Challenge sets Guinness records in Dubai twice",
+            "originalTitle": "UAE SWAT Challenge sets Guinness records in Dubai twice",
+            "url": "https://c.newsnow.co.uk/A/1332840862?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-20T16:21:27.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE president, Israeli PM discuss bilateral ties in phone call - The Straits Times",
+            "originalTitle": "UAE president, Israeli PM discuss bilateral ties in phone call - The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNG5QTzhEOFpYazNaX2ZGU1dxY2ZOX1QxcnJFcWY4Q1FvOVNDZ3ZlS1BfdG5aMUhpYVE3Qlk0aWk5U19iMFlPckVQaUM0N2VMTk5NS01JQ19FR2RYWWNINlRJVUZyc3ZSNG42cnNGbXpwTlZwajY1UVBIWmN3OVlJX3F2UjJqUzY1bW4yTXFjV1RTOUJDbHlMZlFqUnY1ZmoxRTB3M3VJWHVwMkhsUktSYkFn?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Middle East Online",
+              "The Straits Times",
+              "Reuters",
+              "Al-Monitor"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-20T08:05:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "UAE president and Israeli prime minister discuss bilateral relations in phone call - Middle East Eye",
+            "originalTitle": "UAE president and Israeli prime minister discuss bilateral relations in phone call - Middle East Eye",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFBlbmJZRjlmaS1MSnZOZS1Nek4yaUVpajRjbzhKR2Jnck5OMUZBZjh5VU1lWTNJUW5SYko1MWV4Y3pvM2kzTHp4ZW5TMWJ5UGxrZ3dpOHIzVzYzdG9hOW4yeGJqSmpPa256SGhvLVVabWNBRUFjVTR6SGJVTVdTUHZpcHBtUVhVRWhjMDVrYTE4OFV4bHZabEp1TV81MWtzUjFxQkxGbXNURy1oSmVB0gG_AUFVX3lxTE0weExXbFNmTk9KTk1ISGxxOXdyaEFxNWRwSXlnRGpFbXpuUllfWk13cG9BbV9XS01uVmdIUHBVdkx3d3h0UWJFbUlqbklJUjlaMXdTaDhKdDNWTklOTUphRmRaWWR5T2RZTFdCdXFyV3c4Y1VNWV9qZGNjNkl3UkhyT3JtTVN4NVFwTW9oQnlOVXdWM29Sa0NpSWhqUE9lcHVwa2EtNkJqX3doREJwQ1lwWnNJLUN1b0J3UHppN3BF?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "mohamedbinzayed.ae",
+              "Gulf Today",
+              "Gulf News",
+              "Middle East Eye"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-20T08:52:45.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Sheikh Mohamed, Israeli PM Eisenkot discuss bilateral relations on call",
+            "originalTitle": "Sheikh Mohamed, Israeli PM Eisenkot discuss bilateral relations on call",
+            "url": "https://www.khaleejtimes.com/uae/sheikh-mohamed-israeli-pm-eisenkot-discuss-bilateral-relations",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-20T03:57:29.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Somalia threatens diplomatic and legal action over UAE’s appointment of envoy to Somaliland - Hiiraan Online",
+            "originalTitle": "Somalia threatens diplomatic and legal action over UAE’s appointment of envoy to Somaliland - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeEVOa1Z4OXNjd2toeElNelZ1OF9QWWV1ZTEwMFNOVEp4c3hWQndZbWM0TUljZTBIa2pvcUwwaVJZWWRVTVpKOE14cXlLX1FYSU5qSlJSOWRVcXREM3BNN2gzYTdGSlNlOTZ5SGpYeG1IOU9VQVltY0lmemNYbWZKYW0xUVRpNFhnSVROcC1hdFM1MXA1dzdFSmhlYnNDQ3BGR3JNQzc2N3dGM2RwbUdBYnh0S0ZmbUlfRUpka0VDU2hDWmhadHo2OGN4X2JxTmcxdVRlMGxoako?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-20T18:51:27.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Eisenkot, UAE President Hold Talks on Expanding Bilateral Ties - Mena FN",
+            "originalTitle": "Eisenkot, UAE President Hold Talks on Expanding Bilateral Ties - Mena FN",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXY2cW1tOTBiMy13eHkxZ2JYLUY1TDZHQjBPVC10T3otVjlVQ1E1V3dmLTcyOXUxWDlRSjVkOHJlMjdkQnhITzl5RTZfQVlwb28wcnJYVmNJNmZWZllISEctVzJPZzUxeXVKZklmNERMcjA5bEZWYlpOTjF0X0p0UmU1MUNUQk5mYlc2MkVvRExkRFE5Wnc?oc=5",
+            "source": "Mena FN",
+            "sources": [
+              "Mena FN"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-20T13:03:00.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Eisenkot, UAE president discuss expanding bilateral cooperation - JNS",
+            "originalTitle": "Eisenkot, UAE president discuss expanding bilateral cooperation - JNS",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUQxMklvQ3NrTW9sTllNVnp5b0hmbGduY3JGR00xVGpGRTRIdGZ6SHVlVmZZYWZlSFJVc2VzX2tZem1jeS1TLVlIOG1RS0xhWE5OamNCbUwxbEYxQXFtdV9NTk9XOE5CMENoM3paSU5fekl5bkM1aUI4bDlxMzZjb3dlRjRKb1dQbnFWVDNrRjVhRWNUYzhXcUZvaWNsS0xO?oc=5",
+            "source": "JNS",
+            "sources": [
+              "JNS"
+            ],
+            "heatScore": 53,
+            "publishedAt": "2026-12-20T07:52:36.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Eisenkot, UAE President Discuss Strengthening Ties In First Call Since Israeli PM Took Office - i24NEWS",
+            "originalTitle": "Eisenkot, UAE President Discuss Strengthening Ties In First Call Since Israeli PM Took Office - i24NEWS",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlDYkZzTVNYZXhjMkJlREJTQzJLY1pFcTZiaUoyWnFQX3BsQnlDSFV4c0ExWmplRlcxNzd2ZjNvUjVlM212WUhjUVRSakgxYy1hU3Vkb1I5NVdXSXpMdDZNdmNSRVBMcGtJT2Nzd1JvV3NvT042ZXJSb0NreFQzVnZSWDRqRWVzNE5iNTBPRG95RVR4a1ZLcXlpcjBJUmMtY0E1RERkUFdwdEV4QzEza050MDN2bEF2aEJ2ZUI3NEJGUDBpZTVXZTEzWERVN1gtekl1QjhMWjNiVGlUVnc?oc=5",
+            "source": "i24NEWS",
+            "sources": [
+              "i24NEWS"
+            ],
+            "heatScore": 47,
+            "publishedAt": "2026-12-20T00:41:00.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "Israel PM Eisenkot holds first call with UAE president, vows to deepen bilateral ties - The Economic Times",
+            "originalTitle": "Israel PM Eisenkot holds first call with UAE president, vows to deepen bilateral ties - The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeTJfNE9ocE0wUElnZ19TQi1NU1BXOWRaWndTLUVoSHRVbDNrQkEydlNjUW52NjEtb2MzVk5xelFRR0FGclRud0lzS0tNLWpncHo2bmpnanZDSGp2dF9mcEdDMVNvTXYtWjJFVjlwc19kQlFlUlhycTcyR2lyX21SQ29BTFV0ak9ldlFKcEFBelRIQkpYQTFjeFk4X1B2S3ZUNm9YQzA1bWllMlpHS3VuUHhYT1FpQThFTHMzaEc3YU1KMzR1MU9vY0Y3cjBiS2pMbTZ5Z0FzQklmSEQ0bWQzZHplV3BzbGZzb0pyck9PTllOLV9IdWhRX01fYUdfZWw0dUNGb1Y2WWFtWk1vUzNkLS1Qd2RNMWR20gGeAkFVX3lxTE5jOG9OSEtabFpjaEZnSWUtSEdJVXJSRnIyTi1hWTFrX040M3UtdDlpTTQ4NlNpOEV5bk5mWGF2Y0p4YzF3NkFJUkY3VTFWTHF2ZF9pck1fblEyTG5Kbi0yZXd3SEhOMXFVd3NGUnJWZ0VoWlhWb2tBLVEwQnZpWjY3ZDZFeV9BZFJFZmdDWUxtU3MzWWRzN0kxX0VrUmdkVkEwMHZ3SmktVjFjTHl0c0RNUDhYbjRsd3BneEkxQzdFaTFYNEdwU3E0VFBhbDh1X2xaYnlzSHZWM3RsRkpuTTBiVzI5MFBKOFNMNkNXb2tzOHFhMUJFX2JBT2M3ZFhoQ1dnSGFWQmRNbHRuekRfVWRpM0lGdDFadENsQ2REUlE?oc=5",
+            "source": "The Economic Times",
+            "sources": [
+              "The Economic Times"
+            ],
+            "heatScore": 46,
+            "publishedAt": "2026-12-20T01:45:53.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+            "originalTitle": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5",
+            "source": "Hiiraan Online",
+            "sources": [
+              "Hiiraan Online"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-20T00:39:54.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE president, Israeli premier discuss strengthening bilateral ties - Anadolu Ajansı",
+            "originalTitle": "UAE president, Israeli premier discuss strengthening bilateral ties - Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWx4aWM2alZ0ZnVBaElCV2xRYmlHeHRTLW8xdC1aWWYtRURxb21tNzVFYlNOLVJqQzBkMkZWaFFJSEl0dWc1ZVBzSDdXMERMd1lwRi1LQmgycThUYy1DWjdMTzNyRVpVcHNsSjB5Sm1wRGtwZ1dHQTQ3R1hOREFaaVdlVnRGWWVYYnNQR213MWNBeG8tZ1NIUEE5d2hJc3NWLW50eTl3dlV4T3M?oc=5",
+            "source": "Anadolu Ajansı",
+            "sources": [
+              "Anadolu Ajansı"
+            ],
+            "heatScore": 45,
+            "publishedAt": "2026-12-19T20:57:02.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "Dubai Customs returns over 200,000 riyals left behind at airport in less than 5 hours",
+            "originalTitle": "Dubai Customs returns over 200,000 riyals left behind at airport in less than 5 hours",
+            "url": "https://www.khaleejtimes.com/uae/dubai-customs-over-sar200000-airport-less-5-hours",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-20T16:05:53.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Adnoc expands supplier financing programme to support UAE’s industrial growth",
+            "originalTitle": "Adnoc expands supplier financing programme to support UAE’s industrial growth",
+            "url": "https://www.khaleejtimes.com/business/uae-adnoc-expand-supplier-financing-programme-support-sme",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 73,
+            "publishedAt": "2026-12-20T09:13:24.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "UAE flight updates: Which airlines and routes are affected by delays, cancellations?",
+            "originalTitle": "UAE flight updates: Which airlines and routes are affected by delays, cancellations?",
+            "url": "https://www.khaleejtimes.com/business/aviation/uae-flight-updates-dec-20-2026-airlines-routes-affected-delayed-cancelled",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-20T07:46:59.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "UAE businesses: Can email exchange constitute a legally binding contract?",
+            "originalTitle": "UAE businesses: Can email exchange constitute a legally binding contract?",
+            "url": "https://www.khaleejtimes.com/uae/legal/uae-businesses-email-exchange-legally-binding-contract",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-20T05:31:12.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "SAR 250,000 Found Under a Seat at Dubai Airport.. How Customs Returned It to Its Owner Within Hours",
+            "originalTitle": "SAR 250,000 Found Under a Seat at Dubai Airport.. How Customs Returned It to Its Owner Within Hours",
+            "url": "https://c.newsnow.co.uk/A/1332847731?-15565:1965",
+            "source": "Voice Of Emirates",
+            "sources": [
+              "Voice Of Emirates"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-20T19:02:43.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "UAE President Attends Union Fortress 11 In Liwa, The Biggest Edition Of The Military Show Yet - Curly Tales",
+            "originalTitle": "UAE President Attends Union Fortress 11 In Liwa, The Biggest Edition Of The Military Show Yet - Curly Tales",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbk14YjZQZHJOVlBPVWplejFIVldoZFBaZTRLUlhSX1M4bEZ6b1NhRDlzQWRuY3pXREZRSF9DYVJRckt5bUNGOU9FY1RUaWFOUEhfRTZ0cGJ3Nk9GT1VvRm5FcUFhejRjUnlGWnlSdjgxN0hQRV9haGFfRS1MVE5iSzF6b2lRNGwtN0J3MDNSbmlMRlJ0Vk9PYzlfVWs5NWhBUU5fWi1CZllsV1ZkY0dXZnZHQno4WUJxTGhTN1Z5Yw?oc=5",
+            "source": "www.thenationalnews.com",
+            "sources": [
+              "www.thenationalnews.com",
+              "Curly Tales",
+              "Emirates 24|7"
+            ],
+            "heatScore": 97,
+            "publishedAt": "2026-12-20T09:36:47.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Shah Rukh Khan strikes his pose at Dubai Hills Mall",
+            "originalTitle": "Shah Rukh Khan strikes his pose at Dubai Hills Mall",
+            "url": "https://c.newsnow.co.uk/A/1332842645?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-20T17:02:03.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "Dubai's Global Village suspends drone show scheduled for December 20 - Gulf News",
+            "originalTitle": "Dubai's Global Village suspends drone show scheduled for December 20 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWZheVl5TFdFR3JHOVRRd1gtVWFTTEktZWpHemVzME5ZWUVDb2hUQUlWaDRfT1lVQWU1WHRRS0NONnJHWDk0RWR4THZ6UWlNeFdQWnVnWWZUQUFFaVVGRkh0dU93ckFqeHVnbDEtMHFyUnYzaGp6Ri1BQVpuMG1jZ0otZDV5TE9kaW8zTHZYMl95Znl5VWdCRUozbEhnVlNqdmktRlJIQW1PZ0JVTEJR0gHCAUFVX3lxTE15RDdaQ0FhSzA4ZVMtcXdJR2d1RnlwcGxYdzJ2aEExTS1vZGxabVZ6N2puRERvNk1xSVNJTzl5THFaMExVY2JlaFVST1QzNHNHd1lYZEFLLVJxWUNmX0NVLWlsMjltNEpQUGlGNXV3bnd2Nm4wNndDbGExNXVjOUxJcWpveGJLbTNmRFhtMW5kNXJvU2ZfNzF4bGJkcmdFWkJRV0gtSkRELUUwcFoxWDB2dmNRejVDVDZYNU4xSmI5QVV3?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-20T16:08:06.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "‘We are all Emirati’: UAE’s biggest military show, Union Fortress 11, unites crowds in Liwa - Khaleej Times",
+            "originalTitle": "‘We are all Emirati’: UAE’s biggest military show, Union Fortress 11, unites crowds in Liwa - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/we-are-all-emirati-union-fortress-11-biggest-military-show-liwa",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 77,
+            "publishedAt": "2026-12-20T11:44:19.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Dubai’s Global Village announces drone show update",
+            "originalTitle": "Dubai’s Global Village announces drone show update",
+            "url": "https://c.newsnow.co.uk/A/1332840371?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 76,
+            "publishedAt": "2026-12-20T16:11:25.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates - Gulf News",
+            "originalTitle": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-20T15:05:08.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "President Sheikh Mohamed praises high-level readiness of UAE Armed Forces - The National",
+            "originalTitle": "President Sheikh Mohamed praises high-level readiness of UAE Armed Forces - The National",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSEVrYW1STDRGNk14a2lJRjhKb0E2SzJmTjIwWGlCX3o4SXFtT2xfeVdyNXFNZTFnQjlpR2xISHg0TVJranRJNi1uSnM3OUtxMENqN0VVSzRESzV2SXdUWFJlUUJ2UkVFSjR4a0ZmMXgyUHZFYk1kSHNDZjdIRXRZVnNCdkZlQ3Zic2FUQXdLLTJyanhZaTBGcjMyOW56czZkb2wyeW9wa1JIb1RsdHlWamN3VU9EWWhNUXJqMDVVMkVZcU52?oc=5",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-20T09:35:19.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "See: ‘Union Fortress 11’ military show organised by the UAE's Ministry of Defence - Gulf News",
+            "originalTitle": "See: ‘Union Fortress 11’ military show organised by the UAE's Ministry of Defence - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNl9EV191OWQwREJtUnpjd0xlUGt2U2VaRGwyVEp1SXYtcHhNNlFqYWdTMnA1TjJLSFlVZllJOUJGbHRxbmpSTnZGdkw0alBYSVJjLUpjeFZYazRHOHhHTGhDS3ZCNjB0blowakpFeHd1X1k4ZU5RbFo0LUtkdXJIMVJBZkpOeEt6dFhPNjF4UXJfTHZnS1N1cG56RndkdWtGb3htZlktSE50QXhlMWdHbWh1cnbSAcQBQVVfeXFMTzhpa2J4ZFhZcHBKVEhnbWxYYzgwemtMRkVsdkFtRkZCX0Y5Z25pc3BPSzV5TVlSSWtxZzFwTjRYN2pjc0tNOWJwRjlJVmxkcHA0YVU2ZmxtNVhyTXRCTVd4dFRVOXNjQWl3WWxvaENVcWdrZmxfam9mOFBUeU9LMEJ1NndDejNNeXlpMkh0VFFPRzJPOU5pN2lKNE1ic1VtcWYxMTRZZ0JLcnJEbXBDaXpYSmszQ1JmaVBXQ29rZFpLUFZDaw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-20T05:05:18.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "UAE President Sheikh Mohamed attends Union Fortress military show - thenationalnews.com",
+            "originalTitle": "UAE President Sheikh Mohamed attends Union Fortress military show - thenationalnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2ZvLUhibDB3bE9TQ0R6WkFDLUp5cGxRSk8ta0lXNXJlLW84dG1NRmV3QURTM0JUTVEzOXFYbTFKSC00X25HYTZvNElCTUo5bnVPTUJZZ1JmbDB5TVJfWTR3d0oxM1hYOHVqbE56eWZXdklPQlNDemtWSm1ZYXdKX3RmcTdOQldpLTFjWGFnSWJ2bjhUa2dxNGNkX1BEYTRmSWZJbmZGSEVjdGtGc0M3bC1oNA?oc=5",
+            "source": "thenationalnews.com",
+            "sources": [
+              "thenationalnews.com"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-20T03:55:00.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+            "originalTitle": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+            "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-19T15:55:16.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "‘I love you too’: Sheikh Hamdan’s sweet reply to young fan goes viral at Abu Dhabi endurance race - Gulf News",
+            "originalTitle": "‘I love you too’: Sheikh Hamdan’s sweet reply to young fan goes viral at Abu Dhabi endurance race - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOU44TE1kZHNiZjFzNjc4RTkyOHdMNnpBNlRnc25TRFdQTzMtT2laMk56OURWMVlWdU9rNXdoNWxtRFFvUGlCR0pGUE1NLUhIbG44NU1jNHZhYWcyeUFiLWVfX0cyR0s3UUN1VzR4Ry1uN2VQdW1VTlB6NHE1bG84MS14WDdJNjM0anl0cnB1UTZrWGJTNVJjeGlsSjBmVi1WaEFUSnJpV1RlVV9nY3Nmam1jSklDcWUyd0FrQXhJeEF0ejFwaVdBZ1I1VDdieDNkTnfSAeQBQVVfeXFMTmlubzc5c1lxV2hrVmFCOEtXbmJUVUFYX0l0N2RiNWtwTERrbGQwdUVnOC1mN3FRbFF0OVNJNnEydG9vbFVSclRUdjB2ZUNiZXp3bG9oSUhUa2FiclY3bnJTd3otNE4wOUZxSWF5TG1KaVR2WUwtUk5MN2U3ZUpmRnEtV0Jyc0RjeTlPOTg0VGhjdWZ6a3JOUjdwSnRiLUtCS195a2N4Mk42WkoycUh6QkJ4Q1VYMDBVa0RXVzhGRlcycXoxX1VDLVBLRldpWGRjMjZMU0lhRDRGM2ZQaXU4Sm5FYXRo?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-20T08:31:01.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Abhishek Bachchan tells fans not to whistle at Suhana Khan at Dubai event: ‘We are her bodyguards’ - Gulf News",
+            "originalTitle": "Abhishek Bachchan tells fans not to whistle at Suhana Khan at Dubai event: ‘We are her bodyguards’ - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLW5zblZfUWxGVTZlWkk2MUxLaU9vTjhLeXBFbVJvb3Q3TjgxTV9zUnBNWVFSaVVUUE9pdERXWWJvaHNVVm9Tckt4UkNfa3NvTFotWjdXUjNaZG1qbzNRVzJFcXFzVU1uWEdHT1c5YUlwVWJNcXk4WDcxUVhlTG1QTG94SWVrZHltVDB5OW9LQl9TVjh5RUpBTjBGSldCRHFaMk9JRm4zY2p5WnV6bUt6cF8xQTlHeThya0dnVGFHbGtzb0ExU2tpSG80bk1TRjBndzRJT3h1bVVDRUQza2dUU3hPWll3S0nSAfoBQVVfeXFMTWZPcEJRNExUUTFqYy1lMDJRT3FJUEVRWW1wVXhXeXZpZFU4bzlmQ00xRUlvaEhpVTQxdDlMY2o1ZzFVRGJrY3I5Y3ZiNllkTWhKb2hySWlJdFZEZDhBU1FlTnFLVUpBQ051NnpDSTJXZnNrMk80Ukw1QkxUZHhTOVR3QzljcGdfbm9DOGZ6QWdyOVJBYzlJVFlvTzlsdVZNX0l2cjdGWmdvMmstNWJpOXN6TWxSNjVJVnFMVXl5WWVkNFNXSzZVcmxzSUoyNDBkenk4QnpYOE1ZVUZQLUxHTENQXzdudExUVWdBREt4b2ExTV9GendjN3dWUQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-20T10:23:07.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "UAE schools introduce six rules for students using digital tools and AI - Gulf News",
+            "originalTitle": "UAE schools introduce six rules for students using digital tools and AI - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUdneF9WWVhsR0o1bUZ2ZER6OWNxVFVfRTg2RDJ4REJpR25ZWXB4NFdyaHNSc0JJeVVxUFFidlFVVU51Uk1YOTBnQmdwT1hlekVyVnlkMVRhbDhUNWlpaXpPZVJpcXJCYU52bmRBVl96VWluV0FqbHlPYV9zS3BPWFNXN2JaN1RFLThMcDVHRGZ6Wm020gGnAUFVX3lxTFAteXI1SE5tSVhJTVlZTGVGQnA5TkMzLVdXMGhGVnp5VXhsbDJEaDIwbkJ5Y0ZtVWI5ejVZOUtiTlNPS3BYYXZEblNFNGhPWmZFTUJfX1oteTdBcklRaVUyXzh1TE1SMHJvTTZ0OGNZOEMzVWN3RjZnRjVudi1pMlRjT2dtNENrQmt5cGdGVFJCUV9GeU96d3g3NXRUX2VTZjdtT29tc1FJ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-20T09:52:51.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "Dubai steps up New Year’s Eve preparations to ensure swift response to public enquiries - Gulf News",
+            "originalTitle": "Dubai steps up New Year’s Eve preparations to ensure swift response to public enquiries - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONERXSDVBejhhdks5WEN5T3lhVjhZVXNtWmJmTktzdFk5VmdydEpaSGlRbkdxX0pVR3JobV9zeTlneDM5M1FFUm5yUFNLN1RSTi02UDZwSTJPQ04zMzJOYVo3cmpROGd0MHVoUGJZaElnU3U5OWpiZXkwZUNTZE1GMWVGQ0FwdEtEbFhudi1VbTBlYUtMVlBYZTJnejg2NzNGY2lyLWN6ajdHMjdFU2pQbDIwMHJvdmpjWmQ5ZUdSYWp6clhDeW1rUDNyRG12QUnSAeIBQVVfeXFMUE94VVZBeXlKcmlOMTNvTE9IVUNxdVFYX1h5NEtYWVlOUENUZHNLSkxqVzE5U1hodHZLdmR3SGQ0cElxeTVZV2ZhbU1vX2NXbENObHRrZFRmYXN2NUZsLXNtUzdrRUQ5VHE3TDJLN1lDaWJvd3pJU3dBMmVFZ2pPaGh5Zm5sMkkzaEdhLUJ5dUloOTI4aTU3bk5GN1MzSzI5QUplTHl3WHJHVm0yb2FkTUdxQTJsTm1ETVlyOG85VF9NOU1tWF9hbjV0dUlKVmNjdDVvQnZvSm5SUzlRQ1VIc0dTUQ?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-20T07:18:09.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "Abhay Verma moves fans sharing Dubai trip with Shah Rukh Khan - The News Mill",
+            "originalTitle": "Abhay Verma moves fans sharing Dubai trip with Shah Rukh Khan - The News Mill",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1cyYUVBZVRsRlZyY0VhVTdfb3g3NlFWTHlRam5KTWdGSnRyT183YWFmR1I5allZWnBCb1hWRnlKckFJelpXN2hMdzlBVjdsZTFHY3VaTkpPQkRWN0l6ZW9vMkJsVjBoOGZ5OFlBbFVkc3ZSRko0YXZHNDVyYUJfOTZNUjJ5WkxJUmRGMm40NnBBVWIzbVFoSU1n?oc=5",
+            "source": "The News Mill",
+            "sources": [
+              "The News Mill"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-20T17:38:06.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Social media drives UAE shoppers towards global brands: Survey - Gulf Today",
+            "originalTitle": "Social media drives UAE shoppers towards global brands: Survey - Gulf Today",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVRMWGJKT0JIUzVZdVBSZkhPRTlMQUQ5cmxTbnR3UU5nVjRjdEsxV1BENVhOWDFKNlBoT0hrZDhNejRMRVgxQmdpb1ZlekVqUEx5ZDl3NlYzcDh0UlNpVzg5UDJENUVFekxGTThSdnNTN2tqTEY3alA0NEUzbERrQnhiQkxFeVNELVdhYVJ4bnRJZkpoa2c2XzBRUWxhUXhXclpZaQ?oc=5",
+            "source": "Gulf Today",
+            "sources": [
+              "Gulf Today"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-20T14:57:23.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Pilot Smit Machchhar visits Abu Dhabi Hindu temple after recovery, seeks prayers for fellow pilots - Moneycontrol.com",
+            "originalTitle": "Pilot Smit Machchhar visits Abu Dhabi Hindu temple after recovery, seeks prayers for fellow pilots - Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUGdIUDJMNHJXR0hST1IxdFl3MzRKU2ZPWF9jQVpfakJBTFAyc2g2a3F1ZWZWQ1k2NFY1RjBhbWpoeXliS2tGUnozblpIWVFhcnpqOTFteGR4Z0lwbXhWbEZZTE9iTl8xZVROWlVfNVVHUl9jc292WHJsc2JScXh6ZTZsNFBfSWZSaTJoeGo4M0JlRGljeG5HNFdmRzRscXQyV1dUUy1iODFrczJUQlp2OGxZTmpLMC01aFZ2NzlrODV5b1RMRXBUeTd2WlhpdmlKRHBnbTV3NTNfbnV6V3BiVzFqZkdZUdIB6wFBVV95cUxNNFFGdV9wa21yMi0wS1Bpd01GSy0yUEM1UVlFaGdtZDc0QUgtcTRyNTZBc1E2ZDlnUXBoVHZOaFYzSGZ3NTJyek4zU2xtVUFEU29DSjhXbVZmVzRaUkhVTUUyMjY1bWFXM0x5VlQtRnZMSmpvZFVCZDg4cmlPcW1RUk1Ca0xWRkRoUHF1dGdkQ3BUQ09xZkxYcHZOSkpFRzFSbnBES2JNV2lSdDVFZFZ3YlhrNlNVRFRxRzFiY3RCNHNQZl9PZXdVS2pBVkhxSXdYbDdteWZhU2puTmJEdG1ZcUVQVThTYk95OVc4?oc=5",
+            "source": "Moneycontrol.com",
+            "sources": [
+              "Moneycontrol.com"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-20T15:29:56.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "SRK's iconic pose meets Burj Khalifa as 'King' trailer lights up Dubai - The Pioneer",
+            "originalTitle": "SRK's iconic pose meets Burj Khalifa as 'King' trailer lights up Dubai - The Pioneer",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWI2LUJyeHhKdHp5cHNWWFp1b25ueDBBOFU0MVZxbVNGSUpuazgtQWQ4VFFJeUM2YTFJQWZfaml0QzNlc1BzRm1lUWVCbThSVFRkOXBSSzhGYk45UW9MY0dKNGRlRDJCaXBfRDZzZFdqWDNQazU0OUhyZzhRYXByLVRnZHI0cFgwN0wtYXBvc1BxUlJhZFdQN1VNdWtxX0VyZjJ5VWFGYTYwZ9IBtwFBVV95cUxNeE9lb0h0SUM0aExLdEZPellnNTRsd0ItYUw4c2xDbUYzSm1GNjR3bkd1emxOQTB6X3N1NkVaMURZdUpZZllUYVJGUVpnVmY1blUyRGIwREFnODVrT0NqZFk2d2EtclFObEljR3ZrVDhHTFZSbFZLZzF0bU9rRHhJN3V2MUFqMXVuT19VX1JLUk03WXp5S3h0eTZtbkpGbDE3Qk54VE11bjJSbE5SOEpjMXVlR0UzbW8?oc=5",
+            "source": "The Pioneer",
+            "sources": [
+              "The Pioneer"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-20T14:22:38.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "King's Abhay Verma Is SRK's Biggest Fan On Dubai Promo Stop: Ek Raat Mei Ek Zindagi Jee Hai Kabhi? - Times Now",
+            "originalTitle": "King's Abhay Verma Is SRK's Biggest Fan On Dubai Promo Stop: Ek Raat Mei Ek Zindagi Jee Hai Kabhi? - Times Now",
+            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNnkzVXFUMUY5QVNzMmdaWWxHLUQtZXNWcWo4LWtOOVdiaENpYnJqb1J4NklHQlBVZUFxUUlKODNiNWxxejZMcnJhR0pPbmZNTDU0Y0d1YzB3akdFaXpqR1VJY3JUYVg3SURqX0RheFNtb2NkcVZXYnJlb3NTWTFoSlU4NkhPZXpiRmZpWTU1aFJTWEFQa1RHaERMWGZxbTdXVkZyZ0lfQ2pTb01uWFFMUEk4Nll2RXM0U3JwNnMwMnY0WG1QR09TSmNUX1RLa3puQ3U3TmxpT3k4LWlZX2h5U1htUEVRcVlFcWRmdlJvSTQxZ1F6ZW16U1RQVkRmeVZqN1hkZjNXd1NObmfSAZACQVVfeXFMUE5MeGpGTXlyNTF4UGEzUDlNaDk4Sy1rQzJRSXlsSTBJVUhzRHNTVnZVUmh3RmRNRlRqSmJSUGg5ZGZ5RjBjbXJmTW5kZnU4M0QyMm1RNFpzOEJGT2hLdTA5T3IzNVloMU5yMjJ2QXIwVkwwUTZYa21mQmQtS3FuT1NlVmVEN3drNEllUHpsQUk2dUxwUU1waDNnV3JWbmhPT1J1ZmlwTEs4Tmxqd3hiWllBYVhhRTRNWVlnbG13a21keWpycWs4X21QLVVaYWJ4M1V5T3lacGNCS0pvSnpGbUNSRHE2MTlaV1VWR2QzRHJITGdzZktsanNTeGZuSF9nYU1KOEN6eXptX2NnaXdkWmk?oc=5",
+            "source": "Times Now",
+            "sources": [
+              "Times Now"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-20T13:22:38.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "UAE defeat Namibia by 21 runs to seal Cricket World Cup Qualifier spot; Jersey beat Italy - The Tribune",
+            "originalTitle": "UAE defeat Namibia by 21 runs to seal Cricket World Cup Qualifier spot; Jersey beat Italy - The Tribune",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3pCY3B3VTlXdnNKcDJTdXBta1VJNUc0RlpOeEhHb2I2YVI3NzRLbmFXSGtIcnFHc3ZoRnl1b1RjLWE4b002WVVBbnYxM2Z5UUszbElzcGJnTFFNYVlyajctb01QdklDSnFoN3lJRkdIOGtNeFFuU1hlMXdudUczcmFfTHdNdFFfWHRjc3haeTM3OEpTRUJIUUlocGxYTUF4aHNuZUpyLVhVbHhKT2xqNUl5MDRrMHJpN2swRFN6TUYxbjBtWEZBSl8xRnFwdkhsaTloNDBiOEpFa3N1RS1vWVdMX1dpbDFfTHfSAeoBQVVfeXFMTU96QmNwd1U5V3ZzSnAyU3VwbWtVSTVHNEZaTnhIR29iNmFSNzc0S25hV0hrSHJxR3N2aEZ5dW9UYy1hOG9NNllVQW52MTNmeVFLM2xJc3BiZ0xRTWFZcmo3LW9NUHZJQ0pxaDd5SUZHSDhrTXhRblNYZTF3bnVHM3JhX0x3TXRRX1h0Y3N4WnkzNzhKU0VCSFFJaHBsWE1BeGhzbmVKci1YVWx4Sk9sajVJeTA0azByaTdrMERTek1GMW4wbVhGQUpfMUZxcHZIbGk5aDQwYjhKRWtzdUUtb1lXTF9XaWwxX0x3?oc=5",
+            "source": "The Tribune",
+            "sources": [
+              "The Tribune"
+            ],
+            "heatScore": 56,
+            "publishedAt": "2026-12-20T12:52:29.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "Dubai probes jewellery theft after 5 diamond rings traced from Gold Souk to Hong Kong",
+            "originalTitle": "Dubai probes jewellery theft after 5 diamond rings traced from Gold Souk to Hong Kong",
+            "url": "https://www.khaleejtimes.com/uae/crime/dubai-probe-jewellery-theft-diamond-rings-traced-gold-souk-hong-kong",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-20T02:00:00.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "Action Energy Board grants preliminary nod for UAE, China expansion proposals",
+            "originalTitle": "Action Energy Board grants preliminary nod for UAE, China expansion proposals",
+            "url": "https://c.newsnow.co.uk/A/1332846266?-15565:1965",
+            "source": "Kuwait Times",
+            "sources": [
+              "Kuwait Times"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-20T18:26:52.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "«هواوي» تستكشف معالم أبوظبي بالتعاون مع جائزة حمدان بن محمد بن راشد آل مكتوم الدولية للتصوير الضوئي - البيان",
+            "originalTitle": "«هواوي» تستكشف معالم أبوظبي بالتعاون مع جائزة حمدان بن محمد بن راشد آل مكتوم الدولية للتصوير الضوئي - البيان",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Uc0dNM2dFc0dYUlZMNXB5WTRQb1lubEpfYkpseXBmLTVhREdwTzJ1VFJuc3hLcURZRUVGcUlhNER4Q2hKa1ozVHJuYkdKQ1U?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-20T14:14:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "الصين تواجه معضلة تحقيق النمو وتوفير فرص العمل - الإمارات اليوم",
+            "originalTitle": "الصين تواجه معضلة تحقيق النمو وتوفير فرص العمل - الإمارات اليوم",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0TUpORVZ3bU1jeDFXRXN6S2NkZm1md1NBU1QwS1RNcmhkSXVWTW8tWEJvb3J0T2lmTmFGRDZHTDRFRkJHYUdiNF9XVW9HTWxLeUd6b0FBX3JjN3ppTGxUNWJMVzE4RXR5aFF0d1hZTngwMTFBZllsMmhR?oc=5",
+            "source": "الإمارات اليوم",
+            "sources": [
+              "الإمارات اليوم"
+            ],
+            "heatScore": 49,
+            "publishedAt": "2026-12-20T00:00:00.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "هواوي Pura X Max في الإمارات: باقة حماية مجانية بـ1,599 درهماً وحجز 23 ديسمبر - أقرأ 24",
+            "originalTitle": "هواوي Pura X Max في الإمارات: باقة حماية مجانية بـ1,599 درهماً وحجز 23 ديسمبر - أقرأ 24",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHplajVVVF9KYUNXUEhZbHJaazZtUnhYelFpVFdRTlNLTS0wbkpYb1p1eUZWaTRlYXlENWZ0TGIyTUxpOXkxeUc4TV9vOV9xSnNVVEh0UXYzdExlLVBidlhKaXZVRTBMNGhxUWZoTWhZajU1QmJRcjFmczU2MHN3WHFVdw?oc=5",
+            "source": "أقرأ 24",
+            "sources": [
+              "أقرأ 24"
+            ],
+            "heatScore": 46,
+            "publishedAt": "2026-12-20T02:11:18.000Z"
           }
         ]
       }
