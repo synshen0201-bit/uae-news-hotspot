@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:26:18.884Z",
+  "updatedAt": "2026-12-23T22:13:23.830Z",
   "days": {
     "2026-09-21": {
       "date": "2026-09-21",
@@ -70030,6 +70030,765 @@
             ],
             "heatScore": 52,
             "publishedAt": "2026-12-22T08:30:40.000Z"
+          }
+        ]
+      }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "updatedAt": "2026-12-23T22:13:23.830Z",
+      "categories": {
+        "all": [
+          {
+            "rank": 1,
+            "translatedTitle": "《华尔街日报》报道：阿联酋扎耶德·纳哈扬支持的实体出售其在特朗普支持的加密货币公司中的股份 - 路透社",
+            "originalTitle": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-23T17:57:05.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋彩票幸运日开奖：三名参与者每人赢得5万迪拉姆",
+            "originalTitle": "UAE Lottery Lucky Day Draw: Three participants win Dh50,000 each",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-winners-results-december-23-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-23T17:39:59.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋高官出售特朗普家族World Liberty Financial 49%的股份",
+            "originalTitle": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+            "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-23T20:11:59.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜如何帮助塑造了杰克·保罗（Jake Paul）拳击帝国背后的男人",
+            "originalTitle": "How Dubai helped shape the man behind Jake Paul's boxing empire",
+            "url": "https://www.khaleejtimes.com/sports/how-dubai-helped-shape-the-man-behind-jake-pauls-boxing-empire",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-23T16:22:32.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋自12月29日起修订多条联邦公路的限速规定，以减少事故发生",
+            "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+            "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-23T15:30:51.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋在“伊斯兰国”和“基地”组织阴谋被挫败后支持科威特",
+            "originalTitle": "UAE backs Kuwait after Daesh and Al-Qaeda plots foiled",
+            "url": "https://c.newsnow.co.uk/A/1333108340?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-23T19:43:14.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "Sheikh Mohammed bin Rashid会见迪拜政要",
+            "originalTitle": "Sheikh Mohammed bin Rashid meets Dubai dignitaries",
+            "url": "https://c.newsnow.co.uk/A/1333106767?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T19:12:45.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋明日天气：平安夜部分多云；沙迦最低气温11°C",
+            "originalTitle": "UAE weather tomorrow: Partly cloudy skies on Christmas Eve; low of 11°C in Sharjah",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-24-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T15:25:25.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿联酋外交部长申明该国与科威特的团结，并赞扬挫败“伊斯兰国”和“基地组织”的行动……",
+            "originalTitle": "The UAE Foreign Minister affirms his country’s solidarity with Kuwait and praises the thwarting of ISIS and Al-Qaeda…",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMmdRemp3alJDMllKWFFpZmZ6T2NpeXpLemh4d05USHlZaGFVRGd2eWNseDQwa05ucGtoN2RHQTRRYjNxVkMwWWFPTEhJZm1JTTduUVA1ZmN6M0NqOUNYTWlxZ1lGWnlvUldqZXlQYjl2NlAtOFNLMWlkRk1IQUdwb2FTVzFQb3dGbUd2VF9RQU0wMHNNUC1nRzhwdnA3RUtrUEFIWXhaQU1nUWlWQk1GM3FxYnlQSFF5aGJZai00eWt4OGpESmVQcGpZbFoyX1N1ZDNrNmJTYWpoZVFrVE5rd0ppbHVCRjZySGpQVWt1RVNaZmNUTmd2S3o5WmllRmtZS1Fr?oc=5",
+            "source": "صوت الإمارات",
+            "sources": [
+              "Voice Of Emirates",
+              "صوت الإمارات"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T21:02:27.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "阿联酋与巴林签署八项协议，加强战略伙伴关系",
+            "originalTitle": "UAE and Bahrain strengthen strategic partnership as eight agreements signed",
+            "url": "https://c.newsnow.co.uk/A/1333105055?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-23T18:43:21.000Z"
+          }
+        ],
+        "domestic": [
+          {
+            "rank": 1,
+            "translatedTitle": "《华尔街日报》报道：阿联酋扎耶德·纳哈扬支持的实体出售其在特朗普支持的加密货币公司中的股份 - 路透社",
+            "originalTitle": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 99,
+            "publishedAt": "2026-12-23T17:57:05.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋彩票幸运日开奖：三名参与者每人赢得5万迪拉姆",
+            "originalTitle": "UAE Lottery Lucky Day Draw: Three participants win Dh50,000 each",
+            "url": "https://www.khaleejtimes.com/uae/uae-lottery-lucky-day-draw-winners-results-december-23-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 93,
+            "publishedAt": "2026-12-23T17:39:59.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋高官出售特朗普家族World Liberty Financial 49%的股份",
+            "originalTitle": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+            "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+            "source": "The Guardian",
+            "sources": [
+              "The Guardian"
+            ],
+            "heatScore": 92,
+            "publishedAt": "2026-12-23T20:11:59.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜如何帮助塑造了杰克·保罗（Jake Paul）拳击帝国背后的男人",
+            "originalTitle": "How Dubai helped shape the man behind Jake Paul's boxing empire",
+            "url": "https://www.khaleejtimes.com/sports/how-dubai-helped-shape-the-man-behind-jake-pauls-boxing-empire",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-23T16:22:32.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋自12月29日起修订多条联邦公路的限速规定，以减少事故发生",
+            "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+            "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 91,
+            "publishedAt": "2026-12-23T15:30:51.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "Sheikh Mohammed bin Rashid会见迪拜政要",
+            "originalTitle": "Sheikh Mohammed bin Rashid meets Dubai dignitaries",
+            "url": "https://c.newsnow.co.uk/A/1333106767?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T19:12:45.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋明日天气：平安夜部分多云；沙迦最低气温11°C",
+            "originalTitle": "UAE weather tomorrow: Partly cloudy skies on Christmas Eve; low of 11°C in Sharjah",
+            "url": "https://www.khaleejtimes.com/uae/weather/december-24-2026",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T15:25:25.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋与巴林签署八项协议，加强战略伙伴关系",
+            "originalTitle": "UAE and Bahrain strengthen strategic partnership as eight agreements signed",
+            "url": "https://c.newsnow.co.uk/A/1333105055?-15565:1965",
+            "source": "The National",
+            "sources": [
+              "The National"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-23T18:43:21.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "C 罗破门得分，利雅得胜利队夺得沙特超级杯冠军",
+            "originalTitle": "Ronaldo on target as Al-Nassr crowned Saudi Super Cup champions",
+            "url": "https://www.arabnews.com/sport/ronaldo-on-target-as-al-nassr-crowned-saudi-super-cup-champions-3017567",
+            "source": "Arab News",
+            "sources": [
+              "Arab News"
+            ],
+            "heatScore": 88,
+            "publishedAt": "2026-12-23T18:40:27.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "迪拜RTA检查后扣押22辆送货自行车，记录300起违规行为",
+            "originalTitle": "22 delivery bikes impounded, 300 violations recorded in Dubai after RTA inspections",
+            "url": "https://www.khaleejtimes.com/uae/transport/delivery-bikes-impounded-violations-dubai-rta-inspections",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-23T13:48:59.000Z"
+          }
+        ],
+        "diplomacy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿布扎比将于2027年12月在亚斯岛举办为期五天的桥牌峰会",
+            "originalTitle": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
+            "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-23T12:09:46.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "王储殿下与阿联酋副总理就加强双边关系举行会谈 - 巴林新闻",
+            "originalTitle": "HRH holds talks with UAE Deputy PM on strengthening bilateral ties - News of Bahrain",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQem5ia1hYMW1HOUgtendXUV9uTE8xc0FIWjc0U3lHYUxKa0FGdHJ0OTkzTm5fWXJKRndFN1NSXy1DazZOWUZVM0lMd2NrV1lCSXZNeW1GZ1VCNHdzb1RXb0VZdFlEVnBzVVpuM0xkWW5JenRPajd1aUxEWmpHZ3BHVkloSmoyMjVVNzNPclRGMTNCTlVwazR4Rw?oc=5",
+            "source": "News of Bahrain",
+            "sources": [
+              "DT News",
+              "News of Bahrain"
+            ],
+            "heatScore": 82,
+            "publishedAt": "2026-12-23T18:52:30.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "巴基斯坦驻阿联酋大使馆宣布因圣诞节和真纳诞辰日（Quaid-i-Azam Day）而闭馆3天",
+            "originalTitle": "Pakistan embassy in UAE announces 3-day closure for Christmas, Quaid-i-Azam Day",
+            "url": "https://www.khaleejtimes.com/uae/pakistan-embassy-announces-3-day-closure-christmas-quaid-i-azam-day",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-23T07:42:55.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿联酋投资者正在撤出与特朗普家族有关联的加密货币公司——PBS",
+            "originalTitle": "UAE investors are pulling stake in Trump family-linked crypto firm - PBS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUJPTzFDendYcXhucVFSMWFwQ09waU54clFkYWJDdzFGc1p2Qy1hWVlDakVBQk41Z0xtX0JmczF2Q0IwRkJaZVBVR2FRclVwMVhKcTJvaWhjX1Z4Q1Y4ZXRKWEctNktpdWRHdmdEZzZBcG0zTDl5Y1Y4X1RoMG1ueHYzMW9hN1Jzc2NpbnZSVWEtT1M0SzVDaHNuOHVBeEYwdzB6aFJ0bw?oc=5",
+            "source": "PBS",
+            "sources": [
+              "PBS"
+            ],
+            "heatScore": 71,
+            "publishedAt": "2026-12-23T18:42:37.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿米蒂大学迪拜分校将主办2026年阿联酋领导力峰会，主题为“通过富有远见的领导力、创新、文化和卓越来提升国家影响力” - 《海湾新闻》",
+            "originalTitle": "Amity University Dubai hosts UAE Leadership Summit 2026 under the theme, Advancing National Impact Through Visionary Leadership, Innovation, Culture and Excellence - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTHBFbm5xcW5CNTFITFhUa19IZ0dnNlRVUWtVa0FtRDZnRmZrY3NqOXhsZXBzSVltaDdfVEZQOGRZLW04MFlURVMxdVhzdW41NTAxdmt6NXBYdURIclJVWVRaQmhjTFp4Q0dSdG9MNHp4MGl2S05NY2UxTF9PM1Y2Y29pQmRZWWJNd0JoV3Foc3diZGt1YWpCbzRKUEtJMjlkYVpXcGpxNFpRZmt0a01pbGU5VjdoR01ISGR2YTZ2UDVLTDF1dHN0ejFlWGtkaTgwcE5CUUZnS2ZManhVUnFzZlJubFdTQjFJcWlBdkJPSnhDQzJHZElkWkE4bU1OWkJIUXl5OUtaRVVYVjktYkRPRExTOWU1aWExVmg3OWpOZ0R4R3lkVC1EM0hnVGdNZjFFcjJPY0s5Q1B0OE3SAc4CQVVfeXFMTmhJZkl4RnJnVzgwM3JNRnZCQ01fQ3otMkNTX2E2ZXFYNHZLUDZ3Z05ZbUpIOFVJSG5Kei1MNUVsdnpRTUZSX08wWjRVLTNuWXFmZFM0RTJyYVZOTEVSSUNyUjBPQ1pMTV9MOW1IQTVSeXNmV0oxZEJYT3Y0bk5Vem15ekloTTdGNWdoVGNod29KRExjNWlDNjZYTXhNcnJQdkdzVExtWVRqQWk5SjVjaWhhR0g2cE9mc1BLMm1ZNG9HWWlyZDRzOXZ1aEtYeFlIMU9FdzZJUndfUjVXWGt5MWdGa2hxQmJ3WGpPNS1BNUt1SGIyZ0tEbG8yYVBkTl92U0JCUVNtVmpZRXZUcHlHWF9uT2JLNFk3cEV2V0hjVEw4a0NMbkFZa3pFNG5aV1FhWkZLS2dLY2xaV0Y2MDBreDdLOGx4azBPQVF3NUpHdw?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-22T07:52:19.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿卜杜拉·本·扎耶德与巴林外交大臣共同主持阿联酋-巴林高级别联合委员会会议 - 阿联酋外交部",
+            "originalTitle": "Abdullah bin Zayed, Bahrain FM co-chair UAE-Bahrain Joint Higher Committee meeting - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzc0UEt5WGFLOERDemNTNHhRZEQzSVRHTjFxb0ttSHR5emJlODdqa3MxaldGQXZCeUdFamJQMlR3NEhFd0V6MmFjMDVHSVA0blNlZEVSei1Nc1E2bzVqTjdhSWhrak5CSUdNWjBWMnY5ZjFuQ2NtYUM4STFGWi1zYmNRZ0RTQ0Rl?oc=5",
+            "source": "وزارة الخارجية الإماراتية",
+            "sources": [
+              "وزارة الخارجية الإماراتية"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-23T16:49:19.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "巴林王储会见阿联酋外交大臣阿卜杜拉·本·扎耶德 - UrduPoint",
+            "originalTitle": "Bahrain Crown Prince Meets UAE Foreign Minister Abdullah bin Zayed - UrduPoint",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekVqS1d5S2U5eUJZc1IxV0k1LVdxQmdoVXBqbjlxZm16YWw0SDJfaXNrbzZYUjRkckc1TUpFZXExRTVGdzZrVE1oNi1PeTFESXJXeGRVdm1lcWFoTzRVa09nZlBqbEZyNlBsV21FUlYwRVd1b2pKaVVSSmkzYktJd25saVByZjJaV050UW1hZzRvdXNITDF2YW95bkxnLWtS?oc=5",
+            "source": "UrduPoint",
+            "sources": [
+              "UrduPoint"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-23T16:40:43.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋电信与思科签署协议，以提升物联网能力，加速企业数字化转型 - TahawulTech.com",
+            "originalTitle": "etisalat UAE, Cisco sign agreement to advance IoT capabilities, accelerating enterprise digital transformation - TahawulTech.com",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVVDc0VPX2Jhbm5QY0J2WWg4UkV1TXJaVmhpY3YxUl9DVlU0b0F1bGs3cnJEcHNuSDA5ZVVTSDVrZnJ2ZUw3UlFhSVN2TXlQUGo5R1YxT2FIWEZJdnRyWEN0cmxRamlqdTR3NkpTaVd4NlV1YzMxZmxmdFI4ci10MjdSTl9NcjVmUXNkT0wxcGR6ZXUxOXJ0bWdGUk9SaTkwVlNwQlFBTGJWNW5yX1BGMXNUZXNMTlVpMU43aXJwanFaZmpxRjhNME1ZNm1GZXdaYlBrU1RDUlJsWWZ6T2ZaZ1J3?oc=5",
+            "source": "TahawulTech.com",
+            "sources": [
+              "TahawulTech.com"
+            ],
+            "heatScore": 63,
+            "publishedAt": "2026-12-23T15:41:20.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "阿布扎比酒店管理学院——Les Roches与阿联酋特奥会签署三年协议 - Sport360",
+            "originalTitle": "Abu Dhabi Hospitality Academy – Les Roches and Special Olympics UAE sign three-year agreement - Sport360",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3NMclgxUTVTbVdlaVE5dWk5c1YzNUN1SkdkSUN5allXa2c2cm5Ibk5CaXM4eWg2ZUtJbE5UdmxTa0lGcWhraTEyYXZ6eHR6VU1lYm93Rk51UFlaZGFqUTltQmpsWm5WSlViMklybEU5X0haSzdjUm5KMUFjdDV5cGJfZ3p4a09EU2M4V1RIV3F3N1lWeHpHVVcxNldQbm9vZDZxNXV4SjFRRWYyWmxYcThqQTJRRVhUQmpycTFVa2RwRFY5aEtRZmlGRUQ1bzdReVczUmUxOFR4dHBy?oc=5",
+            "source": "Sport360",
+            "sources": [
+              "Sport360"
+            ],
+            "heatScore": 61,
+            "publishedAt": "2026-12-23T14:21:05.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Blueport Acquisition在股东投票前披露SingAuto阿联酋出售协议 - TradingView",
+            "originalTitle": "Blueport Acquisition Discloses SingAuto UAE Sale Agreement Ahead of Shareholder Vote - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmZ0MXVUX015MEdUczg2NzcxcElEYlAwV0J3RDhkaXR6Wmc0YkJ1MEZOVW5DUHpnbHB6RUVWT28wWjFnZmRZZmZBaXdTTER2bmdkdEhiRU4tbmNpSUs3UFJjM0M5OEo1SjY0VWNCSHZ5U1pkOWI4dXhGaG5DaXotSDR6Rll6TjROM1R5Sm1TQm44dHREZ05ISXNMY0FEVldxNWo0UVlnZXBZRHRsWTZLYkZEbThMNm44RUFDb2VkU2xfR21tcGhCbUFmWlplMlllRHM2N25ITndZWkZpR3RR?oc=5",
+            "source": "TradingView",
+            "sources": [
+              "TradingView"
+            ],
+            "heatScore": 57,
+            "publishedAt": "2026-12-23T11:03:02.000Z"
+          }
+        ],
+        "economy": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋在“伊斯兰国”和“基地”组织阴谋被挫败后支持科威特",
+            "originalTitle": "UAE backs Kuwait after Daesh and Al-Qaeda plots foiled",
+            "url": "https://c.newsnow.co.uk/A/1333108340?-15565:1965",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 90,
+            "publishedAt": "2026-12-23T19:43:14.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "随着阿联酋投资者退出特朗普的加密货币项目，两家加州非营利组织将从中受益",
+            "originalTitle": "2 California nonprofits will benefit as Emirati investors exit Trump crypto venture",
+            "url": "https://c.newsnow.co.uk/A/1333115427?-15565:1965",
+            "source": "Los Angeles Times",
+            "sources": [
+              "Los Angeles Times"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-23T22:09:53.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿布扎比投资者突击收购Gulf Energy Maritime的控股权",
+            "originalTitle": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+            "url": "https://c.newsnow.co.uk/A/1333111111?-15565:1965",
+            "source": "Splash 24/7",
+            "sources": [
+              "Splash 24/7"
+            ],
+            "heatScore": 75,
+            "publishedAt": "2026-12-23T20:39:44.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比投资管理局将牵头设立10亿美元的Primavera基金，瞄准中国资产 - 路透社",
+            "originalTitle": "Abu Dhabi Investment Authority to lead $1 billion Primavera fund targeting China assets - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWhDOGZrcW1GUC1abXVUa2ZiTDBQd1luWFJlVWRYSWt3OUFieW1PNmRMZzNBS1VfU0JIZHFaVnR0LUlPQXJKNWlRaXpQNVlUdHBybHZYal8yLUlFSER4OEV5VV9RWW5JLXVxalVfM1dCOXZYWVZnS1Voc0h5bFZVWnFOSzF4VmhQbG1nUHgyelBwS1lQSm1KbmxzREhieTlXQVJ6R01td18wOFBKQkQ0dF9sSnZjQjZ2bXN1a0pSNVhNRUE?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-22T08:40:42.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "阿联酋投资者撤出特朗普家族加密货币公司的股份",
+            "originalTitle": "UAE investors pull stake in Trump family cryptocurrency company",
+            "url": "https://c.newsnow.co.uk/A/1333108821?-15565:1965",
+            "source": "CBS News",
+            "sources": [
+              "CBS News"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-23T19:52:22.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋投资者捐赠49%的World Liberty Financial股份",
+            "originalTitle": "UAE Investors Donate 49% World Liberty Financial Stake",
+            "url": "https://c.newsnow.co.uk/A/1333109197?-15565:1965",
+            "source": "CoinMarketCap Alexandria",
+            "sources": [
+              "CoinMarketCap Alexandria"
+            ],
+            "heatScore": 70,
+            "publishedAt": "2026-12-23T20:00:34.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿联酋支持的投资者向美国信托基金捐赠49%的World Liberty Financial股份",
+            "originalTitle": "UAE-Backed Investor Donates 49% World Liberty Financial Stake to US Trust",
+            "url": "https://c.newsnow.co.uk/A/1333105872?-15565:1965",
+            "source": "CoinEdition",
+            "sources": [
+              "CoinEdition"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-23T18:57:00.000Z"
+          }
+        ],
+        "technology": [],
+        "military": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿联酋外交部长申明该国与科威特的团结，并赞扬挫败“伊斯兰国”和“基地组织”的行动……",
+            "originalTitle": "The UAE Foreign Minister affirms his country’s solidarity with Kuwait and praises the thwarting of ISIS and Al-Qaeda…",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMmdRemp3alJDMllKWFFpZmZ6T2NpeXpLemh4d05USHlZaGFVRGd2eWNseDQwa05ucGtoN2RHQTRRYjNxVkMwWWFPTEhJZm1JTTduUVA1ZmN6M0NqOUNYTWlxZ1lGWnlvUldqZXlQYjl2NlAtOFNLMWlkRk1IQUdwb2FTVzFQb3dGbUd2VF9RQU0wMHNNUC1nRzhwdnA3RUtrUEFIWXhaQU1nUWlWQk1GM3FxYnlQSFF5aGJZai00eWt4OGpESmVQcGpZbFoyX1N1ZDNrNmJTYWpoZVFrVE5rd0ppbHVCRjZySGpQVWt1RVNaZmNUTmd2S3o5WmllRmtZS1Fr?oc=5",
+            "source": "صوت الإمارات",
+            "sources": [
+              "Voice Of Emirates",
+              "صوت الإمارات"
+            ],
+            "heatScore": 89,
+            "publishedAt": "2026-12-23T21:02:27.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "2027年国际防务会议将在阿布扎比汇聚全球防务领袖——新闻稿中心",
+            "originalTitle": "International Defence Conference 2027 to Bring Global Defence Leaders Together in Abu Dhabi - Press Release Hub",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdkY2WlJyMUhub0J2dU45YU9QdmNpQThjMHM2empXZ3RCV3A4bGRMRlhRaGdYQnRkVlgzcml4WEtsZlUtczNuWDhvRnJ5a2UtRmRqeG45aHItZGY3eXVkZ21yUWdfQlp5b0t3aFhzalRoc1haa0hVc2x0cHNnVmJnVjhyNk5JT3ZhblZWZ1E1YW1lSXctZkx6Z3E1b29sZWdjSzQ1NmlZUURCSlhKTkVmeFBSWnFkdS1DUVJuSjBXdWhfbTFhZUFoLTVkRVl3LUxQZVRqRnh1MzZBRlE?oc=5",
+            "source": "Press Release Hub",
+            "sources": [
+              "Press Release Hub",
+              "Yahoo Finance"
+            ],
+            "heatScore": 85,
+            "publishedAt": "2026-12-23T16:18:35.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "伊拉克陆军参谋长会见阿联酋军事情报局局长 - 伊拉克新闻网",
+            "originalTitle": "Iraqi army chief receives UAE military intelligence chief - IraqiNews",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa2FHVGNkclRPUkpCVlA3a3RUUEpHWUJ4aG1PMnVRVGNGY2hMMjBVX3JTR3JhX0J3R09meGhmRFM1cTllWlpvSDJqWXRxV2hTM0NGT0lJZURpemVnNnRvajkxVkV1bXc4RzB4TGUwTzlkN2dLMUNSaUZ0amJyTTJ6YWp4VV9TblZVdExiTTUtU2NOZ0U?oc=5",
+            "source": "IraqiNews",
+            "sources": [
+              "Iraqi News",
+              "IraqiNews"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-23T18:58:40.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "阿布扎比的Idex将推出国防领域人工智能中心；IDC将讨论战争的未来——《海湾时报》",
+            "originalTitle": "Abu Dhabi's Idex to launch hub for AI in defence; IDC to discuss future of warfare - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/uae/idex-2027-hub-for-ai-defence-navdex-idc",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 78,
+            "publishedAt": "2026-12-23T09:22:12.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "美国/以色列-伊朗战争：阿联酋居民今天需要了解的信息 — 2026年12月23日 - 《海湾新闻》",
+            "originalTitle": "US/Israel-Iran war: What UAE residents need to know today — Dec. 23, 2026 - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX29hTE1acTcxVWEzY0ZBRDJYeVJ5S2U2eTNuLWZ0bHpvM1lpRVpLZU11cnd1UDZ1TV92UXlTam5oMTRLNmhJYjJhVkk1cFJ1S1l4Z1NYYWx5c0ZYNGpaeHpvcXpoTDMwaUtVeVhRb1laYUE4cWZjcXg2VS1YMTVEdU9DZ0lvbC1JMXY3ZkJhMzNvQVR0eWV6UVl6OHN5dDZVNVM2NlpWOHgtYjhmSnc2b9IBwwFBVV95cUxPd3pLXzh4ZW5Yb0s5WndVOEcyX2g0WlZmbFZEajZHQW8wbW9JaWlpdzVyYnU4RFpZUkFKdGZhOGwxSkxTSjJnV0I1bV9nMlFTb3duMGhJdFNDT3pDSEVOeUZORzVOQU9KcTJzeW9kOFFQR0V2N3pfRDRBUzdvMDJ1dU1rTHE3ekl1YUtLUUw5WkkwWXVZMU04TWJvbndvZ2Z4aVNjNzNpUERTbURfVWxQSVVYVW1VTkdCd0JGdTlwNmZ2dEE?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 72,
+            "publishedAt": "2026-12-23T05:09:02.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "阿联酋强烈谴责伊朗对科威特的导弹和无人机袭击 - 海湾新闻",
+            "originalTitle": "UAE strongly condemns Iranian missile and drone attack on Kuwait - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVgtQ0NXLV9ISkVGM2FILXlKUjNsWlg3ckpHY19qcm5GcF9yWHloVGZUcmZuanp0a0NyZWFvVEdScjIwSlNlWEotaGNwMThQSHdoMjhWc3hXQTh2WWZnMkdLSzdGWkZfb05RNWo5S1ppTl9hZHZEcklxVklPRWxXVTV0ZTc4WmpPbTNib1ZkcnpFbUVZdWhoc1lsN0F1dnIxNWhr0gGzAUFVX3lxTE1vR3hrU2JlSEU1YmRLOHYtYTYxcG5mb0U5eDh1UWp1QTAzMmJGS1k3ZTIxdkVENUZFZzF0VldidWZLRFN4b3JkNG5GT2R1Y3hCYjZKR2J1dkRJU25leDhTb3dNak92XzRqTjVVbFlYLVhOTEZDU2VLaTFOX0daQUE3bUtyQzN3OHFFSWIyc3g3V2ZhbENSREFwaURaS1N0dW1XeHpWSk9PalByUnRmNlQ1OFE0?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 64,
+            "publishedAt": "2026-12-22T16:15:13.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "在索马里争夺拜多阿的战斗中，阿联酋是否在战略上胜过了土耳其？- 中东论坛",
+            "originalTitle": "Has the United Arab Emirates Outmaneuvered Turkey in Somalia’s Battle for Baidoa? - Middle East Forum",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON01iNHFqTXJlcW8yckd6NFVGdmRjV21JWmJIdFRTcGNWQTEzN3FhY2dlU01ia05jQWs3N3ZyMnQ0MGNURnlndTdDTldrVEl6Y1NaMDNJaEk3UEVKZy1OU045c2E1anlDMnk3LVZpTVJWNkVRM0lBMmVnVlViVjZ0Q2hkVUN0VTZjRFhPbjE3R3RLdmMyaEEySGRDRkRKOVY2cG5KR09iWjRJWGZLM0xfX005RFJyWEE?oc=5",
+            "source": "Middle East Forum",
+            "sources": [
+              "Middle East Forum"
+            ],
+            "heatScore": 59,
+            "publishedAt": "2026-12-23T11:03:05.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "2026-27年迪拜购物节：闭幕日期、无人机表演和抽奖活动 - stupidDOPE",
+            "originalTitle": "Dubai Shopping Festival 2026-27: Closing Date, Drone Shows and Raffles - stupidDOPE",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWi1iUWUzT1ZXTjkxNDlGUy1JNDR2bkw3N3NlUF9kbjZkclR4QVdPbVlNWnI0VjZ5ZDhmLTBNd3Z5WElCLWxhUkFRQVVfekZZTnVua2R4YmVYVWZNdlU1eThKWTYwZy1RcHp4b3J4eHZFODNGRThJcEhFWlp6amF1VElpWHlBTTVpMzczQXdhUjhyZm1VbVFjTUJaNDBCdWtZbk45YVBILW81TzBoejFOQnl1ZlZFRW1ucUQw?oc=5",
+            "source": "stupidDOPE",
+            "sources": [
+              "stupidDOPE"
+            ],
+            "heatScore": 58,
+            "publishedAt": "2026-12-23T12:02:20.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "美国议员寻求否决阿联酋的联合国主席竞选——《Siasat Daily》",
+            "originalTitle": "US lawmakers seek veto of UAE’s UN chief bid - The Siasat Daily",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMURyV19uWHVrdkp2M1R0aGJkRGFDbFcyOTJsc0dvNEJpLXhCMy1EYUNhX1FuQ0hVTFFEeUttZVJWbmRwYmVDdUk3OHVuVm1tcWF1UGFmejBSTzd1c25ObnkxQnVrdzJFTDluTmRERTJaXzNNajlkLUFpaG05LS0wONIBhgFBVV95cUxNNEJFUU83UHpxNU1YS2lOdGp2QmZ6T3k4ZWkzVHV4Q0R2Tkd2TG1faXBjQkk4NUFXZldOWUV0U2Jia2N6NWNmREM3U1MydVVOd19ONGdKR0YxWEV3N1ZpQlNvMHBTWlg1eTlURDNBODZ3YWF3a1VPRGtlMExjNWNYUHAzbXBGdw?oc=5",
+            "source": "The Siasat Daily",
+            "sources": [
+              "The Siasat Daily"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-23T07:57:27.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "伊朗将就前空军司令的空袭指控将阿联酋诉至联合国安理会 - The Defense Post",
+            "originalTitle": "Iran to Take UAE to UN Security Council Over Ex-Air Chief’s Strike Claims - The Defense Post",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WVNsLURkZVk0LXFLM2xOZFZMWDZpaXdTQllvV1Z4QnNzYVBZblB4ZWxvWUI0aXFYVDRLQTNBSXllZ2R6QTZiTVdOTjdxVnRHQldzYzZNYnpZZUVsVm5SYlpOQnJhSGFHMmJjWjM1TWlhUQ?oc=5",
+            "source": "The Defense Post",
+            "sources": [
+              "The Defense Post"
+            ],
+            "heatScore": 48,
+            "publishedAt": "2026-12-22T14:44:27.000Z"
+          }
+        ],
+        "social": [
+          {
+            "rank": 1,
+            "translatedTitle": "莫迪总理会见因拯救180条生命而备受赞誉的flydubai飞行员Smit Machchhar - 海湾新闻",
+            "originalTitle": "PM Modi meets flydubai pilot Smit Machchhar hailed for saving 180 lives - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORklGbVVvVk1xWFlHWDN4LWE3STBpcVBvbFdOZ29USTZMMG1ZMzBrSTNDS0ZaVUZKZmZKbXI5UkpZVDIydUJ0R050V2lvVURmZGRoRlR2NG0xYW9UeEl5Ql9ObjJGVXZ4ZWVyaWZkb3RYdkVMdW1CRHZIb1l3LTFTVFJxYUpkamNHZ3NxOXp0SlN0NGxreFVPemFiMTV0RmtTMUxDcmZSMlo2NDk2alQtcXpKZTM0M1VweERhU1dB0gHTAUFVX3lxTFBOQlUzay1LZU15UW5vaExsellfNjZUbVRGaGk3TXotX19jZXpOS3pqS19uVDZYVTdyNmtDUkl0QlItZFJjYnh2NVp2Y21KRmNPdjczMWpUWl9vTDhSbG82QkFseHl6Q1RCRk9LaFRBQTdRNzVYWmlWN1VraEdWZTZRLVpTU3RocWVvNC1KT2NtOUJWVHd5bEh3OFZDNXFCN2MwSnl5WnUzUjI1WUtGWWs5RDJOMFE2U291c2ZZYUl4UXN5SzJSMGdDVlBYM1pSTl9DLWc?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 87,
+            "publishedAt": "2026-12-23T15:40:36.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "阿联酋总统宣布2027年为“韧性年” - ARN新闻中心",
+            "originalTitle": "UAE President declares 2027 'Year of Resilience' - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWpWLW9BMm85RldrM0Q4UVlJdS13cm5sSm1WUkJKMTE1TllCejViSnU0QllRXzEwNV9qc3J4a0hfb1o2LVM5YmQtaFY2c0hpWFdLTDViOWloTDJNUngyQW9FakFHN01rR3FjY3YtNHdMZ3RnRl9lem5HaXkteWljYVNpYUgtbGMtbU44VXVSWVVEUQ?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre",
+              "What's On"
+            ],
+            "heatScore": 86,
+            "publishedAt": "2026-12-23T16:21:29.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "阿联酋卫生官员警告不要在社交媒体上发布完整的阿联酋人基因组报告 - 《海湾时报》",
+            "originalTitle": "UAE health official warns against posting full Emirati genome reports on social media - Khaleej Times",
+            "url": "https://www.khaleejtimes.com/lifestyle/health/uae-health-official-warning-posting-full-emirati-genome-reports-social-media",
+            "source": "Khaleej Times",
+            "sources": [
+              "Khaleej Times"
+            ],
+            "heatScore": 84,
+            "publishedAt": "2026-12-23T10:01:21.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "迪拜新的婚纱摄影规定：谁需要许可证，谁可能面临罚款？-《海湾新闻》",
+            "originalTitle": "Dubai’s new wedding photography rules: Who needs a permit and who could face fines? - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaE9pc1BELUIxbWs0TmM2S0NUbTF0S3hKWHZyRUpvR1dna0RLR0VuUVRmZGRnc0lsNGNienRvamtYdThvNHBRNE9QZ3NpQWVhd0E1b3VIOWtib19YeG14a1I3bDBxUnJMS1A1R19hVVdQSlRXTHprM2IwVi13OUhGc0ZLa1hzclZvdmRKdUZRT3F4U0Z6WUhuVzZYSjhrOE84Njd3dG1n0gG4AUFVX3lxTE9Cd05JMFM5ZWFCR2xnelNvaVJaTkYya0lzZlF4NDBhS2RlQVZianU5NUlBTjlRQmtrV3lZTW1WWHpybWp2U3JGektfS1BUazJkSS0wNGcxdVBDZGZJYVg2MWxaNXVSM3NEUXg0eWQ1c28yZzFpQlB6MkV3SVM2WW1tN3B3Q2ltV0c2WXdxdXdPSk1XSVh4TzVsNF9GMmN3cGE3S3BIRXJoVk9VQzBGV0dTU05PaVpuMHo?oc=5",
+            "source": "Gulf News",
+            "sources": [
+              "Gulf News"
+            ],
+            "heatScore": 80,
+            "publishedAt": "2026-12-23T08:18:23.000Z"
+          },
+          {
+            "rank": 5,
+            "translatedTitle": "事实核查：海啸袭击阿联酋的病毒式传播视频是由人工智能生成的 - 《快报论坛报》",
+            "originalTitle": "Fact check: Viral video of tsunami hitting UAE is AI-generated - The Express Tribune",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWRiZS1oRjB0VEF6MjhFSDFlSUhlajBWbXVQb1NCUmJDNGo1aUd4SVZ1dEQzQXJJeTVqQTR3X3Nhc01YTjNjQjMtRE92QXk5Y3BockRrS2hnaVhWRnd2ekxJeEt0YURfSzRjc3FDb1JvUlhGbjFJVE9vNnZIa0U2Q012QlBIdVZoWGstdF9RMWdFcm5sV1BZaHdUdW56MGM?oc=5",
+            "source": "The Express Tribune",
+            "sources": [
+              "The Express Tribune"
+            ],
+            "heatScore": 69,
+            "publishedAt": "2026-12-23T14:49:05.000Z"
+          },
+          {
+            "rank": 6,
+            "translatedTitle": "加纳驻迪拜领事馆否认抛弃两名寻求回程机票的国民 - GhanaWeb",
+            "originalTitle": "Ghana Consulate in Dubai denies abandoning two nationals seeking return tickets - GhanaWeb",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNnpPVGtJWnJ6M2tkdjFLVUhVeEVyblU1ZVN3UUJyWlAyeDBlQVYyYTk5TVZrZXRUTWhpZElBVWpaV0J0T09id0hNSkhCNThnUU5nVmo1dlZtcmowQWVMUU1DQVJkRWVVMmhlZkFGeWh3bVotakpSNGtUYlNwYzVQc0V2eFdpeFB0WnNVbXltcWhIR2xjZ1c1bGlTQVRkU09STDNWQjBhTGNkQXRpRm8yMG5uVFFxbWhqOVZPVlhsUDJ5NjJidHpsSUJMSG0yVUhKWTJWMQ?oc=5",
+            "source": "GhanaWeb",
+            "sources": [
+              "GhanaWeb"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-23T17:03:44.000Z"
+          },
+          {
+            "rank": 7,
+            "translatedTitle": "阿布扎比媒体办公室称，阿布扎比沙赫油田大火系无人机袭击所致 - EnergyNow.com",
+            "originalTitle": "Fire at Abu Dhabi Shah Oil Field Caused by Drone Attack, Abu Dhabi Media Office Says - EnergyNow.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkN3QXgtckxxR2tTMG44TXZ5OGhRLWZRcEIxc3pVY0ZPemxSV0xJN3BiR1NXYTRvVTV4U2g4azlVVU1zOC1CS3Z1cTFTX0lsbHJzQjJtbnB4TklfSWQ5Wmg3TUtFS092RmJ1NjZ4d2RNc3RnSmphNzFRNWZxLUdaR1BvQWFZbjZfbU9DcUd6TkE2SUxULUtMTGJiaFlpNmo4YkJCbjREUV9fZl9lMXdFeTFzZVI?oc=5",
+            "source": "EnergyNow.com",
+            "sources": [
+              "EnergyNow.com"
+            ],
+            "heatScore": 68,
+            "publishedAt": "2026-12-23T16:07:56.000Z"
+          },
+          {
+            "rank": 8,
+            "translatedTitle": "阿联酋与巴林在麦纳麦会晤期间加强战略伙伴关系 - ARN新闻中心",
+            "originalTitle": "UAE, Bahrain strengthen strategic partnership during Manama meeting - ARN News Centre",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUU05YmJ0anZ0cFNSVmYyeWd4RHZnQU12eTRmeGhDZ0U1VjJoa3RNU2FWSndiSGQ0eW0yV3FzR0tpbTNLQ21yWGJXTU5VSzMtQjVJRC1aUkg1RVN5bzBMSXJrWVR5Mm44NXVrYWF1TER3aGhWb05MbEt5dVRmQm5mRms1Zkk4Y3BfLUNWWHZKSy1zdF8wdUVkZW9WbmkwNklycGlLdWdnd2s?oc=5",
+            "source": "ARN News Centre",
+            "sources": [
+              "ARN News Centre"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-23T17:36:43.000Z"
+          },
+          {
+            "rank": 9,
+            "translatedTitle": "网红甜甜圈创作者将“我与你同在”的潮流带到了阿布扎比 - lovin.co",
+            "originalTitle": "The Viral Donut Creator Brought The “I’m With You” Trend To Abu Dhabi - lovin.co",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQV9veWZkc3VpM29hNnA0cGtmcVVESW1BVEpGLU9zNktnbW9KN184WnlCOUI5RFBNOTFuSVd2aUNOR2xTa0prU1pnUThlN25UekdPQWdZaXJvcGJrTHBHSzJ0WWpsYmhOckwwX1luR1BMbnZrMTc1NU1ialFRanpKNmNrdVpLYmtXblNsNnZHUE5qRnZPem50bUo0UWUwbXBJUTBJ?oc=5",
+            "source": "lovin.co",
+            "sources": [
+              "lovin.co"
+            ],
+            "heatScore": 66,
+            "publishedAt": "2026-12-23T12:48:28.000Z"
+          },
+          {
+            "rank": 10,
+            "translatedTitle": "Kano、TOKIWA将为迪拜观众带来美妙的日本音乐之夜 - 阿拉伯新闻",
+            "originalTitle": "Kano, TOKIWA take audiences on a marvelous Japanese musical night in Dubai - アラブニュース",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHpFWS0zY1ZGQ1o2X2dHc2FzclFFU2pFSXd6T0k1TXh5S0lQUnVHMWZwWndrSE5kWmRPR2N5dC1yMGlFQ1F1NmZmdTBJMzk5QlZXZjRYdVUzWnFOTVM2WnpnYkpXRDVIeFIwQi1oMkduQkZnNlMtSl9INVlOdEJfNk4xTVNISWV0UndiRnJUUjVwSTliaTdTaUoyck9rSlJORlJlUFhGOVVOX3NxRHgwT2I0dmcyblpMQU51RDJn?oc=5",
+            "source": "アラブニュース",
+            "sources": [
+              "アラブニュース"
+            ],
+            "heatScore": 65,
+            "publishedAt": "2026-12-23T13:46:58.000Z"
+          }
+        ],
+        "china": [
+          {
+            "rank": 1,
+            "translatedTitle": "阿布扎比投资管理局将牵头设立10亿美元的Primavera基金，瞄准中国资产 - 路透社",
+            "originalTitle": "Abu Dhabi Investment Authority to lead $1 billion Primavera fund targeting China assets - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWhDOGZrcW1GUC1abXVUa2ZiTDBQd1luWFJlVWRYSWt3OUFieW1PNmRMZzNBS1VfU0JIZHFaVnR0LUlPQXJKNWlRaXpQNVlUdHBybHZYal8yLUlFSER4OEV5VV9RWW5JLXVxalVfM1dCOXZYWVZnS1Voc0h5bFZVWnFOSzF4VmhQbG1nUHgyelBwS1lQSm1KbmxzREhieTlXQVJ6R01td18wOFBKQkQ0dF9sSnZjQjZ2bXN1a0pSNVhNRUE?oc=5",
+            "source": "Reuters",
+            "sources": [
+              "Reuters"
+            ],
+            "heatScore": 74,
+            "publishedAt": "2026-12-22T08:40:42.000Z"
+          },
+          {
+            "rank": 2,
+            "translatedTitle": "人民币国际化：迪拜和伦敦是北京挑战美元霸权计划的核心——XTB.com",
+            "originalTitle": "تدويل اليوان الصيني: دبي ولندن في صلب خطة بكين لمنافسة هيمنة الدولار - XTB.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnRibTM0SnJaaGlDc3UwZkNNNXg5MFoyV0poRnJiMGIwa3BOZ3ptU2RxYnVBV1R0NGZBSk40SnVXZ21tVk5ZaEZoMzBESVBIRHpFN1pUSUlhUjNVQnl4RU1CTU4tcGZHRElCQU5iUkl2V1N3Q0h1b2dZT1hYRmtEWEZsWXNNR2pIMnpGY190XzhPLTdQaUtsWQ?oc=5",
+            "source": "XTB.com",
+            "sources": [
+              "XTB.com"
+            ],
+            "heatScore": 54,
+            "publishedAt": "2026-12-23T08:04:33.000Z"
+          },
+          {
+            "rank": 3,
+            "translatedTitle": "中国谴责美国对芯片出口的新限制——《今日阿联酋》",
+            "originalTitle": "الصين تندد بالقيود الأميركية الجديدة على صادرات الرقائق - الإمارات اليوم",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUX1I0LXAyU1RJaTJaT0NrSmpwblBTY1haUXlOM1I2OC1ROWthY1Y2SnA1bUtLNS1tNXhCUUFaRU9UUWwzdEJwbVp5R0ptUkI0dU4yWGlIY1FPTkdodHZPd0dpYmYyQ1psTDg3SXY5dHU0QUZHeXJGTTdB?oc=5",
+            "source": "الإمارات اليوم",
+            "sources": [
+              "الإمارات اليوم"
+            ],
+            "heatScore": 51,
+            "publishedAt": "2026-12-23T00:00:00.000Z"
+          },
+          {
+            "rank": 4,
+            "translatedTitle": "“阿治曼-广州”论坛探讨加强阿联酋与中国之间的商业伙伴关系——《海湾报》",
+            "originalTitle": "ملتقى «عجمان ـ قوانغتشو» يبحث تعزيز الشراكات التجارية بين الإمارات والصين - البيان",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05NlBvOFU5MU13S3pZUmI2Unp1aUY5R05OVVY2VDJid0dyR05POTNwSy14azRkLWFFaUJRRDVLTkpoNFRYLTBCYlUzQnhUTDBxaDVsUnUtLVQxYlBZTEkxeGlEcVV3azBnRG9V?oc=5",
+            "source": "البيان",
+            "sources": [
+              "البيان"
+            ],
+            "heatScore": 49,
+            "publishedAt": "2026-12-22T12:51:00.000Z"
           }
         ]
       }
