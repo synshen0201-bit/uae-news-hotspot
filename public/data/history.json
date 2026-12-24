@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T18:16:26.236Z",
+  "updatedAt": "2026-12-24T18:18:08.121Z",
   "totalDays": 3,
   "days": [
     {
       "date": "2026-12-24",
-      "updatedAt": "2026-12-24T18:16:26.236Z",
+      "updatedAt": "2026-12-24T18:18:08.121Z",
       "legacy": false,
       "news": [
         {
           "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
           "translatedTitle": "在战争威胁持续之际，伊朗展示无人机车间",
           "originalTitle": "Iran shows off drone workshops as war threat lingers",
-          "summary": "德黑兰：中东战争爆发十个月后，袭击威胁依然存在，伊朗周四展示了多个生产一系列无人机的车间。在战争激烈的早期阶段，伊朗向美国的海湾盟友发射了数千架无人机。它仍然发动零星袭击，并限制通过霍尔木兹海峡的航运。",
+          "summary": "德黑兰：中东战争爆发已10个月，袭击威胁依然存在。周四，伊朗展示了多个生产各种无人机的车间。在战争初期最激烈的阶段，伊朗向美国的波斯湾盟友发射了数千架无人机。它仍在零星发动袭击，并限制船只通过霍尔木兹海峡。",
           "score": 81,
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -39,9 +39,9 @@
         },
         {
           "id": "guardian-china:https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "translatedTitle": "中美同意将贸易休战再延长六个月",
+          "translatedTitle": "美国和中国同意将贸易休战期再延长六个月",
           "originalTitle": "US and China agree to extend trade truce for another six months",
-          "summary": "维持低关税并放宽出口限制的釜山协议将于 2027 年 7 月到期 特朗普政府周三宣布，美国和中国已同意将贸易休战再延长六个月，而该协议原定于到期前几周。 唐纳德·特朗普和习近平在韩国举行双边会晤后于 2025 年 10 月首次达成釜山协议，华盛顿和北京同意保持低关税并放宽出口限制，例如对中国稀土产品",
+          "summary": "釜山协定将关税税率维持在较低水平并放宽出口限制，该协定现将于2027年7月到期。特朗普政府周三宣布，美国和中国已同意将贸易休战期再延长六个月，而此前几周该协定即将到期。",
           "score": 73,
           "primaryCategoryId": "china",
           "primaryCategoryLabel": "涉华动态",
@@ -69,9 +69,9 @@
         },
         {
           "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-          "translatedTitle": "两艘油轮在阿曼海岸附近相撞后，有两名印度籍船员失踪",
+          "translatedTitle": "两艘油轮在阿曼海岸附近相撞后，有两名印度船员失踪",
           "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
-          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少2人失踪，另有3人受伤。印度外交部周四发表声明，谴责针对悬挂尼加拉瓜国旗的“AL TARF”号油轮的袭击，并表示事发后至少有八名印度籍船员被安全救出。 报道称，三名受伤者被送往阿曼医院接受治疗，仍有两人失踪。",
+          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少2人失踪，另有3人受伤。印度外交部周四发表声明，谴责针对悬挂尼加拉瓜国旗的MT AL TARF号油轮的袭击，并表示事发后至少有八名印度籍船员被安全救出。 该机构表示，3名受伤人员已被送往阿曼的医院接受治疗，另有2人仍下落不明。",
           "score": 69,
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -98,9 +98,9 @@
         },
         {
           "id": "guardian-china:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "translatedTitle": "据报道，在美国限制人工智能芯片后，中国考虑禁止稀土出口",
+          "translatedTitle": "据报道，在中国对人工智能芯片实施限制后，中国正在考虑禁止稀土出口。",
           "originalTitle": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "summary": "北京已表明，面对华盛顿的技术限制，中国愿意将其在关键矿产方面的主导地位武器化。据报道，中国正在考虑实施新的稀土出口限制，包括可能的彻底禁令，以报复美国对其先进人工智能芯片的限制。",
+          "summary": "面对华盛顿的技术限制，北京已表明愿意将其在关键矿产方面的支配地位武器化。据报道，中国正在考虑新的稀土出口限制措施，包括可能完全禁止出口，以报复美国对其获取先进人工智能芯片的限制。",
           "score": 60,
           "primaryCategoryId": "china",
           "primaryCategoryLabel": "涉华动态",
@@ -130,7 +130,7 @@
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-president-sheikh-mohammed-visit-sharjah-ruler-health-surgery",
           "translatedTitle": "看：阿联酋总统谢赫·穆罕默德探望沙迦酋长，询问其健康状况",
           "originalTitle": "Look: UAE President, Sheikh Mohammed visit Sharjah Ruler to enquire about his health",
-          "summary": "阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬于周四拜访了最高委员会成员兼沙迦酋长谢赫·苏丹·本·穆罕默德·卡西米博士。此行是在沙迦酋长在国外成功接受小手术后返回阿联酋之后进行的。 谢赫·穆罕默德询问了沙迦酋长在近期手术康复后的健康状况，并祈求全能的真主保佑他健康长寿、幸福安康。",
+          "summary": "阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬周四拜访了最高委员会成员兼沙迦酋长谢赫·苏丹·本·穆罕默德·卡西米博士。此次访问是在沙迦酋长在国外成功接受小手术后返回阿联酋之后进行的。 谢赫·穆罕默德询问了沙迦酋长在近期手术康复后的健康状况，并祈求全能的真主赐予他持续的健康、福祉和长寿。",
           "score": 55,
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -185,9 +185,9 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
-          "translatedTitle": "阿联酋谴责伊朗对卡塔尔液化天然气油轮的敌对袭击",
+          "translatedTitle": "阿联酋谴责伊朗针对卡塔尔液化天然气油轮的敌对袭击",
           "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
-          "summary": "[编者注：关注 Khaleej Times 实时博客，了解 2 月 28 日开始的美伊战争的最新地区事态发展] 阿联酋以最强烈的措辞谴责伊朗对卡塔尔天然气运输有限公司 (Nakilat) 拥有的 Al Shamal 液化天然气 (LNG) 油轮在阿拉伯湾航行时的敌对袭击。",
+          "summary": "[编者注：请关注《海湾时报》的实时博客，了解2月28日爆发的美伊战争的最新地区动态]阿联酋最强烈地谴责伊朗的敌对袭击，该袭击针对的是卡塔尔天然气运输有限公司（Nakilat）拥有的液化天然气（LNG）运输船“Al Shamal”号，当时该船正在阿拉伯湾航行。",
           "score": 53,
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -216,7 +216,7 @@
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-oral-history-project-resident-interviews-iran-war-community-year-of-resilience",
           "translatedTitle": "阿联酋的韧性之年：对80位居民的采访记录揭示了伊朗战争期间的情况",
           "originalTitle": "UAE Year of Resilience: What 80 resident interviews recorded during Iran war reveal",
-          "summary": "当谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬总统宣布2027年为“韧性年”，并将2月28日定为一年一度的“韧性日”时，阿联酋-科威特历史学家沙萨·穆塔瓦博士（Dr. Shatha Almutawa）深感这一主题准确地反映了她在2026年大部分时间里所记录的内容。",
+          "summary": "当谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬总统宣布2027年为“韧性年”，并将2月28日定为每年的“韧性日”时，阿联酋-科威特历史学家沙萨·穆塔瓦博士（Dr. Shatha Almutawa）认为这一主题准确地概括了她在2026年大部分时间里所记录的内容。",
           "score": 52,
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -242,9 +242,9 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-president-abu-dhabi-urban-planning-council-appoints-crown-prince-as-chairman",
-          "translatedTitle": "阿联酋总统成立阿布扎比城市规划委员会，任命王储为主席",
+          "translatedTitle": "阿联酋总统成立阿布扎比城市规划委员会，任命王储为委员会主席",
           "originalTitle": "UAE President establishes Abu Dhabi Urban Planning Council, appoints Crown Prince as Chairman",
-          "summary": "阿联酋总统于 12 月 24 日星期四成立了阿布扎比城市规划委员会，由首都王储哈立德·本·穆罕默德·本·扎耶德担任主席。新理事会旨在规范和发展酋长国的城市规划，并批准总体城市规划框架，以提高景观质量。 其主要职责是根据适用的立法批准土地使用、分配和重新分配的标准和控制措施。",
+          "summary": "阿联酋总统于12月24日（星期四）成立了阿布扎比城市规划委员会，该委员会将由首都王储哈立德·本·穆罕默德·本·扎耶德担任主席。新成立的委员会旨在规范和发展该酋长国的城市规划，并批准总体城市规划框架，以提升景观品质。 其主要职责是根据适用法律批准土地使用、分配和重新分配的标准和管控措施。",
           "score": 50,
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -272,7 +272,7 @@
           "id": "bing-reuters-uae:https://www.reuters.com/world/middle-east/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-trump-backed-crypto-venture-2026-12-23/",
           "translatedTitle": "《华尔街日报》报道称，阿联酋扎耶德·纳哈扬支持的实体出售了其在特朗普支持的加密货币风险投资中的股份",
           "originalTitle": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
-          "summary": "由阿拉伯联合酋长国国家安全顾问谢赫·塔努·本·扎耶德·阿勒纳哈扬 (Sheikh Tahnoon bin Zayed al Nahyan) 支持的一家实体已将其在世界自由金融公司 (World Liberty Financial) 49% 的股份捐赠给美国的一个新慈善信托基金。",
+          "summary": "由阿拉伯联合酋国国家安全顾问Sheikh Tahnoon bin ‌Zayed al Nahyan支持的一家实体已将其在World ​Liberty Financial的49%股份捐赠给美国的一家新慈善信托基金。",
           "score": 50,
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -301,7 +301,7 @@
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-expresses-solidarity-with-peru-conveys-condolences-over-victims-of-landslide-3",
           "translatedTitle": "阿联酋对秘鲁表示声援，并对山体滑坡的遇难者表示哀悼",
           "originalTitle": "UAE expresses solidarity with Peru, conveys condolences over victims of landslide",
-          "summary": "秘鲁南部普诺地区发生山体滑坡，造成数十人伤亡，阿联酋对此表示声援。阿联酋外交部在一份声明中重申，阿联酋就这场悲剧向遇难者家属、秘鲁及其人民表示诚挚的哀悼和同情，并祝愿所有伤者早日康复。 厄尔尼诺天气现象引发的降雨引发灾难，秘鲁东南部公路周三发生泥石雪崩，死亡人数上升至 61 人。",
+          "summary": "秘鲁南部普诺地区发生山体滑坡，造成数十人伤亡。阿联酋对此表示声援。外交部（Mofa）在一份声明中表示，阿联酋对遇难者家属以及秘鲁及其人民在这场悲剧中遭受的苦难深表诚挚的哀悼和同情，并祝愿所有伤者早日康复。 周三，秘鲁东南部一条道路上发生的泥石流灾害造成的死亡人数已升至61人。",
           "score": 47,
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -327,9 +327,9 @@
         },
         {
           "id": "bing-reuters-uae:https://www.reuters.com/business/energy/abu-dhabis-irh-global-trading-invest-125-billion-energy-unit-indias-essar-2026-12-23/",
-          "translatedTitle": "阿布扎比的 IRH Global Trading 将向印度 Essar 的能源部门投资 12.5 亿美元",
+          "translatedTitle": "阿布扎比的IRH Global Trading将向印度Essar的能源部门投资12.5亿美元",
           "originalTitle": "Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar",
-          "summary": "总部位于阿布扎比的大宗商品交易商 IRH Global Trading 将投资 1 美元。印度企业集团 Essar Group 的能源业务投资 250 亿美元，旨在增加炼油厂和燃料的原油供应。",
+          "summary": "总部位于阿布扎比的商品贸易商IRH Global Trading将向印度集团Essar Group的能源业务投资12.5亿美元，以期增加对炼油厂和燃料的原油供应。",
           "score": 46,
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -357,7 +357,7 @@
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-new-social-event-content-guidelines-creators-fines",
           "translatedTitle": "3 个隐私级别，需要许可：阿联酋为创作者发布新的社交活动指南",
           "originalTitle": "3 privacy levels, permits required: UAE details new social event guidelines for creators",
-          "summary": "阿联酋于 12 月 24 日星期四发布了针对创作者、摄影师、出版商和活动组织者的新指南，同时通过媒体机构和社交媒体平台报道活动。 该法规要求报道此类活动的内容创作者必须获得“广告商许可证”，并要求摄影师、内容创作者和所有相关人员在开始工作之前满足地方当局的要求并获得必要的许可。",
+          "summary": "12月24日星期四，阿联酋发布了针对创作者、摄影师、出版商和活动主办方的最新指南，内容涉及通过媒体和社交媒体平台报道活动。 该条例要求报道此类活动的 कोलो容创作者取得“广告商许可证”，并要求摄影师、内容创作者和所有相关人员在开始工作前满足当地主管部门的要求并取得必要的许可证。",
           "score": 45,
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -385,9 +385,9 @@
       "commentary": [
         {
           "id": "bing-commentary-en:https://www.arabnews.com/opinion/how-lebanon-can-be-saved-from-the-abyss-3014869",
-          "translatedTitle": "如何将黎巴嫩从深渊中拯救出来",
+          "translatedTitle": "黎巴嫩如何才能避免坠入深渊",
           "originalTitle": "How Lebanon can be saved from the abyss",
-          "summary": "随着 2026 年底的临近，任何观察家都可以看到黎巴嫩的未来并不乐观。黎巴嫩人民对本届政府上台最初抱有很大希望。总理宣言和总统就职宣誓承诺了很多，但兑现的却很少。 总理纳瓦夫·萨拉姆和总统约瑟夫·奥恩都谈到黎巴嫩的新曙光，一支强大的军队保护国家，一个主权国家将自己的命运掌握在自己手中。实际情况完全不同。该国南部地区正遭受以色列的袭击，靠近边境的地区被摧毁。 没有进行任何改革，无辜的银行客户仍然没有拿回存款，没有电力，经济形势严峻。尽管如此，政府仍在谈论一个强大的国家和一个新的黎巴嫩。任何观察者都可以看到，除非当前的轨迹发生一些剧烈的变化，否则这个国家正在走向深渊。奥恩-萨拉姆政府没有正确解读事件。 对真主党传呼机的袭击和该组织领导层的斩首，以及美国总统唐纳德·特朗普和平委员会的就职，给黎巴嫩政府带来了错误的想法。人们的想法是，伊朗输了，该地区将落入美国霸权之下，因此最好与胜利者保持一致。",
+          "summary": "随着2026年即将结束，任何观察者都能看出，黎巴嫩的未来并不乐观。最初，在现任政府上台后，黎巴嫩人民寄予厚望。总理的施政纲领和总统的就职宣誓承诺了很多，但兑现的却寥寥无几。 纳瓦夫·萨拉姆总理和约瑟夫·奥恩总统都谈到了黎巴嫩的新曙光、一支保卫国家的强大军队以及一个将命运掌握在自己手中的主权国家。但现实情况却截然不同。该国南部正遭到以色列的蹂躏，靠近边境的地区已被夷为平地。 改革没有进行，无辜的银行客户仍未拿回存款，电力供应中断，经济形势严峻。尽管如此，政府仍在谈论一个强大的国家和一个崭新的黎巴嫩。任何观察者都能看到，除非当前的发展轨迹发生一些重大变化，否则该国正走向深渊。奥恩-萨拉姆政府没有正确地看待事态发展。 真主党传呼机遇袭、该组织领导层被斩首，随后美国总统唐纳德·特朗普的和平委员会成立，这些事件让黎巴嫩政府产生了错误的想法。",
           "keyViewpoint": "随着 2026 年底的临近，任何观察家都可以看到黎巴嫩的未来并不乐观。",
           "arguments": [
             "对真主党传呼机的袭击和该组织领导层的斩首，以及美国总统唐纳德·特朗普和平委员会的就职，给黎巴嫩政府带来了错误的想法。",
@@ -407,11 +407,11 @@
           "id": "bing-commentary-ar:https://www.albayan.ae/opinions/articles/1574148",
           "translatedTitle": "迪拜……超越地理",
           "originalTitle": "دبي… ما وراء الجغرافيا",
-          "summary": "我当时是在去埃及赫尔格达的路上，路过艾因苏赫纳地区，在那里的港口被“DP World”这个名字拦住了。 当汽车在大海和山脉之间行驶时，我的视线开始在它们之间移动，我开始思考那些在历史上为将国家联系在一起做出贡献的海洋，以及那些人类经常从其上划分出国家边界的山脉。 也许迪拜这个名字出现在那个地方促使我思考地理边界的概念，以及地图是否仍然表达了当今世界中国家存在的真实范围。 我们习惯于通过地图上的位置、面积和边界来识别国家。事实上，人类历史的很大一部分都是围绕这些边界的斗争，而地理区域及其所包含的财富是衡量国家实力的标准之一。 但当我们考虑迪拜的经历时，情况似乎有点不同。迪拜环球港务集团官网公布的数据显示，该集团在六大洲经营着60多个港口和海运码头，业务网络延伸至85个国家。",
-          "keyViewpoint": "我当时是在去埃及赫尔格达的路上，路过艾因苏赫纳地区，在那里的港口被“DP World”这个名字拦住了。",
+          "summary": "我正前往埃及的洪加达市，途经艾因苏赫纳地区，港口上“迪拜环球港务集团”的名称吸引了我的注意。 当汽车在海与山之间穿行时，我的目光在两者之间来回游移，我开始思考那些在历史上将各国连接在一起的海洋，以及那些人类经常用作国家之间边界的山脉。 也许正是在那个地方看到“迪拜”这个名字，促使我思考地理边界的概念，以及地图是否仍然能够反映各国在我们当代世界中的真实存在。 我们习惯于通过国家在地图上的位置、面积和边界来认识它们，事实上，人类历史的很大一部分就是围绕这些边界展开的争斗，而地理面积及其蕴含的财富则是衡量国家实力的一个标准。 但当我们审视迪拜的经验时，情况似乎略有不同。根据迪拜环球港务集团官方网站发布的数据，该集团在六大洲运营着60多个港口和码头，其业务网络遍及85个国家。",
+          "keyViewpoint": "我正前往埃及的洪加达市，途经艾因苏赫纳地区，港口上“迪拜环球港务集团”的名称吸引了我的注意。",
           "arguments": [
-            "当汽车在大海和山脉之间行驶时，我的视线开始在它们之间移动，我开始思考那些在历史上为将国家联系在一起做出贡献的海洋，以及那些人类经常从其上划分出国家边界的山脉。",
-            "也许迪拜这个名字出现在那个地方促使我思考地理边界的概念，以及地图是否仍然表达了当今世界中国家存在的真实范围。"
+            "当汽车在海与山之间穿行时，我的目光在两者之间来回游移，我开始思考那些在历史上将各国连接在一起的海洋，以及那些人类经常用作国家之间边界的山脉。",
+            "也许正是在那个地方看到“迪拜”这个名字，促使我思考地理边界的概念，以及地图是否仍然能够反映各国在我们当代世界中的真实存在。"
           ],
           "media": "Al Bayan",
           "author": "فيصل سليمان أبومزيد",
@@ -425,13 +425,13 @@
         },
         {
           "id": "bing-commentary-en:https://www.arabnews.com/opinion/iraqi-militias-and-the-challenge-of-submitting-to-state-authority-3017229",
-          "translatedTitle": "伊拉克民兵和服从国家权威的挑战",
+          "translatedTitle": "伊拉克民兵与服从国家权威的挑战",
           "originalTitle": "Iraqi militias and the challenge of submitting to state authority",
-          "summary": "12月18日，伊拉克总理扎伊迪视察尤尔夫萨哈尔，下令解散半岛电视台行动指挥部和人民动员部队第45、46、47旅，切断其人员与卡塔布真主党的联系，并指示其战士在72小时内到指定军营报到，准备编入其他部队。 据观察，陆军和联邦警察部队在该地区部署，而武装分子则离开了真主党卡塔布指挥的阵地。然而，政府宣布撤军已完成的消息尚未得到独立证实，而与卡塔布真主党关系密切的媒体平台发布了视频，声称显示其成员继续存在。 这使得情况有些不完整，也许是故意的，特别是因为一些人指出了幕后解决方案，这些解决方案导致协调框架内的某些方面与伊拉克政府之间达成了谅解，促使卡塔布真主党接受了总理的决定，尽管很不情愿。 自 2014 年驱逐“伊斯兰国”组织以来，尤尔夫萨哈尔一直被用作军事基地和封闭势力范围，大多数居民仍然流离失所。去年11月，政府军根据一项允许部分重新部署的谅解进入该地区。",
+          "summary": "12月18日，伊拉克总理阿里·扎伊迪在下令解散人民动员部队的“半岛行动指挥部”以及第45、46和47旅，切断其人员与真主党旅的联系，并指示其战斗人员在72小时内到指定的军营报到，以准备并入其他部队之后，视察了朱尔夫·萨哈尔。 据观察，伊拉克陆军和联邦警察部队在该地区各地部署，同时有记录显示，战斗人员正在撤离此前由真主党旅指挥的阵地。然而，政府宣布撤离已经完成，但这一消息尚未得到独立核实，而与真主党旅关系密切的媒体平台发布了视频，声称显示其成员仍在驻留。 这使得情况显得有些不完整，也许是故意如此，特别是因为有人指出，幕后达成的和解促成了协调框架内某些派别与伊拉克政府之间的谅解，促使真主旅勉强接受总理的决定。 自2014年驱逐达伊沙以来，朱尔夫·萨哈尔一直被用作军事基地和封闭的势力范围，其大多数居民仍处于流离失所状态。去年11月，政府军根据一项允许部分重新部署的谅解进入该地区。",
           "keyViewpoint": "然而，政府宣布撤军已完成的消息尚未得到独立证实，而与卡塔布真主党关系密切的媒体平台发布了视频，声称显示其成员继续存在。",
           "arguments": [
             "未来几个月将对扎伊迪政府履行其国内和地区承诺的能力构成真正的考验。同样，对涉嫌从政府管道抽油的调查（卡塔布真主党否认了这一指控）使政府能够行使其执法权力，而不是冒着直接军事对抗的风险。",
-            "然而，关闭可疑的走私渠道或更换检查站不足以改变多年来普遍存在的权力和影响力的平衡。"
+            "然而，关闭可疑的走私渠道或更换检查站不足以改变多年来存在的权力和影响力的平衡。"
           ],
           "media": "Arab News",
           "author": "Hassan Al-Mustafa",
