@@ -1,17 +1,58 @@
 {
-  "updatedAt": "2026-12-24T19:21:47.408Z",
+  "updatedAt": "2026-12-24T19:27:18.093Z",
   "totalDays": 3,
   "days": [
     {
       "date": "2026-12-24",
-      "updatedAt": "2026-12-24T19:21:47.408Z",
+      "updatedAt": "2026-12-24T19:27:18.093Z",
       "legacy": false,
       "news": [
         {
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+          "translatedTitle": "穆罕默德颁布《迪拜马利克伊玛目大学法》",
+          "originalTitle": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+          "summary": "迪拜：副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜酋长的身份颁布了第……号法律。该法还规定了大学校长兼首席执行官的任命机制和职责。 该委员会根据大学校长的决定成立，负责审查战略计划，供校长和董事会批准；向董事会提出设立学院的建议；制定招生和注册规则；",
+          "summaryStatus": "ok",
+          "score": 81,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T13:58:32.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM",
+            "Gulf News"
+          ],
+          "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+              "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T05:31:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+              "title": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T13:58:32.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
-          "translatedTitle": "国家总统以阿布扎比酋长国统治者的身份发布埃米尔法令，成立阿布扎比城市规划委员会，由哈立德·本·穆罕默德·本·扎耶德领导。",
+          "translatedTitle": "作为阿布扎比酋长国统治者，国家元首颁布酋长令，设立阿布扎比城市规划委员会，由哈立德·本·穆罕默德·本·扎耶德担任主席。",
           "originalTitle": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
-          "summary": "国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下，愿上帝保佑他，以阿布扎比酋长国统治者的身份，颁布了埃米尔法令，成立了阿布扎比城市规划委员会，由阿布扎比王储兼委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下领导。 我在阿布扎比酋长国的执行官。",
+          "summary": "阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下（愿真主保佑他）以阿布扎比酋长国统治者的身份颁布了一项酋长令，成立阿布扎比城市规划委员会，由阿布扎比王储、委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下担任主席。 阿布扎比酋长国执行委员会。",
           "summaryStatus": "ok",
           "score": 77,
           "importanceTier": "critical",
@@ -26,6 +67,7 @@
           "originalLanguage": "ar",
           "sources": [
             "Abu Dhabi Media Office",
+            "The National",
             "Khaleej Times"
           ],
           "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
@@ -50,28 +92,27 @@
         },
         {
           "id": "bing-official:https://www.wam.ae/en/article/c3wvw7q-uae-condemns-bombing-damascus",
-          "translatedTitle": "阿联酋谴责大马士革的犯罪爆炸事件",
-          "originalTitle": "الإمارات تُدين التفجير الإجرامي في دمشق",
-          "summary": "阿拉伯联合酋长国最强烈地谴责阿拉伯叙利亚共和国大马士革梅泽地区发生的爆炸事件，造成多人死伤。 外交部在一份声明中强调，阿联酋对这些犯罪行为表示强烈谴责，并永久拒绝旨在破坏安全与稳定的一切形式的暴力和恐怖主义。",
+          "translatedTitle": "阿联酋谴责大马士革发生的爆炸事件",
+          "originalTitle": "الإمارات تُدين التفجير الذي وقع في دمشق",
+          "summary": "阿拉伯联合酋长国最强烈地谴责发生在阿拉伯叙利亚共和国大马士革马扎地区的爆炸事件，该事件造成多人伤亡。 外交部在一份声明中强调，阿联酋强烈谴责这些犯罪行为，并始终拒绝一切旨在破坏安全与稳定的暴力和恐怖主义行为。",
           "summaryStatus": "ok",
-          "score": 75,
-          "importanceTier": "critical",
+          "score": 70,
+          "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-24T19:12:00.000Z",
-          "source": "Al Khaleej",
+          "publishedAt": "2026-12-24T19:11:00.000Z",
+          "source": "Al Bayan",
           "originalLanguage": "ar",
           "sources": [
             "WAM",
             "Al Khaleej",
-            "Al Ittihad",
             "Al Bayan"
           ],
-          "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
+          "url": "https://www.albayan.ae/news/uae/1574172",
           "links": [
             {
               "source": "WAM",
@@ -85,15 +126,7 @@
               "source": "Al Khaleej",
               "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
               "title": "الإمارات تُدين التفجير الإجرامي في دمشق",
-              "publishedAt": "2026-12-24T19:12:00.000Z",
-              "language": "ar",
-              "isWire": false
-            },
-            {
-              "source": "Al Ittihad",
-              "url": "https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714086/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%88%D9%82%D8%B9-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-              "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
-              "publishedAt": null,
+              "publishedAt": "2026-12-24T01:11:00.000Z",
               "language": "ar",
               "isWire": false
             },
@@ -101,49 +134,17 @@
               "source": "Al Bayan",
               "url": "https://www.albayan.ae/news/uae/1574172",
               "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
-              "publishedAt": null,
+              "publishedAt": "2026-12-24T19:11:00.000Z",
               "language": "ar",
               "isWire": false
             }
           ]
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333160243?-15565:1965",
-          "translatedTitle": "穆罕默德颁布迪拜伊玛目马利克大学法律",
-          "originalTitle": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
-          "summary": "迪拜：副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜统治者的身份颁布了第号法律。该法还规定了大学校长和首席执行官的任命机制和职责。 理事会由大学校长决定组成，负责审查战略计划，供校长批准和董事会批准，向董事会建议设立学院，制定入学和注册规则，并批准有关学生、毕业生和社区参与的计划。",
-          "summaryStatus": "ok",
-          "score": 73,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T13:58:32.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
-          "links": [
-            {
-              "source": "Gulf News",
-              "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
-              "title": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
-              "publishedAt": "2026-12-24T13:58:32.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "the-guardian:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "translatedTitle": "据报道，在美国限制人工智能芯片后，中国考虑禁止稀土出口",
+          "translatedTitle": "据报道，在中国对人工智能芯片实施限制后，中国正在考虑禁止出口稀土。",
           "originalTitle": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "summary": "北京已表明，面对华盛顿的技术限制，中国愿意将其在关键矿产方面的主导地位武器化。据报道，中国正在考虑实施新的稀土出口限制，包括可能的彻底禁令，以报复美国对其先进人工智能芯片的限制。",
+          "summary": "面对华盛顿的技术限制，北京已表明愿意将其在关键矿产方面的支配地位武器化。据报道，中国正在考虑新的稀土出口限制措施，包括可能完全禁止出口，以报复美国对其获取先进人工智能芯片的限制。",
           "summaryStatus": "ok",
           "score": 69,
           "importanceTier": "important",
@@ -174,10 +175,61 @@
           ]
         },
         {
-          "id": "bing-arabic-domestic:https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
-          "translatedTitle": "美国和中国将贸易休战期延长6个月……北京的回应“令人震惊”",
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvw7r-uae-welcomes-announcement-temporary-ceasefire",
+          "translatedTitle": "阿联酋欢迎俄罗斯与乌克兰宣布临时停火，并赞赏美国总统的努力。",
+          "originalTitle": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
+          "summary": "阿拉伯联合酋长国欢迎美利坚合众国总统唐纳德·特朗普阁下宣布俄罗斯联邦与乌克兰共和国达成临时停火协议，并赞赏特朗普总统阁下为促成该协议所作的外交努力。 外交部在一份声明中表示，希望这一事态发展能够成为朝着营造有利于地区和国际稳定的环境迈出的积极一步，并强调必须继续开展有效协调，以防止局势进一步升级，避",
+          "summaryStatus": "ok",
+          "score": 68,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics",
+            "diplomacy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T19:12:00.000Z",
+          "source": "Al Bayan",
+          "originalLanguage": "ar",
+          "sources": [
+            "WAM",
+            "Al Bayan"
+          ],
+          "url": "https://www.albayan.ae/news/uae/1574173",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvw7r-uae-welcomes-announcement-temporary-ceasefire",
+              "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
+              "publishedAt": "2026-12-24T11:16:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/ar/article/3d34ssm7-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
+              "publishedAt": "2026-12-24T11:10:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Al Bayan",
+              "url": "https://www.albayan.ae/news/uae/1574173",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
+              "publishedAt": "2026-12-24T19:12:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-china:https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+          "translatedTitle": "美国和中国将贸易休战延长 6 个月，北京方面做出“令人震惊”的回应。",
           "originalTitle": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
-          "summary": "美国和中国已将贸易休战期延长六个月，此时北京正在考虑限制稀土的获取。 美国和中国同意将两国之间的贸易休战延长六个月，但随着北京考虑采取措施回应美国限制中国获得先进人工智能芯片的新立法，进一步紧张局势的可能性仍然存在。",
+          "summary": "美国和中国将贸易休战延长了六个月，与此同时，北京正在考虑对稀有金属的供应实施限制。 美国和中国已同意将两国之间的贸易休战延长六个月，但随着北京考虑对美国一项限制中国获得先进人工智能芯片的新立法采取反制措施，两国关系进一步紧张的可能性仍然存在。",
           "summaryStatus": "ok",
           "score": 63,
           "importanceTier": "important",
@@ -227,9 +279,9 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
-          "translatedTitle": "阿联酋谴责伊朗对卡塔尔液化天然气油轮的敌对袭击",
+          "translatedTitle": "阿联酋谴责伊朗针对卡塔尔液化天然气油轮的敌对袭击",
           "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
-          "summary": "阿联酋以最强烈的措辞谴责伊朗针对卡塔尔天然气运输有限公司（Nakilat）拥有的Al Shamal液化天然气（LNG）油轮在阿拉伯湾航行时的敌对袭击。 外交部在一份声明中确认，这次袭击对海上航行和全球能源供应安全构成严重威胁，带来严重的环境影响，是旨在破坏关键航道安全与稳定的危险升级。",
+          "summary": "阿联酋最强烈地谴责伊朗对卡塔尔天然气运输有限公司（Nakilat）拥有的Al Shamal液化天然气（LNG）运输船在阿拉伯湾航行时发动的敌对袭击。 外交部在一份声明中确认，这次袭击对海上航行和全球能源供应安全构成严重威胁，带来严重的环境影响，是旨在破坏关键航道安全与稳定的危险升级。",
           "summaryStatus": "ok",
           "score": 60,
           "importanceTier": "important",
@@ -272,7 +324,7 @@
           "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
           "translatedTitle": "在战争威胁持续之际，伊朗展示无人机车间",
           "originalTitle": "Iran shows off drone workshops as war threat lingers",
-          "summary": "德黑兰：中东战争爆发十个月后，袭击威胁依然存在，伊朗周四展示了多个生产一系列无人机的车间。在战争激烈的早期阶段，伊朗向美国的海湾盟友发射了数千架无人机。它仍然发动零星袭击，并限制通过霍尔木兹海峡的航运。",
+          "summary": "德黑兰：中东战争爆发已10个月，袭击威胁依然存在。周四，伊朗展示了多个生产各种无人机的车间。在战争初期最激烈的阶段，伊朗向美国的波斯湾盟友发射了数千架无人机。它仍在零星发动袭击，并限制船只通过霍尔木兹海峡。",
           "summaryStatus": "ok",
           "score": 59,
           "importanceTier": "important",
@@ -306,7 +358,7 @@
           "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
           "translatedTitle": "两艘油轮在阿曼海岸附近相撞后，有两名印度籍船员失踪",
           "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
-          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少2人失踪，另有3人受伤。印度外交部周四发表声明，谴责针对悬挂尼加拉瓜国旗的“AL TARF”号油轮的袭击，并表示事发后至少有八名印度籍船员被安全救出。 报道称，三名受伤者被送往阿曼医院接受治疗，仍有两人失踪。",
+          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少两人失踪，三人受伤。印度外交部在周四的一份声明中谴责针对悬挂尼加拉瓜国旗的 MT AL TARF 号船只的袭击事件，并补充说至少 8 名印度船员在事件发生后已安全获救。 报道称，三名受伤者被送往阿曼医院接受治疗，仍有两人失踪。",
           "summaryStatus": "ok",
           "score": 56,
           "importanceTier": "important",
@@ -337,7 +389,7 @@
         },
         {
           "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
-          "translatedTitle": "Ammar bin Humaid 批准阿吉曼政府人工智能战略框架",
+          "translatedTitle": "阿马尔·本·哈米德批准了阿治曼政府的人工智能战略框架。",
           "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
           "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。 我致力于发展政府工作，提高绩效效率和服务质量，并创造以人为本的可持续政府影响。",
           "summaryStatus": "ok",
@@ -369,7 +421,7 @@
         },
         {
           "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/security/under-the-patronage-of-the-uae-president-idex-and-navdex-2027-to-take-place-in-abu-dhabi/",
-          "translatedTitle": "在阿联酋总统赞助下，“IDEX”和“NAVDEX”2027 展览会在阿布扎比举办活动",
+          "translatedTitle": "国家元首亲自督导安全工作……2027 年阿布扎比国际防务展（IDEX）和阿布扎比国际海事防务展（NAVDEX）将在阿布扎比举办。",
           "originalTitle": "تحت رعاية رئيس الدولة.. معرضا «آيدكس» و«نافدكس» 2027 يعقدان فعالياتهما في أبوظبي",
           "summary": "在国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下的赞助下，第十八届国际防务展“IDEX”和第九届海军防务与安全展“NAVDEX”活动将于2027年1月25日至29日在A中心举行。",
           "summaryStatus": "ok",
@@ -402,7 +454,7 @@
         },
         {
           "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
-          "translatedTitle": "交通 市政和交通部宣布艾恩地区历史悠久的穆巴扎拉大坝道路项目已竣工",
+          "translatedTitle": "交通运输部：市政和交通运输局宣布艾因地区历史悠久的迈卜扎拉水坝道路项目已竣工。",
           "originalTitle": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
           "summary": "市政和交通部已经完成了艾恩地区历史悠久的穆巴扎拉大坝道路项目的工作，作为其持续努力发展道路网络和基础设施并提高生活质量的一部分，以支持艾恩地区作为自然、旅游和遗产目的地的地位。",
           "summaryStatus": "ok",
@@ -434,7 +486,7 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
-          "translatedTitle": "阿布扎比将于 2027 年 12 月在亚斯岛举办为期五天的桥梁峰会",
+          "translatedTitle": "阿布扎比将于2027年12月在亚斯岛举办为期五天的桥牌峰会",
           "originalTitle": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
           "summary": "桥梁峰会将于2027年12月4日至8日重返阿布扎比，为期从三天延长至五天，并移师亚斯岛。 Bridge Alliance 于 12 月 23 日星期三宣布了日期。第二届媒体、内容和娱乐活动将与 Miral 合作举办。此次峰会原定于 2026 年 11 月举行。",
           "summaryStatus": "ok",
@@ -466,7 +518,7 @@
         },
         {
           "id": "bing-arabic-china:https://al-ain.com/article/china-denies-link-between-mers-cases",
-          "translatedTitle": "中国否认MERS感染之间存在联系……世界卫生组织继续调查",
+          "translatedTitle": "中国否认中东呼吸综合征（MERS）病例之间存在关联，世界卫生组织仍在继续调查。",
           "originalTitle": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
           "summary": "世界卫生组织正在继续调查中国3例中东呼吸综合症确诊病例的来源，但迄今为止尚未发现它们之间存在明确的流行病学联系。 世界卫生组织于12月24日星期四宣布，中国当局无法确定三例中东呼吸综合征（MERS）感染病例之间的共同流行病学联系，并强调感染源仍不清楚， 接受检查和调查。",
           "summaryStatus": "ok",
@@ -498,64 +550,34 @@
           ]
         },
         {
-          "id": "albayan:https://www.albayan.ae/news/uae/1574173",
-          "translatedTitle": "阿联酋欢迎俄罗斯和乌克兰宣布暂时休战，并赞赏美国总统的努力",
-          "originalTitle": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
-          "summary": "阿拉伯联合酋长国欢迎美利坚合众国总统唐纳德·特朗普阁下宣布俄罗斯联邦和乌克兰共和国之间达成临时休战，并赞赏他为促进达成这一协议而做出的外交努力。 外交部在一份声明中表示，希望这一事态发展将成为加强有利于区域和国际稳定的环境的积极步骤，并强调继续有效协调以防止局势进一步升级并避免对局势造成人道主义和安",
+          "id": "bing-arabic-wide:https://al-ain.com/article/the-uae-and-ai-in-2026-billion-dollar-investments",
+          "translatedTitle": "2026 年的阿联酋与人工智能：为未来政府投入数十亿美元",
+          "originalTitle": "الإمارات والذكاء الاصطناعي في 2026.. استثمارات مليارية نحو حكومة المستقبل",
+          "summary": "2026年，阿联酋将成为全球人工智能投资竞争的主要舞台，同时扩大计算基础设施，吸引全球企业，并发展智能模型和应用方面的本地能力。 与此同时，国家计划通过依靠能够自动执行任务的系统来重组政府服务。",
           "summaryStatus": "ok",
           "score": 44,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T19:12:00.000Z",
-          "source": "Al Bayan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Bayan"
-          ],
-          "url": "https://www.albayan.ae/news/uae/1574173",
-          "links": [
-            {
-              "source": "Al Bayan",
-              "url": "https://www.albayan.ae/news/uae/1574173",
-              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
-              "publishedAt": "2026-12-24T19:12:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.albayan.ae/culture-art/culture/1574159",
-          "translatedTitle": "迪拜文化在迪拜公共图书馆采用“向日葵为隐形残疾人”计划",
-          "originalTitle": "«دبي للثقافة» تعتمد برنامج «دوار الشمس للإعاقات غير المرئية» في مكتبات دبي العامة",
-          "summary": "迪拜文化艺术局“迪拜文化”宣布在迪拜公共图书馆的所有分支机构实施“向日葵为隐形残疾人”计划，作为其努力的一部分，以方便人们使用其文化设施并提供一个热情、包容和尊重的环境。 为社区成员提供的各种 Yajat。",
-          "summaryStatus": "ok",
-          "score": 43,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "politics"
+            "politics",
+            "economy",
+            "security"
           ],
-          "publishedAt": "2026-12-24T18:10:00.000Z",
-          "source": "Al Bayan",
+          "publishedAt": "2026-12-24T06:26:54.000Z",
+          "source": "Al Ain News",
           "originalLanguage": "ar",
           "sources": [
-            "Al Bayan"
+            "Al Ain News"
           ],
-          "url": "https://www.albayan.ae/culture-art/culture/1574159",
+          "url": "https://al-ain.com/article/the-uae-and-ai-in-2026-billion-dollar-investments",
           "links": [
             {
-              "source": "Al Bayan",
-              "url": "https://www.albayan.ae/culture-art/culture/1574159",
-              "title": "«دبي للثقافة» تعتمد برنامج «دوار الشمس للإعاقات غير المرئية» في مكتبات دبي العامة",
-              "publishedAt": "2026-12-24T18:10:00.000Z",
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/the-uae-and-ai-in-2026-billion-dollar-investments",
+              "title": "الإمارات والذكاء الاصطناعي في 2026.. استثمارات مليارية نحو حكومة المستقبل",
+              "publishedAt": "2026-12-24T06:26:54.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -594,41 +616,8 @@
           ]
         },
         {
-          "id": "bing-arabic-china:https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%85%D8%A7%D8%AF%D8%A9-%D8%B9%D8%B2%D9%84-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%B1%D9%82%D9%8A%D9%82%D8%A9-%D8%AA%D8%AA%D8%AD%D9%85%D9%84-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-1000-%D8%AF%D8%B1%D8%AC%D8%A9",
-          "translatedTitle": "薄薄的中国绝缘材料，可承受超过1000度的温度",
-          "originalTitle": "مادة عزل صينية رقيقة تتحمل حرارة تتجاوز 1000 درجة",
-          "summary": "中国研制出厚度约5毫米的超薄气凝胶绝热材料，可耐一千摄氏度以上的温度。 河北省的河北中正智能科技公司开发了一种具有多孔纳米结构的材料，尽管重量轻、厚度小，但可以限制传热并提供高隔热性。",
-          "summaryStatus": "ok",
-          "score": 43,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "technology",
-            "china"
-          ],
-          "publishedAt": "2026-12-24T13:07:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%85%D8%A7%D8%AF%D8%A9-%D8%B9%D8%B2%D9%84-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%B1%D9%82%D9%8A%D9%82%D8%A9-%D8%AA%D8%AA%D8%AD%D9%85%D9%84-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-1000-%D8%AF%D8%B1%D8%AC%D8%A9",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D9%85%D8%A7%D8%AF%D8%A9-%D8%B9%D8%B2%D9%84-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%B1%D9%82%D9%8A%D9%82%D8%A9-%D8%AA%D8%AA%D8%AD%D9%85%D9%84-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-1000-%D8%AF%D8%B1%D8%AC%D8%A9",
-              "title": "مادة عزل صينية رقيقة تتحمل حرارة تتجاوز 1000 درجة",
-              "publishedAt": "2026-12-24T13:07:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "emaratalyoum:https://www.emaratalyoum.com/local-section/VDTYKU3VEZFZVHWUZV3K7FCBAI/",
-          "translatedTitle": "沙迦警方宣布调整与酋长国相连的 Sheikh Khalifa bin Zayed 和 Al Watan 街道的速度",
+          "translatedTitle": "沙迦警方宣布调整与该酋长国相连的谢赫·哈利法·本·扎耶德路和瓦坦路的限速。",
           "originalTitle": "شرطة الشارقة تعلن تعديل السرعات على شارعي الشيخ خليفة بن زايد والوطن المرتبطين بالإمارة",
           "summary": "沙迦警方宣布对与酋长国相关的 Sheikh Khalifa bin Zayed 和 Al Watan 街道的速度限制进行修订，该修正案于 2026 年 12 月 29 日星期二生效。",
           "summaryStatus": "ok",
@@ -659,72 +648,8 @@
           ]
         },
         {
-          "id": "bing-arabic-china:https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%87%D9%85%D8%AA%D9%87%D8%A7-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A3%D9%87%D9%88%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D9%81%D9%8A-2027",
-          "translatedTitle": "中国将于2027年启动无人登月任务",
-          "originalTitle": "الصين تطلق مهمتها غير المأهولة إلى القمر في 2027",
-          "summary": "中国载人航天工程局周四宣布，在早些时候推迟发射后，将于 2027 年发射一次无人登月任务，旨在加强载人登陆月球表面的努力。 近年来，中国在太空计划上投入了数十亿美元，以实现习近平主席所说的中国“太空梦”。 今年8月，航天局推迟了嫦娥七号任务，当时指出它“不符合发射条件，无法在今年规定的期限内实施”。",
-          "summaryStatus": "ok",
-          "score": 40,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "china"
-          ],
-          "publishedAt": "2026-12-24T13:10:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%87%D9%85%D8%AA%D9%87%D8%A7-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A3%D9%87%D9%88%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D9%81%D9%8A-2027",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-24/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%87%D9%85%D8%AA%D9%87%D8%A7-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A3%D9%87%D9%88%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D9%81%D9%8A-2027",
-              "title": "الصين تطلق مهمتها غير المأهولة إلى القمر في 2027",
-              "publishedAt": "2026-12-24T13:10:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "alkhaleej:https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B8%D8%B1-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A8%D9%83%D9%8A%D9%86",
-          "translatedTitle": "阿联酋航空禁止向北京运输无人机",
-          "originalTitle": "طيران الإمارات تحظر نقل الطائرات المسيّرة إلى بكين",
-          "summary": "阿联酋航空宣布，前往中国首都北京的乘客不得携带无人机或其基本部件，无论是作为托运行李还是手提行李。 它警告说，违反这些指示可能会导致无人机及其组件被没收，或使乘客受到处罚，并呼吁前往北京的旅客在前往机场之前遵守现行限制。",
-          "summaryStatus": "ok",
-          "score": 40,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "china"
-          ],
-          "publishedAt": "2026-12-24T11:41:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B8%D8%B1-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A8%D9%83%D9%8A%D9%86",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AD%D8%B8%D8%B1-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A8%D9%83%D9%8A%D9%86",
-              "title": "طيران الإمارات تحظر نقل الطائرات المسيّرة إلى بكين",
-              "publishedAt": "2026-12-24T11:41:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "alwatan-rss:https://alwatan.ae/posts/1657299",
-          "translatedTitle": "迪拜国际商会为 500 名中国公司和实体代表提供国际扩张机会",
+          "translatedTitle": "迪拜国际商会向 500 名中国企业和机构代表展示国际扩张机会",
           "originalTitle": "غرفة دبي العالمية تستعرض فرص التوسع الدولي أمام 500 من ممثلي الشركات والهيئات الصينية",
           "summary": "迪拜国际商会是迪拜商会旗下三个商会之一，在“公司国际扩张中的公司国际扩张”会议期间，回顾了迪拜酋长国作为公司拓展全球市场的战略门户所享有的竞争优势。 “一带一路”由中国广州市主办，约500名中国企业、协会商会、专业服务商代表参加。",
           "summaryStatus": "ok",
@@ -756,7 +681,7 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/dubai-partners-iucn-to-protect-eight-nature-reserves",
-          "translatedTitle": "迪拜与全球保护机构合作保护 8 个自然保护区",
+          "translatedTitle": "迪拜与全球保护机构合作，保护8个自然保护区",
           "originalTitle": "Dubai partners with global conservation body to protect 8 nature reserves",
           "summary": "迪拜正在通过与国际自然保护联盟（IUCN）建立新的伙伴关系，加大力度保护其自然栖息地和生物多样性，旨在加强对整个酋长国八个自然保护区的管理。 迪拜环境和气候变化局（DECCA）启动了迪拜综合自然保护区计划的第一阶段，该计划将评估现有保护工作的有效性，并确定改善保护区管理的方法。",
           "summaryStatus": "ok",
@@ -788,7 +713,7 @@
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
-          "translatedTitle": "阿联酋从 12 月 29 日起修改多条联邦道路的速度限制以减少事故",
+          "translatedTitle": "阿联酋自12月29日起修订多条联邦公路的限速，以减少事故发生",
           "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
           "summary": "作为改善交通安全和减少道路事故的努力的一部分，阿联酋多条联邦道路的速度限制将从 2026 年 12 月 29 日星期二起进行修订。阿联酋内政部周三宣布，在第一阶段的改革中，新的限速将适用于 Sheikh Khalifa bin Zayed Street (E84) 和 Al Watan Street",
           "summaryStatus": "ok",
@@ -820,7 +745,7 @@
         },
         {
           "id": "zawya:https://zawya.com/en/capital-markets/azizi-plans-to-raise-900mln-to-fund-project-in-dubai-south-report-3137433",
-          "translatedTitle": "阿齐兹计划筹集 9 亿美元资金资助迪拜南部项目：报告",
+          "translatedTitle": "据报道，Azizi计划筹集9亿美元，用于迪拜南部的项目",
           "originalTitle": "Azizi plans to raise $900mln to fund project in Dubai South: Report",
           "summary": "据彭博社报道，总部位于迪拜的房地产开发商 Azizi Developments 计划筹集近 9 亿美元，为其迪拜南部的主要项目提供资金，并为现有设施再融资。据该通讯社援引未具名消息人士的话报道，该开发商正在与渣打银行合作以确保潜在的融资，并已与包括私人信贷提供商在内的多家贷款机构接洽。",
           "summaryStatus": "ok",
