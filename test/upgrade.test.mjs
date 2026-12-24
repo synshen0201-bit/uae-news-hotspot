@@ -539,7 +539,8 @@ test('专业监测过滤交通天气节庆事故善后等低价值线索但保�
     '阿布扎比警方推出人工智能交通创新大厅',
     '阿布扎比紧急与危机管理中心参与全球风险管理对话',
     'Abu Dhabi shares risk management experience in Rome',
-    '阿联酋居民2026年失业后创业情况分析'
+    '阿联酋居民2026年失业后创业情况分析',
+    '穆罕默德·本·扎耶德和穆罕默德·本·拉希德探望沙迦酋长健康'
   ];
   for (const title of low) assert.equal(isLowValue(title, ''), true, title);
   assert.equal(isLowValue('UAE strongly condemns bombing in Damascus that killed 3 people', ''), false);
