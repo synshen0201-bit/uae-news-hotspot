@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24T21:07:27.023Z",
+  "updatedAt": "2026-12-24T21:19:41.578Z",
   "totalDays": 4,
   "days": [
     {
       "date": "2026-12-25",
-      "updatedAt": "2026-12-24T21:07:27.023Z",
+      "updatedAt": "2026-12-24T21:19:41.578Z",
       "legacy": false,
       "news": [
         {
           "id": "bing-arabic-domestic:https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Russia-Ukraine",
-          "translatedTitle": "阿联酋欢迎俄乌暂时休战并赞赏美国总统努力",
+          "translatedTitle": "阿联酋欢迎俄乌暂时休战，赞赏美国总统斡旋努力",
           "originalTitle": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأميركي",
           "summary": "阿拉伯联合酋长国欢迎美利坚合众国总统唐纳德·特朗普宣布俄罗斯联邦和乌克兰共和国之间达成临时休战，并赞赏特朗普为促进达成这一协议所做的外交努力。 外交部在一份声明中表示，希望这一事态发展将成为加强有利于区域和国际稳定的环境的积极步骤，并强调继续有效协调以防止局势进一步升级并避免对局势造成人道主义和安全",
           "summaryStatus": "ok",
@@ -61,7 +61,7 @@
               "source": "Al Bayan",
               "url": "https://www.albayan.ae/news/uae/1574173",
               "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
-              "publishedAt": "2026-12-24T03:12:00.000Z",
+              "publishedAt": null,
               "language": "ar",
               "isWire": false
             }
@@ -180,6 +180,56 @@
           ]
         },
         {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+          "translatedTitle": "阿联酋总统发布法令成立阿布扎比城市规划委员会",
+          "originalTitle": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
+          "summary": "国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下，愿上帝保佑他，以阿布扎比酋长国统治者的身份，颁布了埃米尔法令，成立了阿布扎比城市规划委员会，由阿布扎比王储兼委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下领导。 我在阿布扎比酋长国的执行官。",
+          "summaryStatus": "ok",
+          "score": 76,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T06:59:00.221Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office",
+            "Khaleej Times",
+            "Al Ain News"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+              "title": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
+              "publishedAt": "2026-12-24T06:59:00.221Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-president-abu-dhabi-urban-planning-council-appoints-crown-prince-as-chairman",
+              "title": "UAE President establishes Abu Dhabi Urban Planning Council, appoints Crown Prince as Chairman",
+              "publishedAt": "2026-12-24T07:44:05.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/uae-establishment-abu-dhabi-urban-planning-council",
+              "title": "الإمارات.. إنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
+              "publishedAt": "2026-12-24T04:44:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333178456?-15565:1965",
           "translatedTitle": "阿联酋欢迎俄罗斯与乌克兰临时停火",
           "originalTitle": "UAE welcomes Trump-facilitated temporary ceasefire between Russia, Ukraine",
@@ -208,47 +258,6 @@
               "url": "https://www.khaleejtimes.com/world/uae-welcomes-russia-ukraine-temporary-ceasefire-commends-trump",
               "title": "UAE welcomes Trump-facilitated temporary ceasefire between Russia, Ukraine",
               "publishedAt": "2026-12-24T19:33:12.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-          "translatedTitle": "穆罕默德·本·拉希德颁布迪拜伊玛目马利克大学法律",
-          "originalTitle": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
-          "summary": "迪拜：副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜统治者的身份颁布了第号法律。该法还规定了大学校长和首席执行官的任命机制和职责。 理事会由大学校长决定组成，负责审查战略计划，供校长批准和董事会批准，向董事会建议设立学院，制定入学和注册规则，并批准有关学生、毕业生和社区参与的计划。",
-          "summaryStatus": "ok",
-          "score": 68,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T13:58:32.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "WAM",
-            "Gulf News"
-          ],
-          "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
-          "links": [
-            {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-              "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
-              "publishedAt": "2026-12-24T05:31:00.000Z",
-              "language": "en",
-              "isWire": false
-            },
-            {
-              "source": "Gulf News",
-              "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
-              "title": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
-              "publishedAt": "2026-12-24T13:58:32.000Z",
               "language": "en",
               "isWire": false
             }
@@ -289,12 +298,208 @@
           ]
         },
         {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145392?-15565:1965",
+          "translatedTitle": "年末伊朗加大对海湾及周边航运攻击",
+          "originalTitle": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 65,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T10:27:30.000Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333145392?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "the-guardian:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "translatedTitle": "报道：中国考虑对稀土出口实施禁令以应对美国限制AI芯片",
+          "originalTitle": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "summary": "北京已表明，面对华盛顿的技术限制，中国愿意将其在关键矿产方面的主导地位武器化。据报道，中国正在考虑实施新的稀土出口限制，包括可能的彻底禁令，以报复美国对其先进人工智能芯片的限制。",
+          "summaryStatus": "ok",
+          "score": 64,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "economy",
+            "technology",
+            "china"
+          ],
+          "publishedAt": "2026-12-23T17:14:53.000Z",
+          "source": "The Guardian",
+          "originalLanguage": "en",
+          "sources": [
+            "The Guardian"
+          ],
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "publishedAt": "2026-12-23T17:14:53.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+          "translatedTitle": "穆罕默德·本·拉希德颁布迪拜伊玛目马利克大学法律",
+          "originalTitle": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+          "summary": "迪拜：副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜统治者的身份颁布了第号法律。该法还规定了大学校长和首席执行官的任命机制和职责。 理事会由大学校长决定组成，负责审查战略计划，供校长批准和董事会批准，向董事会建议设立学院，制定入学和注册规则，并批准有关学生、毕业生和社区参与的计划。",
+          "summaryStatus": "ok",
+          "score": 63,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T13:58:32.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM",
+            "Gulf News"
+          ],
+          "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+              "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T05:31:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+              "title": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T13:58:32.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
+          "translatedTitle": "谢哈·法蒂玛：2027年“决心之年”巩固阿联酋人才建设方针",
+          "originalTitle": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
+          "summary": "阿联酋宣布的2027年体现了“决心年”，并将每年的2月28日指定为“决心日”，作为基于意志、毅力和对人民的投资的国家旅程的延伸。 “阿联酋之母”谢哈·法蒂玛·本特·穆巴拉克、全国妇女联盟主席、社区高级赋权机构最高主席、母婴最高委员会主席谢哈·法蒂玛·本特·穆巴拉克表示：“我与已故谢赫·扎耶德·本·苏",
+          "summaryStatus": "ok",
+          "score": 63,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "economy"
+          ],
+          "publishedAt": "2026-12-24T08:53:23.000Z",
+          "source": "Al Ain News",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Ain News"
+          ],
+          "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
+          "links": [
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
+              "title": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
+              "publishedAt": "2026-12-24T08:53:23.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-%D9%8A%D8%AC%D9%8A%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-2027",
+          "translatedTitle": "沙迦协商会议批准2027年预算法案",
+          "originalTitle": "«استشاري الشارقة» يجيز مشروع قانون الموازنة 2027",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 63,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T03:06:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-%D9%8A%D8%AC%D9%8A%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-2027",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-%D9%8A%D8%AC%D9%8A%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-2027",
+              "title": "«استشاري الشارقة» يجيز مشروع قانون الموازنة 2027",
+              "publishedAt": "2026-12-24T03:06:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+          "translatedTitle": "阿联酋食品银行分发3000万份餐食",
+          "originalTitle": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
+          "summary": "在阿联酋副总统兼总理、迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下的夫人、阿联酋银行基金会董事会主席谢赫·欣德·本特·马克图姆·本·朱马·阿勒马克图姆殿下的指示和后续行动下，愿上帝保佑他。",
+          "summaryStatus": "rss_summary_only",
+          "score": 63,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T02:47:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+              "title": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
+              "publishedAt": "2026-12-24T02:47:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "gulfnews:https://gulfnews.com/uae/government/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-presidents-efforts-1.500795591",
-          "translatedTitle": "阿联酋欢迎俄罗斯与乌克兰临时停火",
+          "translatedTitle": "阿联酋欢迎俄乌临时停火，称其为全球稳定重要一步",
           "originalTitle": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
           "summary": "阿布扎比：阿拉伯联合酋长国欢迎美国总统唐纳德·特朗普宣布俄罗斯联邦和乌克兰共和国之间临时停火，并赞扬特朗普总统为促成这一协议而做出的外交努力。 外交部在一份声明中表示，希望这一事态发展将成为营造有利于地区和国际稳定环境的积极一步，并申明持续有效协调的重要性，以防止局势进一步升级并减轻其对全球的人道主",
           "summaryStatus": "ok",
-          "score": 67,
+          "score": 62,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "diplomacy",
@@ -315,172 +520,6 @@
               "url": "https://gulfnews.com/uae/government/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-presidents-efforts-1.500795591",
               "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
               "publishedAt": "2026-12-24T19:53:41.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
-          "translatedTitle": "伊朗展示无人机生产车间，战争威胁持续存在",
-          "originalTitle": "Iran shows off drone workshops as war threat lingers",
-          "summary": "德黑兰：中东战争爆发十个月后，袭击威胁依然存在，伊朗周四展示了多个生产一系列无人机的车间。在战争激烈的早期阶段，伊朗向美国的海湾盟友发射了数千架无人机。它仍然发动零星袭击，并限制通过霍尔木兹海峡的航运。",
-          "summaryStatus": "ok",
-          "score": 67,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
-          "themes": [
-            "economy",
-            "security",
-            "international"
-          ],
-          "publishedAt": "2026-12-24T16:43:18.281Z",
-          "source": "Arab News",
-          "originalLanguage": "en",
-          "sources": [
-            "Arab News"
-          ],
-          "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
-          "links": [
-            {
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
-              "title": "Iran shows off drone workshops as war threat lingers",
-              "publishedAt": "2026-12-24T16:43:18.281Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
-          "translatedTitle": "阿吉曼批准政府人工智能战略框架",
-          "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
-          "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。 我致力于发展政府工作，提高绩效效率和服务质量，并创造以人为本的可持续政府影响。",
-          "summaryStatus": "ok",
-          "score": 67,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T09:07:48.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1657287",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1657287",
-              "title": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
-              "publishedAt": "2026-12-24T09:07:48.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
-          "translatedTitle": "阿联酋总统发布法令成立阿布扎比城市规划委员会",
-          "originalTitle": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
-          "summary": "国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下，愿上帝保佑他，以阿布扎比酋长国统治者的身份，颁布了埃米尔法令，成立了阿布扎比城市规划委员会，由阿布扎比王储兼委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下领导。 我在阿布扎比酋长国的执行官。",
-          "summaryStatus": "ok",
-          "score": 66,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T06:59:00.221Z",
-          "source": "Abu Dhabi Media Office",
-          "originalLanguage": "ar",
-          "sources": [
-            "Abu Dhabi Media Office",
-            "Khaleej Times"
-          ],
-          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
-          "links": [
-            {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
-              "title": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
-              "publishedAt": "2026-12-24T06:59:00.221Z",
-              "language": "ar",
-              "isWire": false
-            },
-            {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/uae-president-abu-dhabi-urban-planning-council-appoints-crown-prince-as-chairman",
-              "title": "UAE President establishes Abu Dhabi Urban Planning Council, appoints Crown Prince as Chairman",
-              "publishedAt": "2026-12-24T07:44:05.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145392?-15565:1965",
-          "translatedTitle": "年末伊朗加大对海湾及周边航运攻击",
-          "originalTitle": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 65,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "Middle East",
-            "Maritime Security"
-          ],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
-          "themes": [
-            "economy",
-            "security"
-          ],
-          "publishedAt": "2026-12-24T10:27:30.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
-          "sources": [
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333145392?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "gulfnews:https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
-          "translatedTitle": "阿联酋谴责大马士革爆炸事件",
-          "originalTitle": "UAE strongly condemns bombing in Damascus",
-          "summary": "阿布扎比：阿拉伯联合酋长国最强烈地谴责阿拉伯叙利亚共和国大马士革马泽区发生的爆炸事件，该事件造成多人死伤。外交部在一份声明中重申阿联酋对这些犯罪行为的强烈谴责，并坚决反对旨在破坏安全与稳定的一切形式的暴力和恐怖主义。",
-          "summaryStatus": "ok",
-          "score": 62,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T19:44:31.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
-          "links": [
-            {
-              "source": "Gulf News",
-              "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
-              "title": "UAE strongly condemns bombing in Damascus",
-              "publishedAt": "2026-12-24T19:44:31.000Z",
               "language": "en",
               "isWire": false
             }
@@ -519,8 +558,42 @@
           ]
         },
         {
+          "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+          "translatedTitle": "伊朗展示无人机生产车间，战争威胁持续存在",
+          "originalTitle": "Iran shows off drone workshops as war threat lingers",
+          "summary": "德黑兰：中东战争爆发十个月后，袭击威胁依然存在，伊朗周四展示了多个生产一系列无人机的车间。在战争激烈的早期阶段，伊朗向美国的海湾盟友发射了数千架无人机。它仍然发动零星袭击，并限制通过霍尔木兹海峡的航运。",
+          "summaryStatus": "ok",
+          "score": 62,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "economy",
+            "security",
+            "international"
+          ],
+          "publishedAt": "2026-12-24T16:43:18.281Z",
+          "source": "Arab News",
+          "originalLanguage": "en",
+          "sources": [
+            "Arab News"
+          ],
+          "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+          "links": [
+            {
+              "source": "Arab News",
+              "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+              "title": "Iran shows off drone workshops as war threat lingers",
+              "publishedAt": "2026-12-24T16:43:18.281Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-          "translatedTitle": "油轮在阿曼海岸被撞后两名印度船员失踪",
+          "translatedTitle": "阿曼海岸油轮遭袭，两名印度船员失踪",
           "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
           "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少两人失踪，三人受伤。印度外交部在周四的一份声明中谴责针对悬挂尼加拉瓜国旗的 MT AL TARF 号船只的袭击事件，并补充说至少 8 名印度船员在事件发生后已安全获救。 报道称，三名受伤者被送往阿曼医院接受治疗，仍有两人失踪。",
           "summaryStatus": "ok",
@@ -552,17 +625,40 @@
           ]
         },
         {
-          "id": "bing-reuters-china:https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-          "translatedTitle": "特朗普签署芯片禁令引发华尔街上涨与美元下跌",
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333143149?-15565:1965",
+          "translatedTitle": "阿布扎比IRH拟向Essar能源部门投资12.5亿美元",
+          "originalTitle": "Abu Dhabi's IRH to invest $1.25b in Essar energy unit",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 62,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "economic_investment"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "economy"
+          ],
+          "publishedAt": "2026-12-24T09:56:04.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News",
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333143149?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "bing-china-foreign:https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+          "translatedTitle": "美中延长贸易休战，特朗普将允许芯片出口管制成法",
           "originalTitle": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
           "summary": "美国和中国已将贸易休战期延长六个月，此时北京正在考虑限制稀土的获取。 美国和中国同意将两国之间的贸易休战延长六个月，但随着北京考虑采取措施回应美国限制中国获得先进人工智能芯片的新立法，进一步紧张局势的可能性仍然存在。",
           "summaryStatus": "ok",
           "score": 61,
           "importanceTier": "important",
-          "secondaryTags": [
-            "US-China Trade",
-            "Technology Policy"
-          ],
+          "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
           "primaryCategoryLabel": "外媒涉华",
           "themes": [
@@ -570,50 +666,24 @@
             "diplomacy",
             "economy",
             "technology",
-            "security",
             "china"
           ],
           "publishedAt": "2026-12-24T07:06:46.000Z",
           "source": "Al Ain News",
           "originalLanguage": "ar",
           "sources": [
-            "Reuters",
             "Associated Press",
             "Al Ain News",
-            "24.ae",
-            "The Guardian"
+            "The Guardian",
+            "24.ae"
           ],
           "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
           "links": [
-            {
-              "source": "Reuters",
-              "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-              "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-              "publishedAt": "2026-12-24T12:07:00.000Z",
-              "language": "en",
-              "isWire": true
-            },
-            {
-              "source": "Reuters",
-              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-              "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-              "publishedAt": "2026-12-24T12:07:00.000Z",
-              "language": "en",
-              "isWire": true
-            },
             {
               "source": "Associated Press",
               "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
               "title": "US, China extend trade truce but Trump says he’ll let controls on computer chip exports become law",
               "publishedAt": "2026-12-23T13:30:00.000Z",
-              "language": "en",
-              "isWire": true
-            },
-            {
-              "source": "Reuters",
-              "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-              "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-              "publishedAt": "2026-12-23T01:46:00.000Z",
               "language": "en",
               "isWire": true
             },
@@ -626,22 +696,45 @@
               "isWire": false
             },
             {
-              "source": "24.ae",
-              "url": "https://24.ae/article/973767/%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%8A%D8%AF%D9%81%D8%B9-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D9%84%D9%84%D8%B5%D8%B9%D9%88%D8%AF",
-              "title": "تمديد الهدنة التجارية بين أمريكا والصين يدفع وول ستريت للصعود",
-              "publishedAt": "2026-12-24T02:47:00.000Z",
-              "language": "ar",
-              "isWire": false
-            },
-            {
               "source": "The Guardian",
               "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
               "title": "US and China agree to extend trade truce for another six months",
               "publishedAt": "2026-12-23T22:48:12.000Z",
               "language": "en",
               "isWire": false
+            },
+            {
+              "source": "24.ae",
+              "url": "https://24.ae/article/973767/%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%8A%D8%AF%D9%81%D8%B9-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D9%84%D9%84%D8%B5%D8%B9%D9%88%D8%AF",
+              "title": "تمديد الهدنة التجارية بين أمريكا والصين يدفع وول ستريت للصعود",
+              "publishedAt": null,
+              "language": "ar",
+              "isWire": false
             }
           ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145055?-15565:1965",
+          "translatedTitle": "美国更新地区战争指南后的阿联酋旅行建议",
+          "originalTitle": "Latest advice on travel to UAE as US updates guidance over regional war",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 60,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "security"
+          ],
+          "publishedAt": "2026-12-24T10:21:28.000Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333145055?-15565:1965",
+          "links": []
         },
         {
           "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333141704?-15565:1965",
@@ -667,34 +760,10 @@
           "links": []
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333143149?-15565:1965",
-          "translatedTitle": "阿布扎比IRH拟投资Essar能源部门12.5亿美元",
-          "originalTitle": "Abu Dhabi's IRH to invest $1.25b in Essar energy unit",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 58,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "economy"
-          ],
-          "publishedAt": "2026-12-24T09:56:04.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News",
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333143149?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "bing-arabic-wide:https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
-          "translatedTitle": "谢哈·法蒂玛：2027年“决心之年”彰显阿联酋人本建设理念",
-          "originalTitle": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
-          "summary": "阿联酋宣布的2027年体现了“决心年”，并将每年的2月28日指定为“决心日”，作为基于意志、毅力和对人民的投资的国家旅程的延伸。 “阿联酋之母”谢哈·法蒂玛·本特·穆巴拉克、全国妇女联盟主席、社区高级赋权机构最高主席、母婴最高委员会主席谢哈·法蒂玛·本特·穆巴拉克表示：“我与已故谢赫·扎耶德·本·苏",
+          "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
+          "translatedTitle": "阿吉曼批准政府人工智能战略框架",
+          "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+          "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。 我致力于发展政府工作，提高绩效效率和服务质量，并创造以人为本的可持续政府影响。",
           "summaryStatus": "ok",
           "score": 58,
           "importanceTier": "important",
@@ -702,21 +771,21 @@
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "economy"
+            "politics"
           ],
-          "publishedAt": "2026-12-24T08:53:23.000Z",
-          "source": "Al Ain News",
+          "publishedAt": "2026-12-24T09:07:48.000Z",
+          "source": "Al Watan",
           "originalLanguage": "ar",
           "sources": [
-            "Al Ain News"
+            "Al Watan"
           ],
-          "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
+          "url": "https://alwatan.ae/posts/1657287",
           "links": [
             {
-              "source": "Al Ain News",
-              "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
-              "title": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
-              "publishedAt": "2026-12-24T08:53:23.000Z",
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657287",
+              "title": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+              "publishedAt": "2026-12-24T09:07:48.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -746,101 +815,96 @@
           "links": []
         },
         {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
-          "translatedTitle": "阿联酋食品银行分发3000万份餐食",
-          "originalTitle": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
-          "summary": "在阿联酋副总统兼总理、迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下的夫人、阿联酋银行基金会董事会主席谢赫·欣德·本特·马克图姆·本·朱马·阿勒马克图姆殿下的指示和后续行动下，愿上帝保佑他。",
-          "summaryStatus": "rss_summary_only",
-          "score": 58,
+          "id": "gulfnews:https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
+          "translatedTitle": "阿联酋谴责大马士革爆炸事件",
+          "originalTitle": "UAE strongly condemns bombing in Damascus",
+          "summary": "阿布扎比：阿拉伯联合酋长国最强烈地谴责阿拉伯叙利亚共和国大马士革马泽区发生的爆炸事件，该事件造成多人死伤。外交部在一份声明中重申阿联酋对这些犯罪行为的强烈谴责，并坚决反对旨在破坏安全与稳定的一切形式的暴力和恐怖主义。",
+          "summaryStatus": "ok",
+          "score": 57,
           "importanceTier": "important",
           "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
           "themes": [
-            "politics",
-            "security"
+            "politics"
           ],
-          "publishedAt": "2026-12-24T02:47:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
+          "publishedAt": "2026-12-24T19:44:31.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
           "sources": [
-            "Al Khaleej"
+            "Gulf News"
           ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+          "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
           "links": [
             {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
-              "title": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
-              "publishedAt": "2026-12-24T02:47:00.000Z",
-              "language": "ar",
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
+              "title": "UAE strongly condemns bombing in Damascus",
+              "publishedAt": "2026-12-24T19:44:31.000Z",
+              "language": "en",
               "isWire": false
             }
           ]
         },
         {
-          "id": "bing-arabic-china:https://www.alkhaleej.ae/2026-12-24/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B1%D8%A8-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84-ai-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D9%81%D8%B1%D8%B6-%D9%82%D9%8A%D9%88%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
-          "translatedTitle": "AI芯片竞争升级：特朗普拟对华实施新限制",
-          "originalTitle": "حرب رقائق الـ AI تتصاعد.. ترامب يعتزم فرض قيود جديدة على الصين",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 58,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "politics",
-            "technology",
-            "china"
-          ],
-          "publishedAt": "2026-12-24T01:44:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-24/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B1%D8%A8-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84-ai-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D9%81%D8%B1%D8%B6-%D9%82%D9%8A%D9%88%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-24/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B1%D8%A8-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84-ai-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D9%81%D8%B1%D8%B6-%D9%82%D9%8A%D9%88%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
-              "title": "حرب رقائق الـ AI تتصاعد.. ترامب يعتزم فرض قيود جديدة على الصين",
-              "publishedAt": "2026-12-24T01:44:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-official:https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
-          "translatedTitle": "阿联酋卫生部公布全国高血压筛查活动成果",
-          "originalTitle": "MoHAP unveils results of nationwide hypertension screening campaign",
-          "summary": "",
-          "summaryStatus": "title_only",
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
+          "translatedTitle": "阿联酋市政和交通部完成艾恩历史道路项目",
+          "originalTitle": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
+          "summary": "市政和交通部已经完成了艾恩地区历史悠久的穆巴扎拉大坝道路项目的工作，作为其持续努力发展道路网络和基础设施并提高生活质量的一部分，以支持艾恩地区作为自然、旅游和遗产目的地的地位。",
+          "summaryStatus": "ok",
           "score": 56,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "politics",
-            "economy",
-            "society"
+            "politics"
           ],
-          "publishedAt": "2026-12-24T08:43:00.000Z",
-          "source": "WAM",
-          "originalLanguage": "en",
+          "publishedAt": "2026-12-24T13:58:00.138Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
           "sources": [
-            "WAM"
+            "Abu Dhabi Media Office"
           ],
-          "url": "https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
+          "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
           "links": [
             {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
-              "title": "MoHAP unveils results of nationwide hypertension screening campaign",
-              "publishedAt": "2026-12-24T08:43:00.000Z",
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
+              "title": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
+              "publishedAt": "2026-12-24T13:58:00.138Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/news/uae/2026/12/23/uae-and-bahrain-strengthen-strategic-partnership-as-eight-agreements-signed/",
+          "translatedTitle": "阿联酋与巴林签署八项协议加强战略伙伴关系",
+          "originalTitle": "UAE and Bahrain strengthen strategic partnership as eight agreements signed",
+          "summary": "阿联酋和巴林已同意在多个领域加强合作和长期关系，并在周三于麦纳麦举行的联合高级委员会会议上签署了八项协议。第14次会议由阿联酋副总理兼外交部长阿卜杜拉·本·扎耶德·阿勒纳哈扬和巴林外交部长阿卜杜勒·拉蒂夫·扎亚尼主持。当天早些时候，阿卜杜拉酋长与哈马德国王举行了会谈。",
+          "summaryStatus": "ok",
+          "score": 56,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "diplomacy"
+          ],
+          "publishedAt": "2026-12-23T18:32:36.157Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-and-bahrain-strengthen-strategic-partnership-as-eight-agreements-signed/",
+          "links": [
+            {
+              "source": "The National",
+              "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-and-bahrain-strengthen-strategic-partnership-as-eight-agreements-signed/",
+              "title": "UAE and Bahrain strengthen strategic partnership as eight agreements signed",
+              "publishedAt": "2026-12-23T18:32:36.157Z",
               "language": "en",
               "isWire": false
             }
@@ -879,38 +943,6 @@
           ]
         },
         {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
-          "translatedTitle": "市政和交通部宣布艾恩历史道路项目竣工",
-          "originalTitle": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
-          "summary": "市政和交通部已经完成了艾恩地区历史悠久的穆巴扎拉大坝道路项目的工作，作为其持续努力发展道路网络和基础设施并提高生活质量的一部分，以支持艾恩地区作为自然、旅游和遗产目的地的地位。",
-          "summaryStatus": "ok",
-          "score": 55,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T13:58:00.138Z",
-          "source": "Abu Dhabi Media Office",
-          "originalLanguage": "ar",
-          "sources": [
-            "Abu Dhabi Media Office"
-          ],
-          "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
-          "links": [
-            {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
-              "title": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
-              "publishedAt": "2026-12-24T13:58:00.138Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333148865?-15565:1965",
           "translatedTitle": "迪拜加大力度改善工人福利",
           "originalTitle": "Dubai steps up efforts to improve workers’ welfare",
@@ -934,91 +966,32 @@
           "links": []
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333125860?-15565:1965",
-          "translatedTitle": "阿联酋最新加息对抵押贷款、储蓄和商业的影响分析",
-          "originalTitle": "What UAE’s latest interest rate rise means for mortgages, savings and business",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 55,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "economic_policy"
-          ],
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+          "translatedTitle": "阿联酋自12月29日起调整多条联邦道路限速以减少交通事故",
+          "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+          "summary": "作为改善交通安全和减少道路事故的努力的一部分，阿联酋多条联邦道路的速度限制将从 2026 年 12 月 29 日星期二起进行修订。阿联酋内政部周三宣布，在第一阶段的改革中，新的限速将适用于 Sheikh Khalifa bin Zayed Street (E84) 和 Al Watan Street",
+          "summaryStatus": "ok",
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "economy"
+            "politics"
           ],
-          "publishedAt": "2026-12-24T03:05:21.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
-          "sources": [
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333125860?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "the-guardian:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "translatedTitle": "中国考虑对稀土出口实施禁令以应对美国AI芯片限制",
-          "originalTitle": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "summary": "北京已表明，面对华盛顿的技术限制，中国愿意将其在关键矿产方面的主导地位武器化。据报道，中国正在考虑实施新的稀土出口限制，包括可能的彻底禁令，以报复美国对其先进人工智能芯片的限制。",
-          "summaryStatus": "ok",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "economy",
-            "technology",
-            "china"
-          ],
-          "publishedAt": "2026-12-23T17:14:53.000Z",
-          "source": "The Guardian",
-          "originalLanguage": "en",
-          "sources": [
-            "The Guardian"
-          ],
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "links": [
-            {
-              "source": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-              "publishedAt": "2026-12-23T17:14:53.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "khaleej-times:https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
-          "translatedTitle": "阿布扎比将于2027年12月在亚斯岛举办为期五天的Bridge峰会",
-          "originalTitle": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
-          "summary": "桥梁峰会将于2027年12月4日至8日重返阿布扎比，为期从三天延长至五天，并移师亚斯岛。 Bridge Alliance 于 12 月 23 日星期三宣布了日期。第二届媒体、内容和娱乐活动将与 Miral 合作举办。此次峰会原定于 2026 年 11 月举行。",
-          "summaryStatus": "ok",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "diplomacy"
-          ],
-          "publishedAt": "2026-12-23T12:09:46.000Z",
+          "publishedAt": "2026-12-23T15:30:51.000Z",
           "source": "Khaleej Times",
           "originalLanguage": "en",
           "sources": [
             "Khaleej Times"
           ],
-          "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+          "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
           "links": [
             {
               "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
-              "title": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
-              "publishedAt": "2026-12-23T12:09:46.000Z",
+              "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+              "title": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+              "publishedAt": "2026-12-23T15:30:51.000Z",
               "language": "en",
               "isWire": false
             }
@@ -1058,35 +1031,97 @@
           ]
         },
         {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1657300",
-          "translatedTitle": "阿布扎比紧急与危机管理中心参与全球风险管理对话",
-          "originalTitle": "“الطوارئ والأزمات” بأبوظبي يعزز حضور الإمارة في الحوار العالمي حول مستقبل إدارة المخاطر",
-          "summary": "阿布扎比紧急与危机管理中心参与了世界银行全球灾害风险减少与恢复基金组织举办的高层战略会议，提升了该酋长国在国际风险管理领域的影响力，体现了阿联酋在全球治理中的积极外交角色。",
-          "summaryStatus": "ai_summary",
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%AD%D8%AA-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%8A-%D9%8A%D9%86%D8%A8%D8%B6-%D8%A8%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D9%87%D8%AC%D8%A9",
+          "translatedTitle": "谢赫·法蒂玛赞助下的阿布扎大家庭聚会充满活力与欢乐",
+          "originalTitle": "تحت رعاية الشيخة فاطمة.. ملتقى أبوظبي الأسري ينبض بالحيوية والبهجة",
+          "summary": "在阿联酋妇女总联盟主席、塔瓦特库姆妇女赋权委员会最高主席谢赫·法蒂玛·宾特·穆巴拉克殿下的赞助下，2026 年第六届阿布扎比家庭论坛在阿布扎比的巴希亚广场圆满落幕。",
+          "summaryStatus": "rss_summary_only",
           "score": 53,
           "importanceTier": "general",
-          "secondaryTags": [
-            "International Cooperation",
-            "Risk Management"
-          ],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-24T09:07:53.000Z",
-          "source": "Al Watan",
+          "publishedAt": "2026-12-24T02:52:00.000Z",
+          "source": "Al Khaleej",
           "originalLanguage": "ar",
           "sources": [
-            "Al Watan"
+            "Al Khaleej"
           ],
-          "url": "https://alwatan.ae/posts/1657300",
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%AD%D8%AA-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%8A-%D9%8A%D9%86%D8%A8%D8%B6-%D8%A8%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D9%87%D8%AC%D8%A9",
           "links": [
             {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1657300",
-              "title": "“الطوارئ والأزمات” بأبوظبي يعزز حضور الإمارة في الحوار العالمي حول مستقبل إدارة المخاطر",
-              "publishedAt": "2026-12-24T09:07:53.000Z",
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%AD%D8%AA-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%8A-%D9%8A%D9%86%D8%A8%D8%B6-%D8%A8%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D9%87%D8%AC%D8%A9",
+              "title": "تحت رعاية الشيخة فاطمة.. ملتقى أبوظبي الأسري ينبض بالحيوية والبهجة",
+              "publishedAt": "2026-12-24T02:52:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
+          "translatedTitle": "“后倡议”委员会讨论发展家庭服务",
+          "originalTitle": "«مبادرات هند» تبحث تطوير خدمات الأسر",
+          "summary": "Sheikha Hind bint Maktoum 家庭倡议监督委员会举行了第二次会议，由迪拜社区发展局局长 Hessa bint Issa Buhumaid 主持，会议讨论了该计划倡议的实施进展及其结果，以及发展的方式……",
+          "summaryStatus": "rss_summary_only",
+          "score": 53,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "society"
+          ],
+          "publishedAt": "2026-12-24T02:45:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
+              "title": "«مبادرات هند» تبحث تطوير خدمات الأسر",
+              "publishedAt": "2026-12-24T02:45:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+          "translatedTitle": "迪拜人道主义基金2026年提供11600吨援助",
+          "originalTitle": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
+          "summary": "迪拜人道主义组织召开了 2026 年最后一次董事会会议，由董事会主席、工程师 Marwan Ahmed Bin Ghalita 主持。审查了年度绩效和战略目标取得的进展，总体重点是：",
+          "summaryStatus": "rss_summary_only",
+          "score": 53,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T02:39:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+              "title": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
+              "publishedAt": "2026-12-24T02:39:00.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -1127,12 +1162,260 @@
           ]
         },
         {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333176884?-15565:1965",
+          "translatedTitle": "阿布扎比非石油贸易九个月达3340亿迪拉姆",
+          "originalTitle": "Abu Dhabi's non-oil foreign trade rises 9.3 per cent to Dh334 billion in nine months",
+          "summary": "阿布扎比：今年前 9 个月，阿布扎比的非石油对外贸易显着增长了 9. 3%，超过 3,340 亿迪拉姆，这再次表明了该酋长国经济基础的实力及其减少对碳氢化合物资源依赖的政策的成功。这一成就不仅仅代表了数字上的里程碑；",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "economic_trade"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "economy"
+          ],
+          "publishedAt": "2026-12-24T19:04:57.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News",
+            "Al Khaleej",
+            "The National"
+          ],
+          "url": "https://gulfnews.com/business/abu-dhabis-non-oil-foreign-trade-rises-93-per-cent-to-dh334-billion-in-nine-months-1.500795555",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/334-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D8%B1%D9%87%D9%85-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+              "title": "334 مليار درهم تجارة أبوظبي غير النفطية خلال 9 أشهر",
+              "publishedAt": "2026-12-24T06:58:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/business/abu-dhabis-non-oil-foreign-trade-rises-93-per-cent-to-dh334-billion-in-nine-months-1.500795555",
+              "title": "Abu Dhabi's non-oil foreign trade rises 9.3 per cent to Dh334 billion in nine months",
+              "publishedAt": "2026-12-24T19:04:57.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1657300",
+          "translatedTitle": "阿布扎比紧急与危机管理中心参与全球风险管理对话",
+          "originalTitle": "“الطوارئ والأزمات” بأبوظبي يعزز حضور الإمارة في الحوار العالمي حول مستقبل إدارة المخاطر",
+          "summary": "阿布扎比酋长国应急、危机和灾害管理中心参加了世界银行集团全球减灾与复原基金（GFDRR）在意大利首都罗马组织的一系列高层会议和战略对话。 此举反映了阿联酋在支持国际社会努力发展更有效的做法以应对未来挑战并提高社区的应急准备方面发挥着日益重要的作用，这也是为主办“全球风险认识论坛——UR Abu Dh",
+          "summaryStatus": "ok",
+          "score": 51,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "international_cooperation",
+            "risk_management"
+          ],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T09:07:53.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1657300",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657300",
+              "title": "“الطوارئ والأزمات” بأبوظبي يعزز حضور الإمارة في الحوار العالمي حول مستقبل إدارة المخاطر",
+              "publishedAt": "2026-12-24T09:07:53.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/community/ghars-programme-empowers-abu-dhabis-next-generation-supporting-thriving-emirati-families-of-the-future/",
+          "translatedTitle": "“Ghars”计划助力阿布扎比后代能力建设",
+          "originalTitle": "برنامج «غرس» يسهم في تمكين الأجيال المقبلة في أبوظبي لدعم ازدهار الأسرة الإماراتية في المستقبل",
+          "summary": "阿布扎比社区发展部启动了“Ghars”计划，这是阿联酋家庭成长计划“Nomu”第二个一揽子计划的计划之一，并开始与合作伙伴合作实施试点阶段，通过提高认识会议和讲习班旨在帮助阿联酋青年做好各种任务的准备。",
+          "summaryStatus": "ok",
+          "score": 51,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "social_development",
+            "family_empowerment"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T08:58:00.225Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/community/ghars-programme-empowers-abu-dhabis-next-generation-supporting-thriving-emirati-families-of-the-future/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/community/ghars-programme-empowers-abu-dhabis-next-generation-supporting-thriving-emirati-families-of-the-future/",
+              "title": "برنامج «غرس» يسهم في تمكين الأجيال المقبلة في أبوظبي لدعم ازدهار الأسرة الإماراتية في المستقبل",
+              "publishedAt": "2026-12-24T08:58:00.225Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
+          "translatedTitle": "阿联酋卫生部公布全国高血压筛查活动成果",
+          "originalTitle": "MoHAP unveils results of nationwide hypertension screening campaign",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 51,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "economy",
+            "society"
+          ],
+          "publishedAt": "2026-12-24T08:43:00.000Z",
+          "source": "WAM",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM"
+          ],
+          "url": "https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvvz8-mohap-unveils-results-nationwide-hypertension",
+              "title": "MoHAP unveils results of nationwide hypertension screening campaign",
+              "publishedAt": "2026-12-24T08:43:00.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-regional:https://www.arabnews.com/media/bbc-files-un-appeal-against-iran-over-military-target-designation-3017642",
+          "translatedTitle": "英国广播公司就伊朗将BBC列为“军事目标”向联合国提出申诉",
+          "originalTitle": "BBC files UN appeal against Iran over 'military target' designation",
+          "summary": "迪拜：在被伊朗军方官员称为“军事目标”后，英国广播公司（BBC）向联合国提出申诉。据报道，该申诉于周三提交给联合国特别报告员（负责监测人权的独立专家），同时还向联合国伊朗问题独立国际实况调查团提交了最新材料。",
+          "summaryStatus": "ok",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T12:23:18.578Z",
+          "source": "BBC News",
+          "originalLanguage": "en",
+          "sources": [
+            "BBC News"
+          ],
+          "url": "https://www.arabnews.com/media/bbc-files-un-appeal-against-iran-over-military-target-designation-3017642",
+          "links": [
+            {
+              "source": "BBC News",
+              "url": "https://www.arabnews.com/media/bbc-files-un-appeal-against-iran-over-military-target-designation-3017642",
+              "title": "BBC files UN appeal against Iran over 'military target' designation",
+              "publishedAt": "2026-12-24T12:23:18.578Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "emaratalyoum:https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
+          "translatedTitle": "巴尔韦德表达对迪拜访问的喜悦",
+          "originalTitle": "فالفيردي يعبّر عن سعادته بزيارة دبي: «ما أجمل العودة دائماً»",
+          "summary": "皇家马德里球星费德里科·巴尔韦德在他的 Instagram 账户上分享了一篇帖子，表达了他对迪拜之行的高兴。 这位乌拉圭球星用西班牙语写道：“迪拜，永远回来真是太美了”（Que lindo volver siempre，迪拜），并配上表情符号，表达了他对这座城市氛围的钦佩，指的是他多次造访这座城市，",
+          "summaryStatus": "ok",
+          "score": 49,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T20:08:50.717Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
+              "title": "فالفيردي يعبّر عن سعادته بزيارة دبي: «ما أجمل العودة دائماً»",
+              "publishedAt": "2026-12-24T20:08:50.717Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.emaratalyoum.com/life/four-sides/EZSYVVL57VM67NA3ZATGQOWLP4/",
+          "translatedTitle": "银行业专家警示“先买后付”应用潜在隐性债务风险",
+          "originalTitle": "خبراء مصرفيون يحذّرون من «مديونية صامتة» لتطبيقات «اشترِ الآن وادفع لاحقاً»",
+          "summary": "艾哈迈德·达姆尔达什、艾哈迈德·沙尔比尼、阿扎德·艾舒、阿迈勒·曼沙维和奥马尔·阿兹比——阿联酋 金融科技应用已经显著改变了个人和企业在阿联酋获取金融服务的方式，因为这些应用将大量金融服务业务转移到了数字平台。 从传统网点到移动端，实现支付、转账、融资和储蓄。",
+          "summaryStatus": "ok",
+          "score": 47,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "financial_risk",
+            "technology_finance"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "technology"
+          ],
+          "publishedAt": "2026-12-24T20:53:56.604Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/life/four-sides/EZSYVVL57VM67NA3ZATGQOWLP4/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/life/four-sides/EZSYVVL57VM67NA3ZATGQOWLP4/",
+              "title": "خبراء مصرفيون يحذّرون من «مديونية صامتة» لتطبيقات «اشترِ الآن وادفع لاحقاً»",
+              "publishedAt": "2026-12-24T20:53:56.604Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "alittihad:https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714106/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%B4%D8%B1%D8%A7%D9%83%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%8A%D8%A9-%D9%85%D8%B9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8",
-          "translatedTitle": "阿布扎比警察加强与阿布扎比大学的学术和社区合作",
+          "translatedTitle": "阿布扎比警察局加强与阿布扎比大学的学术和社区合作",
           "originalTitle": "شرطة أبوظبي تعزز شراكتها الأكاديمية والمجتمعية مع جامعة أبوظبي",
           "summary": "阿布扎比警察总司令部艾因地区警察局与阿布扎比大学代表团讨论了如何在学术、研究和社区领域发展联合合作，并加强支持传播安全意识和建立社会责任的举措，包括 它加强了安全和教育机构之间的一体化并实现共同目标。",
           "summaryStatus": "ok",
-          "score": 52,
+          "score": 47,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -1161,11 +1444,11 @@
         },
         {
           "id": "alittihad:https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714105/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%AF%D8%B4%D9%86-%D9%82%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%AA%D9%88%D8%B9%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%82",
-          "translatedTitle": "阿布扎比警方推出交通创新馆提升智能技术意识",
+          "translatedTitle": "阿布扎比警方启动交通创新馆推广智能技术",
           "originalTitle": "شرطة أبوظبي تدشن قاعة الابتكار المروري للتوعية باستخدام التقنيات الذكية",
           "summary": "阿布扎比警察总司令部中央行动部门主任准将纳赛尔·苏莱曼·阿尔马斯卡里 (Nasser Sulaiman Al Maskari) 为交通和安全巡逻局的交通创新大厅揭幕，这是阿布扎比警察热衷于利用现代技术和人工智能开发……的一部分。 它提供了提高社区成员交通意识和提高安全水平的方法。",
           "summaryStatus": "ok",
-          "score": 52,
+          "score": 47,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -1186,170 +1469,6 @@
               "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714105/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%AF%D8%B4%D9%86-%D9%82%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%AA%D9%88%D8%B9%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%82",
               "title": "شرطة أبوظبي تدشن قاعة الابتكار المروري للتوعية باستخدام التقنيات الذكية",
               "publishedAt": "2026-12-24T20:28:41.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333176884?-15565:1965",
-          "translatedTitle": "阿布扎比非石油贸易九个月达3340亿迪拉姆",
-          "originalTitle": "Abu Dhabi's non-oil foreign trade rises 9.3 per cent to Dh334 billion in nine months",
-          "summary": "阿布扎比：今年前 9 个月，阿布扎比的非石油对外贸易显着增长了 9. 3%，超过 3,340 亿迪拉姆，这再次表明了该酋长国经济基础的实力及其减少对碳氢化合物资源依赖的政策的成功。这一成就不仅仅代表了数字上的里程碑；",
-          "summaryStatus": "ok",
-          "score": 52,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "economic_development"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "economy"
-          ],
-          "publishedAt": "2026-12-24T19:04:57.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News",
-            "The National"
-          ],
-          "url": "https://gulfnews.com/business/abu-dhabis-non-oil-foreign-trade-rises-93-per-cent-to-dh334-billion-in-nine-months-1.500795555",
-          "links": [
-            {
-              "source": "Gulf News",
-              "url": "https://gulfnews.com/business/abu-dhabis-non-oil-foreign-trade-rises-93-per-cent-to-dh334-billion-in-nine-months-1.500795555",
-              "title": "Abu Dhabi's non-oil foreign trade rises 9.3 per cent to Dh334 billion in nine months",
-              "publishedAt": "2026-12-24T19:04:57.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-          "translatedTitle": "谢赫·欣德倡议讨论家庭服务发展",
-          "originalTitle": "«مبادرات هند» تبحث تطوير خدمات الأسر",
-          "summary": "Sheikha Hind bint Maktoum 家庭倡议监督委员会举行了第二次会议，由迪拜社区发展局局长 Hessa bint Issa Buhumaid 主持，会议讨论了该计划倡议的实施进展及其结果，以及发展的方式……",
-          "summaryStatus": "rss_summary_only",
-          "score": 51,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "society"
-          ],
-          "publishedAt": "2026-12-24T02:45:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-              "title": "«مبادرات هند» تبحث تطوير خدمات الأسر",
-              "publishedAt": "2026-12-24T02:45:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-          "translatedTitle": "迪拜人道主义基金2026年提供11600吨援助",
-          "originalTitle": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
-          "summary": "迪拜人道主义组织召开了 2026 年最后一次董事会会议，由董事会主席、工程师 Marwan Ahmed Bin Ghalita 主持。审查了年度绩效和战略目标取得的进展，总体重点是：",
-          "summaryStatus": "rss_summary_only",
-          "score": 51,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T02:39:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-              "title": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
-              "publishedAt": "2026-12-24T02:39:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "khaleej-times:https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
-          "translatedTitle": "阿联酋自12月29日起调整多条联邦道路限速以减少交通事故",
-          "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
-          "summary": "作为改善交通安全和减少道路事故的努力的一部分，阿联酋多条联邦道路的速度限制将从 2026 年 12 月 29 日星期二起进行修订。阿联酋内政部周三宣布，在第一阶段的改革中，新的限速将适用于 Sheikh Khalifa bin Zayed Street (E84) 和 Al Watan Street",
-          "summaryStatus": "ok",
-          "score": 49,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-23T15:30:51.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
-          "sources": [
-            "Khaleej Times"
-          ],
-          "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
-          "links": [
-            {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
-              "title": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
-              "publishedAt": "2026-12-23T15:30:51.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "emaratalyoum:https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
-          "translatedTitle": "巴尔韦德表达对迪拜访问的喜悦",
-          "originalTitle": "فالفيردي يعبّر عن سعادته بزيارة دبي: «ما أجمل العودة دائماً»",
-          "summary": "皇家马德里球星费德里科·巴尔韦德在他的 Instagram 账户上分享了一篇帖子，表达了他对迪拜之行的高兴。 这位乌拉圭球星用西班牙语写道：“迪拜，永远回来真是太美了”（Que lindo volver siempre，迪拜），并配上表情符号，表达了他对这座城市氛围的钦佩，指的是他多次造访这座城市，",
-          "summaryStatus": "ok",
-          "score": 47,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T20:08:50.717Z",
-          "source": "Emarat Al Youm",
-          "originalLanguage": "ar",
-          "sources": [
-            "Emarat Al Youm"
-          ],
-          "url": "https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
-          "links": [
-            {
-              "source": "Emarat Al Youm",
-              "url": "https://www.emaratalyoum.com/sports/local/IIFTEIMQQVGJRMEOCVVMMH4TXM/",
-              "title": "فالفيردي يعبّر عن سعادته بزيارة دبي: «ما أجمل العودة دائماً»",
-              "publishedAt": "2026-12-24T20:08:50.717Z",
               "language": "ar",
               "isWire": false
             }
@@ -1388,12 +1507,45 @@
           ]
         },
         {
+          "id": "bing-arabic-china:https://al-ain.com/article/china-denies-link-between-mers-cases",
+          "translatedTitle": "中国否认MERS感染病例存在关联 世卫持续调查",
+          "originalTitle": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
+          "summary": "世界卫生组织正在继续调查中国3例中东呼吸综合症确诊病例的来源，但迄今为止尚未发现它们之间存在明确的流行病学联系。 世界卫生组织12月24日星期四宣布，中国当局无法确定三例中东呼吸综合征（MERS）感染病例之间的共同流行病学联系，并强调感染源仍... 匿名并接受检查和调查。",
+          "summaryStatus": "ok",
+          "score": 47,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "society",
+            "china"
+          ],
+          "publishedAt": "2026-12-24T16:53:20.000Z",
+          "source": "Al Ain News",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Ain News"
+          ],
+          "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
+          "links": [
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
+              "title": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
+              "publishedAt": "2026-12-24T16:53:20.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "alwatan-rss:https://alwatan.ae/posts/1657299",
           "translatedTitle": "迪拜国际商会在广州推介国际扩张机遇",
           "originalTitle": "غرفة دبي العالمية تستعرض فرص التوسع الدولي أمام 500 من ممثلي الشركات والهيئات الصينية",
           "summary": "迪拜国际商会是迪拜商会旗下三个商会之一，在“公司国际扩张中的公司国际扩张”会议期间，回顾了迪拜酋长国作为公司拓展全球市场的战略门户所享有的竞争优势。 “一带一路”由中国广州市主办，约500名中国企业、协会商会、专业服务商代表参加。",
           "summaryStatus": "ok",
-          "score": 47,
+          "score": 45,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
@@ -1421,7 +1573,7 @@
         },
         {
           "id": "zawya:https://zawya.com/en/capital-markets/azizi-plans-to-raise-900mln-to-fund-project-in-dubai-south-report-3137433",
-          "translatedTitle": "阿齐兹计划筹资9亿美元支持迪拜南部项目",
+          "translatedTitle": "阿齐兹计划筹集9亿美元资助迪拜南部项目",
           "originalTitle": "Azizi plans to raise $900mln to fund project in Dubai South: Report",
           "summary": "据彭博社报道，总部位于迪拜的房地产开发商 Azizi Developments 计划筹集近 9 亿美元，为其迪拜南部的主要项目提供资金，并为现有设施再融资。据该通讯社援引未具名消息人士的话报道，该开发商正在与渣打银行合作以确保潜在的融资，并已与包括私人信贷提供商在内的多家贷款机构接洽。",
           "summaryStatus": "ok",
@@ -1452,21 +1604,289 @@
           ]
         },
         {
-          "id": "khaleej-times:https://www.khaleejtimes.com/uae/regional-conflict-2026-residents-started-over-losing-jobs-building-businesses",
-          "translatedTitle": "阿联酋居民2026年失业后创业新起点",
-          "originalTitle": "From losing jobs to building businesses: How UAE residents started over in 2026",
-          "summary": "对于一些阿联酋居民来说，2026 年并没有按计划进行。地区冲突扰乱了企业，影响了供应链，并导致一些员工失业，迫使他们重新考虑自己的职业生涯，寻找其他谋生方式。 年关将至，一些失业者重新就业，另一些人则转向自由职业，学习新技能，准备创办自己的企业。",
+          "id": "zawya:https://zawya.com/en/capital-markets/emirates-nbd-to-take-control-of-dubai-islamic-bank-via-icd-share-swap-3188436",
+          "translatedTitle": "阿联酋国民银行拟通过股份交换控制迪拜伊斯兰银行",
+          "originalTitle": "Emirates NBD to take control of Dubai Islamic Bank via ICD share swap",
+          "summary": "继过去一个月的一系列事态发展之后，周三宣布的一项新协议标志着迪拜银行业重组的又一重要步骤。创建免费的ZAWYA账户，即可访问独家财经新闻、分析和见解。免责声明：本文仅供参考。 本内容不提供税务、法律或投资建议，也不就任何特定证券、投资组合或投资策略的适宜性、价值或盈利能力发表意见。",
           "summaryStatus": "ok",
           "score": 44,
           "importanceTier": "general",
           "secondaryTags": [
-            "employment",
-            "entrepreneurship"
+            "finance",
+            "corporate"
           ],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
             "economy"
+          ],
+          "publishedAt": "2026-12-24T03:05:11.982Z",
+          "source": "Zawya",
+          "originalLanguage": "en",
+          "sources": [
+            "Zawya"
+          ],
+          "url": "https://www.zawya.com/en/capital-markets/emirates-nbd-to-take-control-of-dubai-islamic-bank-via-icd-share-swap-3188436",
+          "links": [
+            {
+              "source": "Zawya",
+              "url": "https://www.zawya.com/en/capital-markets/emirates-nbd-to-take-control-of-dubai-islamic-bank-via-icd-share-swap-3188436",
+              "title": "Emirates NBD to take control of Dubai Islamic Bank via ICD share swap",
+              "publishedAt": "2026-12-24T03:05:11.982Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
+          "translatedTitle": "哈姆丹·本·扎耶德赞助第七届阿尔达夫拉图书节",
+          "originalTitle": "تحت رعاية حمدان بن زايد.. مهرجان الظفرة للكتاب يعقد فعاليات دورته السابعة",
+          "summary": "在阿尔达夫拉地区统治者代表谢赫·哈姆丹·本·扎耶德·阿勒纳哈扬殿下的赞助下，隶属于阿布扎比文化和旅游部的阿布扎比​​阿拉伯语言中心将于 2027 年 1 月 11 日至 17 日在麦丁公园举办第七届阿尔达夫拉图书节。",
+          "summaryStatus": "ok",
+          "score": 43,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "culture",
+            "arts",
+            "sponsorship"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T12:58:00.190Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
+              "title": "تحت رعاية حمدان بن زايد.. مهرجان الظفرة للكتاب يعقد فعاليات دورته السابعة",
+              "publishedAt": "2026-12-24T12:58:00.190Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "emaratalyoum:https://www.emaratalyoum.com/local-section/other/X5O5YC7TMRF6JGE65RZBSPF4BQ/",
+          "translatedTitle": "阿联酋警告美国各州公民预计将出现降雨和洪水",
+          "originalTitle": "الإمارات تحذّر مواطنيها في ولايات أميركية من أمطار وفيضانات متوقعة",
+          "summary": "阿联酋驻纽约领事馆呼吁身处纽约州、新泽西州和美国东部各州的阿联酋公民保持警惕和谨慎，因为这些州的部分地区预计将出现暴雨和洪涝。 领事馆在“X”平台上发布的一篇文章中要求大家务必遵守当局发布的安全指示，在紧急情况下拨打 00971800444444 或 0097180024 联系，并注册“Tawaju",
+          "summaryStatus": "ok",
+          "score": 43,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "foreign_affairs",
+            "consular_advisory"
+          ],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T06:39:01.825Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/other/X5O5YC7TMRF6JGE65RZBSPF4BQ/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/other/X5O5YC7TMRF6JGE65RZBSPF4BQ/",
+              "title": "الإمارات تحذّر مواطنيها في ولايات أميركية من أمطار وفيضانات متوقعة",
+              "publishedAt": "2026-12-24T06:39:01.825Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/news/uae/2026/12/23/dubai-bolsters-protection-for-nature-reserves-in-the-emirate/",
+          "translatedTitle": "迪拜加强对酋长国自然保护区的保护措施",
+          "originalTitle": "Dubai bolsters protection for nature reserves in the emirate",
+          "summary": "迪拜已与国际自然保护联盟合作，以加强对该酋长国八个自然保护区的保护。迪拜自然保护区综合计划的推出旨在提高该酋长国自然保护区网络的管理效率。 该项目涵盖拉斯海霍尔野生动物保护区、阿尔马姆沙漠保护区、杰贝阿里野生动物保护区、哈塔山保护区、加夫纳兹瓦保护区、杰贝纳兹瓦保护区、迪拜沙漠保护区和阿尔沃胡什沙漠",
+          "summaryStatus": "ok",
+          "score": 39,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-23T13:24:38.751Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/23/dubai-bolsters-protection-for-nature-reserves-in-the-emirate/",
+          "links": [
+            {
+              "source": "The National",
+              "url": "https://www.thenationalnews.com/news/uae/2026/12/23/dubai-bolsters-protection-for-nature-reserves-in-the-emirate/",
+              "title": "Dubai bolsters protection for nature reserves in the emirate",
+              "publishedAt": "2026-12-23T13:24:38.751Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+          "translatedTitle": "阿布扎比将于2027年12月在亚斯岛举办为期五天的Bridge峰会",
+          "originalTitle": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
+          "summary": "桥梁峰会将于2027年12月4日至8日重返阿布扎比，为期从三天延长至五天，并移师亚斯岛。 Bridge Alliance 于 12 月 23 日星期三宣布了日期。第二届媒体、内容和娱乐活动将与 Miral 合作举办。此次峰会原定于 2026 年 11 月举行。",
+          "summaryStatus": "ok",
+          "score": 39,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "diplomacy"
+          ],
+          "publishedAt": "2026-12-23T12:09:46.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+              "title": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
+              "publishedAt": "2026-12-23T12:09:46.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-oral-history-project-resident-interviews-iran-war-community-year-of-resilience",
+          "translatedTitle": "阿联酋韧性年：伊朗战争期间居民访谈揭示",
+          "originalTitle": "UAE Year of Resilience: What 80 resident interviews recorded during Iran war reveal",
+          "summary": "当谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬总统宣布2027年为“韧性年”，并将2月28日定为每年的“韧性日”时，阿联酋-科威特历史学家Shatha Almutawa博士感到这一主题准确地反映了她在2026年大部分时间里所记录的内容。",
+          "summaryStatus": "ok",
+          "score": 35,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "社会"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "security"
+          ],
+          "publishedAt": "2026-12-24T12:55:36.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/uae-oral-history-project-resident-interviews-iran-war-community-year-of-resilience",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-oral-history-project-resident-interviews-iran-war-community-year-of-resilience",
+              "title": "UAE Year of Resilience: What 80 resident interviews recorded during Iran war reveal",
+              "publishedAt": "2026-12-24T12:55:36.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/transport/delivery-bikes-impounded-violations-dubai-rta-inspections",
+          "translatedTitle": "迪拜交通管理局检查后扣押22辆送货自行车，记录300起违规",
+          "originalTitle": "22 delivery bikes impounded, 300 violations recorded in Dubai after RTA inspections",
+          "summary": "迪拜道路和交通管理局（RTA）周三表示，在对迪拜多个地区的派送骑手和车辆进行1240次现场检查后，多达22辆派送自行车被扣押，并发出300份违规通知。被扣押的车辆包括11辆摩托车和11辆自行车，这些车辆不符合批准的要求和法规。 这些检查是RTA为加强道路安全和加强对派送行业的监管而持续努力的一部分。",
+          "summaryStatus": "ok",
+          "score": 34,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "law_enforcement",
+            "transport"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-23T13:48:59.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/transport/delivery-bikes-impounded-violations-dubai-rta-inspections",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/transport/delivery-bikes-impounded-violations-dubai-rta-inspections",
+              "title": "22 delivery bikes impounded, 300 violations recorded in Dubai after RTA inspections",
+              "publishedAt": "2026-12-23T13:48:59.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/earthquake-abu-dhabi-al-sila-residents-feel-tremors",
+          "translatedTitle": "阿布扎比阿尔西拉发生3.2级地震 居民感受震动",
+          "originalTitle": "Magnitude 3.2 earthquake hits Abu Dhabi's Al Sila; residents feel tremors",
+          "summary": "据国家气象中心（NCM）地震监测网消息，12月24日（周四）凌晨，阿布扎比的西拉地区发生地震。这次3.2级地震发生在凌晨2点13分，震中位于西拉，震源深度为0.8公里。气象局在声明中确认，许多人都感受到了这次地震，并附上了确切位置的示意图。",
+          "summaryStatus": "ok",
+          "score": 33,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T03:23:01.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/earthquake-abu-dhabi-al-sila-residents-feel-tremors",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/earthquake-abu-dhabi-al-sila-residents-feel-tremors",
+              "title": "Magnitude 3.2 earthquake hits Abu Dhabi's Al Sila; residents feel tremors",
+              "publishedAt": "2026-12-24T03:23:01.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/sharjah-crash-world-star-holding-aid-victims-hospital-care-repatriation",
+          "translatedTitle": "沙迦事故：世界星控股提供100万迪拉姆援助用于医疗和遣返",
+          "originalTitle": "Sharjah crash: World Star Holding's Dh1 million aid to cover hospital care, repatriation",
+          "summary": "World Star Holding表示，其100万迪拉姆的应急基金将用于遣返周一沙迦巴士车祸中遇难的工人，支付伤员的住院治疗费用，并为遇难者家属提供支持。董事长Nishad Hussain和董事总经理Haseena Nishad周二宣布设立该基金，并将其描述为“即时援助”，而非最终赔偿。",
+          "summaryStatus": "ok",
+          "score": 33,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
           ],
           "publishedAt": "2026-12-24T02:00:00.000Z",
           "source": "Khaleej Times",
@@ -1474,12 +1894,12 @@
           "sources": [
             "Khaleej Times"
           ],
-          "url": "https://www.khaleejtimes.com/uae/regional-conflict-2026-residents-started-over-losing-jobs-building-businesses",
+          "url": "https://www.khaleejtimes.com/uae/sharjah-crash-world-star-holding-aid-victims-hospital-care-repatriation",
           "links": [
             {
               "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/regional-conflict-2026-residents-started-over-losing-jobs-building-businesses",
-              "title": "From losing jobs to building businesses: How UAE residents started over in 2026",
+              "url": "https://www.khaleejtimes.com/uae/sharjah-crash-world-star-holding-aid-victims-hospital-care-repatriation",
+              "title": "Sharjah crash: World Star Holding's Dh1 million aid to cover hospital care, repatriation",
               "publishedAt": "2026-12-24T02:00:00.000Z",
               "language": "en",
               "isWire": false
@@ -1487,45 +1907,44 @@
           ]
         },
         {
-          "id": "bing-arabic-china:https://al-ain.com/article/china-denies-link-between-mers-cases",
-          "translatedTitle": "中国否认MERS病例间存在关联，世卫持续调查",
-          "originalTitle": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
-          "summary": "世界卫生组织正在继续调查中国3例中东呼吸综合症确诊病例的来源，但迄今为止尚未发现它们之间存在明确的流行病学联系。 世界卫生组织12月24日星期四宣布，中国当局无法确定三例中东呼吸综合征（MERS）感染病例之间的共同流行病学联系，并强调感染源仍... 匿名并接受检查和调查。",
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-residents-travel-liwa-etihad-rail-new-year-festival-2027",
+          "translatedTitle": "阿联酋2027新年：家庭选择乘坐阿提哈德铁路前往利瓦",
+          "originalTitle": "UAE New Year 2027: Families swap long drives for Etihad Rail journeys to Liwa",
+          "summary": "几代人以来，穿越阿联酋广袤的沙漠地带意味着要依靠骆驼，在沙海中跋涉漫长的旅程。如今，一幅截然不同的景象正在上演：人们一家人乘坐现代化的火车前往利瓦，将这段旅程本身也变成了新年庆祝活动的一部分。",
           "summaryStatus": "ok",
-          "score": 42,
+          "score": 33,
           "importanceTier": "general",
           "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "society",
-            "china"
+            "politics"
           ],
-          "publishedAt": "2026-12-24T16:53:20.000Z",
-          "source": "Al Ain News",
-          "originalLanguage": "ar",
+          "publishedAt": "2026-12-24T02:00:00.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
           "sources": [
-            "Al Ain News"
+            "Khaleej Times"
           ],
-          "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
+          "url": "https://www.khaleejtimes.com/uae/uae-residents-travel-liwa-etihad-rail-new-year-festival-2027",
           "links": [
             {
-              "source": "Al Ain News",
-              "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
-              "title": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
-              "publishedAt": "2026-12-24T16:53:20.000Z",
-              "language": "ar",
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-residents-travel-liwa-etihad-rail-new-year-festival-2027",
+              "title": "UAE New Year 2027: Families swap long drives for Etihad Rail journeys to Liwa",
+              "publishedAt": "2026-12-24T02:00:00.000Z",
+              "language": "en",
               "isWire": false
             }
           ]
         },
         {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-firm-to-give-dh1-million-aid-for-its-injured-workers-in-sharjah-crash-victims-families",
-          "translatedTitle": "阿联酋公司宣布为沙迦车祸工人提供100万迪拉姆援助",
+          "translatedTitle": "阿联酋公司宣布为沙迦事故中工人伤亡提供100万迪拉姆援助",
           "originalTitle": "UAE firm announces Dh1 million aid after workers killed, injured in Sharjah crash",
           "summary": "阿联酋公司 World Star Holding 宣布为近期沙迦卡车和公共汽车交通事故中遇难和受伤工人的家属提供 100 万迪拉姆的紧急财政援助。该公司代表证实，事故中的巴士当时正在将 World Star Holdings 的员工从萨贾 (Al Sajaa) 的住所运送到迪拜的一个建筑工地。",
           "summaryStatus": "ok",
-          "score": 41,
+          "score": 31,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -1550,53 +1969,97 @@
               "isWire": false
             }
           ]
-        },
-        {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
-          "translatedTitle": "哈姆丹·本·扎耶德赞助第七届阿尔达夫拉图书节",
-          "originalTitle": "تحت رعاية حمدان بن زايد.. مهرجان الظفرة للكتاب يعقد فعاليات دورته السابعة",
-          "summary": "在阿尔达夫拉地区统治者代表谢赫·哈姆丹·本·扎耶德·阿勒纳哈扬殿下的赞助下，隶属于阿布扎比文化和旅游部的阿布扎比​​阿拉伯语言中心将于 2027 年 1 月 11 日至 17 日在麦丁公园举办第七届阿尔达夫拉图书节。",
-          "summaryStatus": "ok",
-          "score": 34,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "文化"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T12:58:00.190Z",
-          "source": "Abu Dhabi Media Office",
-          "originalLanguage": "ar",
-          "sources": [
-            "Abu Dhabi Media Office"
-          ],
-          "url": "https://www.mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
-          "links": [
-            {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/arts-culture/under-the-patronage-of-hamdan-bin-zayed-7th-al-dhafra-book-festival-to-take-place/",
-              "title": "تحت رعاية حمدان بن زايد.. مهرجان الظفرة للكتاب يعقد فعاليات دورته السابعة",
-              "publishedAt": "2026-12-24T12:58:00.190Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
         }
       ],
       "commentary": [
         {
-          "id": "thenational:https://www.thenationalnews.com/opinion/editorial/2026/12/24/year-of-resilience-strength/",
-          "translatedTitle": "阿联酋2027年“韧性之年”彰显国家实力",
-          "originalTitle": "The UAE's Year of Resilience honours a strength already proven",
-          "summary": "文章指出，阿联酋自2015年以来每年设定一个主题指导国家发展，2027年主题定为“韧性”，旨在表彰国家已展现的坚韧品质。作者认为，韧性不仅是阿联酋的理想，更是其实际表现，尤其是在今年伊朗战争爆发时，阿联酋及海湾地区遭受攻击后展现出的应对能力。文章分析了阿联酋在军事防御、能源保障、供应链管理和食品安全等方面的具体举措，如成功拦截伊朗无人机和导弹、释放战略储备、开辟替代运输路线以及多元化供应商体系，确保了国家稳定运行。作者强调，这种韧性源于长期规划和投资，包括绕过霍尔木兹海峡的石油管道建设和国家食品安全战略。文章还提及即将实施的私营部门改革和阿布扎比可持续发展周的全球报告，体现国家持续提升适应能力的决心。结论认为，阿联酋通过实际行动证明了区域稳定不仅是愿景，更可通过坚实基础实现，韧性成为国家和平与发展的关键保障。",
+          "id": "bing-commentary-ar:https://www.albayan.ae/opinions/articles/1574177",
+          "translatedTitle": "国家主权与政党权力之争",
+          "originalTitle": "الدولة والحزب.. من أولاً؟",
+          "summary": "文章指出，伊拉克和黎巴嫩当前国家权力被亲伊朗政党和民兵组织侵蚀的危机，暴露了国家主权与政党权力之间的根本矛盾。作者认为，自1648年威斯特伐利亚条约确立国家主权原则以来，国家应独占合法武力使用权，防止国内权力分裂导致混乱。伊拉克新任总理阿里·扎伊迪和黎巴嫩总统约瑟夫·阿翁正努力恢复国家对武装力量的控制，维护宪法赋予的权利。文章分析，民兵组织不仅拥有超越国家的武装和资源，还能左右政治决策，严重威胁国家安全和社会稳定。伊拉克局势相对清晰，国家权威逐步恢复，而黎巴嫩则面临真主党煽动街头抗议的风险，可能引发更大冲突。作者强调，这场斗争非关宗教群体生存，而是国家主权和民族利益的维护。伊朗面临内外挑战，其政治地位和地区影响力或将发生变化。文章最后呼吁，政治忠诚应以国家利益为先，反对政党凌驾于国家之上的行为，避免因党派利益导致内战和国家分裂。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 324,
+            "charCount": 337,
+            "totalCharCount": 369,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 3452
+          },
+          "keyViewpoint": "国家应独占合法武力使用权，政党和民兵不得凌驾于国家之上，必须恢复国家主权和统一权威。",
+          "arguments": [
+            "威斯特伐利亚条约确立国家主权原则，反对国内多重独立权力导致混乱",
+            "伊拉克和黎巴嫩民兵组织拥有超国家武装和资源，威胁国家安全和社会稳定",
+            "伊朗面临挑战，民兵坚持武装和影响力与其政治地位变化密切相关"
+          ],
+          "media": "Al Bayan",
+          "author": "محمد خلفان الصوافي",
+          "publishedAt": "2026-12-24T20:25:00.000Z",
+          "originalLanguage": "ar",
+          "originalLanguageLabel": "阿拉伯语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.albayan.ae/opinions/articles/1574177"
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/24/cyber-security-technology-ai-2027/",
+          "translatedTitle": "2027年网络安全将成全球焦点",
+          "originalTitle": "Cyber security will dominate the global agenda in 2027",
+          "summary": "文章指出，随着人工智能技术的迅速发展，2027年网络安全将成为全球政府和企业董事会最重要的议题。作者认为，技术进步速度已超过机构适应能力，网络攻击事件频发，影响范围广泛且严重。以澳大利亚为例，主要超市连锁遭受网络攻击，导致线上购物暂停，个人信息泄露，关键基础设施受损。英国也经历了类似的经济冲击，去年捷豹路虎遭受攻击，政府不得不提供巨额贷款支持。文章分析，先进的人工智能模型能够自主完成复杂的网络安全任务，甚至发现长期未被察觉的系统漏洞，且AI集群协作使攻击效率大幅提升。网络犯罪的经济学发生变化，专业技能可按小时租用，攻击速度显著加快。此外，递归自我改进的AI技术加剧了未来能力的不确定性。作者建议政府、企业和家庭应提高风险意识，进行定期压力测试，评估关键系统在断网情况下的持续运作能力，强化应急预案。文章总结，未来国家竞争力不仅取决于数字化程度，更在于离线运行能力的强弱。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 348,
+            "totalCharCount": 388,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 5764
+          },
+          "keyViewpoint": "网络安全将在2027年成为全球最重要的议题，人工智能技术的快速发展加剧了网络攻击的复杂性和频率，要求各方提高风险意识并加强应急准备。",
+          "arguments": [
+            "澳大利亚和英国近期遭受严重网络攻击，影响关键基础设施和经济活动",
+            "先进AI模型具备自主发现漏洞和执行复杂攻击任务的能力，攻击效率显著提升",
+            "递归自我改进的AI技术使未来网络安全形势更加难以预测，需通过压力测试等手段提升应对能力"
+          ],
+          "media": "The National",
+          "author": "Yasar Jarrar",
+          "publishedAt": "2026-12-24T14:00:00.000Z",
+          "originalLanguage": "en",
+          "originalLanguageLabel": "英语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.thenationalnews.com/opinion/comment/2026/12/24/cyber-security-technology-ai-2027/"
+        },
+        {
+          "id": "alittihad:https://www.alittihad.ae/opinion/4714093/2026---%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%88%D8%B7%D9%86",
+          "translatedTitle": "2026年阿联酋国家发展与挑战综述",
+          "originalTitle": "2026.. عامٌ في مسيرة وطن",
+          "summary": "文章指出，2026年对阿联酋而言非同寻常，年初以“家庭年”为主题，强调社会核心价值，随后伊朗战争爆发带来区域安全挑战，考验国家保护成果和持续发展能力。作者认为，阿联酋展现了在危机中保持经济多元化和制度效率的强大韧性。经济方面，非石油产业贡献占国内生产总值近八成，金融保险业增长显著，国家在全球竞争力排名中位列第五，经济表现居首，体现了基础设施投资、法规完善和创新驱动的成效。软实力方面，阿联酋跻身全球前十，依托国际关系、人道主义行动及文化开放，彰显其影响力不依赖地理或人口规模。文化建设持续推进，古迹保护与文化活动丰富，文化被视为经济支柱和身份认同的桥梁。文章强调，家庭稳定是国家安全和持续发展的基石，社会凝聚力是应对挑战的关键。结论认为，阿联酋在保护现有成就的同时，积极构建未来，展现了超越危机的国家建设视野和能力。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 323,
             "totalCharCount": 359,
             "range": "320-380 个汉字",
             "attributionOk": true,
@@ -1606,37 +2069,37 @@
             "viewpointAttributionOk": true,
             "contentCoverageOk": true,
             "argumentsOk": true,
-            "sourceBodyLength": 2979
+            "sourceBodyLength": 2924
           },
-          "keyViewpoint": "阿联酋的韧性是其已展现的实力，而非单纯的理想，这种韧性使国家能够在动荡中保持稳定并持续发展。",
+          "keyViewpoint": "阿联酋在2026年展现了在区域危机中保持经济多元化和社会稳定的强大韧性，持续推进国家建设与文化发展，体现了超越挑战的国家发展战略。",
           "arguments": [
-            "阿联酋在今年伊朗战争爆发时成功防御无人机和导弹攻击，保障了民众安全。",
-            "通过释放战略储备和多元化供应链，阿联酋确保了关键物资供应和市场稳定。",
-            "长期规划如绕过霍尔木兹海峡的石油管道和国家食品安全战略为国家韧性提供了坚实基础。"
+            "2026年以‘家庭年’为主题，强调社会稳定与发展核心",
+            "非石油产业贡献占GDP近八成，金融保险业增长显著，经济多元化成效明显",
+            "阿联酋软实力提升，文化建设丰富，国际影响力增强，社会凝聚力成为国家安全基石"
           ],
-          "media": "The National",
-          "author": "The National Editorial",
-          "publishedAt": "2026-12-24T03:00:00.000Z",
-          "originalLanguage": "en",
-          "originalLanguageLabel": "英语",
-          "articleTypeLabel": "媒体社论",
+          "media": "Al Ittihad",
+          "author": "مركز الاتحاد للأخبار",
+          "publishedAt": "2026-12-24T19:32:15.000Z",
+          "originalLanguage": "ar",
+          "originalLanguageLabel": "阿拉伯语",
+          "articleTypeLabel": "署名评论",
           "topics": [
             "international"
           ],
           "priorityTopic": "international",
-          "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/24/year-of-resilience-strength/"
+          "url": "https://www.aletihad.ae/opinion/4714093/2026---%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%88%D8%B7%D9%86"
         },
         {
           "id": "gulfnews:https://gulfnews.com/business/analysis/from-ai-ambition-to-business-value-what-will-define-the-next-phase-of-enterprise-ai-in-the-gulf-1.500795004",
-          "translatedTitle": "海湾地区企业AI发展关键在信息治理",
+          "translatedTitle": "海湾地区企业人工智能发展新阶段分析",
           "originalTitle": "From AI ambition to business value: What will define the next phase of enterprise AI in the Gulf?",
-          "summary": "文章指出，海湾地区企业人工智能（AI）发展的下一阶段将更依赖于信息的准确性和连接性，而非单纯技术。作者认为，企业内部的文件、合同、邮件及客户记录等信息必须得到有效管理和治理，确保数据可信且符合业务背景，才能发挥AI的最大价值。文章分析了当前AI项目因数据质量差而失败的现象，并列举了海湾国家在AI基础设施和应用上的重大投资，如沙特、阿联酋、卡塔尔和阿曼等。尽管AI采用率高，但真正实现AI成熟和价值转化的企业仍较少，主要障碍在于跨部门协作和信息共享。作者强调，未来AI系统尤其是能代表用户操作的智能代理，必须建立在受控、可信的数据基础上，并严格遵守数据主权和安全要求。文章建议企业应从明确解决问题、优化流程、准备数据和设定衡量标准入手，逐步推进AI应用。总体来看，海湾地区已具备良好AI发展基础，关键在于信息治理和流程优化能否跟上技术进步。",
+          "summary": "文章指出，海湾地区企业人工智能（AI）发展的下一阶段将更依赖于信息管理而非单纯技术创新。作者认为，企业内部的合同、邮件和客户记录等信息必须准确、互联且具备业务背景，才能支持AI系统正确理解和应用。文章分析了当前AI项目因数据质量差而受阻的现状，并列举了海湾国家在AI基础设施和应用上的重大投资，如沙特、阿联酋、卡塔尔和阿曼等国的相关举措。尽管AI采用率高，但真正实现价值的企业仍较少，主要原因在于跨部门协作和信息共享的复杂性。作者强调，AI系统尤其是能够代表用户操作的智能代理，必须基于可信数据并具备严格的权限和安全管理，以防范风险。治理和数据主权问题也被视为关键，企业需明确数据存储位置和适用法规。文章建议，企业应从明确解决问题和优化流程开始，逐步准备信息和制定衡量成功的标准，才能实现AI的有效落地和价值提升。结论认为，海湾地区已具备良好AI基础，未来成败取决于信息管理和流程优化的深度。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 321,
-            "totalCharCount": 370,
+            "charCount": 350,
+            "totalCharCount": 396,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1647,11 +2110,11 @@
             "argumentsOk": true,
             "sourceBodyLength": 5551
           },
-          "keyViewpoint": "海湾地区企业AI发展的关键在于信息的准确连接和治理，而非仅依赖技术，只有建立可信、受控的数据环境，AI才能实现真正的商业价值。",
+          "keyViewpoint": "海湾地区企业人工智能发展的关键在于信息的准确管理和业务流程的优化，而非单纯技术投入。",
           "arguments": [
-            "大量企业内部信息分散且缺乏治理，导致AI系统难以准确理解业务背景和数据内容。",
-            "海湾国家在AI基础设施和应用上投入巨大，但多数企业尚未达到AI成熟阶段，价值转化有限。",
-            "智能代理需要在严格的数据权限和安全框架下运行，确保数据主权和防范安全风险。"
+            "大量企业AI项目因数据质量差而失败，投资虽大但价值未充分释放",
+            "海湾多国在AI基础设施和应用上投入巨大，AI采用率提升明显但成熟度不足",
+            "智能代理需基于可信数据和严格权限管理，数据治理和主权是保障AI安全的核心"
           ],
           "media": "Gulf News",
           "author": "George Schembri",
@@ -1666,16 +2129,16 @@
           "url": "https://gulfnews.com/business/analysis/from-ai-ambition-to-business-value-what-will-define-the-next-phase-of-enterprise-ai-in-the-gulf-1.500795004"
         },
         {
-          "id": "gulfnews:https://gulfnews.com/opinion/op-eds/how-ai-and-human-ingenuity-can-shape-the-uaes-next-growth-story-1.500792948",
-          "translatedTitle": "人工智能与人类智慧共塑阿联酋未来增长",
-          "originalTitle": "How AI and human ingenuity can shape the UAE’s next growth story",
-          "summary": "文章指出，人工智能（AI）已成为阿联酋经济和社会发展的核心议题，尤其在迪拜表现突出。阿联酋早在2019年便设立了穆罕默德·本·扎耶德人工智能大学，领先于全球多数国家，且通过培训项目提升商业领袖的AI能力，推动AI相关岗位需求快速增长。作者认为，AI虽能辅助决策，但领导者仍需具备基础知识、领导力和AI素养三大能力，才能有效引导人机协作。文章分析指出，单纯自动化部分流程可能导致新的瓶颈，强调应整体重塑工作流程以实现真正的生产力提升。此外，不同行业和文化背景下AI应用效果不同，信任成为AI时代最宝贵的资产，企业应平衡速度与治理。阿联酋凭借完善的制度环境和雄厚资源，正积极探索AI全产业链中的战略定位，力求将投资转化为实际生产力和社会价值。文章最后认为，阿联酋具备实现AI创新与可持续发展的条件，未来竞争优势将属于那些深刻理解技术价值与人类判断不可替代性的国家和企业。",
+          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/23/asean-gcc-malaysia-philippines-indonesia/",
+          "translatedTitle": "东盟六十周年与海湾合作委员会潜力释放",
+          "originalTitle": "As Asean turns 60, it is time to unlock its GCC potential",
+          "summary": "文章指出，东盟即将迎来六十周年，作为一个涵盖约七亿人口的区域组织，东盟在区域外交和经济合作中发挥了重要作用，推动了东亚峰会和区域全面经济伙伴关系协定等重大国际合作。作者认为，东盟是全球三大成功区域集团之一，但近期成员国内部政治变动频繁，如马来西亚副总理辞职、菲律宾副总统被弹劾、印尼副总统辞职等，显示部分国家政治联盟出现裂痕，尽管这些变动均在民主框架内进行，未对东盟整体稳定构成威胁。缅甸因种族灭绝案被国际法院判决，且未遵守东盟五点共识，成为东盟面临的主要挑战。文章分析，东盟未来重点应放在深化区域一体化和扩大合作伙伴关系，特别是加强与海湾合作委员会的联系。两地区贸易虽达一千三百亿美元，但相较于东盟与中国的贸易额仍显不足，双方应推动自由贸易协定并加强人文交流。作者建议，借助东盟六十周年契机，深化东盟与海湾地区的经济和文化联系，实现互利共赢。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 332,
-            "totalCharCount": 383,
+            "charCount": 345,
+            "totalCharCount": 372,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1684,17 +2147,17 @@
             "viewpointAttributionOk": true,
             "contentCoverageOk": true,
             "argumentsOk": true,
-            "sourceBodyLength": 6808
+            "sourceBodyLength": 6537
           },
-          "keyViewpoint": "阿联酋应通过提升领导者的AI素养与人类智慧结合，整体重塑工作流程，发挥AI潜力，实现长期竞争优势。",
+          "keyViewpoint": "东盟虽面临成员国内部政治挑战，但整体稳定，未来应深化与海湾合作委员会的合作，释放双方潜力。",
           "arguments": [
-            "阿联酋早期布局AI教育与培训，推动AI岗位需求快速增长，显示出强劲发展势头。",
-            "领导者需具备基础知识、领导力和AI素养三大能力，才能有效管理人机协作，避免生产力陷阱。",
-            "AI应用需结合行业特点和文化背景，注重维护客户信任，平衡技术应用速度与治理责任。"
+            "东盟成员国近期政治变动虽频繁，但均在民主制度内，未影响区域稳定。",
+            "缅甸因未遵守东盟五点共识及国际法院判决，成为东盟面临的主要外交挑战。",
+            "东盟与海湾合作委员会贸易额虽增长，但仍远低于东盟与中国的贸易，需加强自由贸易协定和人文交流。"
           ],
-          "media": "Gulf News",
-          "author": "Sergei Guriev",
-          "publishedAt": "2026-12-23T01:15:00.000Z",
+          "media": "The National",
+          "author": "Sholto Byrnes",
+          "publishedAt": "2026-12-23T14:00:00.000Z",
           "originalLanguage": "en",
           "originalLanguageLabel": "英语",
           "articleTypeLabel": "署名评论",
@@ -1703,19 +2166,58 @@
             "international"
           ],
           "priorityTopic": "china",
-          "url": "https://gulfnews.com/opinion/op-eds/how-ai-and-human-ingenuity-can-shape-the-uaes-next-growth-story-1.500792948"
+          "url": "https://www.thenationalnews.com/opinion/comment/2026/12/23/asean-gcc-malaysia-philippines-indonesia/"
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/opinion/editorial/2026/12/23/beirut-blast-arrests-are-a-test-lebanon-cant-afford-to-fail/",
+          "translatedTitle": "贝鲁特爆炸案逮捕行动的政治考验",
+          "originalTitle": "Beirut blast arrests are a test Lebanon can't afford to fail",
+          "summary": "文章指出，贝鲁特港口爆炸案调查进入关键阶段，法官塔里克·比塔尔对多名高级官员发出逮捕令，标志着黎巴嫩政治阶层首次因该灾难承担责任。爆炸由约三千吨不当储存的硝酸铵引发，反映出黎巴嫩长期存在的政治腐败和管理失职。文章分析，涉案人员包括前军队领导、前安全总局长、时任总理及前检察官等，案件的推进打破了真主党及其盟友阻挠调查的局面。作者认为，此举不仅是对爆炸事件的司法回应，更是黎巴嫩社会对未解决问题的重大突破。黎巴嫩长期面临银行危机和政治丑闻，民众对机构信任度低，而此次逮捕行动显示政府在司法改革和反腐败方面取得进展。文章还指出，真主党支持的抗议活动将考验国家的执法决心，政府需努力让各方理解司法公正是全民胜利而非社区对立。结论认为，只有能够追究最有权势者责任的国家，才能开始解决更广泛的社会和政治问题。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 325,
+            "totalCharCount": 349,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 2705
+          },
+          "keyViewpoint": "黎巴嫩政府对贝鲁特爆炸案涉案高官的逮捕行动是国家司法追责的重要突破，体现了对腐败和失职的反击，是黎巴嫩社会迈向公正和改革的关键一步。",
+          "arguments": [
+            "爆炸由大量不当储存的硝酸铵引发，反映政治腐败和管理失职",
+            "涉案人员涵盖军队、安保、政府高层，案件打破真主党阻挠调查的局面",
+            "逮捕行动显示政府司法改革进展，尽管面临真主党支持的抗议考验"
+          ],
+          "media": "The National",
+          "author": "The National Editorial",
+          "publishedAt": "2026-12-23T03:00:00.000Z",
+          "originalLanguage": "en",
+          "originalLanguageLabel": "英语",
+          "articleTypeLabel": "媒体社论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/23/beirut-blast-arrests-are-a-test-lebanon-cant-afford-to-fail/"
         },
         {
           "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/22/israel-netanyahu-eisenkot-far-right/",
           "translatedTitle": "内塔尼亚胡下台及其政治遗产的挑战",
           "originalTitle": "Netanyahu is out - can his ideological legacy be undone?",
-          "summary": "文章指出，以色列前总理内塔尼亚胡因其执政期间的军事对抗策略、国内极端分裂及依赖极右翼联盟而被罢免，这一变动引发了对以色列政治及地区安全未来的广泛关注。作者认为，尽管内塔尼亚胡本人下台，但其政治和战略理念仍深刻影响以色列，尤其是对军事优势的依赖、对巴勒斯坦政治诉求的忽视以及单边政策的持续。新任总理艾森科特虽承诺国家团结和安全失败调查，但其强硬安全立场及反对巴勒斯坦建国的态度显示战略转变有限。文章分析了以色列国内右翼势力的强大及极端犹太定居者的宗教民族主义暴力，反映社会深层分裂。同时，区域外交出现谨慎合作趋势，埃及、沙特、土耳其等国通过多边机制寻求缓和紧张局势，强调区域安全需多方参与。美国对以色列军事援助的审视加剧，未来支持将附带更多条件。文章结论认为，内塔尼亚胡的下台是政治变革的开始，但以色列是否能真正改变其政治和战略路径，仍需观察其对加沙、巴勒斯坦及区域外交的实际行动。",
+          "summary": "文章指出，以色列前总理内塔尼亚胡因其执政期间的军事对抗策略、国内极端分裂及依赖极右翼联盟而被罢免，标志着以色列政治出现重大变动。作者认为，尽管内塔尼亚胡下台，但其政治和战略理念仍深刻影响以色列，即依赖军事优势管理地区不稳定、忽视巴勒斯坦政治诉求及推行单边政策。新任总理艾森科特虽承诺国家团结和调查安全失败，但其强硬安全立场及反对巴勒斯坦建国表明战略转变有限。文章分析指出，以色列社会右翼势力占多数，极端犹太定居者暴力事件凸显宗教极端主义与领土扩张主义交织。区域外交出现谨慎合作趋势，埃及、沙特、土耳其等国通过多边机制寻求缓和紧张局势，强调防止更大规模战争和维护主权。作者还提到美以关系面临调整，国会对军事援助和合作条件加强审查。结论认为，内塔尼亚胡下台虽是政治变革，但以色列根深蒂固的政治和安全体系未必改变，未来地区和国际社会将以以色列实际行动评判新政府能否真正转型。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 364,
-            "totalCharCount": 390,
+            "charCount": 359,
+            "totalCharCount": 384,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1726,11 +2228,11 @@
             "argumentsOk": true,
             "sourceBodyLength": 7985
           },
-          "keyViewpoint": "内塔尼亚胡虽被罢免，但其政治和战略遗产仍深刻影响以色列，新政府面临能否真正改变旧有路线的挑战。",
+          "keyViewpoint": "内塔尼亚胡下台标志政治变革，但以色列的政治和战略体系及其右翼主导的意识形态仍未根本改变，新政府面临巨大挑战。",
           "arguments": [
-            "内塔尼亚胡执政期间依赖军事对抗和极右翼联盟，导致国内分裂和国际孤立。",
-            "新政府虽承诺改革，但领导人安全立场强硬，反对巴勒斯坦建国，战略转变有限。",
-            "区域国家通过多边外交机制寻求缓和紧张，强调多方参与区域安全，显示外交格局变化。"
+            "内塔尼亚胡执政期间依赖军事对抗和极右翼联盟，导致国内分裂和国际孤立",
+            "新政府虽承诺改革，但安全政策和对巴勒斯坦立场延续强硬路线",
+            "区域国家通过多边外交机制寻求缓和，强调防止战争和维护主权，显示地区安全格局变化"
           ],
           "media": "The National",
           "author": "Marwa Maziad",
@@ -1745,16 +2247,133 @@
           "url": "https://www.thenationalnews.com/opinion/comment/2026/12/22/israel-netanyahu-eisenkot-far-right/"
         },
         {
-          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/21/uk-military-war-games-russia/",
-          "translatedTitle": "英国战争演习回归：军事对抗准备不足",
-          "originalTitle": "The return of war games: Is the UK ready for a military confrontation?",
-          "summary": "文章指出，近年来英国战争演习作为电视节目形式的兴起，反映出当前国际局势的紧张与复杂，尤其是中东持续的战争状态和乌克兰冲突的长期化。作者认为，通过多场战争模拟演习，英国暴露出军事和国家安全准备的不足。文章分析了英国电视台和安全咨询机构举办的多次战争游戏，揭示了英国在核威胁、海军防御、网络安全及国家动员计划等方面存在的漏洞。特别是英国战争手册多年未更新，直到近期才有重大修订，显示出应对现代威胁的滞后。文章还提到英国社会对紧急状态的准备程度提升，如民众囤积现金以应对潜在危机。作者认为，英国应借鉴北欧国家将政府、私营部门和公众纳入国家韧性体系的做法，持续进行模拟演练以提升整体防御能力。结论强调，公众对战争演习的关注有助于推动制度变革，英国需克服对公众恐慌的担忧，积极推进国家安全准备工作。",
+          "id": "thenational:https://www.thenationalnews.com/opinion/editorial/2026/12/22/hezbollah-protests-power-play/",
+          "translatedTitle": "真主党街头运动的权力博弈本质",
+          "originalTitle": "Hezbollah's street campaign is a cynical power play, not a fight for justice",
+          "summary": "文章指出，黎巴嫩伊朗支持的武装政党真主党持续三周在贝鲁特街头制造混乱，声称为正义而战，实则是为了维护其长期掌控的权力。政府将涉及真主党成员的爆炸案移交最高安全法院，引发真主党及其支持者抗议，导致内阁会议取消和经济瘫痪。作者认为，这场冲突并非关于司法程序，而是政治权力的争夺。文章分析，黎巴嫩宪法及1989年塔伊夫协议要求所有武装团体解除武装，真主党此前的豁免是政治妥协而非法律权利。真主党领导人纳伊姆·卡西姆的激烈言论和大规模示威显示其宁愿牺牲国家稳定也不愿接受审查。尽管真主党声称代表黎巴嫩，但民调显示大多数黎巴嫩人支持军队独持武器，社会分裂加剧。文章强调，真主党加剧社会分裂，国家应坚持法治，不能向街头压力屈服，否则将鼓励更多武装派别挑战司法权威。黎巴嫩总统和总理迄今抵制压力，文章呼吁继续坚持，维护国家统一和法治，真正服务于全体黎巴嫩人民。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 320,
-            "totalCharCount": 344,
+            "charCount": 342,
+            "totalCharCount": 373,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 2890
+          },
+          "keyViewpoint": "真主党的街头抗议是为了维护其政治权力，而非追求司法正义，国家应坚持法治，抵制武装派别的压力。",
+          "arguments": [
+            "真主党抗议因政府将其成员爆炸案移交最高安全法院，实为权力争夺而非司法问题",
+            "塔伊夫协议及宪法要求解除武装，真主党此前豁免是政治妥协非法律权利",
+            "民调显示大多数黎巴嫩人支持军队独持武器，真主党加剧社会分裂，威胁国家稳定"
+          ],
+          "media": "The National",
+          "author": "The National Editorial",
+          "publishedAt": "2026-12-22T03:00:00.000Z",
+          "originalLanguage": "en",
+          "originalLanguageLabel": "英语",
+          "articleTypeLabel": "媒体社论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/22/hezbollah-protests-power-play/"
+        },
+        {
+          "id": "alittihad:https://www.alittihad.ae/opinion/4713560/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%AF%D9%88%D9%84%D8%A9",
+          "translatedTitle": "黎巴嫩国家与非国家力量的冲突",
+          "originalTitle": "لبنان بين الدولة واللادولة",
+          "summary": "文章指出，黎巴嫩当前面临严重的政治与安全危机，主要源于“真主党”及其支持者对国家权威的挑战。自十二月初以来，贝鲁特及多个关键地区爆发抗议和道路封锁，抗议者反对政府依法处理“达赫尔贝达尔爆炸物”案件，强调维护国家主权和法治。文章分析称，“真主党”长期将黎巴嫩作为外部势力的棋子，导致国家陷入多重冲突和危机，当前局势加剧了经济困境，旅游业和服务业遭受重创。黎巴嫩总统约瑟夫·阿翁强调这不是宗派冲突，而是国家与非国家力量的较量，坚决维护国家统一和法治。文章还提及联合国维和部队即将撤离南黎巴嫩，国际社会正就安全安排展开博弈，担忧安全真空引发更大动荡。作者认为，黎巴嫩未来命运取决于能否实现法律至上，收回武装力量，遏制“真主党”作为“国中之国”的地位，否则国家将陷入无序和衰败。文章呼吁各方采取实际行动，支持国家机构恢复秩序，防止局势进一步恶化。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 332,
+            "totalCharCount": 369,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 3640
+          },
+          "keyViewpoint": "黎巴嫩的未来取决于法律至上和国家主权的恢复，必须遏制“真主党”作为国中之国的存在，否则国家将陷入无序和衰败。",
+          "arguments": [
+            "“真主党”长期将黎巴嫩作为外部势力的棋子，导致国家陷入多重冲突和危机。",
+            "当前抗议和暴力事件严重影响经济和社会稳定，尤其是旅游业和服务业遭受重创。",
+            "联合国维和部队即将撤离，国际社会对南黎巴嫩安全安排存在分歧，安全真空风险加剧。"
+          ],
+          "media": "Al Ittihad",
+          "author": "مركز الاتحاد للأخبار",
+          "publishedAt": "2026-12-21T19:13:00.000Z",
+          "originalLanguage": "ar",
+          "originalLanguageLabel": "阿拉伯语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.aletihad.ae/opinion/4713560/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%AF%D9%88%D9%84%D8%A9"
+        },
+        {
+          "id": "gulfnews:https://gulfnews.com/opinion/op-eds/from-the-uae-to-geneva-responsible-ai-in-philanthropy-starts-with-the-people-behind-it-1.500787704",
+          "translatedTitle": "阿联酋推动负责任的人工智能应用",
+          "originalTitle": "From the UAE to Geneva: Responsible AI in philanthropy starts with the people behind it",
+          "summary": "文章指出，人工智能在慈善领域的应用正逐步改变工作方式，尽管多数机构仍处于试验阶段，但其潜力巨大，旨在更好地理解社区需求、优化资源配置和促进跨境知识共享。作者认为，人工智能的有效应用依赖于熟悉工作内容的人员，能够辨别工具的辅助作用与自身判断的必要性。文章以一支维护团队为例，展示了经过培训后员工自主开发工具提升工作效率的实践。调查显示，阿联酋拉斯海玛大部分员工已广泛使用人工智能工具，且对培训需求强烈，反映出对学习的积极态度。作者强调，明确的指导方针和针对不同岗位的培训是确保人工智能输出可靠性的关键，且这种能力必须由组织内部培养，无法外包。此外，慈善组织因其连接政府、民间社会和私营部门的独特地位，有助于推动跨界合作与经验分享。文章最后指出，成功的标志是工作人员能够识别人工智能的辅助价值、发现遗漏并承担后续责任，阿联酋在这方面展现出积极前景。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 345,
+            "totalCharCount": 372,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 4702
+          },
+          "keyViewpoint": "人工智能在慈善领域的有效应用依赖于熟悉工作内容的人员判断和组织内部培养的能力，明确指导和岗位培训是保障其负责任使用的关键。",
+          "arguments": [
+            "人工智能已被广泛应用于慈善机构的日常工作和数据分析，但多数处于试验阶段",
+            "阿联酋员工普遍使用人工智能工具，且对正式培训有强烈需求，显示出积极学习态度",
+            "明确的使用指导和岗位定制培训能确保人工智能输出的可靠性，且这种能力必须由组织内部培养"
+          ],
+          "media": "Gulf News",
+          "author": "Dr Natasha Ridge",
+          "publishedAt": "2026-12-18T01:17:00.000Z",
+          "originalLanguage": "en",
+          "originalLanguageLabel": "英语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://gulfnews.com/opinion/op-eds/from-the-uae-to-geneva-responsible-ai-in-philanthropy-starts-with-the-people-behind-it-1.500787704"
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/21/uk-military-war-games-russia/",
+          "translatedTitle": "英国战争演习回归与军事准备评估",
+          "originalTitle": "The return of war games: Is the UK ready for a military confrontation?",
+          "summary": "文章指出，近年来英国战争演习作为电视节目形式的兴起，反映出公众和政府对军事冲突准备的关注。作者认为，当前英国在应对军事对抗方面尚未充分准备，多个战争演习揭示了国家防御体系的脆弱性。文章分析了英国历史上战争演习的敏感性，提及1965年BBC因核攻击题材被禁播的纪录片《战争游戏》，以及今年Sky News制作的模拟演习，后者引发了政府高层和公众的广泛关注。演习暴露了英国依赖海军驱逐舰轮换提供防空和导弹防御的不足，且《战争手册》多年未更新，直到近期才完成全面修订。此外，另一场由智库查塔姆研究所举办的演习模拟了网络攻击对关键基础设施的威胁，参与者面临艰难抉择，显示出应对能力的不足。文章还提到英国政府推动的“准备好”运动及未来将战争演习扩展至金融领域，旨在强化国家整体应急能力。作者强调，战争演习的普及有助于提升公众意识和国家韧性，呼吁英国应克服对公众恐慌的担忧，积极推动制度变革以应对日益复杂的安全挑战。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 358,
+            "totalCharCount": 402,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1765,12 +2384,11 @@
             "argumentsOk": true,
             "sourceBodyLength": 5502
           },
-          "keyViewpoint": "英国通过战争演习发现自身军事和国家安全准备不足，需深化制度改革提升应对能力。",
+          "keyViewpoint": "英国当前在军事对抗准备方面尚不充分，战争演习揭示了防御体系的多重脆弱性，需通过制度变革提升国家整体应急能力。",
           "arguments": [
-            "多场战争模拟揭示英国在核威胁和海军防御上的显著漏洞",
-            "英国战争手册多年未更新，近期才完成首次全面修订",
-            "网络安全威胁日益严峻，英国面临关键基础设施被攻击的风险",
-            "公众和私营部门的参与度提升，但整体国家韧性体系尚不完善"
+            "电视战争演习揭示英国防御体系存在显著漏洞，如依赖海军驱逐舰轮换提供防空能力不足",
+            "《战争手册》多年未更新，近期才完成全面修订，反映出应对新威胁的准备不足",
+            "网络攻击模拟演习显示关键基础设施易受攻击，参与者应对能力有限，凸显国家安全风险"
           ],
           "media": "The National",
           "author": "Damien McElroy",
