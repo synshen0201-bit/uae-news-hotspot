@@ -1,7 +1,861 @@
 {
-  "updatedAt": "2026-12-24T19:37:05.561Z",
-  "totalDays": 3,
+  "updatedAt": "2026-12-24T20:05:16.605Z",
+  "totalDays": 4,
   "days": [
+    {
+      "date": "2026-12-25",
+      "updatedAt": "2026-12-24T20:05:16.605Z",
+      "legacy": false,
+      "news": [
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+          "translatedTitle": "穆罕默德颁布《迪拜伊玛目马利克大学法》",
+          "originalTitle": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+          "summary": "迪拜：副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜酋长的身份颁布了第号法律。该法律还规定了大学校长兼首席执行官的任命机制和职责。 理事会根据大学校长的决定成立，负责审查战略计划以供校长和董事会批准，向董事会建议设立学院，制定招生和注册规则，并批准有关学生、毕业生和社区参与的计划。",
+          "summaryStatus": "ok",
+          "score": 79,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T13:58:32.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM",
+            "Gulf News"
+          ],
+          "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+              "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T05:31:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/dubai/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik-1.500795333",
+              "title": "Mohammed bin Rashid issues law on Imam Malik University in Dubai",
+              "publishedAt": "2026-12-24T13:58:32.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Russia-Ukraine",
+          "translatedTitle": "阿联酋欢迎俄罗斯与乌克兰宣布临时停火，并赞赏美国总统的努力。",
+          "originalTitle": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأميركي",
+          "summary": "阿联酋对美国总统唐纳德·特朗普宣布俄罗斯联邦与乌克兰共和国达成临时停火表示欢迎，并赞赏特朗普为促成该协议所作的外交努力。 外交部在一份声明中表示，希望这一事态发展能够成为朝着营造有利于地区和国际稳定的环境迈出的积极一步，并强调必须继续进行有效协调，以防止局势进一步升级，避免其造成人道主义和安全方面的",
+          "summaryStatus": "ok",
+          "score": 78,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics",
+            "diplomacy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T19:34:44.845Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "UAE MOFA",
+            "WAM",
+            "Emarat Al Youm",
+            "Al Ain News",
+            "Al Ittihad",
+            "Al Bayan"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/other/YBE6EHOAJ5B7TNYRMRPUCP7WA4/",
+          "links": [
+            {
+              "source": "UAE MOFA",
+              "url": "https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Russia-Ukraine",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
+              "publishedAt": "2026-12-24T11:25:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvw7r-uae-welcomes-announcement-temporary-ceasefire",
+              "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
+              "publishedAt": "2026-12-24T11:16:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/other/YBE6EHOAJ5B7TNYRMRPUCP7WA4/",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأميركي",
+              "publishedAt": "2026-12-24T19:34:44.845Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/uae-russia-america-welcome",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا",
+              "publishedAt": "2026-12-24T03:58:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Al Ittihad",
+              "url": "https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714090/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%AA%D8%AB%D9%85%D9%86-%D8%AC%D9%87",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأميركي",
+              "publishedAt": null,
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Al Bayan",
+              "url": "https://www.albayan.ae/news/uae/1574173",
+              "title": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
+              "publishedAt": null,
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+          "translatedTitle": "作为阿布扎比酋长国统治者，国家元首颁布酋长令，设立阿布扎比城市规划委员会，由哈立德·本·穆罕默德·本·扎耶德担任主席。",
+          "originalTitle": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
+          "summary": "阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下（愿真主保佑他）以阿布扎比酋长国统治者的身份颁布了一项酋长国法令，成立阿布扎比城市规划委员会，由阿布扎比王储兼委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下担任主席。 阿布扎比酋长国执行委员会。",
+          "summaryStatus": "ok",
+          "score": 77,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T06:59:00.221Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office",
+            "The National",
+            "Khaleej Times"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/in-his-capacity-as-ruler-of-abu-dhabi-uae-president-issues-emiri-decree-establishing-abu-dhabi-urban-planning-council-chaired-by-khaled-bin-mohamed-bin-zayed/",
+              "title": "بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني برئاسة خالد بن محمد بن زايد",
+              "publishedAt": "2026-12-24T06:59:00.221Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-president-abu-dhabi-urban-planning-council-appoints-crown-prince-as-chairman",
+              "title": "UAE President establishes Abu Dhabi Urban Planning Council, appoints Crown Prince as Chairman",
+              "publishedAt": "2026-12-24T07:44:05.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Damascus",
+          "translatedTitle": "阿联酋谴责大马士革爆炸事件18分钟前",
+          "originalTitle": "UAE strongly condemns bombing in Damascus",
+          "summary": "阿布扎比：阿拉伯联合酋长国最强烈地谴责阿拉伯叙利亚共和国大马士革马扎区发生的爆炸事件，该事件造成多人死伤。外交部（MoFA）在一份声明中申明，阿联酋强烈谴责这些犯罪行为，并坚决反对旨在破坏安全与稳定的各种形式的暴力和恐怖主义。",
+          "summaryStatus": "ok",
+          "score": 75,
+          "importanceTier": "critical",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T19:44:31.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "UAE MOFA",
+            "WAM",
+            "Gulf News",
+            "Al Khaleej",
+            "Al Ittihad",
+            "Al Bayan"
+          ],
+          "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
+          "links": [
+            {
+              "source": "UAE MOFA",
+              "url": "https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Damascus",
+              "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
+              "publishedAt": "2026-12-24T11:25:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvw7q-uae-condemns-bombing-damascus",
+              "title": "UAE condemns bombing in Damascus",
+              "publishedAt": "2026-12-24T11:13:00.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
+              "title": "الإمارات تُدين التفجير الإجرامي في دمشق",
+              "publishedAt": "2026-12-24T01:11:00.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-bombing-in-damascus-1.500795590",
+              "title": "UAE strongly condemns bombing in Damascus",
+              "publishedAt": "2026-12-24T19:44:31.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Al Ittihad",
+              "url": "https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4714086/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%88%D9%82%D8%B9-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
+              "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
+              "publishedAt": null,
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "Al Bayan",
+              "url": "https://www.albayan.ae/news/uae/1574172",
+              "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
+              "publishedAt": null,
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "the-guardian:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "translatedTitle": "据报道，在美国限制人工智能芯片后，中国正在考虑禁止出口稀土。",
+          "originalTitle": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "summary": "面对华盛顿的技术限制，北京已表明其愿意将对关键矿产的支配地位武器化。据报道，中国正在考虑对稀土出口实施新的限制措施，包括可能完全禁止出口，以报复美国对其获取先进人工智能芯片的限制。",
+          "summaryStatus": "ok",
+          "score": 69,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "economy",
+            "technology",
+            "china"
+          ],
+          "publishedAt": "2026-12-23T17:14:53.000Z",
+          "source": "The Guardian",
+          "originalLanguage": "en",
+          "sources": [
+            "The Guardian"
+          ],
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "publishedAt": "2026-12-23T17:14:53.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+          "translatedTitle": "阿联酋谴责伊朗针对卡塔尔液化天然气油轮的敌对袭击",
+          "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
+          "summary": "阿联酋最强烈地谴责伊朗对卡塔尔天然气运输有限公司（Nakilat）拥有的液化天然气（LNG）运输船“Al Shamal”号在阿拉伯湾航行时发动的敌对袭击。 外交部在一份声明中确认，此次袭击对海上航行安全和全球能源供应构成严重威胁，带来严重的环境影响，并构成旨在破坏关键水道安全与稳定的危险升级。",
+          "summaryStatus": "ok",
+          "score": 60,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T12:10:55.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times",
+            "Gulf News",
+            "Al Watan"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+              "title": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
+              "publishedAt": "2026-12-24T12:10:55.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657320",
+              "title": "الإمارات تُدين الهجوم الإيراني العدواني الذي استهدف ناقلة غاز طبيعي تابعة لشركة قطر لنقل الغاز",
+              "publishedAt": "2026-12-24T09:57:51.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+          "translatedTitle": "在战争威胁持续之际，伊朗展示无人机车间",
+          "originalTitle": "Iran shows off drone workshops as war threat lingers",
+          "summary": "德黑兰：中东战争爆发已10个月，袭击威胁依然存在。周四，伊朗展示了多个生产各种无人机的车间。在战争初期激烈阶段，伊朗向美国的波斯湾盟友发射了数千架无人机。它仍在零星发动袭击，并限制船舶通过霍尔木兹海峡。",
+          "summaryStatus": "ok",
+          "score": 59,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "economy",
+            "security",
+            "international"
+          ],
+          "publishedAt": "2026-12-24T16:43:18.281Z",
+          "source": "Arab News",
+          "originalLanguage": "en",
+          "sources": [
+            "Arab News"
+          ],
+          "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+          "links": [
+            {
+              "source": "Arab News",
+              "url": "https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
+              "title": "Iran shows off drone workshops as war threat lingers",
+              "publishedAt": "2026-12-24T16:43:18.281Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+          "translatedTitle": "美国和中国将贸易休战延长 6 个月，北京方面做出“令人震惊”的回应。",
+          "originalTitle": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
+          "summary": "美国和中国将贸易休战延长了六个月，与此同时，北京正在考虑对稀有金属的供应实施限制。 美国和中国同意将两国之间的贸易休战延长六个月，但随着北京考虑采取措施回应美国限制中国获得先进人工智能芯片的新立法，进一步紧张局势的可能性仍然存在。",
+          "summaryStatus": "ok",
+          "score": 58,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "diplomacy",
+            "economy",
+            "china"
+          ],
+          "publishedAt": "2026-12-24T07:06:46.000Z",
+          "source": "Al Ain News",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Ain News",
+            "The Guardian"
+          ],
+          "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+          "links": [
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+              "title": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
+              "publishedAt": "2026-12-24T07:06:46.000Z",
+              "language": "ar",
+              "isWire": false
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+              "title": "US and China agree to extend trade truce for another six months",
+              "publishedAt": "2026-12-23T22:48:12.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333178456?-15565:1965",
+          "translatedTitle": "阿联酋欢迎特朗普促成的俄乌临时停火",
+          "originalTitle": "UAE welcomes Trump-facilitated temporary ceasefire between Russia, Ukraine",
+          "summary": "阿拉伯联合酋长国欢迎美国总统唐纳德·特朗普宣布俄罗斯联邦和乌克兰共和国之间暂时停火，并赞扬特朗普总统为促成这一协议而做出的外交努力。 外交部在一份声明中表示，希望这一事态发展将成为营造有利于地区和国际稳定环境的积极一步，并申明持续有效协调的重要性，以防止局势进一步升级并减轻其对全球的人道主义和安全影",
+          "summaryStatus": "ok",
+          "score": 57,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T19:33:12.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News",
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/world/uae-welcomes-russia-ukraine-temporary-ceasefire-commends-trump",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/world/uae-welcomes-russia-ukraine-temporary-ceasefire-commends-trump",
+              "title": "UAE welcomes Trump-facilitated temporary ceasefire between Russia, Ukraine",
+              "publishedAt": "2026-12-24T19:33:12.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "translatedTitle": "两艘油轮在阿曼海岸附近相撞后，有两名印度籍船员失踪",
+          "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
+          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少两人失踪，三人受伤。印度外交部在周四的一份声明中谴责针对悬挂尼加拉瓜国旗的 MT AL TARF 号船只的袭击事件，并补充说至少 8 名印度船员在事件发生后已安全获救。 报道称，三名受伤者被送往阿曼医院接受治疗，仍有两人失踪。",
+          "summaryStatus": "ok",
+          "score": 56,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "security",
+            "international"
+          ],
+          "publishedAt": "2026-12-24T16:04:11.000Z",
+          "source": "Al Jazeera",
+          "originalLanguage": "en",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+              "title": "Two Indian crew missing after tankers struck off Oman coast",
+              "publishedAt": "2026-12-24T16:04:11.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "gulfnews:https://gulfnews.com/uae/government/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-presidents-efforts-1.500795591",
+          "translatedTitle": "阿联酋欢迎俄乌临时停火阿联酋称赞临时停火是迈向全球稳定的一个步骤9分钟前",
+          "originalTitle": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
+          "summary": "阿布扎比：阿拉伯联合酋长国欢迎美国总统唐纳德·特朗普宣布俄罗斯联邦和乌克兰共和国之间临时停火，并赞扬特朗普总统为促成这一协议而做出的外交努力。 外交部在一份声明中表示，希望这一事态发展将成为营造有利于地区和国际稳定环境的积极一步，并申明持续有效协调的重要性，以防止局势进一步升级并减轻其对全球的人道主",
+          "summaryStatus": "ok",
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "security"
+          ],
+          "publishedAt": "2026-12-24T19:53:41.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News"
+          ],
+          "url": "https://gulfnews.com/uae/government/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-presidents-efforts-1.500795591",
+          "links": [
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/government/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-presidents-efforts-1.500795591",
+              "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President’s efforts",
+              "publishedAt": "2026-12-24T19:53:41.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
+          "translatedTitle": "阿马尔·本·哈米德批准了阿治曼政府的人工智能战略框架。",
+          "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+          "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。 我致力于发展政府工作，提高绩效效率和服务质量，并创造以人为本的可持续政府影响。",
+          "summaryStatus": "ok",
+          "score": 49,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T09:07:48.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1657287",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657287",
+              "title": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+              "publishedAt": "2026-12-24T09:07:48.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/security/under-the-patronage-of-the-uae-president-idex-and-navdex-2027-to-take-place-in-abu-dhabi/",
+          "translatedTitle": "国家元首主持下的安全保障：2027 年阿布扎比国际防务展（IDEX）和阿布扎比国际海事防务展（NAVDEX）将在阿布扎比举办。",
+          "originalTitle": "تحت رعاية رئيس الدولة.. معرضا «آيدكس» و«نافدكس» 2027 يعقدان فعالياتهما في أبوظبي",
+          "summary": "在国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下的赞助下，第十八届国际防务展“IDEX”和第九届海军防务与安全展“NAVDEX”活动将于2027年1月25日至29日在A中心举行。",
+          "summaryStatus": "ok",
+          "score": 47,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T11:03:55.074Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/security/under-the-patronage-of-the-uae-president-idex-and-navdex-2027-to-take-place-in-abu-dhabi/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/security/under-the-patronage-of-the-uae-president-idex-and-navdex-2027-to-take-place-in-abu-dhabi/",
+              "title": "تحت رعاية رئيس الدولة.. معرضا «آيدكس» و«نافدكس» 2027 يعقدان فعالياتهما في أبوظبي",
+              "publishedAt": "2026-12-24T11:03:55.074Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+          "translatedTitle": "阿布扎比将于2027年12月在亚斯岛举办为期五天的Bridge 峰会",
+          "originalTitle": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
+          "summary": "桥梁峰会将于2027年12月4日至8日重返阿布扎比，为期从三天延长至五天，并移师亚斯岛。 Bridge Alliance 于 12 月 23 日星期三宣布了日期。第二届媒体、内容和娱乐活动将与 Miral 合作举办。此次峰会原定于 2026 年 11 月举行。",
+          "summaryStatus": "ok",
+          "score": 46,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "diplomacy"
+          ],
+          "publishedAt": "2026-12-23T12:09:46.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/abu-dhabi-bridge-summit-yas-island-december-2027",
+              "title": "Abu Dhabi to host five-day Bridge Summit on Yas Island in December 2027",
+              "publishedAt": "2026-12-23T12:09:46.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-china:https://al-ain.com/article/china-denies-link-between-mers-cases",
+          "translatedTitle": "中国否认中东呼吸综合征（MERS）病例之间存在关联，世界卫生组织继续开展调查。",
+          "originalTitle": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
+          "summary": "世界卫生组织正在继续调查中国3例中东呼吸综合症确诊病例的来源，但迄今为止尚未发现它们之间存在明确的流行病学联系。 世界卫生组织于12月24日星期四宣布，中国当局无法确定三例中东呼吸综合征（MERS）感染病例之间的共同流行病学联系，并强调感染源仍不清楚， 接受检查和调查。",
+          "summaryStatus": "ok",
+          "score": 45,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "society",
+            "china"
+          ],
+          "publishedAt": "2026-12-24T16:53:20.000Z",
+          "source": "Al Ain News",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Ain News"
+          ],
+          "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
+          "links": [
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
+              "title": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
+              "publishedAt": "2026-12-24T16:53:20.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-car-bombing-syria-deaths-injuries",
+          "translatedTitle": "阿联酋强烈谴责在叙利亚造成3人死亡的爆炸事件",
+          "originalTitle": "UAE strongly condemns bombing in Syria that killed 3 people",
+          "summary": "阿联酋强烈谴责在叙利亚大马士革梅泽地区发生的爆炸事件。据法新社报道，叙利亚当局称此次爆炸是由汽车炸弹造成的，造成三人死亡、七人受伤。 外交部在一份声明中强调，阿联酋对这些犯罪行为表示强烈谴责，并永久拒绝旨在破坏安全与稳定的一切形式的暴力和恐怖主义。",
+          "summaryStatus": "ok",
+          "score": 44,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T19:24:33.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/uae-condemns-car-bombing-syria-deaths-injuries",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-condemns-car-bombing-syria-deaths-injuries",
+              "title": "UAE strongly condemns bombing in Syria that killed 3 people",
+              "publishedAt": "2026-12-24T19:24:33.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
+          "translatedTitle": "交通运输部：市政和交通运输局宣布艾因地区历史悠久的迈卜扎拉水坝道路项目已竣工。",
+          "originalTitle": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
+          "summary": "市政和交通部已经完成了艾恩地区历史悠久的穆巴扎拉大坝道路项目的工作，作为其持续努力发展道路网络和基础设施并提高生活质量的一部分，以支持艾恩地区作为自然、旅游和遗产目的地的地位。",
+          "summaryStatus": "ok",
+          "score": 44,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T13:58:00.138Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
+              "title": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
+              "publishedAt": "2026-12-24T13:58:00.138Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333160244?-15565:1965",
+          "translatedTitle": "迪拜推出政府统一联络中心",
+          "originalTitle": "Dubai Government Unified Contact Centre launched to streamline public services",
+          "summary": "试点阶段该中心在四个月的试点阶段取得了强劲的运营成果，处理了超过 90,000 通电话和 30,000 次数字对话，同时自动响应 10,000 条数字查询。绩效指标显示，90%的电话在20秒内得到应答，客户满意度达到89%。",
+          "summaryStatus": "ok",
+          "score": 41,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T14:02:08.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News"
+          ],
+          "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+          "links": [
+            {
+              "source": "Gulf News",
+              "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+              "title": "Dubai Government Unified Contact Centre launched to streamline public services",
+              "publishedAt": "2026-12-24T14:02:08.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "emaratalyoum:https://www.emaratalyoum.com/local-section/VDTYKU3VEZFZVHWUZV3K7FCBAI/",
+          "translatedTitle": "沙迦警方宣布调整与该酋长国相连的谢赫·哈利法·本·扎耶德路和瓦坦路的限速。",
+          "originalTitle": "شرطة الشارقة تعلن تعديل السرعات على شارعي الشيخ خليفة بن زايد والوطن المرتبطين بالإمارة",
+          "summary": "沙迦警方宣布对与酋长国相关的 Sheikh Khalifa bin Zayed 和 Al Watan 街道的速度限制进行修订，该修正案于 2026 年 12 月 29 日星期二生效。",
+          "summaryStatus": "ok",
+          "score": 41,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T11:33:25.816Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/VDTYKU3VEZFZVHWUZV3K7FCBAI/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/VDTYKU3VEZFZVHWUZV3K7FCBAI/",
+              "title": "شرطة الشارقة تعلن تعديل السرعات على شارعي الشيخ خليفة بن زايد والوطن المرتبطين بالإمارة",
+              "publishedAt": "2026-12-24T11:33:25.816Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1657299",
+          "translatedTitle": "迪拜国际商会向 500 名中国企业和机构代表展示国际扩张机遇",
+          "originalTitle": "غرفة دبي العالمية تستعرض فرص التوسع الدولي أمام 500 من ممثلي الشركات والهيئات الصينية",
+          "summary": "迪拜国际商会是迪拜商会旗下三个商会之一，在“公司国际扩张中的公司国际扩张”会议期间，回顾了迪拜酋长国作为公司拓展全球市场的战略门户所享有的竞争优势。 “一带一路”由中国广州市主办，约500名中国企业、协会商会、专业服务商代表参加。",
+          "summaryStatus": "ok",
+          "score": 40,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "china"
+          ],
+          "publishedAt": "2026-12-24T09:07:53.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1657299",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657299",
+              "title": "غرفة دبي العالمية تستعرض فرص التوسع الدولي أمام 500 من ممثلي الشركات والهيئات الصينية",
+              "publishedAt": "2026-12-24T09:07:53.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+          "translatedTitle": "阿联酋自12月29日起修订多条联邦公路的限速，以减少事故发生",
+          "originalTitle": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+          "summary": "作为改善交通安全和减少道路事故的努力的一部分，阿联酋多条联邦道路的速度限制将从 2026 年 12 月 29 日星期二起进行修订。阿联酋内政部周三宣布，在第一阶段的改革中，新的限速将适用于 Sheikh Khalifa bin Zayed Street (E84) 和 Al Watan Street",
+          "summaryStatus": "ok",
+          "score": 35,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-23T15:30:51.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+              "title": "UAE revises speed limits on several federal roads from Dec 29 to reduce accidents",
+              "publishedAt": "2026-12-23T15:30:51.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "zawya:https://zawya.com/en/capital-markets/azizi-plans-to-raise-900mln-to-fund-project-in-dubai-south-report-3137433",
+          "translatedTitle": "据报道，Azizi计划筹集9亿美元，用于迪拜南部的项目",
+          "originalTitle": "Azizi plans to raise $900mln to fund project in Dubai South: Report",
+          "summary": "据彭博社报道，总部位于迪拜的房地产开发商 Azizi Developments 计划筹集近 9 亿美元，为其迪拜南部的主要项目提供资金，并为现有设施再融资。据该通讯社援引未具名消息人士的话报道，该开发商正在与渣打银行合作以确保潜在的融资，并已与包括私人信贷提供商在内的多家贷款机构接洽。",
+          "summaryStatus": "ok",
+          "score": 31,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "economy"
+          ],
+          "publishedAt": "2026-12-23T04:26:12.040Z",
+          "source": "Zawya",
+          "originalLanguage": "en",
+          "sources": [
+            "Zawya"
+          ],
+          "url": "https://www.zawya.com/en/capital-markets/azizi-plans-to-raise-900mln-to-fund-project-in-dubai-south-report-3137433",
+          "links": [
+            {
+              "source": "Zawya",
+              "url": "https://www.zawya.com/en/capital-markets/azizi-plans-to-raise-900mln-to-fund-project-in-dubai-south-report-3137433",
+              "title": "Azizi plans to raise $900mln to fund project in Dubai South: Report",
+              "publishedAt": "2026-12-23T04:26:12.040Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        }
+      ],
+      "commentary": []
+    },
     {
       "date": "2026-12-24",
       "updatedAt": "2026-12-24T19:37:05.561Z",
