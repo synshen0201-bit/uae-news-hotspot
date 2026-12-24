@@ -11,7 +11,8 @@
     "validate": "node scripts/validate-output.mjs",
     "audit:sources": "node scripts/audit-sources.mjs",
     "audit:links": "node scripts/audit-links.mjs",
-    "icons": "node scripts/generate-icons.mjs"
+    "icons": "node scripts/generate-icons.mjs",
+    "probe:ai": "node scripts/probe-ai.mjs"
   },
   "engines": {
     "node": ">=20"

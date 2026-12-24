@@ -45,6 +45,7 @@ node scripts/audit-links.mjs
 - `public/data/history.json`：永久历史档案
 - `public/data/source-audit.json`：来源可访问性审计证据
 - `public/data/link-audit.json`：原文链接可达性审计证据
+- `public/data/ai-probe.json`：AI 端点连通性探测结果（推送时生成）
 
 ## 检查线上是否已部署最新版
 

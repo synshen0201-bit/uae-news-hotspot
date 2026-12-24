@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+    inputs:
+      probe_ai:
+        description: 'Run AI connectivity probe'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -39,6 +44,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Probe AI connectivity
+        if: ${{ github.event_name == 'push' || inputs.probe_ai == 'true' }}
+        continue-on-error: true
+        run: node scripts/probe-ai.mjs
 
       - name: Run regression tests
         run: node --test

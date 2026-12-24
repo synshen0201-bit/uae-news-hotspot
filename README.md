@@ -101,6 +101,7 @@ NewsNow 只用于发现，最终正式条目会过滤 `newsnow.co.uk` 跳转链�
 - 显式 `OPENAI_API_KEY` / `AI_API_KEY` 优先；未配置时由 GitHub Actions 的 `GITHUB_TOKEN` 调用 GitHub Models（工作流声明 `models: read`）。
 - 支持通过 `AI_BASE_URL`、`AI_MODEL` 切换兼容 OpenAI 的模型；GitHub Models 主端点返回非 JSON 时自动尝试兼容端点。
 - 未配置凭据或模型不可用时，评论板块保持为空并在失败记录中标记原因，不会用截取翻译或标题编造摘要。
+- 推送代码时工作流会执行一次轻量 AI 连通性探测，结果写入 `public/data/ai-probe.json`；探测只要求模型返回 JSON，不生成新闻内容。
 - 本地开发可设置 `UAE_MONITOR_DISABLE_AI=1` 主动关闭 AI。
 
 ## 六、抓取、缓存与失败降级
