@@ -1,53 +1,20 @@
 {
-  "updatedAt": "2026-12-24T21:51:35.984Z",
+  "updatedAt": "2026-12-24T21:58:14.157Z",
   "totalDays": 4,
   "days": [
     {
       "date": "2026-12-25",
-      "updatedAt": "2026-12-24T21:51:35.984Z",
+      "updatedAt": "2026-12-24T21:58:14.157Z",
       "legacy": false,
       "news": [
         {
-          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
-          "translatedTitle": "阿联酋谴责伊朗针对卡塔尔液化天然气油轮的袭击",
-          "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
-          "summary": "阿联酋以最强烈的措辞谴责伊朗针对卡塔尔天然气运输有限公司（Nakilat）拥有的Al Shamal液化天然气（LNG）油轮在阿拉伯湾航行时的敌对袭击。外交部在一份声明中确认，这次袭击对海上航行和全球能源供应安全构成严重威胁，带来严重的环境影响，是旨在破坏关键航道安全与稳定的危险升级。",
-          "summaryStatus": "ok",
-          "score": 75,
-          "importanceTier": "critical",
-          "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "economy",
-            "security"
-          ],
-          "publishedAt": "2026-12-24T12:10:55.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
-          "sources": [
-            "Khaleej Times"
-          ],
-          "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
-          "links": [
-            {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
-              "title": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
-              "publishedAt": "2026-12-24T12:10:55.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "bing-arabic-domestic:https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Russia-Ukraine",
-          "translatedTitle": "阿联酋欢迎俄乌暂时休战并赞赏美国总统努力",
+          "translatedTitle": "阿联酋欢迎俄乌暂时休战并赞赏美国调解努力",
           "originalTitle": "الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا وتثمّن جهود الرئيس الأمريكي",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 73,
-          "importanceTier": "important",
+          "score": 76,
+          "importanceTier": "critical",
           "secondaryTags": [],
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -75,12 +42,12 @@
           ]
         },
         {
-          "id": "bing-official:https://www.wam.ae/en/article/c3wvw7q-uae-condemns-bombing-damascus",
-          "translatedTitle": "阿联酋强烈谴责大马士革爆炸事件",
-          "originalTitle": "UAE condemns bombing in Damascus",
+          "id": "bing-arabic-domestic:https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Damascus",
+          "translatedTitle": "阿联酋谴责大马士革爆炸事件",
+          "originalTitle": "الإمارات تُدين التفجير الذي وقع في دمشق",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 71,
+          "score": 72,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "diplomacy",
@@ -89,18 +56,51 @@
             "politics"
           ],
           "publishedAt": "2026-12-24T21:29:46.000Z",
-          "source": "WAM",
-          "originalLanguage": "en",
+          "source": "UAE MOFA",
+          "originalLanguage": "ar",
           "sources": [
-            "WAM"
+            "UAE MOFA"
           ],
-          "url": "https://www.wam.ae/en/article/c3wvw7q-uae-condemns-bombing-damascus",
+          "url": "https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Damascus",
           "links": [
             {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3wvw7q-uae-condemns-bombing-damascus",
-              "title": "UAE condemns bombing in Damascus",
+              "source": "UAE MOFA",
+              "url": "https://www.mofa.gov.ae/ar-AE/MediaHub/News/2026/12/24/UAE-Damascus",
+              "title": "الإمارات تُدين التفجير الذي وقع في دمشق",
               "publishedAt": "2026-12-24T21:29:46.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+          "translatedTitle": "阿联酋谴责伊朗针对卡塔尔液化天然气油轮的袭击",
+          "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
+          "summary": "阿联酋以最强烈的措辞谴责伊朗针对卡塔尔天然气运输有限公司（Nakilat）拥有的Al Shamal液化天然气（LNG）油轮在阿拉伯湾航行时的敌对袭击。外交部在一份声明中确认，这次袭击对海上航行和全球能源供应安全构成严重威胁，带来严重的环境影响，是旨在破坏关键航道安全与稳定的危险升级。",
+          "summaryStatus": "ok",
+          "score": 71,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T12:10:55.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
+              "title": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
+              "publishedAt": "2026-12-24T12:10:55.000Z",
               "language": "en",
               "isWire": false
             }
@@ -140,49 +140,14 @@
           ]
         },
         {
-          "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-          "translatedTitle": "霍尔木兹海峡多艘油轮遭袭，两名印度船员失踪",
-          "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
-          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少两人失踪，三人受伤。印度外交部在周四的一份声明中谴责针对悬挂尼加拉瓜国旗的 MT AL TARF 号船只的袭击事件，并补充说至少 8 名印度船员在事件发生后已安全获救。",
-          "summaryStatus": "ok",
-          "score": 69,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
-          "themes": [
-            "security",
-            "international"
-          ],
-          "publishedAt": "2026-12-24T16:04:11.000Z",
-          "source": "Al Jazeera",
-          "originalLanguage": "en",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-          "links": [
-            {
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-              "title": "Two Indian crew missing after tankers struck off Oman coast",
-              "publishedAt": "2026-12-24T16:04:11.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "bing-reuters-china:https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
           "translatedTitle": "特朗普将签署限制中国获取人工智能芯片法案",
           "originalTitle": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 68,
+          "score": 70,
           "importanceTier": "important",
-          "secondaryTags": [
-            "涉华"
-          ],
+          "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
           "primaryCategoryLabel": "外媒涉华",
           "themes": [
@@ -221,11 +186,11 @@
         },
         {
           "id": "arab-news:https://www.arabnews.com/middle-east/iran-shows-off-drone-workshops-as-war-threat-lingers-3017682",
-          "translatedTitle": "伊朗展示无人机工坊，地区安全形势紧张",
+          "translatedTitle": "伊朗展示无人机研讨会，地区安全威胁持续",
           "originalTitle": "Iran shows off drone workshops as war threat lingers",
           "summary": "德黑兰：中东战争爆发十个月后，袭击威胁依然存在，伊朗周四展示了多个生产一系列无人机的车间。它仍然发动零星袭击，并限制通过霍尔木兹海峡的航运。国家电视台播放了全国各地车间的镜头，里面挤满了生产第一人称视角（FPV）无人机的人，飞行员可以通过观看实时摄像机画面远程驾驶这些无人机。",
           "summaryStatus": "ok",
-          "score": 68,
+          "score": 69,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "international_hotspot",
@@ -254,36 +219,45 @@
           ]
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145392?-15565:1965",
-          "translatedTitle": "伊朗年末加大对海湾及周边航运攻击力度",
-          "originalTitle": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 67,
+          "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "translatedTitle": "阿曼海域油轮遭袭两名印度船员失踪",
+          "originalTitle": "Two Indian crew missing after tankers struck off Oman coast",
+          "summary": "印度表示，一艘载有13名印度船员的油轮在阿曼附近遭到袭击，造成至少两人失踪，三人受伤。印度外交部在周四的一份声明中谴责针对悬挂尼加拉瓜国旗的 MT AL TARF 号船只的袭击事件，并补充说至少 8 名印度船员在事件发生后已安全获救。",
+          "summaryStatus": "ok",
+          "score": 64,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "international_hotspot",
           "primaryCategoryLabel": "涉阿国际热点",
           "themes": [
-            "economy",
-            "security"
+            "security",
+            "international"
           ],
-          "publishedAt": "2026-12-24T10:27:30.000Z",
-          "source": "The National",
+          "publishedAt": "2026-12-24T16:04:11.000Z",
+          "source": "Al Jazeera",
           "originalLanguage": "en",
           "sources": [
-            "The National"
+            "Al Jazeera"
           ],
-          "url": "https://c.newsnow.co.uk/A/1333145392?-15565:1965",
-          "links": []
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+              "title": "Two Indian crew missing after tankers struck off Oman coast",
+              "publishedAt": "2026-12-24T16:04:11.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
         },
         {
-          "id": "bing-arabic-diplomacy:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%86%D8%AF%D8%A7%D8%A1-%D9%82%D8%A7%D8%A6%D8%AF-%D9%84%D9%88%D8%B7%D9%86-%D9%84%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84",
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%86%D8%AF%D8%A7%D8%A1-%D9%82%D8%A7%D8%A6%D8%AF-%D9%84%D9%88%D8%B7%D9%86-%D9%84%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84",
           "translatedTitle": "阿联酋宣布2027年为“决心之年”",
           "originalTitle": "مسؤولون: «عام العزم» نداء قائد لوطن لا يعرف المستحيل",
           "summary": "阿联酋宣布2027年为“决心年”，旨在强化该国的决心和意志价值观，增强其面向未来的准备。官员、社会各界人士和经济界人士证实，阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下（）宣布了这一消息。",
           "summaryStatus": "rss_summary_only",
-          "score": 65,
+          "score": 60,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -306,105 +280,6 @@
               "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%86%D8%AF%D8%A7%D8%A1-%D9%82%D8%A7%D8%A6%D8%AF-%D9%84%D9%88%D8%B7%D9%86-%D9%84%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84",
               "title": "مسؤولون: «عام العزم» نداء قائد لوطن لا يعرف المستحيل",
               "publishedAt": "2026-12-24T03:17:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333157213?-15565:1965",
-          "translatedTitle": "阿布扎比筹备破纪录国防展览",
-          "originalTitle": "Abu Dhabi gears up for record-breaking defence shows",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 62,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "defense"
-          ],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
-          "themes": [
-            "security"
-          ],
-          "publishedAt": "2026-12-24T13:10:10.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333157213?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%87",
-          "translatedTitle": "谢赫法蒂玛强调阿联酋人才培养战略",
-          "originalTitle": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
-          "summary": "在宣布 2027 年为“决心之年”之际，殿下在讲话中补充道：“从这个角度来看，我们欢迎阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下（）宣布 2027 年为‘决心之年’，并将 2027 年 28 日定为决心之年。",
-          "summaryStatus": "ok",
-          "score": 61,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "security"
-          ],
-          "publishedAt": "2026-12-24T08:53:23.000Z",
-          "source": "Al Ain News",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej",
-            "Al Ain News"
-          ],
-          "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%87",
-              "title": "الشيخة فاطمة: يرسخ نهج الإمارات في بناء الإنسان وإعداده",
-              "publishedAt": "2026-12-24T03:14:00.000Z",
-              "language": "ar",
-              "isWire": false
-            },
-            {
-              "source": "Al Ain News",
-              "url": "https://al-ain.com/article/sheikha-fatima-bint-mubarak-year-zayed-year",
-              "title": "الشيخة فاطمة بنت مبارك: &laquo;عام العزم&raquo; يرسخ نهج الإمارات في بناء الإنسان",
-              "publishedAt": "2026-12-24T08:53:23.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
-          "translatedTitle": "阿吉曼批准政府人工智能战略框架",
-          "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
-          "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。",
-          "summaryStatus": "ok",
-          "score": 60,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T09:07:48.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1657287",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1657287",
-              "title": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
-              "publishedAt": "2026-12-24T09:07:48.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -500,78 +375,12 @@
           ]
         },
         {
-          "id": "bing-arabic-china:https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
-          "translatedTitle": "美中延长贸易休战6个月 北京回应引关注",
-          "originalTitle": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
-          "summary": "美国和中国已将贸易休战期延长六个月，此时北京正在考虑限制稀土的获取。美国和中国同意将两国之间的贸易休战延长六个月，但随着北京考虑采取措施回应美国限制中国获得先进人工智能芯片的新立法，进一步紧张局势的可能性仍然存在。",
-          "summaryStatus": "ok",
-          "score": 56,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "diplomacy",
-            "economy",
-            "china"
-          ],
-          "publishedAt": "2026-12-24T07:06:46.000Z",
-          "source": "Al Ain News",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Ain News"
-          ],
-          "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
-          "links": [
-            {
-              "source": "Al Ain News",
-              "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
-              "title": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
-              "publishedAt": "2026-12-24T07:06:46.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
-          "translatedTitle": "穆罕默德·萨拉法：决心之年培养责任感",
-          "originalTitle": "محمد الشرفا: «عام العزم» يعد الأجيال للمسؤولية",
-          "summary": "市政和交通部部长穆罕默德·阿里·萨拉法表示：国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下宣布，2027年是“决心之年”，体现了殿下的信念，即阿联酋对未来的准备源于接触。",
-          "summaryStatus": "rss_summary_only",
-          "score": 56,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T03:12:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
-              "title": "محمد الشرفا: «عام العزم» يعد الأجيال للمسؤولية",
-              "publishedAt": "2026-12-24T03:12:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/transport/department-of-municipalities-and-transport-announces-completion-of-historic-mubazzarah-dam-road-project-in-al-ain-region/",
           "translatedTitle": "艾恩地区历史悠久的穆巴扎拉大坝道路项目竣工",
           "originalTitle": "دائرة البلديات والنقل تعلن استكمال مشروع طريق سد مبزرة التاريخي في منطقة العين",
           "summary": "市政和交通部已经完成了艾恩地区历史悠久的穆巴扎拉大坝道路项目的工作，作为其持续努力发展道路网络和基础设施并提高生活质量的一部分，以支持艾恩地区作为自然、旅游和遗产目的地的地位。",
           "summaryStatus": "ok",
-          "score": 55,
+          "score": 56,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -598,13 +407,78 @@
           ]
         },
         {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1657287",
+          "translatedTitle": "阿吉曼批准政府人工智能战略框架",
+          "originalTitle": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+          "summary": "阿治曼王储兼执行委员会主席谢赫阿马尔·本·胡迈德·阿勒努埃米殿下批准了阿治曼政府人工智能战略框架，该框架定义了采用人工智能技术所需的战略方向、路径、目标和能力。",
+          "summaryStatus": "ok",
+          "score": 56,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T09:07:48.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1657287",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1657287",
+              "title": "عمار بن حميد يعتمد الإطار الاستراتيجي للذكاء الاصطناعي في حكومة عجمان",
+              "publishedAt": "2026-12-24T09:07:48.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%87",
+          "translatedTitle": "谢赫·法蒂玛强调阿联酋人才培养战略",
+          "originalTitle": "الشيخة فاطمة: يرسخ نهج الإمارات في بناء الإنسان وإعداده",
+          "summary": "在宣布 2027 年为“决心之年”之际，殿下在讲话中补充道：“从这个角度来看，我们欢迎阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下（）宣布 2027 年为‘决心之年’，并将 2027 年 28 日定为决心之年。",
+          "summaryStatus": "rss_summary_only",
+          "score": 56,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T03:14:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%87",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%87",
+              "title": "الشيخة فاطمة: يرسخ نهج الإمارات في بناء الإنسان وإعداده",
+              "publishedAt": "2026-12-24T03:14:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D9%84%D9%84%D8%A8%D9%8A%D8%A6%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A",
           "translatedTitle": "迪拜环境署加强粮食安全体系准备",
           "originalTitle": "«دبي للبيئة» تعزز جاهزية منظومة الأمن الغذائي",
           "summary": "迪拜环境与气候变化管理局组织了三场战略研讨会，共有来自迪拜酋长国政府机构和私营部门机构的 150 名代表参加，这是该机构为加强粮食安全体系和支持消费者而持续努力的一部分。",
           "summaryStatus": "rss_summary_only",
-          "score": 54,
-          "importanceTier": "general",
+          "score": 55,
+          "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -653,9 +527,9 @@
           "links": []
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333148865?-15565:1965",
-          "translatedTitle": "迪拜加大力度改善工人福利",
-          "originalTitle": "Dubai steps up efforts to improve workers’ welfare",
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333147629?-15565:1965",
+          "translatedTitle": "Al Ghurair押注迪拜南部低密度居住发展",
+          "originalTitle": "Al Ghurair bets on low-density living in Dubai South",
           "summary": "",
           "summaryStatus": "title_only",
           "score": 53,
@@ -666,65 +540,52 @@
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-24T11:09:18.000Z",
+          "publishedAt": "2026-12-24T10:50:43.000Z",
           "source": "Gulf News",
           "originalLanguage": "en",
           "sources": [
             "Gulf News"
           ],
-          "url": "https://c.newsnow.co.uk/A/1333148865?-15565:1965",
+          "url": "https://c.newsnow.co.uk/A/1333147629?-15565:1965",
           "links": []
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145632?-15565:1965",
-          "translatedTitle": "阿联酋警告新媒体规则下避免奢侈活动描绘",
-          "originalTitle": "UAE warns against portrayals of 'extravagance' at events under new media rules",
-          "summary": "",
-          "summaryStatus": "title_only",
+          "id": "bing-arabic-china:https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+          "translatedTitle": "美中贸易休战延长6个月 北京回应引关注",
+          "originalTitle": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
+          "summary": "美国和中国已将贸易休战期延长六个月，此时北京正在考虑限制稀土的获取。美国和中国同意将两国之间的贸易休战延长六个月，但随着北京考虑采取措施回应美国限制中国获得先进人工智能芯片的新立法，进一步紧张局势的可能性仍然存在。",
+          "summaryStatus": "ok",
           "score": 53,
           "importanceTier": "general",
           "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
           "themes": [
+            "diplomacy",
             "economy",
-            "security"
+            "china"
           ],
-          "publishedAt": "2026-12-24T10:31:36.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
+          "publishedAt": "2026-12-24T07:06:46.000Z",
+          "source": "Al Ain News",
+          "originalLanguage": "ar",
           "sources": [
-            "The National"
+            "Al Ain News"
           ],
-          "url": "https://c.newsnow.co.uk/A/1333145632?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333143149?-15565:1965",
-          "translatedTitle": "阿布扎比IRH拟投资1.25亿美元于Essar能源部门",
-          "originalTitle": "Abu Dhabi's IRH to invest $1.25b in Essar energy unit",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "economy"
-          ],
-          "publishedAt": "2026-12-24T09:56:04.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333143149?-15565:1965",
-          "links": []
+          "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+          "links": [
+            {
+              "source": "Al Ain News",
+              "url": "https://al-ain.com/article/us-china-extend-the-trade-truce-6-months",
+              "title": "أمريكا والصين تمددان الهدنة التجارية 6 أشهر.. ورد &laquo;صادم&raquo; من بكين",
+              "publishedAt": "2026-12-24T07:06:46.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
         },
         {
           "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D8%AD%D9%88%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA",
-          "translatedTitle": "阿联酋登陆艇与“穆罕默德·本·拉希德探险者”号测试进行中",
+          "translatedTitle": "阿联酋“穆罕默德·本·拉希德探险者”号登陆艇进入测试阶段",
           "originalTitle": "مركبة الهبوط و«المستكشف محمد بن راشد» قيد الاختبارات",
           "summary": "",
           "summaryStatus": "title_only",
@@ -749,71 +610,6 @@
               "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D8%AD%D9%88%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA",
               "title": "مركبة الهبوط و«المستكشف محمد بن راشد» قيد الاختبارات",
               "publishedAt": "2026-12-24T03:25:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
-          "translatedTitle": "阿联酋食品银行分发3000万份餐食",
-          "originalTitle": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
-          "summary": "在阿联酋副总统兼总理、迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下的夫人、阿联酋银行基金会董事会主席谢赫·欣德·本特·马克图姆·本·朱马·阿勒马克图姆殿下的指示和后续行动下。",
-          "summaryStatus": "rss_summary_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "security"
-          ],
-          "publishedAt": "2026-12-24T02:47:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
-              "title": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
-              "publishedAt": "2026-12-24T02:47:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-          "translatedTitle": "迪拜人道主义基金2026年提供11600吨援助",
-          "originalTitle": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
-          "summary": "迪拜人道主义组织召开了 2026 年最后一次董事会会议，由董事会主席、工程师 Marwan Ahmed Bin Ghalita 主持。审查了年度绩效和战略目标取得的进展，总体重点是。",
-          "summaryStatus": "rss_summary_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-24T02:39:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
-              "title": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
-              "publishedAt": "2026-12-24T02:39:00.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -909,106 +705,127 @@
           ]
         },
         {
-          "id": "bing-official:https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
-          "translatedTitle": "马斯达尔与SOCAR Green共同启用阿塞拜疆最大太阳能发电厂",
-          "originalTitle": "Masdar, SOCAR Green inaugurate Azerbaijan’s largest solar plant 'Bilasuvar'",
-          "summary": "阿布扎比未来能源公司马斯达尔与阿塞拜疆国家石油公司子公司SOCAR Green联合启用了阿塞拜疆最大的445兆瓦太阳能发电厂，标志着阿联酋在海外可再生能源领域的投资扩展。",
-          "summaryStatus": "ai_summary_only",
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
+          "translatedTitle": "穆罕默德·萨拉法：决心之年培养责任感",
+          "originalTitle": "محمد الشرفا: «عام العزم» يعد الأجيال للمسؤولية",
+          "summary": "市政和交通部部长穆罕默德·阿里·萨拉法表示：国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下宣布，2027年是“决心之年”，体现了殿下的信念，即阿联酋对未来的准备源于接触。",
+          "summaryStatus": "rss_summary_only",
           "score": 51,
           "importanceTier": "general",
-          "secondaryTags": [
-            "energy",
-            "investment"
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
           ],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
+          "publishedAt": "2026-12-24T03:12:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%8A%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%84%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9",
+              "title": "محمد الشرفا: «عام العزم» يعد الأجيال للمسؤولية",
+              "publishedAt": "2026-12-24T03:12:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+          "translatedTitle": "阿联酋食品银行分发3000万份餐食",
+          "originalTitle": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
+          "summary": "在阿联酋副总统兼总理、迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下的夫人、阿联酋银行基金会董事会主席谢赫·欣德·本特·马克图姆·本·朱马·阿勒马克图姆殿下的指示和后续行动下。",
+          "summaryStatus": "rss_summary_only",
+          "score": 51,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
           "themes": [
             "politics",
-            "economy"
+            "security"
           ],
-          "publishedAt": "2026-12-24T06:18:00.000Z",
-          "source": "WAM",
+          "publishedAt": "2026-12-24T02:47:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9",
+              "title": "بنك الإمارات للطعام: توزيع 30 مليون وجبة",
+              "publishedAt": "2026-12-24T02:47:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+          "translatedTitle": "迪拜人道主义基金2026年提供11600吨援助",
+          "originalTitle": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
+          "summary": "迪拜人道主义组织召开了 2026 年最后一次董事会会议，由董事会主席、工程师 Marwan Ahmed Bin Ghalita 主持。审查了年度绩效和战略目标取得的进展，总体重点是。",
+          "summaryStatus": "rss_summary_only",
+          "score": 51,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T02:39:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-11600-%D8%B7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-2026",
+              "title": "«دبي الإنسانية» تقدم 11600 طن مساعدات خلال 2026",
+              "publishedAt": "2026-12-24T02:39:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333145632?-15565:1965",
+          "translatedTitle": "阿联酋警告新媒体规则下活动奢侈描绘风险",
+          "originalTitle": "UAE warns against portrayals of 'extravagance' at events under new media rules",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "media_policy"
+          ],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-24T10:31:36.000Z",
+          "source": "The National",
           "originalLanguage": "en",
           "sources": [
-            "WAM"
+            "The National"
           ],
-          "url": "https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
-          "links": [
-            {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
-              "title": "Masdar, SOCAR Green inaugurate Azerbaijan’s largest solar plant 'Bilasuvar'",
-              "publishedAt": "2026-12-24T06:18:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%B7%D9%85%D8%A6%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D8%A9-%D8%B3%D9%84%D8%B7%D8%A7%D9%86",
-          "translatedTitle": "穆罕默德·本·扎耶德和穆罕默德·本·拉希德探望沙迦酋长健康",
-          "originalTitle": "محمد بن زايد ومحمد بن راشد يطمئنان على صحة سلطان",
-          "summary": "沙迦统治者谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下看望了手术康复后的谢赫·苏丹·本·穆罕默德·卡西米博士殿下，沙迦统治者殿下向苏丹·本·穆罕默德·卡西米博士殿下表示感谢和赞赏。",
-          "summaryStatus": "rss_summary_only",
-          "score": 50,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "society"
-          ],
-          "publishedAt": "2026-12-24T03:33:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%B7%D9%85%D8%A6%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D8%A9-%D8%B3%D9%84%D8%B7%D8%A7%D9%86",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%B7%D9%85%D8%A6%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D8%A9-%D8%B3%D9%84%D8%B7%D8%A7%D9%86",
-              "title": "محمد بن زايد ومحمد بن راشد يطمئنان على صحة سلطان",
-              "publishedAt": "2026-12-24T03:33:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-          "translatedTitle": "“后倡议”委员会讨论家庭服务发展",
-          "originalTitle": "«مبادرات هند» تبحث تطوير خدمات الأسر",
-          "summary": "Sheikha Hind bint Maktoum 家庭倡议监督委员会举行了第二次会议，由迪拜社区发展局局长 Hessa bint Issa Buhumaid 主持，会议讨论了该计划倡议的实施进展及其结果，以及发展的方式……。",
-          "summaryStatus": "rss_summary_only",
-          "score": 50,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "society"
-          ],
-          "publishedAt": "2026-12-24T02:45:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-25/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1",
-              "title": "«مبادرات هند» تبحث تطوير خدمات الأسر",
-              "publishedAt": "2026-12-24T02:45:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
+          "url": "https://c.newsnow.co.uk/A/1333145632?-15565:1965",
+          "links": []
         },
         {
           "id": "bing-arabic-china:https://al-ain.com/article/china-denies-link-between-mers-cases",
@@ -1038,6 +855,77 @@
               "url": "https://al-ain.com/article/china-denies-link-between-mers-cases",
               "title": "الصين تنفي وجود رابط بين إصابات &laquo;ميرس&raquo;.. والصحة العالمية تواصل التحقيق",
               "publishedAt": "2026-12-24T16:53:20.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
+          "translatedTitle": "马斯达尔与SOCAR Green为阿塞拜疆最大太阳能厂举行落成典礼",
+          "originalTitle": "Masdar, SOCAR Green inaugurate Azerbaijan’s largest solar plant 'Bilasuvar'",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 41,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "renewable_energy",
+            "foreign_investment"
+          ],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "politics",
+            "economy"
+          ],
+          "publishedAt": "2026-12-24T06:18:00.000Z",
+          "source": "WAM",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM"
+          ],
+          "url": "https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3wvvtg-masdar-socar-green-inaugurate-azerbaijan%E2%80%99s-largest",
+              "title": "Masdar, SOCAR Green inaugurate Azerbaijan’s largest solar plant 'Bilasuvar'",
+              "publishedAt": "2026-12-24T06:18:00.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AF%D8%A7%D9%85%D8%A7%D9%83-%D8%AA%D8%B1%D8%B3%D9%8A-%D8%B9%D9%82%D9%88%D8%AF%D8%A7-%D8%A5%D9%86%D8%B4%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8-158-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D8%B1%D9%87%D9%85-2026",
+          "translatedTitle": "达马克集团2026年建筑合同总额达158亿迪拉姆",
+          "originalTitle": "«داماك» ترسي عقوداً إنشائية بـ 15.8 مليار درهم 2026",
+          "summary": "2026 年将交付超过 8800 套住宅单元，55000 套住宅单元正处于不同阶段的建设和规划中，位居迪拜 2026 年期房住宅房地产市场榜首。达马克地产 (DAMAC Properties) 已签订总价值超过 158 亿的建筑合同。",
+          "summaryStatus": "rss_summary_only",
+          "score": 33,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "real_estate",
+            "construction_contracts"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-24T09:37:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AF%D8%A7%D9%85%D8%A7%D9%83-%D8%AA%D8%B1%D8%B3%D9%8A-%D8%B9%D9%82%D9%88%D8%AF%D8%A7-%D8%A5%D9%86%D8%B4%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8-158-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D8%B1%D9%87%D9%85-2026",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AF%D8%A7%D9%85%D8%A7%D9%83-%D8%AA%D8%B1%D8%B3%D9%8A-%D8%B9%D9%82%D9%88%D8%AF%D8%A7-%D8%A5%D9%86%D8%B4%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8-158-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D8%B1%D9%87%D9%85-2026",
+              "title": "«داماك» ترسي عقوداً إنشائية بـ 15.8 مليار درهم 2026",
+              "publishedAt": "2026-12-24T09:37:00.000Z",
               "language": "ar",
               "isWire": false
             }
