@@ -213,3 +213,102 @@ main { background: var(--card); border: 1px solid var(--line); border-top: 0; bo
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* 第二轮：专业监测工作台密度与折叠交互 */
+.app-shell, .monitor-shell { max-width: 1320px; }
+.topbar { padding-bottom: 10px; }
+.brand-block h1 { font-size: clamp(1rem, 1.7vw, 1.3rem); }
+.primary-nav { border-radius: 9px 9px 0 0; }
+.nav-tab { min-height: 42px; padding: 0 18px; }
+.nav-tab:hover { color: var(--ink); background: var(--soft); }
+.view-panel { padding: 18px 22px 24px; }
+.section-header { padding-bottom: 13px; }
+.section-header h2 { font-size: clamp(1.3rem, 2.3vw, 1.9rem); }
+.section-header p:last-child { margin-top: 5px; }
+.filter-row { padding: 10px 0; }
+.news-item { padding: 13px 2px; }
+.news-meta { margin-bottom: 5px; }
+.news-title { font-size: clamp(0.92rem, 1.55vw, 1.04rem); }
+.news-expand, .commentary-expand { margin-top: 7px; }
+.news-expand > summary, .commentary-expand > summary {
+  width: max-content; max-width: 100%; cursor: pointer; color: #666; font-size: 0.62rem; font-weight: 720;
+}
+.news-expand > summary:hover, .commentary-expand > summary:hover { color: var(--ink); }
+.news-expand-body, .commentary-expand__body { padding: 11px 13px; margin-top: 7px; background: var(--soft); border: 1px solid var(--line-soft); border-radius: 8px; }
+.news-summary--failed { color: #7d5c42; }
+.score-panel { margin-top: 10px; }
+.score-reason { margin: 6px 0 0; color: var(--muted); font-size: 0.58rem; line-height: 1.55; }
+.summary-method { margin: 7px 0 0; color: #8b8b88; font-size: 0.54rem; }
+.general-news { padding: 15px 0 0; }
+.general-news > details > summary { cursor: pointer; padding: 12px 14px; color: var(--ink-2); background: var(--soft); border: 1px solid var(--line); border-radius: 8px; font-size: 0.68rem; font-weight: 780; }
+.general-news__list { display: grid; gap: 0; padding: 0; margin: 8px 0 0; list-style: none; border-top: 1px solid var(--line); }
+.commentary-card { padding: 15px 16px; border-radius: 9px; }
+.commentary-title { font-size: clamp(0.94rem, 1.55vw, 1.08rem); }
+.commentary-meta { padding: 8px 0; margin-top: 7px; }
+.commentary-brief { margin: 7px 0 0; color: var(--ink-2); font-size: 0.72rem; font-weight: 650; line-height: 1.65; }
+.commentary-expand__body h4 { margin: 12px 0 4px; font-size: 0.64rem; }
+.argument-list { font-size: 0.68rem; }
+.quality-note { margin: 10px 0 0; color: var(--muted); font-size: 0.55rem; }
+.commentary-actions { margin-top: 10px; }
+.badge--secondary { color: var(--ink); background: #ecece9; border: 1px solid #c9c9c5; }
+.history-filter-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 0.8fr; gap: 8px; padding: 12px 0 4px; }
+.history-filter-grid label { display: grid; gap: 4px; color: var(--muted); font-size: 0.58rem; }
+.history-filter-grid input, .history-filter-grid select { min-height: 34px; padding: 0 8px; color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 7px; font-size: 0.65rem; }
+.source-card { grid-template-columns: 6px minmax(0, 1fr) auto; }
+.source-card__copy { display: grid; min-width: 0; gap: 1px; }
+.source-card__copy strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.58rem; }
+.source-card__copy small { color: var(--muted); font-size: 0.52rem; }
+.source-card em { color: var(--muted); font-size: 0.5rem; font-style: normal; white-space: nowrap; }
+.source-card--idle .source-card__dot { background: #aaa; }
+.review-list { display: grid; gap: 0; padding: 0 14px 12px; max-height: 360px; overflow: auto; }
+.review-item { display: grid; gap: 3px; padding: 9px 2px; border-top: 1px solid var(--line-soft); }
+.review-item a { color: var(--ink); font-size: 0.68rem; font-weight: 700; text-decoration: none; }
+.review-item a:hover { text-decoration: underline; }
+.review-item span { color: var(--muted); font-size: 0.55rem; }
+.settings-content { padding: 0 15px 14px; color: var(--muted); font-size: 0.64rem; line-height: 1.65; }
+.settings-content p { margin: 6px 0; }
+.settings-content ul { padding-left: 18px; margin: 6px 0; }
+.settings-meta { color: var(--ink-2); }
+.site-footer { padding-top: 14px; }
+
+@media (max-width: 820px) {
+  .view-panel { padding: 14px 10px 18px; }
+  .section-header { gap: 7px; }
+  .section-header h2 { font-size: 1.35rem; }
+  .news-item { grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
+  .news-expand-body, .commentary-expand__body { padding: 9px; }
+  .history-filter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .source-card { grid-template-columns: 6px minmax(0, 1fr); }
+  .source-card em { grid-column: 2; }
+  .nav-tab { padding: 0 11px; font-size: 0.63rem; }
+}
+
+/* 第三轮细化：更紧凑的监测页头、长文本换行与移动端触控尺寸 */
+.monitor-shell { width: min(100% - 30px, 1320px); padding-top: 14px; }
+.topbar { padding: 0 2px 10px; gap: 12px; }
+.brand-block h1 { margin: 0; font-size: clamp(0.98rem, 1.75vw, 1.24rem); letter-spacing: -0.025em; }
+.topbar-actions { flex: 0 0 auto; }
+.refresh-button { min-height: 38px; }
+.news-title, .commentary-title, .archive-item__title, .review-item a, .commentary-brief, .news-summary { overflow-wrap: anywhere; }
+.news-title { line-height: 1.42; }
+.news-meta, .commentary-meta, .archive-item__meta { flex-wrap: wrap; row-gap: 4px; }
+.source-note { color: var(--muted); font-size: 0.56rem; line-height: 1.6; }
+.source-status > summary { min-height: 42px; }
+
+@media (max-width: 820px) {
+  .monitor-shell { width: calc(100% - 20px); padding: 10px 0 24px; }
+  .topbar { align-items: center; padding-bottom: 8px; }
+  .brand-block h1 { font-size: 0.96rem; line-height: 1.3; }
+  .refresh-button { min-height: 38px; padding: 0 10px; }
+  .nav-tab { min-height: 44px; }
+  .section-header p:last-child { line-height: 1.55; }
+  .news-item { grid-template-columns: 50px minmax(0, 1fr); }
+  .score-box { align-self: start; }
+  .news-title { font-size: 0.88rem; }
+  .commentary-card { padding: 12px; }
+  .history-filter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .history-filter-grid label:first-child { grid-column: 1 / -1; }
+  .source-card { grid-template-columns: 6px minmax(0, 1fr); }
+  .source-card em { grid-column: 2; white-space: normal; }
+  .site-footer { padding: 12px 2px 0; font-size: 0.54rem; }
+}

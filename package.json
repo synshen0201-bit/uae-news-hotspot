@@ -1,13 +1,17 @@
 {
   "name": "uae-monitor",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "description": "UAE Monitor · 阿联酋新闻与舆情监测平台",
   "scripts": {
     "start": "node server.mjs",
     "test": "node --test",
-    "build:static": "node scripts/generate-static.mjs"
+    "build:static": "node scripts/generate-static.mjs",
+    "validate": "node scripts/validate-output.mjs",
+    "audit:sources": "node scripts/audit-sources.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "icons": "node scripts/generate-icons.mjs"
   },
   "engines": {
     "node": ">=20"

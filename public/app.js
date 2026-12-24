@@ -1,25 +1,12 @@
 const els = {
-  updatedAt: document.querySelector('#updated-at'),
-  refresh: document.querySelector('#refresh-button'),
-  navTabs: [...document.querySelectorAll('.nav-tab')],
-  navNewsCount: document.querySelector('#nav-news-count'),
-  navCommentaryCount: document.querySelector('#nav-commentary-count'),
-  views: [...document.querySelectorAll('.view-panel')],
-  newsFilters: document.querySelector('#news-filters'),
-  newsSort: document.querySelector('#news-sort'),
-  newsList: document.querySelector('#news-list'),
-  commentaryFilters: document.querySelector('#commentary-filters'),
-  commentaryList: document.querySelector('#commentary-list'),
-  commentaryDisclaimer: document.querySelector('#commentary-disclaimer'),
-  historyDate: document.querySelector('#history-date'),
-  historyLoad: document.querySelector('#history-load-button'),
-  historySummary: document.querySelector('#history-summary'),
-  historyNewsList: document.querySelector('#history-news-list'),
-  historyCommentaryList: document.querySelector('#history-commentary-list'),
-  historyNewsCount: document.querySelector('#history-news-count'),
-  historyCommentaryCount: document.querySelector('#history-commentary-count'),
-  sourceSummary: document.querySelector('#source-summary'),
-  sourceGrid: document.querySelector('#source-grid')
+  updatedAt: document.querySelector('#updated-at'), refresh: document.querySelector('#refresh-button'),
+  navTabs: [...document.querySelectorAll('.nav-tab')], navNewsCount: document.querySelector('#nav-news-count'), navCommentaryCount: document.querySelector('#nav-commentary-count'),
+  views: [...document.querySelectorAll('.view-panel')], newsFilters: document.querySelector('#news-filters'), newsSort: document.querySelector('#news-sort'), newsList: document.querySelector('#news-list'),
+  commentaryFilters: document.querySelector('#commentary-filters'), commentaryList: document.querySelector('#commentary-list'), commentaryDisclaimer: document.querySelector('#commentary-disclaimer'),
+  historyDate: document.querySelector('#history-date'), historyLoad: document.querySelector('#history-load-button'), historyKeyword: document.querySelector('#history-keyword'), historyCategory: document.querySelector('#history-category'),
+  historyMedia: document.querySelector('#history-media'), historyLanguage: document.querySelector('#history-language'), historySummary: document.querySelector('#history-summary'), historyNewsList: document.querySelector('#history-news-list'),
+  historyCommentaryList: document.querySelector('#history-commentary-list'), historyNewsCount: document.querySelector('#history-news-count'), historyCommentaryCount: document.querySelector('#history-commentary-count'),
+  sourceSummary: document.querySelector('#source-summary'), sourceGrid: document.querySelector('#source-grid'), reviewCount: document.querySelector('#review-count'), reviewList: document.querySelector('#review-list'), commentaryFailureCount: document.querySelector('#commentary-failure-count'), commentaryFailureList: document.querySelector('#commentary-failure-list'), heatMethod: document.querySelector('#heat-method')
 };
 
 const params = new URLSearchParams(window.location.search);
@@ -27,51 +14,16 @@ const isLocalPreview = /^(localhost|127\.0\.0\.1|192\.168\.\d+\.\d+|10\.\d+\.\d+
 const staticMode = params.get('static') === '1' || !isLocalPreview;
 const staticDataUrl = new URL('./data/latest.json', document.baseURI).toString();
 const staticHistoryUrl = new URL('./data/history.json', document.baseURI).toString();
+const state = { payload: null, history: null, activeView: 'news', newsTheme: 'all', newsSort: 'importance', commentaryFilter: 'all', historyDate: '', loading: false, lastLoadedAt: 0 };
 
-const state = {
-  payload: null,
-  history: null,
-  activeView: 'news',
-  newsTheme: 'domestic',
-  newsSort: 'importance',
-  commentaryFilter: 'all',
-  historyDate: '',
-  loading: false,
-  lastLoadedAt: 0
-};
-
-const themeLabels = { politics: '内政治理', diplomacy: '外交关系', economy: '经济能源', technology: '科技数字', security: '安全冲突', society: '社会民生', china: '涉华动态', international: '国际热点' };
+const categoryLabels = { domestic: '阿联酋内政', diplomacy: '阿联酋外交', foreign_china: '外媒涉华', international_hotspot: '涉阿国际热点', review: '待复核', uae_policy: '阿联酋政策', china: '中阿与涉华', international: '国际格局' };
 const dateTimeFormatter = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Dubai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
 const shortDateFormatter = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Dubai', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
 
-function formatDateTime(value) {
-  const date = new Date(value || '');
-  return Number.isNaN(date.getTime()) ? '时间未知' : dateTimeFormatter.format(date);
-}
-
-function formatShortDate(value) {
-  const date = new Date(value || '');
-  return Number.isNaN(date.getTime()) ? '时间未知' : shortDateFormatter.format(date);
-}
-
-function createElement(tag, className, text) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = text;
-  return element;
-}
-
-function createLoadingBox(title, detail) {
-  const box = createElement('li', 'loading-box');
-  box.append(createElement('strong', '', title), createElement('span', '', detail));
-  return box;
-}
-
-function createEmptyBox(title, detail) {
-  const box = createElement('li', 'empty-box');
-  box.append(createElement('strong', '', title), createElement('span', '', detail));
-  return box;
-}
+function formatDateTime(value) { const d = new Date(value || ''); return Number.isNaN(d.getTime()) ? '时间未知' : dateTimeFormatter.format(d); }
+function formatShortDate(value) { const d = new Date(value || ''); return Number.isNaN(d.getTime()) ? '时间未知' : shortDateFormatter.format(d); }
+function createElement(tag, className, text) { const el = document.createElement(tag); if (className) el.className = className; if (text !== undefined) el.textContent = text; return el; }
+function createEmptyBox(title, detail) { const box = createElement('div', 'empty-box'); box.append(createElement('strong', '', title), createElement('span', '', detail)); return box; }
 
 function switchView(view) {
   state.activeView = view;
@@ -85,28 +37,75 @@ function renderNavCounts() {
   els.navCommentaryCount.textContent = String(state.payload?.commentary?.length || 0);
 }
 
-function renderMethodNote() {
-  if (state.payload?.commentaryDisclaimer) els.commentaryDisclaimer.textContent = state.payload.commentaryDisclaimer;
+function renderMethod() {
+  const p = state.payload;
+  if (!p) return;
+  const dims = (p.scoring?.dimensions || []).map((d) => `${d.label} ${d.max}`).join(' · ');
+  els.heatMethod.replaceChildren();
+  els.heatMethod.append(createElement('p', '', `评分：${dims}`));
+  const list = createElement('ul');
+  for (const rule of p.scoring?.rules || []) list.append(createElement('li', '', rule));
+  els.heatMethod.append(list);
+  const audit = p.sourceAudit || {};
+  const meta = createElement('p', 'settings-meta', `来源库 ${audit.total || 0} 家：官方机构 ${audit.official || 0} 家，支持阿语 ${audit.arabicCapable || 0} 家，独立栏目/地图采集 ${audit.directDiscoveryConfigured || 0} 家，官方 RSS ${audit.rssConfigured || 0} 家，站点地图 ${audit.sitemapConfigured || 0} 家，评论白名单 ${audit.commentaryMedia || 0} 家。`);
+  els.heatMethod.append(meta);
+  const ai = p.aiSummary;
+  els.heatMethod.append(createElement('p', 'settings-meta', ai?.configured ? `AI 全文综述：${ai.provider} · ${ai.model} · 24 小时优先并执行 72 小时补漏检索。` : 'AI 全文综述：当前环境未配置凭据，评论不会使用节选翻译或标题补写。'));
+  els.heatMethod.append(meta);
 }
 
 function renderSources() {
-  const sources = state.payload?.sources || [];
-  const ok = sources.filter((source) => source.ok).length;
-  const failed = sources.filter((source) => source.ok === false).length;
-  els.sourceSummary.textContent = failed ? `${ok} 正常 · ${failed} 降级` : `${ok} 个来源正常`;
+  const p = state.payload;
+  if (!p) return;
+  const sources = p.sources || [];
+  const counts = p.counts || {};
+  els.sourceSummary.textContent = `${counts.mediaLibrary || sources.length} 家来源库 · ${counts.mediaWithNewItems || 0} 有新增 · ${counts.mediaNoNew || 0} 无新增 · ${counts.mediaConnectionFailed || 0} 连接失败 · ${counts.mediaBodyFailed || 0} 正文失败${counts.mediaNotChecked ? ` · ${counts.mediaNotChecked} 未配置` : ''}`;
   els.sourceGrid.replaceChildren();
   const fragment = document.createDocumentFragment();
   for (const source of sources) {
-    const card = createElement('div', `source-card ${source.ok ? 'source-card--ok' : 'source-card--error'}`);
-    card.append(
-      createElement('span', 'source-card__dot'),
-      createElement('span', '', source.name),
-      createElement('small', '', source.ok ? `${source.discovery} · ${source.itemCount}` : (source.stale ? `缓存 ${source.itemCount}` : '不可用'))
-    );
-    if (!source.ok) card.title = source.error || '来源不可用';
+    const isError = source.status === 'connection_failed' || source.status === 'body_extraction_failed';
+    const card = createElement('div', `source-card source-card--${source.status === 'new_items' ? 'ok' : (isError ? 'error' : 'idle')}`);
+    const dot = createElement('span', 'source-card__dot');
+    const copy = createElement('span', 'source-card__copy');
+    copy.append(createElement('strong', '', `${source.name}${source.official ? ' · 官方' : ''}`), createElement('small', '', source.statusLabel || source.status));
+    const rate = source.extractionSuccessRate === null ? '—' : `${source.extractionSuccessRate}%`;
+    card.append(dot, copy, createElement('em', '', `观测 ${source.itemsSeen} · 正文 ${rate}`));
+    card.title = `语言：${source.language}；发现任务：${(source.discoveryJobs || []).join(', ') || '无'}；最新文章：${formatDateTime(source.latestArticleAt)}；最近成功：${formatDateTime(source.lastSuccessfulFetchAt)}${source.directNote ? `；说明：${source.directNote}` : ''}${source.errors?.length ? `；错误：${source.errors.join('；')}` : ''}`;
     fragment.append(card);
   }
   els.sourceGrid.append(fragment);
+}
+
+function renderReviewPool() {
+  const items = state.payload?.reviewPool || [];
+  els.reviewCount.textContent = `${items.length} 条`;
+  els.reviewList.replaceChildren();
+  if (!items.length) { els.reviewList.append(createEmptyBox('当前没有待复核新闻', '无法确认事件主体、行为和国家影响的内容会进入此池。')); return; }
+  const fragment = document.createDocumentFragment();
+  for (const item of items) {
+    const row = createElement('div', 'review-item');
+    const link = createElement('a', '', item.translatedTitle || item.originalTitle || '未翻译标题');
+    link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    const meta = createElement('span', '', `${item.source || '未知来源'} · ${formatShortDate(item.publishedAt)} · ${item.reason || '待复核'}`);
+    row.append(link, meta); fragment.append(row);
+  }
+  els.reviewList.append(fragment);
+}
+
+function renderCommentaryFailures() {
+  const items = state.payload?.commentaryFailures || [];
+  els.commentaryFailureCount.textContent = `${items.length} 条`;
+  els.commentaryFailureList.replaceChildren();
+  if (!items.length) { els.commentaryFailureList.append(createEmptyBox('本轮没有评论综述失败记录', '所有进入评论流程的候选均通过来源、正文、主题和 AI 质量校验。')); return; }
+  const fragment = document.createDocumentFragment();
+  for (const item of items) {
+    const row = createElement('div', 'review-item');
+    const link = createElement('a', '', item.title || item.originalTitle || '未命名评论');
+    link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    const meta = createElement('span', '', `${item.media || '未知媒体'} · ${formatShortDate(item.publishedAt)} · ${item.reason || '未通过校验'}`);
+    row.append(link, meta); fragment.append(row);
+  }
+  els.commentaryFailureList.append(fragment);
 }
 
 async function fetchJson(url) {
@@ -115,73 +114,51 @@ async function fetchJson(url) {
   return response.json();
 }
 
-async function loadPayload({ force = false, silent = false } = {}) {
-  if (!silent || !state.payload) els.updatedAt.textContent = '正在刷新监测数据…';
-  const endpoint = staticMode
-    ? `${staticDataUrl}?t=${Date.now()}`
-    : (force ? '/api/news?refresh=1' : '/api/news');
-  const payload = await fetchJson(endpoint);
+function applyPayload(payload) {
   state.payload = payload;
+  const categories = payload.newsThemes || [];
+  if (!categories.some((category) => category.id === state.newsTheme)) state.newsTheme = 'all';
   state.lastLoadedAt = Date.now();
   els.updatedAt.textContent = `更新于 ${formatShortDate(payload.updatedAt || payload.generatedAt)} · 阿布扎比时间`;
-  renderNavCounts();
-  renderMethodNote();
-  renderSources();
-  renderNewsFilters();
-  renderNewsList();
-  renderCommentaryFilters();
-  renderCommentaryList();
+  if (els.commentaryDisclaimer) els.commentaryDisclaimer.textContent = payload.commentaryDisclaimer || '评论与专家分析仅代表作者及发表媒体观点，不等同于阿联酋官方立场。';
+  renderNavCounts(); renderSources(); renderReviewPool(); renderCommentaryFailures(); renderMethod(); renderNewsFilters(); renderNewsList(); renderCommentaryFilters(); renderCommentaryList();
   if (state.history) setupHistoryDates();
+}
+
+async function loadPayload({ force = false } = {}) {
+  els.updatedAt.textContent = '正在刷新监测数据…';
+  const endpoint = staticMode ? `${staticDataUrl}?t=${Date.now()}` : (force ? '/api/news?refresh=1' : '/api/news');
+  applyPayload(await fetchJson(endpoint));
 }
 
 async function loadHistoryArchive() {
   const endpoint = staticMode ? `${staticHistoryUrl}?t=${Date.now()}` : '/api/history';
-  const archive = await fetchJson(endpoint);
-  state.history = archive;
-  setupHistoryDates();
-  renderHistory();
+  state.history = await fetchJson(endpoint);
+  setupHistoryDates(); renderHistory();
 }
 
-async function refreshAll({ force = true, silent = false } = {}) {
+async function refreshAll({ force = true } = {}) {
   if (state.loading) return;
-  state.loading = true;
-  els.refresh.disabled = true;
-  els.refresh.classList.add('is-loading');
-  try {
-    await loadPayload({ force, silent });
-    await loadHistoryArchive();
-  } catch (error) {
-    if (!state.payload) {
-      els.newsList.replaceChildren(createEmptyBox('无法载入监测数据', error?.message || '未知错误'));
-      els.updatedAt.textContent = '载入失败';
-    }
-  } finally {
-    state.loading = false;
-    els.refresh.disabled = false;
-    els.refresh.classList.remove('is-loading');
-  }
+  state.loading = true; els.refresh.disabled = true; els.refresh.classList.add('is-loading');
+  try { await loadPayload({ force }); await loadHistoryArchive(); }
+  catch (error) { if (!state.payload) els.newsList.replaceChildren(createEmptyBox('无法载入监测数据', error?.message || '未知错误')); els.updatedAt.textContent = '载入失败'; }
+  finally { state.loading = false; els.refresh.disabled = false; els.refresh.classList.remove('is-loading'); }
 }
 
 function getFilteredNews() {
   const items = [...(state.payload?.news || [])];
-  const filtered = items.filter((item) => item.primaryCategoryId === state.newsTheme);
-  return filtered.sort((a, b) => state.newsSort === 'time'
-    ? Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0)
-    : (b.score || 0) - (a.score || 0) || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0));
+  const filtered = state.newsTheme === 'all' ? items : items.filter((item) => item.primaryCategoryId === state.newsTheme);
+  return filtered.sort((a, b) => state.newsSort === 'time' ? Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0) : (b.score || 0) - (a.score || 0) || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0));
 }
 
 function renderNewsFilters() {
-  const themes = state.payload?.newsThemes || [{ id: 'all', label: '全部主题' }];
+  const categories = state.payload?.newsThemes || [{ id: 'all', label: '全部新闻' }];
   els.newsFilters.replaceChildren();
   const fragment = document.createDocumentFragment();
-  for (const theme of themes) {
-    const button = createElement('button', `filter-chip${theme.id === state.newsTheme ? ' is-active' : ''}`, theme.label);
+  for (const category of categories) {
+    const button = createElement('button', `filter-chip${category.id === state.newsTheme ? ' is-active' : ''}`, category.label);
     button.type = 'button';
-    button.addEventListener('click', () => {
-      state.newsTheme = theme.id;
-      renderNewsFilters();
-      renderNewsList();
-    });
+    button.addEventListener('click', () => { state.newsTheme = category.id; renderNewsFilters(); renderNewsList(); });
     fragment.append(button);
   }
   els.newsFilters.append(fragment);
@@ -190,57 +167,53 @@ function renderNewsFilters() {
 function createSourceLinks(item) {
   const wrapper = createElement('div', 'news-links');
   const links = item.links?.length ? item.links : [{ source: item.source, url: item.url }];
-  for (const link of links.slice(0, 8)) {
-    const anchor = createElement('a', 'source-link');
-    anchor.href = link.url;
-    anchor.target = '_blank';
-    anchor.rel = 'noopener noreferrer';
-    anchor.textContent = `${link.source || '原文'} ↗`;
-    wrapper.append(anchor);
-  }
+  for (const link of links) { const a = createElement('a', 'source-link', `${link.source || '原文'} ↗`); a.href = link.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; wrapper.append(a); }
   return wrapper;
 }
 
-function createScoreDetails(item) {
-  const details = createElement('details', 'score-details');
-  details.append(createElement('summary', '', '查看评分构成'));
+function createScorePanel(item) {
+  const panel = createElement('div', 'score-panel');
   const grid = createElement('div', 'score-grid');
-  const dimensions = state.payload?.scoring?.dimensions || [];
-  for (const dimension of dimensions) {
+  for (const dimension of state.payload?.scoring?.dimensions || []) {
     const cell = createElement('div', 'score-cell');
-    cell.append(
-      createElement('span', '', dimension.label),
-      createElement('strong', '', `${item.scoreBreakdown?.[dimension.id] ?? 0} / ${dimension.max}`)
-    );
+    cell.append(createElement('span', '', dimension.label), createElement('strong', '', `${item.scoreBreakdown?.[dimension.id] ?? 0} / ${dimension.max}`));
     grid.append(cell);
   }
-  details.append(grid);
-  return details;
+  panel.append(grid);
+  if (item.importanceTier) panel.append(createElement('p', 'score-reason', `重要性层级：${{ critical: '重大', important: '重要', general: '一般' }[item.importanceTier] || '一般'}`));
+  if (item.eventFrame) panel.append(createElement('p', 'score-reason', `事件结构：主体 ${item.eventFrame.actor}；行为 ${item.eventFrame.action}；涉及国家/地区 ${item.eventFrame.countries}；政策影响 ${item.eventFrame.policyImpact}；范围 ${item.eventFrame.scope}`));
+  if (item.classificationReason) panel.append(createElement('p', 'score-reason', `分类依据：${item.classificationReason}`));
+  if (item.impactSignals?.length) panel.append(createElement('p', 'score-reason', `政治外交价值信号：${item.impactSignals.join('、')}`));
+  return panel;
 }
 
 function createNewsItem(item, index) {
   const row = createElement('li', 'news-item');
   const scoreBox = createElement('div', 'score-box');
   scoreBox.append(createElement('strong', '', String(item.score || 0)), createElement('small', '', `重要性 · #${index + 1}`));
-
   const body = createElement('div', 'news-body');
   const meta = createElement('div', 'news-meta');
-  if (item.officialLead) meta.append(createElement('span', 'badge badge--official', '官方媒体'));
-  else if ((item.sourceTier || 4) <= 2) meta.append(createElement('span', 'badge', '权威来源'));
-  meta.append(createElement('span', 'badge', item.primaryCategoryLabel || themeLabels[item.primaryCategoryId] || '阿联酋内政'));
+  meta.append(createElement('span', 'badge', item.source || '未知来源'));
+  if ((item.sourceTier || 4) === 1) meta.append(createElement('span', 'badge badge--official', item.officialLead ? '官方媒体' : '权威来源'));
+  meta.append(createElement('span', 'badge', item.primaryCategoryLabel || categoryLabels[item.primaryCategoryId] || '未分类'));
+  if (item.translationStatus === 'unavailable' && !/[\u3400-\u9fff]/.test(item.translatedTitle || '')) meta.append(createElement('span', 'badge', '译文待更新'));
+  for (const tag of item.secondaryTags || []) meta.append(createElement('span', 'badge badge--secondary', tag));
   meta.append(createElement('time', 'news-time', formatShortDate(item.publishedAt)));
 
-  const title = createElement('a', 'news-title', item.translatedTitle);
-  title.href = item.originalUrl || item.url;
-  title.target = '_blank';
-  title.rel = 'noopener noreferrer';
-  const original = createElement('p', 'news-original', `原题：${item.originalTitle}`);
-  const summary = createElement('p', 'news-summary', item.summary);
+  const title = createElement('a', 'news-title', item.translatedTitle || item.originalTitle || '未翻译标题');
+  title.href = item.originalUrl || item.url; title.target = '_blank'; title.rel = 'noopener noreferrer';
 
+  const expand = createElement('details', 'news-expand');
+  expand.append(createElement('summary', '', '展开摘要、来源与评分'));
+  const expandBody = createElement('div', 'news-expand-body');
+  if (item.originalTitle) expandBody.append(createElement('p', 'news-original', `原题：${item.originalTitle}`));
+  if (item.summary) expandBody.append(createElement('p', 'news-summary', item.summary));
+  else expandBody.append(createElement('p', 'news-summary news-summary--failed', item.summaryStatus === 'body_fetch_failed' ? '正文获取失败或不可合法访问，暂未生成摘要；已保留该重要线索。' : '暂未生成摘要。'));
   const foot = createElement('div', 'news-foot');
-  const count = createElement('span', 'source-count', `${item.independentSourceCount || 1} 家独立来源 · ${item.originalLanguageLabel || '英语'}`);
-  foot.append(count, createSourceLinks(item));
-  body.append(meta, title, original, summary, foot, createScoreDetails(item));
+  foot.append(createElement('span', 'source-count', `${item.independentSourceCount || 1} 家独立来源 · ${item.originalLanguageLabel || '语言未知'}`), createSourceLinks(item));
+  expandBody.append(foot, createScorePanel(item), createElement('p', 'summary-method', item.summaryMethod || ''));
+  expand.append(expandBody);
+  body.append(meta, title, expand);
   row.append(scoreBox, body);
   return row;
 }
@@ -249,22 +222,30 @@ function renderNewsList() {
   const items = getFilteredNews();
   els.newsList.replaceChildren();
   els.newsList.setAttribute('aria-busy', 'false');
-  if (!items.length) {
-    els.newsList.append(createEmptyBox('当前主题暂无符合标准的新闻', '系统优先保留最近 24 小时、具有实际新闻价值的条目，不为凑数降低质量。'));
-    return;
-  }
+  if (!items.length) { els.newsList.append(createEmptyBox('当前分类暂无符合标准的新闻', '系统不会为凑数降低质量；无法确认分类的内容位于待复核池。')); return; }
+
+  const primary = items.filter((item) => item.importanceTier !== 'general');
+  const general = items.filter((item) => item.importanceTier === 'general');
   const fragment = document.createDocumentFragment();
-  items.forEach((item, index) => fragment.append(createNewsItem(item, index)));
+  primary.forEach((item, index) => fragment.append(createNewsItem(item, index)));
+  if (general.length) {
+    const group = createElement('li', 'general-news');
+    const details = createElement('details');
+    const summary = createElement('summary', '', `一般新闻（${general.length} 条，点击展开）`);
+    details.append(summary);
+    const inner = createElement('ol', 'general-news__list');
+    general.forEach((item, index) => inner.append(createNewsItem(item, primary.length + index)));
+    details.append(inner); group.append(details); fragment.append(group);
+  }
   els.newsList.append(fragment);
 }
 
 function getFilteredCommentary() {
   const items = [...(state.payload?.commentary || [])];
-  if (state.commentaryFilter === 'all') return items;
-  if (state.commentaryFilter === 'en' || state.commentaryFilter === 'ar') {
-    return items.filter((item) => item.originalLanguage === state.commentaryFilter);
-  }
-  return items.filter((item) => (item.topics || []).includes(state.commentaryFilter));
+  const f = state.commentaryFilter;
+  if (f === 'all') return items;
+  if (f === 'en' || f === 'ar') return items.filter((item) => item.originalLanguage === f);
+  return items.filter((item) => (item.topics || []).includes(f));
 }
 
 function renderCommentaryFilters() {
@@ -274,11 +255,7 @@ function renderCommentaryFilters() {
   for (const filter of filters) {
     const button = createElement('button', `filter-chip${filter.id === state.commentaryFilter ? ' is-active' : ''}`, filter.label);
     button.type = 'button';
-    button.addEventListener('click', () => {
-      state.commentaryFilter = filter.id;
-      renderCommentaryFilters();
-      renderCommentaryList();
-    });
+    button.addEventListener('click', () => { state.commentaryFilter = filter.id; renderCommentaryFilters(); renderCommentaryList(); });
     fragment.append(button);
   }
   els.commentaryFilters.append(fragment);
@@ -288,35 +265,37 @@ function createCommentaryCard(item) {
   const card = createElement('article', 'commentary-card');
   const tags = createElement('div', 'commentary-tags');
   tags.append(createElement('span', 'badge badge--official', item.articleTypeLabel || '评论'));
-  tags.append(createElement('span', 'badge', item.originalLanguageLabel || '英语'));
-  if ((item.topics || []).includes('china')) tags.append(createElement('span', 'badge badge--china', '涉华评论'));
-  if ((item.topics || []).includes('international')) tags.append(createElement('span', 'badge', '国际热点'));
-  if (item.extendedWindow) tags.append(createElement('span', 'badge', '72 小时扩展'));
+  tags.append(createElement('span', 'badge', item.originalLanguageLabel || '语言未知'));
+  if ((item.topics || []).includes('uae_policy')) tags.append(createElement('span', 'badge', '阿联酋政策'));
+  if ((item.topics || []).includes('china')) tags.append(createElement('span', 'badge badge--secondary', '中阿/涉华'));
+  if ((item.topics || []).includes('international')) tags.append(createElement('span', 'badge', '国际格局'));
+  if (item.extendedWindow) tags.append(createElement('span', 'badge', '72小时补漏'));
 
-  const title = createElement('h3', 'commentary-title', item.translatedTitle);
+  const title = createElement('h3', 'commentary-title', item.translatedTitle || item.originalTitle);
   const original = createElement('p', 'commentary-original', `原文标题：${item.originalTitle}`);
   const meta = createElement('div', 'commentary-meta');
-  meta.append(
-    createElement('span', '', `媒体：${item.media}`),
-    createElement('span', '', `作者：${item.author || '未标注作者'}`),
-    createElement('span', '', `发布：${formatDateTime(item.publishedAt)}`)
-  );
-  const summary = createElement('p', 'commentary-summary', item.summary);
-  const viewpoint = createElement('div', 'viewpoint-box');
-  viewpoint.append(createElement('h4', '', '原文核心观点'), createElement('p', '', item.keyViewpoint || ''));
+  meta.append(createElement('span', '', `媒体：${item.media}`), createElement('span', '', `作者：${item.author || '未标注作者'}`), createElement('span', '', `发布：${formatDateTime(item.publishedAt)}`));
+  const brief = createElement('p', 'commentary-brief', item.keyViewpoint || '暂无核心观点');
+
+  const expand = createElement('details', 'commentary-expand');
+  expand.append(createElement('summary', '', '展开350字中文综述、论据与原文链接'));
+  const expandBody = createElement('div', 'commentary-expand__body');
+  expandBody.append(createElement('p', 'commentary-summary', item.summary));
   if (item.arguments?.length) {
-    const list = createElement('ul', 'argument-list');
+    const list = createElement('ol', 'argument-list');
     for (const argument of item.arguments) list.append(createElement('li', '', argument));
-    viewpoint.append(list);
+    expandBody.append(createElement('h4', '', '主要论据'), list);
+  }
+  if (item.qualityChecks) {
+    const checks = item.qualityChecks;
+    const passed = [checks.attributionOk && '归因', checks.encodingOk && '编码', checks.factsConsistent && '数字一致', checks.viewpointAttributionOk && '观点归属', checks.contentCoverageOk && '主题完整'].filter(Boolean).join('、');
+    expandBody.append(createElement('p', 'quality-note', `质量校验：${checks.charCount} 个汉字 · ${passed || '已通过'} · 模型 ${item.summaryModel || item.summaryProvider || '未标注'}`));
   }
   const actions = createElement('div', 'commentary-actions');
-  const note = createElement('span', 'window-tag', item.extendedWindow ? '超过 24 小时，存在新实质性分析内容' : '最近 24 小时评论');
-  const link = createElement('a', 'original-link', '查看原文 ↗');
-  link.href = item.originalUrl || item.url;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
-  actions.append(note, link);
-  card.append(tags, title, original, meta, summary, viewpoint, actions);
+  const note = createElement('span', 'window-tag', item.extendedWindow ? '超过24小时补漏' : '最近24小时');
+  const link = createElement('a', 'original-link', '查看原文 ↗'); link.href = item.originalUrl || item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+  actions.append(note, link); expandBody.append(actions); expand.append(expandBody);
+  card.append(tags, title, original, meta, brief, expand);
   return card;
 }
 
@@ -325,7 +304,11 @@ function renderCommentaryList() {
   els.commentaryList.replaceChildren();
   els.commentaryList.setAttribute('aria-busy', 'false');
   if (!items.length) {
-    els.commentaryList.append(createEmptyBox('当前筛选下暂无合格评论文章', '仅纳入能够获取正文、作者和明确评论栏目的文章，不用普通新闻代替评论。'));
+    const aiInfo = state.payload?.aiSummary;
+    const detail = aiInfo?.configured
+      ? `已配置 ${aiInfo.provider}（${aiInfo.model}），但当前没有同时满足阿联酋媒体来源、评论栏目、完整正文、政治外交主题和 AI 质量校验的文章；${aiInfo.failedCount || 0} 条候选未通过，详见下方失败记录。`
+      : '当前运行环境未配置 AI 全文综述凭据；系统不会用标题、搜索摘要或开头节选替代全文综述，详见下方失败记录。';
+    els.commentaryList.append(createEmptyBox('当前没有高质量评论文章', detail));
     return;
   }
   const fragment = document.createDocumentFragment();
@@ -337,28 +320,59 @@ function setupHistoryDates() {
   const days = state.history?.days || [];
   if (!days.length) return;
   const dates = days.map((day) => day.date).sort();
-  els.historyDate.min = dates[0];
-  els.historyDate.max = dates[dates.length - 1];
-  if (!els.historyDate.value || !days.some((day) => day.date === els.historyDate.value)) {
-    els.historyDate.value = dates[dates.length - 1];
-  }
+  els.historyDate.min = dates[0]; els.historyDate.max = dates[dates.length - 1];
+  if (!els.historyDate.value || !days.some((day) => day.date === els.historyDate.value)) els.historyDate.value = dates[dates.length - 1];
   state.historyDate = els.historyDate.value;
+
+  const categories = [
+    ['domestic', '阿联酋内政'], ['diplomacy', '阿联酋外交'], ['foreign_china', '外媒涉华'], ['international_hotspot', '涉阿国际热点'],
+    ['uae_policy', '评论·阿联酋政策'], ['china', '评论·中阿与涉华'], ['international', '评论·国际格局']
+  ];
+  const currentCategory = els.historyCategory.value || 'all';
+  els.historyCategory.replaceChildren(createElement('option', '', '全部主题'));
+  els.historyCategory.firstChild.value = 'all';
+  for (const [value, label] of categories) { const opt = createElement('option', '', label); opt.value = value; els.historyCategory.append(opt); }
+  els.historyCategory.value = [...els.historyCategory.options].some((o) => o.value === currentCategory) ? currentCategory : 'all';
+
+  const media = [...new Set(days.flatMap((day) => [...(day.news || []).map((item) => item.source), ...(day.commentary || []).map((item) => item.media)]).filter(Boolean))].sort();
+  const currentMedia = els.historyMedia.value || 'all';
+  els.historyMedia.replaceChildren(createElement('option', '', '全部媒体')); els.historyMedia.firstChild.value = 'all';
+  for (const name of media) { const opt = createElement('option', '', name); opt.value = name; els.historyMedia.append(opt); }
+  els.historyMedia.value = media.includes(currentMedia) ? currentMedia : 'all';
+}
+
+function inferLanguage(item, kind) {
+  if (item.originalLanguage) return item.originalLanguage;
+  const label = item.originalLanguageLabel || '';
+  if (label.includes('阿拉伯')) return 'ar';
+  if (label.includes('中文')) return 'zh';
+  if (label.includes('英语')) return 'en';
+  const text = item.originalTitle || '';
+  if (/[\u0600-\u06ff]/.test(text)) return 'ar';
+  if (/[\u3400-\u9fff]/.test(text)) return 'zh';
+  return kind === 'commentary' ? 'en' : 'en';
+}
+
+function normalizeSearchValue(value = '') {
+  return String(value || '').normalize('NFKC').toLowerCase()
+    .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
+    .replace(/[أإآٱ]/g, 'ا').replace(/[ةۀ]/g, 'ه').replace(/[ىی]/g, 'ي').replace(/ک/g, 'ك')
+    .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+    .replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06F0))
+    .replace(/\s+/g, ' ').trim();
+}
+
+function historyTextMatch(item, keyword) {
+  if (!keyword) return true;
+  const haystack = normalizeSearchValue(`${item.translatedTitle || ''} ${item.originalTitle || ''} ${item.summary || ''}`);
+  return haystack.includes(normalizeSearchValue(keyword));
 }
 
 function createArchiveNewsItem(item, index) {
   const row = createElement('li', 'archive-item');
   const meta = createElement('div', 'archive-item__meta');
-  meta.append(
-    createElement('span', '', `#${index + 1}`),
-    createElement('span', '', `评分 ${item.score || 0}`),
-    createElement('span', '', item.primaryCategoryLabel || ''),
-    createElement('span', '', item.source || ''),
-    createElement('span', '', formatShortDate(item.publishedAt))
-  );
-  const link = createElement('a', 'archive-item__title', item.translatedTitle);
-  link.href = item.originalUrl || item.url;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
+  meta.append(createElement('span', '', `#${index + 1}`), createElement('span', '', `评分 ${item.score || 0}`), createElement('span', '', item.primaryCategoryLabel || categoryLabels[item.primaryCategoryId] || ''), createElement('span', '', item.source || ''), createElement('span', '', formatShortDate(item.publishedAt)));
+  const link = createElement('a', 'archive-item__title', item.translatedTitle); link.href = item.originalUrl || item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
   row.append(meta, link);
   if (item.summary) row.append(createElement('p', 'archive-item__summary', item.summary));
   return row;
@@ -367,58 +381,55 @@ function createArchiveNewsItem(item, index) {
 function createArchiveCommentaryItem(item) {
   const row = createElement('li', 'archive-item');
   const meta = createElement('div', 'archive-item__meta');
-  meta.append(
-    createElement('span', '', item.media || ''),
-    createElement('span', '', item.author || ''),
-    createElement('span', '', item.articleTypeLabel || '评论'),
-    createElement('span', '', formatShortDate(item.publishedAt))
-  );
-  const link = createElement('a', 'archive-item__title', item.translatedTitle);
-  link.href = item.url;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
+  meta.append(createElement('span', '', item.media || ''), createElement('span', '', item.author || ''), createElement('span', '', item.articleTypeLabel || '评论'), createElement('span', '', formatShortDate(item.publishedAt)));
+  const link = createElement('a', 'archive-item__title', item.translatedTitle); link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
   row.append(meta, link);
-  if (item.summary) row.append(createElement('p', 'archive-item__summary', item.summary));
+  if (item.keyViewpoint) row.append(createElement('p', 'archive-item__summary', `核心观点：${item.keyViewpoint}`));
   return row;
 }
 
 function renderHistory() {
   if (!state.history) return;
   const days = state.history.days || [];
-  if (!days.length) {
-    els.historySummary.textContent = '尚无历史记录。';
-    els.historyNewsList.replaceChildren();
-    els.historyCommentaryList.replaceChildren();
-    return;
-  }
-  const selected = els.historyDate.value || state.historyDate || days[0].date;
+  const selected = els.historyDate.value || state.historyDate || days[0]?.date;
   const day = days.find((entry) => entry.date === selected) || days[0];
-  state.historyDate = day.date;
-  els.historySummary.textContent = `${day.date} · 新闻 ${day.news?.length || 0} 条 · 评论 ${day.commentary?.length || 0} 篇${day.legacy ? ' · 升级前历史记录' : ''}`;
-  els.historyNewsList.replaceChildren();
-  els.historyCommentaryList.replaceChildren();
+  if (!day) return;
+  const keyword = els.historyKeyword.value.trim();
+  const category = els.historyCategory.value;
+  const media = els.historyMedia.value;
+  const language = els.historyLanguage.value;
 
-  if (day.legacy) {
-    const note = createElement('li', 'legacy-note', '该日期来自旧版历史档案，保留原有标题、来源、链接和热度分；旧版未保存新闻摘要与评论分析。');
-    els.historyNewsList.append(note);
-  }
-  (day.news || []).forEach((item, index) => els.historyNewsList.append(createArchiveNewsItem(item, index)));
-  (day.commentary || []).forEach((item) => els.historyCommentaryList.append(createArchiveCommentaryItem(item)));
-  if (!day.commentary?.length) els.historyCommentaryList.append(createEmptyBox('当日暂无评论归档', '评论模块从新版启用日开始保存。'));
-  els.historyNewsCount.textContent = `${day.news?.length || 0} 条`;
-  els.historyCommentaryCount.textContent = `${day.commentary?.length || 0} 篇`;
+  const filterItem = (item, kind) => {
+    if (!historyTextMatch(item, keyword)) return false;
+    if (category !== 'all') {
+      if (kind === 'news' && item.primaryCategoryId !== category) return false;
+      if (kind === 'commentary' && !(item.topics || []).includes(category) && item.priorityTopic !== category) return false;
+    }
+    const itemMedia = kind === 'news' ? item.source : item.media;
+    if (media !== 'all' && itemMedia !== media) return false;
+    if (language !== 'all' && inferLanguage(item, kind) !== language) return false;
+    return true;
+  };
+  const news = (day.news || []).filter((item) => filterItem(item, 'news'));
+  const commentary = (day.commentary || []).filter((item) => filterItem(item, 'commentary'));
+  els.historySummary.textContent = `${day.date} · 筛选后新闻 ${news.length} 条 · 评论 ${commentary.length} 篇${day.legacy ? ' · 旧版历史记录' : ''}`;
+  els.historyNewsList.replaceChildren(); els.historyCommentaryList.replaceChildren();
+  if (day.legacy) els.historyNewsList.append(createElement('li', 'legacy-note', '该日期来自升级前历史档案，已保留原记录并映射到新分类；旧版未保存新闻摘要和评论综述。'));
+  news.forEach((item, index) => els.historyNewsList.append(createArchiveNewsItem(item, index)));
+  commentary.forEach((item) => els.historyCommentaryList.append(createArchiveCommentaryItem(item)));
+  if (!news.length) els.historyNewsList.append(createEmptyBox('没有符合条件的新闻', '调整日期或筛选条件。'));
+  if (!commentary.length) els.historyCommentaryList.append(createEmptyBox('没有符合条件的评论', '调整日期或筛选条件。'));
+  els.historyNewsCount.textContent = `${news.length} 条`; els.historyCommentaryCount.textContent = `${commentary.length} 篇`;
 }
 
 els.navTabs.forEach((tab) => tab.addEventListener('click', () => switchView(tab.dataset.view)));
 els.newsSort.addEventListener('change', () => { state.newsSort = els.newsSort.value; renderNewsList(); });
-els.historyDate.addEventListener('change', renderHistory);
-els.historyLoad.addEventListener('click', renderHistory);
 els.refresh.addEventListener('click', () => refreshAll({ force: true }));
-
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible' && Date.now() - state.lastLoadedAt > 10 * 60 * 1000) refreshAll({ force: true, silent: true });
-});
-setInterval(() => { if (document.visibilityState === 'visible') refreshAll({ force: true, silent: true }); }, 10 * 60 * 1000);
-
+for (const input of [els.historyDate, els.historyKeyword, els.historyCategory, els.historyMedia, els.historyLanguage]) input.addEventListener(input === els.historyKeyword ? 'input' : 'change', renderHistory);
+els.historyLoad.addEventListener('click', renderHistory);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - state.lastLoadedAt > 10 * 60 * 1000) refreshAll({ force: true }); });
+setInterval(() => { if (document.visibilityState === 'visible') refreshAll({ force: true }); }, 10 * 60 * 1000);
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => { /* 离线缓存不可用时不影响在线访问 */ }));
+}
 refreshAll({ force: true });
-

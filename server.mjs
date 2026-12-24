@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { normalizeSearchText, stripArabicDiacritics, toAsciiDigits } from './lib/arabic.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const ROOT_DIR = path.dirname(__filename);
@@ -255,24 +256,110 @@ function extractTag(itemXml, tagName) {
   return match[1].replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1').trim();
 }
 
-export function normalizeDate(value = '') {
-  const timestamp = Date.parse(value);
+const ARABIC_MONTH_ALIASES = Object.freeze([
+  [/كانون\s+الثاني/g, 'Jan'], [/كانون\s+الأول/g, 'Dec'], [/كانون\s+الاول/g, 'Dec'],
+  [/تشرين\s+الثاني/g, 'Nov'], [/تشرين\s+الأول/g, 'Oct'], [/تشرين\s+الاول/g, 'Oct'],
+  [/يناير/g, 'Jan'], [/فبراير/g, 'Feb'], [/مارس/g, 'Mar'], [/[أإا]بريل/g, 'Apr'], [/مايو/g, 'May'],
+  [/يونيو/g, 'Jun'], [/يوليو/g, 'Jul'], [/[أا]غسطس/g, 'Aug'], [/سبتمبر/g, 'Sep'],
+  [/[أا]كتوبر/g, 'Oct'], [/نوفمبر/g, 'Nov'], [/ديسمبر/g, 'Dec'],
+  [/شباط/g, 'Feb'], [/[أا]ذار/g, 'Mar'], [/نيسان/g, 'Apr'], [/[أا]يار/g, 'May'],
+  [/حزيران/g, 'Jun'], [/تموز/g, 'Jul'], [/[أا]ب/g, 'Aug'], [/[أا]يلول/g, 'Sep']
+]);
+
+const MONTH_INDEX = Object.freeze({
+  jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6,
+  jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12
+});
+
+function padTwo(value) { return String(value).padStart(2, '0'); }
+
+function toAbuDhabiIso(year, month, day, hour = 0, minute = 0, second = 0) {
+  const y = Number(year); const m = Number(month); const d = Number(day);
+  const hh = Number(hour); const mm = Number(minute); const ss = Number(second);
+  if (![y, m, d, hh, mm, ss].every(Number.isFinite)) return null;
+  if (m < 1 || m > 12 || d < 1 || d > 31 || hh < 0 || hh > 23 || mm < 0 || mm > 59 || ss < 0 || ss > 59) return null;
+  const check = new Date(Date.UTC(y, m - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() !== m - 1 || check.getUTCDate() !== d) return null;
+  // 来源未注明时区时按阿布扎比当地时间 UTC+4 解析，避免服务器时区导致偏移。
+  const timestamp = Date.parse(`${y}-${padTwo(m)}-${padTwo(d)}T${padTwo(hh)}:${padTwo(mm)}:${padTwo(ss)}+04:00`);
   return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : null;
 }
 
-function normalizeText(value = '') {
-  return cleanText(value).toLocaleLowerCase('en-US');
+function normalizeHour(hour, meridiem) {
+  let hh = Number(hour);
+  const marker = String(meridiem || '').toLowerCase();
+  const isPm = /^(?:pm|م|مساء|مساءً)$/.test(marker);
+  const isAm = /^(?:am|ص|صباح|صباحاً)$/.test(marker);
+  if (isPm && hh < 12) hh += 12;
+  if (isAm && hh === 12) hh = 0;
+  return hh;
 }
+
+// 支持英文 RSS、ISO 时间以及阿语月份、阿语数字、12 小时制和附加符号。
+export function normalizeDate(value = '') {
+  const raw = String(value ?? '').trim();
+  if (!raw) return null;
+
+  const hasExplicitZone = /(?:Z|[+-]\d{2}:?\d{2}|\b(?:GMT|UTC|EST|EDT|CST|CDT|MST|MDT|PST|PDT)\b)\s*$/i.test(raw);
+  const direct = Date.parse(raw);
+  if (Number.isFinite(direct) && hasExplicitZone) return new Date(direct).toISOString();
+
+  let text = stripArabicDiacritics(toAsciiDigits(raw))
+    .replace(/[،]/g, ',')
+    .replace(/[\u2013\u2014]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim();
+  for (const [pattern, replacement] of ARABIC_MONTH_ALIASES) text = text.replace(pattern, replacement);
+  text = text.replace(/صباح(?:اً|ا)?/g, 'AM').replace(/مساء(?:ً|ا)?/g, 'PM');
+
+  // 2026-12-24 或 2026/12/24，可带时间和可选时区后缀。
+  let match = text.match(/(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:[T\s-]+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM|am|pm|ص|م)?)?/i);
+  if (match) {
+    const hour = normalizeHour(match[4] ?? 0, match[7]);
+    return toAbuDhabiIso(match[1], match[2], match[3], hour, match[5] ?? 0, match[6] ?? 0);
+  }
+
+  const monthPattern = '(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.?';
+  // 24 Dec 2026 18:30，兼容英文 RSS 与经月份替换后的阿语日期。
+  match = text.match(new RegExp(`(\\d{1,2})[\\s,/-]+(${monthPattern})[\\s,/-]+(\\d{4})(?:[,\\sT-]+(\\d{1,2}):(\\d{2})(?::(\\d{2}))?\\s*(AM|PM|am|pm|ص|م)?)?`, 'i'));
+  if (match) {
+    const month = MONTH_INDEX[match[2].slice(0, 3).toLowerCase()];
+    const hour = normalizeHour(match[4] ?? 0, match[7]);
+    return toAbuDhabiIso(match[3], month, match[1], hour, match[5] ?? 0, match[6] ?? 0);
+  }
+
+  // December 24, 2026 18:30。
+  match = text.match(new RegExp(`(${monthPattern})\\s+(\\d{1,2}),?\\s+(\\d{4})(?:[,\\sT-]+(\\d{1,2}):(\\d{2})(?::(\\d{2}))?\\s*(AM|PM|am|pm|ص|م)?)?`, 'i'));
+  if (match) {
+    const month = MONTH_INDEX[match[1].slice(0, 3).toLowerCase()];
+    const hour = normalizeHour(match[4] ?? 0, match[7]);
+    return toAbuDhabiIso(match[3], month, match[2], hour, match[5] ?? 0, match[6] ?? 0);
+  }
+
+  // 阿联酋媒体常用的 24/12/2026 日/月/年格式。
+  match = text.match(/(\d{1,2})[\/.](\d{1,2})[\/.](\d{4})(?:[T\s-]+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM|am|pm|ص|م)?)?/i);
+  if (match) {
+    const hour = normalizeHour(match[4] ?? 0, match[7]);
+    return toAbuDhabiIso(match[3], match[2], match[1], hour, match[5] ?? 0, match[6] ?? 0);
+  }
+
+  // 明确带时区的非标准日期仍交给原生解析器处理。
+  if (Number.isFinite(direct)) return new Date(direct).toISOString();
+  return null;
+}
+
+const normalizeText = (value = '') => normalizeSearchText(cleanText(value));
 
 export function isUaeRelated(text = '') {
   const normalized = normalizeText(text);
-  return UAE_KEYWORDS.some((keyword) => normalized.includes(keyword.toLocaleLowerCase('en-US')));
+  return UAE_KEYWORDS.some((keyword) => normalized.includes(normalizeSearchText(keyword)));
 }
 
 export function isChinaRelatedText(text = '') {
   const normalized = normalizeText(text);
-  return CHINA_KEYWORDS.some((keyword) => normalized.includes(keyword.toLowerCase()));
+  return CHINA_KEYWORDS.some((keyword) => normalized.includes(normalizeSearchText(keyword)));
 }
+
 function normalizePublisher(value, fallback) {
   const publisher = cleanText(value);
   if (!publisher || /google news|news\.google/i.test(publisher)) return fallback;
@@ -352,7 +439,7 @@ export function parseRssItems(xml, feed, fetchedAt = new Date().toISOString()) {
     });
   }
 
-  return items.sort(compareByPublishedAt).slice(0, MAX_ITEMS_PER_SOURCE);
+  return items.sort(compareByPublishedAt);
 }
 
 export function parseTrendItems(xml, feed, fetchedAt = new Date().toISOString()) {
@@ -401,7 +488,7 @@ export function parseNewsNowItems(html, feed, fetchedAt = new Date().toISOString
     });
   }
 
-  return items.sort(compareByPublishedAt).slice(0, MAX_ITEMS_PER_SOURCE);
+  return items.sort(compareByPublishedAt);
 }
 
 function parseSourceItems(sourceContent, feed, fetchedAt) {
@@ -581,18 +668,34 @@ function heatLabel(score) {
   return '新';
 }
 
+const SOURCE_HOST_GAP_MS = 260;
+const lastSourceRequestByHost = new Map();
+
+async function applySourceHostDelay(url) {
+  let host = '';
+  try { host = new URL(url).hostname.toLowerCase(); } catch { return; }
+  const wait = Math.max(0, SOURCE_HOST_GAP_MS - (Date.now() - (lastSourceRequestByHost.get(host) || 0)));
+  if (wait > 0) await delay(wait);
+  lastSourceRequestByHost.set(host, Date.now());
+}
+
 export async function fetchSource(feed) {
   let lastError;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
     try {
+      await applySourceHostDelay(feed.url);
+      const isArabic = /^ar/i.test(String(feed.language || ''));
       const response = await fetch(feed.url, {
         headers: {
-          'User-Agent': 'UAEHotNews/1.0 (+local news reader; contact: local-preview)',
-          Accept: feed.type === 'html'
-            ? 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.1'
-            : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1',
-          'Accept-Language': 'en-US,en;q=0.8,ar;q=0.6,zh-CN;q=0.5'
+          'User-Agent': 'Mozilla/5.0 (compatible; UAEMonitor/1.0; +public-news-research)',
+          Accept: feed.kind === 'sitemap'
+            ? 'application/xml,text/xml,application/xhtml+xml;q=0.9,*/*;q=0.1'
+            : feed.type === 'html'
+              ? 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.1'
+              : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1',
+          'Accept-Language': isArabic ? 'ar-AE,ar;q=0.9,en;q=0.5' : 'en-US,en;q=0.8,ar;q=0.6,zh-CN;q=0.5',
+          'Cache-Control': 'no-cache'
         },
         redirect: 'follow',
         signal: AbortSignal.timeout(FETCH_TIMEOUT_MS)
@@ -616,7 +719,19 @@ export async function fetchSource(feed) {
         sourceContent = new TextDecoder('utf-8').decode(bytes);
       }
 
-      if (feed.type === 'html') {
+      if (feed.kind === 'sitemap') {
+        if (!/<(?:urlset|sitemapindex)\b/i.test(sourceContent)) {
+          const error = new Error('返回内容不是合法站点地图');
+          error.doNotRetry = true;
+          throw error;
+        }
+      } else if (feed.kind === 'listing') {
+        if (!/<html\b/i.test(sourceContent)) {
+          const error = new Error('返回内容不是 HTML 栏目页');
+          error.doNotRetry = true;
+          throw error;
+        }
+      } else if (feed.type === 'html') {
         if (!/<html\b/i.test(sourceContent) || !/class="hl(?:\s[^"]*)?"/i.test(sourceContent)) {
           const error = new Error('返回页面中未找到 NewsNow 新闻列表');
           error.doNotRetry = true;
@@ -631,7 +746,7 @@ export async function fetchSource(feed) {
       return sourceContent;
     } catch (error) {
       lastError = error;
-      if (attempt === 0 && !error?.doNotRetry) await delay(800);
+      if (attempt === 0 && !error?.doNotRetry) await delay(900);
       else break;
     }
   }
@@ -1127,6 +1242,7 @@ if (isMainModule) {
     console.log('打开页面会自动刷新，页面内刷新按钮会强制重新抓取。');
   });
 }
+
 
 
 

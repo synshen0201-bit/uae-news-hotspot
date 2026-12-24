@@ -11,6 +11,15 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read
+
+env:
+  GITHUB_TOKEN: ${{ github.token }}
+  OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  AI_API_KEY: ${{ secrets.AI_API_KEY }}
+  AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+  AI_MODEL: ${{ vars.AI_MODEL }}
+  UAE_MONITOR_DISABLE_AI: ${{ vars.UAE_MONITOR_DISABLE_AI }}
 
 concurrency:
   group: uae-news-pages
@@ -31,8 +40,14 @@ jobs:
         with:
           node-version: 22
 
+      - name: Run regression tests
+        run: node --test
+
       - name: Fetch news and build static data
         run: node scripts/generate-static.mjs
+
+      - name: Validate generated monitoring data
+        run: node scripts/validate-output.mjs
 
       - name: Persist daily history
         run: |

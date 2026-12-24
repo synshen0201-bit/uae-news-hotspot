@@ -1,0 +1,79 @@
+// 发布前校验真实生成结果，防止空数据、未翻译标题、越界摘要或错误评论来源进入 Pages。
+import { readFile } from 'node:fs/promises';
+import { SOURCE_LIBRARY, COMMENTARY_MEDIA_IDS } from '../lib/sources.mjs';
+
+const input = process.argv[2] || 'public/data/latest.json';
+const payload = JSON.parse(await readFile(input, 'utf8'));
+const errors = [];
+const warnings = [];
+const allowedCategories = new Set(['domestic', 'diplomacy', 'foreign_china', 'international_hotspot']);
+const cjkCount = (text) => [...String(text || '')].filter((char) => /[\u3400-\u9fff]/.test(char)).length;
+const hasChinese = (text) => cjkCount(text) > 0;
+
+if (!Array.isArray(payload.news) || payload.news.length === 0) errors.push('每日新闻为空，拒绝覆盖已部署版本');
+if (!Array.isArray(payload.sources) || payload.sources.length < 30) errors.push('真实媒体来源库不足 30 家');
+if (!Array.isArray(payload.commentary)) errors.push('commentary 字段缺失');
+
+const leadUrls = new Set();
+const categoryCounts = { domestic: 0, diplomacy: 0, foreign_china: 0, international_hotspot: 0 };
+for (const item of payload.news || []) {
+  const label = item.translatedTitle || item.originalTitle || item.id || '未命名新闻';
+  if (!allowedCategories.has(item.primaryCategoryId)) errors.push(`新闻分类非法：${label} -> ${item.primaryCategoryId}`);
+  else categoryCounts[item.primaryCategoryId] += 1;
+  if (!hasChinese(item.translatedTitle)) errors.push(`标题未翻译：${label}`);
+  if (!Number.isFinite(item.score) || item.score < 0 || item.score > 100) errors.push(`重要性评分越界：${label}`);
+  if (!item.originalUrl || !/^https?:\/\//.test(item.originalUrl)) errors.push(`原文链接无效：${label}`);
+  if (leadUrls.has(item.originalUrl)) errors.push(`主链接重复：${item.originalUrl}`);
+  leadUrls.add(item.originalUrl);
+  if (!item.summary) {
+    if (!(item.summaryStatus === 'body_fetch_failed' && item.officialLead)) errors.push(`非官方新闻缺少摘要：${label}`);
+  } else {
+    const length = [...item.summary].length;
+    if (length < 80 || length > 150) errors.push(`新闻摘要长度 ${length} 不在 80-150 字：${label}`);
+  }
+  if (item.primaryCategoryId === 'foreign_china' && /(?:xinhua|china daily|cgtn|global times|people'?s daily|cctv|scmp|新华社|中国日报|环球时报|央视)/i.test(`${item.source} ${item.originalUrl}`)) {
+    errors.push(`涉华栏目混入中国媒体：${label}`);
+  }
+}
+
+const sourceNameToId = new Map(SOURCE_LIBRARY.map((source) => [source.name, source.id]));
+for (const item of payload.commentary || []) {
+  const label = item.translatedTitle || item.originalTitle || item.id || '未命名评论';
+  const mediaId = sourceNameToId.get(item.media);
+  if (!mediaId || !COMMENTARY_MEDIA_IDS.has(mediaId)) errors.push(`评论来源不在阿联酋白名单：${item.media}（${label}）`);
+  if (!hasChinese(item.translatedTitle)) errors.push(`评论标题未翻译：${label}`);
+  if (!item.originalTitle) errors.push(`评论缺少原文标题：${label}`);
+  if (!item.author) errors.push(`评论缺少作者字段：${label}`);
+  if (!item.originalUrl || !/^https?:\/\//.test(item.originalUrl)) errors.push(`评论原文链接无效：${label}`);
+  const count = cjkCount(item.summary);
+  if (count < 320 || count > 380) errors.push(`评论综述 ${count} 个汉字，不在 320-380 范围：${label}`);
+  if (!item.qualityChecks?.passed) errors.push(`评论综述缺少已通过的质量校验：${label}`);
+  if (!Array.isArray(item.arguments) || item.arguments.length < 2) errors.push(`评论论据少于 2 条：${label}`);
+  if (!Array.isArray(item.topics) || item.topics.length === 0) errors.push(`评论缺少主题：${label}`);
+}
+
+if (payload.counts?.news !== (payload.news || []).length) errors.push('counts.news 与实际新闻数量不一致');
+if (payload.counts?.commentary !== (payload.commentary || []).length) errors.push('counts.commentary 与实际评论数量不一致');
+const activeJobs = (payload.feedJobs || []).filter((job) => job.ok).length;
+if (activeJobs === 0) errors.push('所有发现任务均失败');
+const notChecked = (payload.sources || []).filter((source) => source.status === 'not_checked').length;
+if (notChecked > 0) warnings.push(`${notChecked} 家来源未匹配到任何发现任务`);
+const failedSources = (payload.sources || []).filter((source) => source.status === 'connection_failed').length;
+if (failedSources > 0) warnings.push(`${failedSources} 家来源连接失败，已按单源降级处理`);
+const report = {
+  ok: errors.length === 0,
+  input,
+  generatedAt: payload.generatedAt,
+  build: payload.build,
+  news: (payload.news || []).length,
+  commentary: (payload.commentary || []).length,
+  reviewPool: (payload.reviewPool || []).length,
+  categoryCounts,
+  mediaLibrary: (payload.sources || []).length,
+  activeDiscoveryJobs: activeJobs,
+  totalDiscoveryJobs: (payload.feedJobs || []).length,
+  warnings,
+  errors
+};
+console.log(JSON.stringify(report, null, 2));
+if (errors.length) process.exit(1);

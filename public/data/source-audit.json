@@ -1,0 +1,1404 @@
+{
+  "checkedAt": "2026-12-24T19:19:13.958Z",
+  "userAgent": "Mozilla/5.0 (compatible; UAEMonitor/1.0; +public-news-research)",
+  "summary": {
+    "sources": 42,
+    "totalChecks": 84,
+    "okChecks": 73,
+    "failedChecks": 11,
+    "homeReachable": 32,
+    "homeBlockedOrFailed": 10,
+    "rssValid": 8,
+    "rssTotal": 8,
+    "sitemapValid": 8,
+    "sitemapTotal": 8
+  },
+  "sources": [
+    {
+      "id": "wam",
+      "name": "WAM",
+      "domain": "wam.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://wam.ae/",
+          "checkedAt": "2026-12-24T19:18:16.542Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.wam.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 12910,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.wam.ae/en/news",
+          "checkedAt": "2026-12-24T19:18:16.837Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.wam.ae/en/news",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 12910,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.wam.ae/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:16.862Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.wam.ae/sitemap.xml",
+          "contentType": "application/xml",
+          "bytes": 90205,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "uae-gov",
+      "name": "UAE Government",
+      "domain": "u.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://u.ae/",
+          "checkedAt": "2026-12-24T19:18:17.201Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://u.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 849084,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://u.ae/en",
+          "checkedAt": "2026-12-24T19:18:18.324Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://u.ae/en",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 849092,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "mofa",
+      "name": "UAE MOFA",
+      "domain": "mofa.gov.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://mofa.gov.ae/",
+          "checkedAt": "2026-12-24T19:18:18.711Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.mofa.gov.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 249882,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.mofa.gov.ae/en/Media-Center/News",
+          "checkedAt": "2026-12-24T19:18:19.259Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.mofa.gov.ae/404?item=%2fmedia-center%2fnews&user=extranet%5cAnonymous&site=LDSC",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 192956,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.mofa.gov.ae/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:19.524Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.mofa.gov.ae/sitemap.xml",
+          "contentType": "text/xml",
+          "bytes": 89014,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "abu-dhabi-media-office",
+      "name": "Abu Dhabi Media Office",
+      "domain": "mediaoffice.abudhabi",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://mediaoffice.abudhabi/",
+          "checkedAt": "2026-12-24T19:18:19.618Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.mediaoffice.abudhabi/ar/",
+          "contentType": "text/html;charset=utf-8",
+          "bytes": 147479,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "dubai-media-office",
+      "name": "Dubai Media Office",
+      "domain": "dm.gov.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://dm.gov.ae/",
+          "checkedAt": "2026-12-24T19:18:20.240Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.dm.gov.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 96811,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "dm-gov",
+      "name": "Dubai Government",
+      "domain": "dubai.gov.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://dubai.gov.ae/",
+          "checkedAt": "2026-12-24T19:18:20.386Z",
+          "ok": false,
+          "status": null,
+          "finalUrl": null,
+          "contentType": null,
+          "bytes": 0,
+          "typeValid": false,
+          "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "sharjah-gov",
+      "name": "Sharjah Government",
+      "domain": "sharjah.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://sharjah.ae/",
+          "checkedAt": "2026-12-24T19:18:20.450Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.sharjah.ae/",
+          "contentType": "text/html",
+          "bytes": 3183,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ajman-gov",
+      "name": "Ajman Government",
+      "domain": "ajman.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://ajman.ae/",
+          "checkedAt": "2026-12-24T19:18:20.623Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.ajman.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 82102,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "rak-gov",
+      "name": "Ras Al Khaimah Government",
+      "domain": "rak.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://rak.ae/",
+          "checkedAt": "2026-12-24T19:18:20.971Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.rak.ae/wps/portal",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 114359,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "fujairah-gov",
+      "name": "Fujairah Government",
+      "domain": "fujairah.ae",
+      "official": true,
+      "language": "ar/en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://fujairah.ae/",
+          "checkedAt": "2026-12-24T19:18:21.362Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://fujairah.ae/ar/Pages/default.aspx",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 141591,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "abudhabi-gov",
+      "name": "Abu Dhabi Government",
+      "domain": "abudhabi.ae",
+      "official": true,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://abudhabi.ae/",
+          "checkedAt": "2026-12-24T19:18:21.653Z",
+          "ok": false,
+          "status": null,
+          "finalUrl": null,
+          "contentType": null,
+          "bytes": 0,
+          "typeValid": false,
+          "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "thenational",
+      "name": "The National",
+      "domain": "thenationalnews.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://thenationalnews.com/",
+          "checkedAt": "2026-12-24T19:18:21.963Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.thenationalnews.com/uae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1811616,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.thenationalnews.com/news/",
+          "checkedAt": "2026-12-24T19:18:22.717Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.thenationalnews.com/news/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1507630,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.thenationalnews.com/opinion/",
+          "checkedAt": "2026-12-24T19:18:22.791Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.thenationalnews.com/opinion/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1448181,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.thenationalnews.com/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:23.108Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.thenationalnews.com/sitemap.xml",
+          "contentType": "application/xml; charset=utf-8",
+          "bytes": 63923,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "gulfnews",
+      "name": "Gulf News",
+      "domain": "gulfnews.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://gulfnews.com/",
+          "checkedAt": "2026-12-24T19:18:24.242Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://gulfnews.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1325951,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://gulfnews.com/uae",
+          "checkedAt": "2026-12-24T19:18:24.348Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://gulfnews.com/uae",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 2461271,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://gulfnews.com/opinion",
+          "checkedAt": "2026-12-24T19:18:24.653Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://gulfnews.com/opinion",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 2689425,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://gulfnews.com/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:24.947Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://gulfnews.com/sitemap.xml",
+          "contentType": "text/xml",
+          "bytes": 8350,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "khaleej",
+      "name": "Khaleej Times",
+      "domain": "khaleejtimes.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://khaleejtimes.com/",
+          "checkedAt": "2026-12-24T19:18:25.360Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.khaleejtimes.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 885330,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.khaleejtimes.com/uae",
+          "checkedAt": "2026-12-24T19:18:25.535Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.khaleejtimes.com/uae",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1168845,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.khaleejtimes.com/opinion",
+          "checkedAt": "2026-12-24T19:18:25.607Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.khaleejtimes.com/opinion",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 554868,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.khaleejtimes.com/api/v1/collections/uae.rss",
+          "checkedAt": "2026-12-24T19:18:26.727Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.khaleejtimes.com/api/v1/collections/uae.rss",
+          "contentType": "text/xml; application/rss+xml; charset=utf-8",
+          "bytes": 240154,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "arabianbusiness",
+      "name": "Arabian Business",
+      "domain": "arabianbusiness.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://arabianbusiness.com/",
+          "checkedAt": "2026-12-24T19:18:26.761Z",
+          "ok": false,
+          "status": 403,
+          "finalUrl": "https://arabianbusiness.com/",
+          "contentType": "text/html;charset=utf-8",
+          "bytes": 782,
+          "typeValid": true,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "zawya",
+      "name": "Zawya",
+      "domain": "zawya.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://zawya.com/",
+          "checkedAt": "2026-12-24T19:18:26.907Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.zawya.com/en/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 244131,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.zawya.com/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:27.652Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.zawya.com/sitemap.xml",
+          "contentType": "application/xml",
+          "bytes": 10216,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "dubaieye",
+      "name": "Dubai Eye",
+      "domain": "dubaieye1038.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://dubaieye1038.com/",
+          "checkedAt": "2026-12-24T19:18:27.784Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.dubaieye1038.com/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 58356,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "alittihad",
+      "name": "Al Ittihad",
+      "domain": "alittihad.ae",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://alittihad.ae/",
+          "checkedAt": "2026-12-24T19:18:29.303Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aletihad.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 180124,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.alittihad.ae/news",
+          "checkedAt": "2026-12-24T19:18:29.479Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aletihad.ae/news",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 129038,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.alittihad.ae/opinion",
+          "checkedAt": "2026-12-24T19:18:29.665Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aletihad.ae/opinion",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 120446,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "alkhaleej",
+      "name": "Al Khaleej",
+      "domain": "alkhaleej.ae",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://alkhaleej.ae/",
+          "checkedAt": "2026-12-24T19:18:30.223Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.alkhaleej.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 286829,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.alkhaleej.ae/",
+          "checkedAt": "2026-12-24T19:18:30.374Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.alkhaleej.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 286829,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.alkhaleej.ae/%D8%B1%D8%A3%D9%8A",
+          "checkedAt": "2026-12-24T19:18:30.424Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.alkhaleej.ae/%D8%B1%D8%A3%D9%8A",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 153455,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "albayan",
+      "name": "Al Bayan",
+      "domain": "albayan.ae",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://albayan.ae/",
+          "checkedAt": "2026-12-24T19:18:30.739Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.albayan.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 2305475,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.albayan.ae",
+          "checkedAt": "2026-12-24T19:18:31.557Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.albayan.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 2305475,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.albayan.ae/opinions",
+          "checkedAt": "2026-12-24T19:18:31.603Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.albayan.ae/opinions",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 931563,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.albayan.ae/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:32.077Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.albayan.ae/sitemap.xml",
+          "contentType": "text/xml;charset=UTF-8",
+          "bytes": 293689,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "alwatan",
+      "name": "Al Watan",
+      "domain": "alwatan.ae",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://alwatan.ae/",
+          "checkedAt": "2026-12-24T19:18:32.327Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://alwatan.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 101359,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.alwatan.ae/",
+          "checkedAt": "2026-12-24T19:18:33.528Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://alwatan.ae/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 101359,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://alwatan.ae/feed",
+          "checkedAt": "2026-12-24T19:18:34.904Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://alwatan.ae/feed",
+          "contentType": "application/rss+xml; charset=UTF-8",
+          "bytes": 57797,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://www.alwatan.ae/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:35.893Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.alwatan.ae/sitemap.xml",
+          "contentType": "application/xml; charset=UTF-8",
+          "bytes": 12111,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "emaratalyoum",
+      "name": "Emarat Al Youm",
+      "domain": "emaratalyoum.com",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://emaratalyoum.com/",
+          "checkedAt": "2026-12-24T19:18:37.812Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.emaratalyoum.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 792076,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.emaratalyoum.com",
+          "checkedAt": "2026-12-24T19:18:38.751Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.emaratalyoum.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 792076,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "opinion",
+          "url": "https://www.emaratalyoum.com/opinion",
+          "checkedAt": "2026-12-24T19:18:38.935Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.emaratalyoum.com/opinion/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 138322,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "alainnews",
+      "name": "Al Ain News",
+      "domain": "al-ain.com",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://al-ain.com/",
+          "checkedAt": "2026-12-24T19:18:40.729Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://al-ain.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 118777,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "skynewsarabia",
+      "name": "Sky News Arabia",
+      "domain": "skynewsarabia.com",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://skynewsarabia.com/",
+          "checkedAt": "2026-12-24T19:18:40.935Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.skynewsarabia.com/",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 446588,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.skynewsarabia.com",
+          "checkedAt": "2026-12-24T19:18:41.557Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.skynewsarabia.com/",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 446588,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.skynewsarabia.com/rss.xml",
+          "checkedAt": "2026-12-24T19:18:41.586Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.skynewsarabia.com/rss.xml",
+          "contentType": "application/rss+xml;charset=UTF-8",
+          "bytes": 86174,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "24ae",
+      "name": "24.ae",
+      "domain": "24.ae",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://24.ae/",
+          "checkedAt": "2026-12-24T19:18:41.894Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://24.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 128651,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://24.ae",
+          "checkedAt": "2026-12-24T19:18:42.361Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://24.ae/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 128651,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "sitemap",
+          "url": "https://24.ae/sitemap.xml",
+          "checkedAt": "2026-12-24T19:18:42.568Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://24.ae/sitemap.xml",
+          "contentType": "text/xml",
+          "bytes": 7622,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "alroeya",
+      "name": "Al Roeya",
+      "domain": "alroeya.com",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://alroeya.com/",
+          "checkedAt": "2026-12-24T19:18:42.816Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://cnnbusinessarabic.com/?utm_source=alroeya&utm_medium=redirect",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 903587,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.alroeya.com",
+          "checkedAt": "2026-12-24T19:18:43.413Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://cnnbusinessarabic.com/?utm_source=alroeya&utm_medium=redirect",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 903587,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "domain": "reuters.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://reuters.com/",
+          "checkedAt": "2026-12-24T19:18:43.830Z",
+          "ok": false,
+          "status": 401,
+          "finalUrl": "https://www.reuters.com/",
+          "contentType": "text/html;charset=utf-8",
+          "bytes": 774,
+          "typeValid": true,
+          "error": "HTTP 401"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "domain": "apnews.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://apnews.com/",
+          "checkedAt": "2026-12-24T19:18:44.633Z",
+          "ok": false,
+          "status": 403,
+          "finalUrl": "https://apnews.com/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5531,
+          "typeValid": true,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "afp",
+      "name": "AFP",
+      "domain": "afp.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://afp.com/",
+          "checkedAt": "2026-12-24T19:18:44.707Z",
+          "ok": false,
+          "status": null,
+          "finalUrl": null,
+          "contentType": null,
+          "bytes": 0,
+          "typeValid": false,
+          "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "domain": "bbc.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://bbc.com/",
+          "checkedAt": "2026-12-24T19:18:44.719Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.bbc.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 668873,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.bbc.com/news/world",
+          "checkedAt": "2026-12-24T19:18:44.995Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.bbc.com/news/world",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 347415,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+          "checkedAt": "2026-12-24T19:18:45.028Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+          "contentType": "text/xml; charset=utf-8",
+          "bytes": 22067,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "domain": "cnn.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://cnn.com/",
+          "checkedAt": "2026-12-24T19:18:45.372Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.cnn.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 8345437,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "domain": "sky.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://sky.com/",
+          "checkedAt": "2026-12-24T19:18:45.792Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.sky.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 544667,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://news.sky.com/world",
+          "checkedAt": "2026-12-24T19:18:46.650Z",
+          "ok": false,
+          "status": 403,
+          "finalUrl": "https://news.sky.com/world",
+          "contentType": "text/html",
+          "bytes": 519,
+          "typeValid": true,
+          "error": "HTTP 403"
+        },
+        {
+          "kind": "rss",
+          "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+          "checkedAt": "2026-12-24T19:18:46.841Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://feeds.skynews.com/feeds/rss/world.xml",
+          "contentType": "application/xml; charset=utf-8",
+          "bytes": 13289,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "official": false,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://aljazeera.com/",
+          "checkedAt": "2026-12-24T19:18:46.898Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aljazeera.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 457588,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.aljazeera.com/",
+          "checkedAt": "2026-12-24T19:18:47.847Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aljazeera.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 457588,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "checkedAt": "2026-12-24T19:18:47.879Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+          "contentType": "application/rss+xml; charset=UTF-8",
+          "bytes": 17239,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "domain": "theguardian.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://theguardian.com/",
+          "checkedAt": "2026-12-24T19:18:48.180Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.theguardian.com/international",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 1528823,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.theguardian.com/world",
+          "checkedAt": "2026-12-24T19:18:48.385Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.theguardian.com/world",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 807395,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.theguardian.com/world/rss",
+          "checkedAt": "2026-12-24T19:18:48.466Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.theguardian.com/world/rss",
+          "contentType": "text/xml; charset=UTF-8",
+          "bytes": 138605,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "domain": "bloomberg.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://bloomberg.com/",
+          "checkedAt": "2026-12-24T19:18:48.728Z",
+          "ok": false,
+          "status": 403,
+          "finalUrl": "https://www.bloomberg.com/",
+          "contentType": "text/html",
+          "bytes": 13856,
+          "typeValid": true,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "domain": "ft.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://ft.com/",
+          "checkedAt": "2026-12-24T19:18:49.596Z",
+          "ok": false,
+          "status": 403,
+          "finalUrl": "https://www.ft.com/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 270184,
+          "typeValid": true,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "domain": "nytimes.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://nytimes.com/",
+          "checkedAt": "2026-12-24T19:18:50.041Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.nytimes.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1129925,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "wapo",
+      "name": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://washingtonpost.com/",
+          "checkedAt": "2026-12-24T19:18:51.121Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.washingtonpost.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 4343569,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "arabnews",
+      "name": "Arab News",
+      "domain": "arabnews.com",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://arabnews.com/",
+          "checkedAt": "2026-12-24T19:18:51.765Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.arabnews.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 304668,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "news",
+          "url": "https://www.arabnews.com/",
+          "checkedAt": "2026-12-24T19:18:51.925Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.arabnews.com/",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 304668,
+          "typeValid": true,
+          "error": null
+        },
+        {
+          "kind": "rss",
+          "url": "https://www.arabnews.com/rss.xml",
+          "checkedAt": "2026-12-24T19:18:51.974Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.arabnews.com/rss.xml",
+          "contentType": "application/rss+xml; charset=utf-8",
+          "bytes": 63393,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "asharq",
+      "name": "Asharq Al-Awsat",
+      "domain": "asharqalawsat.com",
+      "official": false,
+      "language": "ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://asharqalawsat.com/",
+          "checkedAt": "2026-12-24T19:18:52.267Z",
+          "ok": false,
+          "status": null,
+          "finalUrl": null,
+          "contentType": null,
+          "bytes": 0,
+          "typeValid": false,
+          "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "middleeasteye",
+      "name": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "official": false,
+      "language": "en",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://middleeasteye.net/",
+          "checkedAt": "2026-12-24T19:19:02.830Z",
+          "ok": false,
+          "status": null,
+          "finalUrl": null,
+          "contentType": null,
+          "bytes": 0,
+          "typeValid": false,
+          "error": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "newarab",
+      "name": "The New Arab",
+      "domain": "newarab.com",
+      "official": false,
+      "language": "en/ar",
+      "checks": [
+        {
+          "kind": "home",
+          "url": "https://newarab.com/",
+          "checkedAt": "2026-12-24T19:19:13.389Z",
+          "ok": true,
+          "status": 200,
+          "finalUrl": "https://www.newarab.com/",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 401705,
+          "typeValid": true,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isUaeRelated, parseNewsNowItems, parseRssItems } from '../server.mjs';
-import { assignMonitorCategory, isLowValue, titleSimilarity } from '../lib/monitor.mjs';
+import { assignMonitorCategory, isAdvancingCommentary, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, titleSimilarity } from '../lib/monitor.mjs';
+import { COMMENTARY_MEDIA_IDS, SOURCE_LIBRARY } from '../lib/sources.mjs';
 
 const bbcFeed = {
   id: 'bbc-middle-east',
@@ -117,8 +118,62 @@ test('跨语言事件相似度可以识别同一事件', () => {
 });
 
 
-test('新闻只归入三个互斥栏目', () => {
-  assert.equal(assignMonitorCategory({ translatedTitle: '中美贸易谈判取得进展', themes: ['china'], collections: ['china'] }), 'china');
-  assert.equal(assignMonitorCategory({ translatedTitle: '阿联酋谴责伊朗对卡塔尔油轮的袭击', themes: ['security'], collections: ['hotspot'] }), 'diplomacy');
-  assert.equal(assignMonitorCategory({ translatedTitle: '阿联酋总统颁布新的大学法', themes: ['politics'], collections: ['uae'] }), 'domestic');
+test('四分类强制规则与待复核池', () => {
+  const usChina = assignMonitorCategory({ originalTitle: 'US and China agree to extend trade truce', translatedTitle: '中美同意延长贸易休战', description: '', themes: ['china'], collections: ['china'] });
+  assert.equal(usChina.categoryId, 'foreign_china');
+
+  const iranDomestic = assignMonitorCategory({ originalTitle: 'Iran military conducts missile exercise', translatedTitle: '伊朗军方举行导弹演习', description: '', themes: ['security'], collections: ['hotspot'] });
+  assert.equal(iranDomestic.categoryId, 'review');
+
+  const mofa = assignMonitorCategory({ originalTitle: 'UAE Ministry of Foreign Affairs issues statement on regional escalation', translatedTitle: '阿联酋外交部就地区局势升级发表声明', description: '', themes: ['diplomacy'], collections: ['uae'] });
+  assert.equal(mofa.categoryId, 'diplomacy');
+
+  const bilateral = assignMonitorCategory({ originalTitle: 'UAE and China sign strategic partnership agreement', translatedTitle: '阿联酋与中国签署战略伙伴协议', description: '', themes: ['diplomacy'], collections: ['china'] });
+  assert.equal(bilateral.categoryId, 'diplomacy');
+  assert.ok(bilateral.secondaryTags.includes('涉华'));
+
+  const overseas = assignMonitorCategory({ originalTitle: 'ADNOC to invest in India LNG project', translatedTitle: 'ADNOC投资印度液化天然气项目', description: '', themes: ['economy'], collections: ['uae'] });
+  assert.equal(overseas.categoryId, 'international_hotspot');
+});
+
+test('来源库覆盖至少 30 家且评论仅限阿联酋媒体', () => {
+  assert.ok(SOURCE_LIBRARY.length >= 30);
+  assert.ok(SOURCE_LIBRARY.filter((source) => String(source.language).includes('ar')).length >= 10);
+  assert.equal(COMMENTARY_MEDIA_IDS.has('gulfnews'), true);
+  assert.equal(COMMENTARY_MEDIA_IDS.has('albayan'), true);
+  assert.equal(COMMENTARY_MEDIA_IDS.has('arabnews'), false);
+  assert.equal(COMMENTARY_MEDIA_IDS.has('aljazeera'), false);
+});
+
+test('评论全文筛选区分政治经济分析与生活文化文章', () => {
+  assert.equal(isAdvancingCommentary({ originalTitle: 'UAE corporate law reform and economic strategy' }, 'The government policy reforms legislation, investment, regulation, economic development and corporate governance. The strategy supports national development.'), true);
+  assert.equal(isAdvancingCommentary({ originalTitle: 'A winter travel diary' }, 'My holiday memories, favorite food and fashion in a beautiful city. Travel tips for a weekend trip.'), false);
+});
+
+test('阿语观点句优先选择核心判断而不是开头经历', () => {
+  const body = 'كنت في طريقي إلى المدينة في رحلة شخصية طويلة. يجب على الحكومة تبني سياسة خارجية متوازنة لأن الأمن الإقليمي يتطلب تعاونا دوليا. أرى أن الاستثمار في الطاقة ضرورة استراتيجية. ويجب تعزيز العلاقات الدولية لحماية المصالح الوطنية. وينبغي أن تركز السياسة على السلام والتنمية.';
+  const sentences = selectOpinionSentences(body);
+  assert.ok(sentences.length >= 2);
+  assert.equal(sentences.some((sentence) => sentence.includes('كنت في طريقي')), false);
+  assert.ok(sentences.some((sentence) => /يجب|أرى|ينبغي|الأمن|السياسة/.test(sentence)));
+});
+
+test('重要官方单源新闻不会因交叉报道为零而被遗漏', () => {
+  const now = Date.now();
+  const story = {
+    title: 'UAE Ministry of Foreign Affairs issues statement on Gulf security',
+    originalTitle: 'UAE Ministry of Foreign Affairs issues statement on Gulf security',
+    translatedTitle: '阿联酋外交部就海湾安全发表声明',
+    description: 'The UAE Foreign Ministry issued an official statement on regional security and diplomatic efforts.',
+    sourceTier: 1,
+    officialMedia: true,
+    independentSourceCount: 1,
+    collections: ['uae'],
+    themes: ['diplomacy', 'security'],
+    primaryCategoryId: 'diplomacy',
+    publishedAt: new Date(now).toISOString()
+  };
+  const scored = scoreStory(story, now);
+  assert.equal(scored.breakdown.independentCoverage, 0);
+  assert.equal(isOfficialRetentionStory({ ...story, scoreBreakdown: scored.breakdown }), true);
 });

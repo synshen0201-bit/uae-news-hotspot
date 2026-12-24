@@ -1,0 +1,37 @@
+{
+  "name": "UAE Monitor · 阿联酋新闻与舆情监测平台",
+  "short_name": "UAE Monitor",
+  "description": "面向专业新闻监测与舆情研究的阿联酋政治外交新闻、媒体评论和历史档案平台。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f3f1",
+  "theme_color": "#f3f3f1",
+  "categories": [
+    "news",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
