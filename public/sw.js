@@ -1,10 +1,10 @@
 // UAE Monitor Service Worker：离线时至少打开应用外壳；联网时优先获取最新静态数据。
-const CACHE_VERSION = 'uae-monitor-shell-v17';
+const CACHE_VERSION = 'uae-monitor-shell-v18';
 const SHELL_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=17',
-  './app.js?v=17',
+  './styles.css?v=18',
+  './app.js?v=18',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',

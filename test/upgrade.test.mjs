@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { normalizeArabic, normalizeArabicSearch, stripArabicDiacritics } from '../lib/arabic.mjs';
 import { normalizeDate, isUaeRelated, isChinaRelatedText, parseRssItems } from '../server.mjs';
 import {
@@ -644,4 +645,14 @@ test('中文新闻摘要清理宗教套话并在80-150字内完整收束', () =>
 test('战略性能源投资在正文受限时保留标题线索，普通房地产资讯不保留', () => {
   assert.equal(isRetainableTitleOnlyStory({ title: 'Abu Dhabi IRH to invest $1.25bn in Essar energy arm', translatedTitle: '阿布扎比IRH拟投资12.5亿美元于Essar能源部门', sourceTier: 2, score: 50 }), true);
   assert.equal(isRetainableTitleOnlyStory({ title: 'Al Ghurair bets on Dubai South low-density living', translatedTitle: 'Al Ghair押注迪拜南部低密度生活模式', sourceTier: 2, score: 50 }), false);
+});
+
+test('前端 querySelector 引用的页面节点均存在于 index.html', () => {
+  const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
+  const app = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
+  const ids = [...app.matchAll(/querySelector\('#([^']+)'\)/g)].map((match) => match[1]);
+  assert.ok(ids.length > 0);
+  for (const id of ids) assert.ok(html.includes(`id="${id}"`), `index.html 缺少 #${id}`);
+  assert.ok(html.includes('id="coverage-gap-count"'));
+  assert.ok(html.includes('id="coverage-gap-list"'));
 });

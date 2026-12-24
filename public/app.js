@@ -39,7 +39,7 @@ function renderNavCounts() {
 
 function renderMethod() {
   const p = state.payload;
-  if (!p) return;
+  if (!p || !els.heatMethod) return;
   const dims = (p.scoring?.dimensions || []).map((d) => `${d.label} ${d.max}`).join(' · ');
   els.heatMethod.replaceChildren();
   els.heatMethod.append(createElement('p', '', `评分：${dims}`));
@@ -55,12 +55,11 @@ function renderMethod() {
   if (usage?.configured) {
     els.heatMethod.append(createElement('p', 'settings-meta', `本轮 AI 调用 ${usage.calls} 次（缓存命中 ${usage.cacheHits} 次），输入 ${usage.inputTokens} tokens，输出 ${usage.outputTokens} tokens，估算费用 ${Number(usage.estimatedCostUsd || 0).toFixed(6)}；今日累计 ${usage.dailyCalls || 0} 次 / ${Number(usage.dailyEstimatedCostUsd || 0).toFixed(6)}，预算上限 ${usage.dailyBudgetUsd || 0}。`));
   }
-  els.heatMethod.append(meta);
 }
 
 function renderSources() {
   const p = state.payload;
-  if (!p) return;
+  if (!p || !els.sourceSummary || !els.sourceGrid) return;
   const sources = p.sources || [];
   const counts = p.counts || {};
   els.sourceSummary.textContent = `${counts.mediaLibrary || sources.length} 家来源库 · ${counts.mediaWithNewItems || 0} 有新增 · ${counts.mediaNoNew || 0} 无新增 · ${counts.mediaConnectionFailed || 0} 连接失败 · ${counts.mediaBodyFailed || 0} 正文失败${counts.mediaNotChecked ? ` · ${counts.mediaNotChecked} 未配置` : ''}`;
@@ -81,6 +80,7 @@ function renderSources() {
 }
 
 function renderReviewPool() {
+  if (!els.reviewCount || !els.reviewList) return;
   const items = state.payload?.reviewPool || [];
   els.reviewCount.textContent = `${items.length} 条`;
   els.reviewList.replaceChildren();
@@ -97,6 +97,7 @@ function renderReviewPool() {
 }
 
 function renderCoverageGaps() {
+  if (!els.coverageGapCount || !els.coverageGapList) return;
   const gaps = [
     ...(state.payload?.bodyFetchFailures || []).map((item) => ({ ...item, gapLabel: '正文/摘要失败' })),
     ...(state.payload?.timeUnverified || []).map((item) => ({ ...item, gapLabel: '时间待核验' })),
@@ -117,6 +118,7 @@ function renderCoverageGaps() {
 }
 
 function renderCommentaryFailures() {
+  if (!els.commentaryFailureCount || !els.commentaryFailureList) return;
   const items = state.payload?.commentaryFailures || [];
   els.commentaryFailureCount.textContent = `${items.length} 条`;
   els.commentaryFailureList.replaceChildren();
@@ -145,7 +147,15 @@ function applyPayload(payload) {
   state.lastLoadedAt = Date.now();
   els.updatedAt.textContent = `更新于 ${formatShortDate(payload.updatedAt || payload.generatedAt)} · 阿布扎比时间`;
   if (els.commentaryDisclaimer) els.commentaryDisclaimer.textContent = payload.commentaryDisclaimer || '评论与专家分析仅代表作者及发表媒体观点，不等同于阿联酋官方立场。';
-  renderNavCounts(); renderSources(); renderReviewPool(); renderCoverageGaps(); renderCommentaryFailures(); renderMethod(); renderNewsFilters(); renderNewsList(); renderCommentaryFilters(); renderCommentaryList();
+  renderNavCounts();
+  renderNewsFilters();
+  renderNewsList();
+  renderCommentaryFilters();
+  renderCommentaryList();
+  const optionalPanels = [['来源库运行状态', renderSources], ['人工复核', renderReviewPool], ['正文与时间异常', renderCoverageGaps], ['落选评论综述', renderCommentaryFailures], ['评分与抓取规则', renderMethod]];
+  for (const [name, renderPanel] of optionalPanels) {
+    try { renderPanel(); } catch (error) { console.warn(`[render] ${name} 渲染失败`, error); }
+  }
   if (state.history) setupHistoryDates();
 }
 
@@ -164,9 +174,19 @@ async function loadHistoryArchive() {
 async function refreshAll({ force = true } = {}) {
   if (state.loading) return;
   state.loading = true; els.refresh.disabled = true; els.refresh.classList.add('is-loading');
-  try { await loadPayload({ force }); await loadHistoryArchive(); }
-  catch (error) { if (!state.payload) els.newsList.replaceChildren(createEmptyBox('无法载入监测数据', error?.message || '未知错误')); els.updatedAt.textContent = '载入失败'; }
-  finally { state.loading = false; els.refresh.disabled = false; els.refresh.classList.remove('is-loading'); }
+  try {
+    await loadPayload({ force });
+    try { await loadHistoryArchive(); }
+    catch (historyError) { console.warn('[history] 历史档案暂不可用', historyError); }
+  } catch (error) {
+    console.error('[monitor] 监测数据加载失败', error);
+    if (!state.payload) {
+      els.newsList.replaceChildren(createEmptyBox('无法载入监测数据', error?.message || '未知错误'));
+      els.updatedAt.textContent = '载入失败';
+    } else {
+      els.updatedAt.textContent = '部分数据已更新';
+    }
+  } finally { state.loading = false; els.refresh.disabled = false; els.refresh.classList.remove('is-loading'); }
 }
 
 function getFilteredNews() {
