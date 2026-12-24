@@ -3,110 +3,138 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#f7f4f3">
-    <meta name="description" content="阿联酋新闻分类热度榜，自动翻译标题并保留原文核实链接。">
-    <title>UAE Daily · 阿联酋新闻热榜</title>
-    <link rel="stylesheet" href="./styles.css?v=8">
+    <meta name="theme-color" content="#f3f3f1">
+    <meta name="description" content="UAE Monitor：面向专业新闻监测与舆情研究的阿联酋新闻与评论聚合平台。">
+    <title>UAE Monitor · 阿联酋新闻与舆情监测平台</title>
+    <link rel="stylesheet" href="./styles.css?v=10">
   </head>
   <body>
-    <div class="app-shell">
-
-      <main class="content-stack">
-        <section class="intro-card intro-card--top">
-          <div class="intro-card__main">
-            <p class="eyebrow">TODAY'S RANKING</p>
-            <h1>今天，阿联酋<br>在关注什么</h1>
+    <div class="monitor-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <p class="brand-overline">UAE MONITOR</p>
+          <h1>阿联酋新闻与舆情监测平台</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="update-state">
+            <span class="update-state__dot" aria-hidden="true"></span>
+            <span id="updated-at">正在载入监测数据…</span>
           </div>
-          <div class="intro-card__side">
-            <p>聚合公开新闻来源，按多源报道热度和时效排序。中文标题由机器翻译，原文链接可直接核实。</p>
-            <div class="intro-card__controls">
-              <div class="live-status">
-                <span class="live-status__dot" aria-hidden="true"></span>
-                <span id="updated-at">正在加载…</span>
-              </div>
-              <button id="refresh-button" class="refresh-button" type="button">
-                <span class="refresh-button__icon" aria-hidden="true">↻</span>
-                <span>刷新</span>
-              </button>
+          <button id="refresh-button" class="refresh-button" type="button">
+            <span class="refresh-button__icon" aria-hidden="true">↻</span>
+            刷新
+          </button>
+        </div>
+      </header>
+
+      <nav class="primary-nav" aria-label="主要板块">
+        <button class="nav-tab is-active" type="button" data-view="news">
+          <span class="nav-tab__index">01</span>
+          <span>每日新闻</span>
+          <strong id="nav-news-count">0</strong>
+        </button>
+        <button class="nav-tab" type="button" data-view="commentary">
+          <span class="nav-tab__index">02</span>
+          <span>阿联酋媒体评论</span>
+          <strong id="nav-commentary-count">0</strong>
+        </button>
+        <button class="nav-tab" type="button" data-view="history">
+          <span class="nav-tab__index">03</span>
+          <span>历史档案</span>
+        </button>
+      </nav>
+
+      <main>
+        <section id="view-news" class="view-panel is-active" aria-labelledby="news-heading">
+          <header class="section-header">
+            <div>
+              <p class="section-kicker">DAILY INTELLIGENCE</p>
+              <h2 id="news-heading">每日新闻</h2>
+              <p>聚焦阿联酋内政外交、外媒涉华及直接影响阿联酋的国际热点；排除娱乐、促销、天气、交通和低价值资讯。</p>
             </div>
+            <div class="sort-control">
+              <label for="news-sort">排序</label>
+              <select id="news-sort">
+                <option value="importance">重要性降序</option>
+                <option value="time">发布时间降序</option>
+              </select>
+            </div>
+          </header>
+
+          <div class="method-note">
+            <strong>100 分重要性模型</strong>
+            <span>政治外交与社会影响 35</span>
+            <span>监测主题相关度 25</span>
+            <span>来源权威性 15</span>
+            <span>独立媒体交叉报道 15</span>
+            <span>时效性 10</span>
+          </div>
+
+          <div id="news-filters" class="filter-row" role="group" aria-label="新闻主题筛选"></div>
+          <ol id="news-list" class="news-list" aria-live="polite" aria-busy="true">
+            <li class="loading-box"><strong>正在载入每日监测结果</strong><span>正在合并来源、计算评分并翻译摘要…</span></li>
+          </ol>
+        </section>
+
+        <section id="view-commentary" class="view-panel" aria-labelledby="commentary-heading">
+          <header class="section-header">
+            <div>
+              <p class="section-kicker">OPINION &amp; ANALYSIS</p>
+              <h2 id="commentary-heading">阿联酋媒体评论</h2>
+              <p>汇集阿联酋官方媒体及主流英语、阿拉伯语媒体的社论、署名评论与专家分析。</p>
+            </div>
+          </header>
+
+          <div id="commentary-disclaimer" class="disclaimer">评论与专家分析仅代表作者及发表媒体观点，不等同于阿联酋官方立场。</div>
+          <div id="commentary-filters" class="filter-row" role="group" aria-label="评论筛选"></div>
+          <div id="commentary-list" class="commentary-list" aria-live="polite" aria-busy="true">
+            <div class="loading-box"><strong>正在分析评论文章</strong><span>正在验证栏目、作者、正文长度和文章类型…</span></div>
           </div>
         </section>
 
-        <nav class="category-panel category-panel--top" aria-label="新闻分类">
-          <div class="panel-heading">
-            <span>分类</span>
-            <small>按热度排序</small>
-          </div>
-          <div id="category-list" class="category-list">
-            <div class="category-skeleton"></div>
-            <div class="category-skeleton"></div>
-            <div class="category-skeleton"></div>
-          </div>
-        </nav>
-
-        <div class="page-layout">
-          <aside class="sidebar">
-            <section class="history-panel">
-              <div class="panel-heading">
-                <span>历史栏</span>
-                <small>每日各领域 Top 10</small>
-              </div>
-              <div id="history-list" class="history-list">
-                <div class="history-loading">正在整理历史热榜…</div>
-              </div>
-            </section>
-
-            <section class="source-panel">
-              <details>
-                <summary>
-                  <span>数据源状态</span>
-                  <small id="source-summary">检查中</small>
-                </summary>
-                <ul id="source-list" class="source-list"></ul>
-              </details>
-            </section>
-          </aside>
-
-          <section class="ranking-panel" aria-labelledby="ranking-title">
-            <header class="ranking-header">
-              <div>
-                <p id="ranking-kicker" class="eyebrow">COMPREHENSIVE</p>
-                <h2 id="ranking-title">综合热榜</h2>
-                <p id="ranking-description">跨分类按多源热度指数排序</p>
-              </div>
-              <div class="ranking-count">
-                <strong id="news-count">0</strong>
-                <span>条</span>
-              </div>
-            </header>
-
-            <div class="heat-method">
-              <span class="heat-method__badge">热度算法</span>
-              <p id="heat-method">同题媒体数、来源权重、时效与 Google Trends UAE 热词加权</p>
-              <span id="translation-summary" class="translation-summary">标题翻译准备中</span>
+        <section id="view-history" class="view-panel" aria-labelledby="history-heading">
+          <header class="section-header">
+            <div>
+              <p class="section-kicker">DAILY ARCHIVE</p>
+              <h2 id="history-heading">历史档案</h2>
+              <p>按日期检索每日新闻 Top 30 与媒体评论归档；旧版历史记录继续保留。</p>
             </div>
-
-            <ul id="news-list" class="news-list" aria-live="polite" aria-busy="true">
-              <li class="loading-state">
-                <strong>正在抓取最新新闻</strong>
-                <small>首次加载会同时合并来源并翻译标题，请稍候…</small>
-              </li>
-            </ul>
-
-            <footer class="feed-footer">
-              <p>热度指数用于站内排序，不代表官方搜索量。</p>
-              <button id="load-more-button" class="load-more-button" type="button" hidden>显示更多</button>
-            </footer>
-          </section>
-        </div>
+            <div class="date-control">
+              <label for="history-date">选择日期</label>
+              <input id="history-date" type="date">
+              <button id="history-load-button" type="button">查看</button>
+            </div>
+          </header>
+          <div id="history-summary" class="history-summary"></div>
+          <div class="archive-columns">
+            <section>
+              <div class="archive-heading"><h3>新闻档案</h3><span id="history-news-count">0 条</span></div>
+              <ol id="history-news-list" class="archive-list"></ol>
+            </section>
+            <section>
+              <div class="archive-heading"><h3>评论档案</h3><span id="history-commentary-count">0 篇</span></div>
+              <div id="history-commentary-list" class="archive-list"></div>
+            </section>
+          </div>
+        </section>
       </main>
+
+      <details class="source-status">
+        <summary>
+          <span>数据源运行状态</span>
+          <small id="source-summary">检查中</small>
+        </summary>
+        <div id="source-grid" class="source-grid"></div>
+        <p class="source-note">聚合平台仅用于发现原始媒体链接；评论摘要采用原文抽取与机器翻译，不添加平台观点。</p>
+      </details>
+
+      <footer class="site-footer">
+        <span>UAE MONITOR · 阿联酋新闻与舆情监测平台</span>
+        <span>所有时间均为阿布扎比时间（UTC+4）</span>
+      </footer>
     </div>
 
-    <noscript>此页面需要启用 JavaScript 才能读取新闻。</noscript>
-    <script type="module" src="./app.js?v=8"></script>
+    <noscript>此页面需要启用 JavaScript。</noscript>
+    <script type="module" src="./app.js?v=10"></script>
   </body>
 </html>
-
-
-
-

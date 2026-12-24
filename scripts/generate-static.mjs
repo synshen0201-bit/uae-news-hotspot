@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildNewsPayload } from '../server.mjs';
+import { buildMonitorPayload, buildHistoryArchive } from '../lib/monitor.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(scriptDir, '..');
@@ -14,22 +14,28 @@ const latestFile = path.join(dataDir, 'latest.json');
 await mkdir(cacheDir, { recursive: true });
 await mkdir(dataDir, { recursive: true });
 
-// GitHub Actions 每次运行前先恢复已提交的历史，确保每日 Top 10 连续累积。
+// 合并已提交历史和本地缓存，仅接受 YYYY-MM-DD 合法日期，防止旧格式污染。
+const fullHistory = { version: 1, updatedAt: null, days: {} };
 try {
-  const existingHistory = JSON.parse(await readFile(publicHistoryFile, 'utf8'));
-  const fullHistory = existingHistory.days
-    ? existingHistory
-    : {
-        version: 1,
-        updatedAt: existingHistory.updatedAt || null,
-        days: Object.fromEntries((existingHistory.recentDays || []).map((day) => [day.date, day]))
-      };
-  await writeFile(cacheHistoryFile, JSON.stringify(fullHistory, null, 2), 'utf8');
+  const cached = JSON.parse(await readFile(cacheHistoryFile, 'utf8'));
+  const cachedDays = Array.isArray(cached.days) ? cached.days : Object.values(cached.days || {});
+  for (const day of cachedDays) if (/^\d{4}-\d{2}-\d{2}$/.test(day?.date || '')) fullHistory.days[day.date] = day;
+  fullHistory.updatedAt = cached.updatedAt || null;
 } catch {
-  // 首次运行时还没有历史文件，直接继续生成即可。
+  // 本地尚无缓存。
 }
+try {
+  const published = JSON.parse(await readFile(publicHistoryFile, 'utf8'));
+  const publishedDays = Array.isArray(published.days) ? published.days : Object.values(published.days || (published.recentDays || []));
+  for (const day of publishedDays) if (/^\d{4}-\d{2}-\d{2}$/.test(day?.date || '') && !fullHistory.days[day.date]) fullHistory.days[day.date] = day;
+  fullHistory.updatedAt = fullHistory.updatedAt || published.updatedAt || null;
+} catch {
+  // 首次运行时还没有公开历史文件。
+}
+await writeFile(cacheHistoryFile, JSON.stringify(fullHistory, null, 2), 'utf8');
 
-const payload = await buildNewsPayload({ force: true });
+const payload = await buildMonitorPayload({ force: true });
+const historyArchive = await buildHistoryArchive();
 const output = {
   ...payload,
   generatedAt: new Date().toISOString(),
@@ -37,8 +43,15 @@ const output = {
 };
 
 await writeFile(latestFile, JSON.stringify(output, null, 2), 'utf8');
-const fullHistory = JSON.parse(await readFile(cacheHistoryFile, 'utf8'));
-await writeFile(publicHistoryFile, JSON.stringify(fullHistory, null, 2), 'utf8');
+await writeFile(publicHistoryFile, JSON.stringify(historyArchive, null, 2), 'utf8');
 
-console.log(`已生成静态新闻数据：${output.items.length} 条，历史 ${output.history.totalDays} 天。`);
+console.log(`已生成静态监测数据：新闻 ${output.news.length} 条，评论 ${output.commentary.length} 篇，历史 ${historyArchive.totalDays} 天。`);
+
+
+
+
+
+
+
+
 

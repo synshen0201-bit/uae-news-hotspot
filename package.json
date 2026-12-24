@@ -1,12 +1,13 @@
 {
-  "name": "uae-news-hotspot",
-  "version": "0.1.0",
+  "name": "uae-monitor",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "阿联酋新闻热点聚合网页的最小可用版",
+  "description": "UAE Monitor · 阿联酋新闻与舆情监测平台",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "build:static": "node scripts/generate-static.mjs"
   },
   "engines": {
     "node": ">=20"

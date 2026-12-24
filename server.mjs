@@ -241,7 +241,7 @@ function decodeEntities(value = '') {
   });
 }
 
-function cleanText(value = '') {
+export function cleanText(value = '') {
   return decodeEntities(String(value).replace(/<[^>]*>/g, ' '))
     .replace(/\u0085/g, '…')
     .replace(/\s+/g, ' ')
@@ -255,7 +255,7 @@ function extractTag(itemXml, tagName) {
   return match[1].replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1').trim();
 }
 
-function normalizeDate(value = '') {
+export function normalizeDate(value = '') {
   const timestamp = Date.parse(value);
   return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : null;
 }
@@ -269,7 +269,7 @@ export function isUaeRelated(text = '') {
   return UAE_KEYWORDS.some((keyword) => normalized.includes(keyword.toLocaleLowerCase('en-US')));
 }
 
-function isChinaRelatedText(text = '') {
+export function isChinaRelatedText(text = '') {
   const normalized = normalizeText(text);
   return CHINA_KEYWORDS.some((keyword) => normalized.includes(keyword.toLowerCase()));
 }
@@ -302,6 +302,18 @@ function isStaleReport(title, description, publishedAt, now = Date.now()) {
   }
   return false;
 }
+function normalizeArticleUrl(rawUrl, feed) {
+  try {
+    const parsed = new URL(rawUrl);
+    if (/(^|\.)bing\.com$/i.test(parsed.hostname) && parsed.pathname.includes('/news/apiclick')) {
+      const original = parsed.searchParams.get('url');
+      if (original) return new URL(original).toString();
+    }
+    return parsed.toString();
+  } catch {
+    return rawUrl;
+  }
+}
 function cleanupFeedTitle(title, feed) {
   const cleaned = feed.titleCleanup ? title.replace(feed.titleCleanup, '') : title;
   return cleaned.trim();
@@ -313,7 +325,8 @@ export function parseRssItems(xml, feed, fetchedAt = new Date().toISOString()) {
 
   for (const [feedRank, itemXml] of itemBlocks.entries()) {
     const title = cleanupFeedTitle(cleanText(extractTag(itemXml, 'title')), feed);
-    const url = cleanText(extractTag(itemXml, 'link'));
+    const feedUrl = cleanText(extractTag(itemXml, 'link'));
+    const url = normalizeArticleUrl(feedUrl, feed);
     if (!title || !/^https?:\/\//i.test(url)) continue;
 
     // 短摘要只用于相关性判断，不保存、不返回、不显示。
@@ -323,7 +336,8 @@ export function parseRssItems(xml, feed, fetchedAt = new Date().toISOString()) {
     if (feed.requireUaeMatch && !isUaeRelated(`${title} ${shortDescription}`)) continue;
     if (feed.requireChinaMatch && !isChinaRelatedText(`${title} ${shortDescription}`)) continue;
 
-    const publisher = normalizePublisher(extractTag(itemXml, 'source'), feed.name);
+    const sourceTag = extractTag(itemXml, 'source') || extractTag(itemXml, 'News:Source');
+    const publisher = normalizePublisher(sourceTag, feed.name);
     items.push({
       id: `${feed.id}:${url}`,
       title,
@@ -331,6 +345,7 @@ export function parseRssItems(xml, feed, fetchedAt = new Date().toISOString()) {
       source: publisher,
       sourceId: feed.id,
       categoryHint: feed.categoryHint || null,
+      description: shortDescription.slice(0, 2000),
       feedRank,
       publishedAt,
       fetchedAt
@@ -566,7 +581,7 @@ function heatLabel(score) {
   return '新';
 }
 
-async function fetchSource(feed) {
+export async function fetchSource(feed) {
   let lastError;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
@@ -706,7 +721,7 @@ async function getNews({ force = false } = {}) {
   if (!refreshPromise) refreshPromise = refreshNews().finally(() => { refreshPromise = null; });
   return refreshPromise;
 }
-async function readTranslationCache() {
+export async function readTranslationCache() {
   if (memoryTranslationCache) return memoryTranslationCache;
   try {
     const parsed = JSON.parse(await readFile(TRANSLATION_CACHE_FILE, 'utf8'));
@@ -721,13 +736,13 @@ async function readTranslationCache() {
   return memoryTranslationCache;
 }
 
-async function saveTranslationCache(cache) {
+export async function saveTranslationCache(cache) {
   memoryTranslationCache = cache;
   await mkdir(CACHE_DIR, { recursive: true });
   await writeFile(TRANSLATION_CACHE_FILE, JSON.stringify(cache, null, 2), 'utf8');
 }
 
-function translationKey(text) {
+export function translationKey(text) {
   return createHash('sha256').update(text).digest('hex').slice(0, 24);
 }
 
@@ -739,53 +754,77 @@ function isAlreadyChinese(text) {
   return /[\u3400-\u9fff]/.test(text);
 }
 
-async function requestTranslation(text) {
-  const sourceLanguage = detectSourceLanguage(text);
-  const endpoint = new URL('https://api.mymemory.translated.net/get');
+let myMemoryBlockedUntil = 0;
+
+async function requestGoogleCompatibleTranslation(text, sourceLanguage) {
+  const endpoint = new URL('https://clients5.google.com/translate_a/t');
+  endpoint.searchParams.set('client', 'dict-chrome-ex');
+  endpoint.searchParams.set('sl', sourceLanguage);
+  endpoint.searchParams.set('tl', 'zh-CN');
   endpoint.searchParams.set('q', text);
-  endpoint.searchParams.set('langpair', `${sourceLanguage}|zh-CN`);
-
-  let lastError;
-  for (let attempt = 0; attempt < 2; attempt += 1) {
-    try {
-      const response = await fetch(endpoint, {
-        headers: {
-          'User-Agent': 'UAEHotNews/1.0 (+local title translator)',
-          Accept: 'application/json'
-        },
-        signal: AbortSignal.timeout(TRANSLATION_TIMEOUT_MS)
-      });
-      if (!response.ok) {
-        const error = new Error(`翻译接口 HTTP ${response.status}`);
-        error.doNotRetry = response.status >= 400 && response.status < 500;
-        throw error;
-      }
-
-      const payload = await response.json();
-      const translatedText = cleanText(payload?.responseData?.translatedText || '');
-      if (!translatedText || /MYMEMORY WARNING|NO QUERY SPECIFIED|INVALID/i.test(translatedText)) {
-        const error = new Error('翻译接口未返回有效结果');
-        error.doNotRetry = true;
-        throw error;
-      }
-
-      return {
-        sourceText: text,
-        translatedText,
-        sourceLanguage,
-        provider: TRANSLATION_PROVIDER,
-        translatedAt: new Date().toISOString()
-      };
-    } catch (error) {
-      lastError = error;
-      if (attempt === 0 && !error?.doNotRetry) await delay(700);
-      else break;
-    }
+  const response = await fetch(endpoint, {
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UAEHotNews/1.0)' },
+    signal: AbortSignal.timeout(TRANSLATION_TIMEOUT_MS)
+  });
+  if (!response.ok) throw new Error(`备用翻译接口 HTTP ${response.status}`);
+  const payload = await response.json();
+  let translatedText = '';
+  if (Array.isArray(payload)) {
+    translatedText = cleanText(payload.flat(4)
+      .filter((part) => typeof part === 'string' && !/^(?:auto|en|ar|zh|zh-cn)$/i.test(part))
+      .join(' '));
+  } else {
+    translatedText = cleanText(payload?.translatedText || payload?.translation || '');
   }
-  throw lastError;
+  if (!translatedText) throw new Error('备用翻译接口未返回有效结果');
+  return { translatedText, provider: 'Google 兼容免费接口' };
 }
 
-async function translateItems(items) {
+export async function requestTranslation(text) {
+  const sourceLanguage = detectSourceLanguage(text);
+  let lastError;
+
+  if (Date.now() >= myMemoryBlockedUntil) {
+    const endpoint = new URL('https://api.mymemory.translated.net/get');
+    endpoint.searchParams.set('q', text);
+    endpoint.searchParams.set('langpair', `${sourceLanguage}|zh-CN`);
+
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+      try {
+        const response = await fetch(endpoint, {
+          headers: { 'User-Agent': 'UAEHotNews/1.1 (+local title translator)', Accept: 'application/json' },
+          signal: AbortSignal.timeout(TRANSLATION_TIMEOUT_MS)
+        });
+        if (!response.ok) {
+          if (response.status === 429) myMemoryBlockedUntil = Date.now() + 15 * 60 * 1000;
+          const error = new Error(`翻译接口 HTTP ${response.status}`);
+          error.doNotRetry = response.status >= 400 && response.status < 500;
+          throw error;
+        }
+        const payload = await response.json();
+        const translatedText = cleanText(payload?.responseData?.translatedText || '');
+        if (!translatedText || /MYMEMORY WARNING|NO QUERY SPECIFIED|INVALID/i.test(translatedText)) {
+          const error = new Error('翻译接口未返回有效结果');
+          error.doNotRetry = true;
+          throw error;
+        }
+        return { sourceText: text, translatedText, sourceLanguage, provider: TRANSLATION_PROVIDER, translatedAt: new Date().toISOString() };
+      } catch (error) {
+        lastError = error;
+        if (attempt === 0 && !error?.doNotRetry) await delay(700);
+        else break;
+      }
+    }
+  }
+
+  try {
+    const fallback = await requestGoogleCompatibleTranslation(text, sourceLanguage);
+    return { sourceText: text, translatedText: fallback.translatedText, sourceLanguage, provider: fallback.provider, translatedAt: new Date().toISOString() };
+  } catch (fallbackError) {
+    throw lastError || fallbackError;
+  }
+}
+export async function translateItems(items) {
   const cache = await readTranslationCache();
   const targets = items.slice(0, MAX_TRANSLATIONS_PER_REQUEST);
   let cursor = 0;
@@ -841,14 +880,18 @@ function emptyHistory() {
   return { version: 1, updatedAt: null, days: {} };
 }
 
-async function readHistory() {
+export async function readHistory() {
   if (memoryHistoryCache) return memoryHistoryCache;
   try {
     const parsed = JSON.parse(await readFile(HISTORY_FILE, 'utf8'));
+    const rawDays = parsed.days;
+    const normalizedDays = Array.isArray(rawDays)
+      ? Object.fromEntries(rawDays.filter((day) => day?.date).map((day) => [day.date, day]))
+      : (rawDays && typeof rawDays === 'object' ? rawDays : {});
     memoryHistoryCache = {
       version: 1,
       updatedAt: parsed.updatedAt || null,
-      days: parsed.days && typeof parsed.days === 'object' ? parsed.days : {}
+      days: normalizedDays
     };
   } catch {
     memoryHistoryCache = emptyHistory();
@@ -856,13 +899,13 @@ async function readHistory() {
   return memoryHistoryCache;
 }
 
-async function saveHistory(history) {
+export async function saveHistory(history) {
   memoryHistoryCache = history;
   await mkdir(CACHE_DIR, { recursive: true });
   await writeFile(HISTORY_FILE, JSON.stringify(history, null, 2), 'utf8');
 }
 
-function dubaiDateKey(date = new Date()) {
+export function dubaiDateKey(date = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Dubai', year: 'numeric', month: '2-digit', day: '2-digit'
   }).formatToParts(date);
@@ -1036,8 +1079,8 @@ async function serveStatic(request, response, pathname) {
 }
 
 export async function buildNewsPayload({ force = false } = {}) {
-  const cache = await getNews({ force });
-  return apiPayload(cache);
+  const { buildMonitorPayload } = await import('./lib/monitor.mjs');
+  return buildMonitorPayload({ force });
 }
 export async function handleRequest(request, response) {
   const requestUrl = new URL(request.url || '/', `http://${request.headers.host || 'localhost'}`);
@@ -1047,6 +1090,15 @@ export async function handleRequest(request, response) {
       sendJson(response, 200, await buildNewsPayload({ force }));
     } catch (error) {
       sendJson(response, 502, { error: error?.message || '新闻抓取失败' });
+    }
+    return;
+  }
+  if (requestUrl.pathname === '/api/history') {
+    try {
+      const { buildHistoryArchive } = await import('./lib/monitor.mjs');
+      sendJson(response, 200, await buildHistoryArchive());
+    } catch (error) {
+      sendJson(response, 502, { error: error?.message || '历史档案读取失败' });
     }
     return;
   }
@@ -1075,6 +1127,11 @@ if (isMainModule) {
     console.log('打开页面会自动刷新，页面内刷新按钮会强制重新抓取。');
   });
 }
+
+
+
+
+
 
 
 

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isUaeRelated, parseNewsNowItems, parseRssItems } from '../server.mjs';
+import { isLowValue, titleSimilarity } from '../lib/monitor.mjs';
 
 const bbcFeed = {
   id: 'bbc-middle-east',
@@ -48,7 +49,7 @@ test('专属阿联酋 feed 不需要再次做关键词过滤', () => {
     <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
   </item></channel></rss>`;
 
-  const items = parseRssItems(xml, { id: 'khaleej-times', name: 'Khaleej Times', requireUaeMatch: false });
+  const items = parseRssItems(xml, { id: 'khaleej-times', name: 'Khaleej Times', requireUaeMatch: false }, '2026-09-20T10:30:00.000Z');
   assert.equal(items.length, 1);
 });
 
@@ -64,7 +65,7 @@ test('清理 Google News 标题中的来源后缀', () => {
     name: 'Reuters',
     requireUaeMatch: false,
     titleCleanup: /\s+-\s+reuters\.com\s*$/i
-  });
+  }, '2026-09-20T09:30:00.000Z');
 
   assert.equal(items[0].title, 'UAE energy company expands production');
 });
@@ -80,11 +81,38 @@ test('解析 NewsNow 公开 HTML 新闻列表', () => {
       </div>
     </div>`;
 
-  const items = parseNewsNowItems(html, { id: 'newsnow-uae', name: 'NewsNow' });
+  const items = parseNewsNowItems(html, { id: 'newsnow-uae', name: 'NewsNow' }, '2026-09-20T14:29:00.000Z');
   assert.equal(items.length, 1);
   assert.equal(items[0].title, 'Dubai unveils new transport plan');
   assert.equal(items[0].source, 'Example News');
   assert.equal(items[0].publishedAt, '2026-09-20T14:28:15.000Z');
 });
 
+
+
+test('解析 Bing News 跳转参数中的原始媒体链接和来源', () => {
+  const xml = `<rss><channel><item>
+    <title>UAE announces policy update</title>
+    <link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;url=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fuae-policy-2026-12-24%2F&amp;c=1</link>
+    <News:Source>Reuters</News:Source>
+    <pubDate>Sun, 20 Sep 2026 12:30:00 GMT</pubDate>
+  </item></channel></rss>`;
+  const items = parseRssItems(xml, { id: 'bing-reuters', name: 'Reuters UAE', requireUaeMatch: false }, '2026-09-20T13:00:00.000Z');
+  assert.equal(items.length, 1);
+  assert.equal(items[0].url, 'https://www.reuters.com/world/uae-policy-2026-12-24/');
+  assert.equal(items[0].source, 'Reuters');
+});
+
+test('过滤低价值新闻并允许单源快讯', () => {
+  assert.equal(isLowValue("Dubai's Global Village changes festive drone show timings", ''), true);
+  assert.equal(isLowValue('India IPO fully subscribed amid defence demand', ''), true);
+  assert.equal(isLowValue('UAE government announces new investment policy', ''), false);
+});
+
+test('跨语言事件相似度可以识别同一事件', () => {
+  const left = { title: 'UAE and China sign trade agreement', description: '', translatedTitle: '阿联酋与中国签署贸易协议' };
+  const right = { title: 'الإمارات والصين توقعان اتفاقية تجارية', description: '', translatedTitle: '阿联酋与中国签署贸易协议' };
+  const similarity = titleSimilarity(`${left.title} ${left.translatedTitle}`, `${right.title} ${right.translatedTitle}`);
+  assert.ok(similarity > 0.3);
+});
 
