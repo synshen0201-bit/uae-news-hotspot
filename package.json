@@ -12,7 +12,8 @@
     "audit:sources": "node scripts/audit-sources.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "icons": "node scripts/generate-icons.mjs",
-    "probe:ai": "node scripts/probe-ai.mjs"
+    "probe:ai": "node scripts/probe-ai.mjs",
+    "collect:commentary": "node scripts/collect-commentary-local.mjs"
   },
   "engines": {
     "node": ">=20"

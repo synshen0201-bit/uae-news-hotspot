@@ -16,15 +16,18 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
 
 env:
-  GITHUB_TOKEN: ${{ github.token }}
   OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
   AI_API_KEY: ${{ secrets.AI_API_KEY }}
   AI_BASE_URL: ${{ vars.AI_BASE_URL }}
   AI_MODEL: ${{ vars.AI_MODEL }}
   UAE_MONITOR_DISABLE_AI: ${{ vars.UAE_MONITOR_DISABLE_AI }}
+  AI_INPUT_PRICE_PER_MILLION: '0.4'
+  AI_OUTPUT_PRICE_PER_MILLION: '1.6'
+  AI_MAX_CALLS_PER_RUN: '35'
+  AI_DAILY_CALL_LIMIT: '160'
+  AI_DAILY_BUDGET_USD: '5'
 
 concurrency:
   group: uae-news-pages
@@ -44,6 +47,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Restore monitor and AI cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/monitor-feeds.json
+            .cache/monitor-articles.json
+            .cache/translations.json
+            .cache/ai-cache.json
+            .cache/ai-usage.json
+          key: uae-monitor-cache-${{ github.run_id }}
+          restore-keys: |
+            uae-monitor-cache-
 
       - name: Probe AI connectivity
         if: ${{ github.event_name == 'push' || inputs.probe_ai == 'true' }}

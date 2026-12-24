@@ -6,7 +6,7 @@ const els = {
   historyDate: document.querySelector('#history-date'), historyLoad: document.querySelector('#history-load-button'), historyKeyword: document.querySelector('#history-keyword'), historyCategory: document.querySelector('#history-category'),
   historyMedia: document.querySelector('#history-media'), historyLanguage: document.querySelector('#history-language'), historySummary: document.querySelector('#history-summary'), historyNewsList: document.querySelector('#history-news-list'),
   historyCommentaryList: document.querySelector('#history-commentary-list'), historyNewsCount: document.querySelector('#history-news-count'), historyCommentaryCount: document.querySelector('#history-commentary-count'),
-  sourceSummary: document.querySelector('#source-summary'), sourceGrid: document.querySelector('#source-grid'), reviewCount: document.querySelector('#review-count'), reviewList: document.querySelector('#review-list'), commentaryFailureCount: document.querySelector('#commentary-failure-count'), commentaryFailureList: document.querySelector('#commentary-failure-list'), heatMethod: document.querySelector('#heat-method')
+  sourceSummary: document.querySelector('#source-summary'), sourceGrid: document.querySelector('#source-grid'), reviewCount: document.querySelector('#review-count'), reviewList: document.querySelector('#review-list'), commentaryFailureCount: document.querySelector('#commentary-failure-count'), commentaryFailureList: document.querySelector('#commentary-failure-list'), coverageGapCount: document.querySelector('#coverage-gap-count'), coverageGapList: document.querySelector('#coverage-gap-list'), heatMethod: document.querySelector('#heat-method')
 };
 
 const params = new URLSearchParams(window.location.search);
@@ -34,7 +34,7 @@ function switchView(view) {
 
 function renderNavCounts() {
   els.navNewsCount.textContent = String(state.payload?.news?.length || 0);
-  els.navCommentaryCount.textContent = String(state.payload?.commentary?.length || 0);
+  els.navCommentaryCount.textContent = String((state.payload?.commentary?.length || 0) + (state.payload?.commentaryIndex?.length || 0));
 }
 
 function renderMethod() {
@@ -50,7 +50,11 @@ function renderMethod() {
   const meta = createElement('p', 'settings-meta', `来源库 ${audit.total || 0} 家：官方机构 ${audit.official || 0} 家，支持阿语 ${audit.arabicCapable || 0} 家，独立栏目/地图采集 ${audit.directDiscoveryConfigured || 0} 家，官方 RSS ${audit.rssConfigured || 0} 家，站点地图 ${audit.sitemapConfigured || 0} 家，评论白名单 ${audit.commentaryMedia || 0} 家。`);
   els.heatMethod.append(meta);
   const ai = p.aiSummary;
-  els.heatMethod.append(createElement('p', 'settings-meta', ai?.configured ? `AI 全文综述：${ai.provider} · ${ai.model} · 24 小时优先并执行 72 小时补漏检索。` : 'AI 全文综述：当前环境未配置凭据，评论不会使用节选翻译或标题补写。'));
+  els.heatMethod.append(createElement('p', 'settings-meta', ai?.configured ? `AI 新闻分析与评论综述：${ai.provider} · ${ai.model} · 24 小时/72 小时/7 天窗口。` : 'AI 服务：当前环境未配置 OPENAI_API_KEY，系统自动回退到规则分类。'));
+  const usage = p.aiUsage;
+  if (usage?.configured) {
+    els.heatMethod.append(createElement('p', 'settings-meta', `本轮 AI 调用 ${usage.calls} 次（缓存命中 ${usage.cacheHits} 次），输入 ${usage.inputTokens} tokens，输出 ${usage.outputTokens} tokens，估算费用 ${Number(usage.estimatedCostUsd || 0).toFixed(6)}；今日累计 ${usage.dailyCalls || 0} 次 / ${Number(usage.dailyEstimatedCostUsd || 0).toFixed(6)}，预算上限 ${usage.dailyBudgetUsd || 0}。`));
+  }
   els.heatMethod.append(meta);
 }
 
@@ -80,16 +84,35 @@ function renderReviewPool() {
   const items = state.payload?.reviewPool || [];
   els.reviewCount.textContent = `${items.length} 条`;
   els.reviewList.replaceChildren();
-  if (!items.length) { els.reviewList.append(createEmptyBox('当前没有待复核新闻', '无法确认事件主体、行为和国家影响的内容会进入此池。')); return; }
+  if (!items.length) { els.reviewList.append(createEmptyBox('当前没有需要人工复核的高价值新闻', '只有经过 AI 初判和二次复核仍无法确认分类的高价值新闻才会进入此池；正文或时间问题单独记录。')); return; }
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     const row = createElement('div', 'review-item');
     const link = createElement('a', '', item.translatedTitle || item.originalTitle || '未翻译标题');
     link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
-    const meta = createElement('span', '', `${item.source || '未知来源'} · ${formatShortDate(item.publishedAt)} · ${item.reason || '待复核'}`);
+    const meta = createElement('span', '', `${item.source || '未知来源'} · ${formatShortDate(item.publishedAt)} · ${item.reason || 'AI 复核仍不确定'}`);
     row.append(link, meta); fragment.append(row);
   }
   els.reviewList.append(fragment);
+}
+
+function renderCoverageGaps() {
+  const gaps = [
+    ...(state.payload?.bodyFetchFailures || []).map((item) => ({ ...item, gapLabel: '正文/摘要失败' })),
+    ...(state.payload?.timeUnverified || []).map((item) => ({ ...item, gapLabel: '时间待核验' }))
+  ];
+  els.coverageGapCount.textContent = `${gaps.length} 条`;
+  els.coverageGapList.replaceChildren();
+  if (!gaps.length) { els.coverageGapList.append(createEmptyBox('当前没有正文或时间异常', '已收录新闻的正文、摘要或发布时间均已通过核验。')); return; }
+  const fragment = document.createDocumentFragment();
+  for (const item of gaps.slice(0, 80)) {
+    const row = createElement('div', 'review-item');
+    const link = createElement('a', '', item.translatedTitle || item.originalTitle || '未命名新闻');
+    link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    const meta = createElement('span', '', `${item.gapLabel} · ${item.source || '未知来源'} · ${formatShortDate(item.publishedAt)} · ${item.reason || ''}`);
+    row.append(link, meta); fragment.append(row);
+  }
+  els.coverageGapList.append(fragment);
 }
 
 function renderCommentaryFailures() {
@@ -121,7 +144,7 @@ function applyPayload(payload) {
   state.lastLoadedAt = Date.now();
   els.updatedAt.textContent = `更新于 ${formatShortDate(payload.updatedAt || payload.generatedAt)} · 阿布扎比时间`;
   if (els.commentaryDisclaimer) els.commentaryDisclaimer.textContent = payload.commentaryDisclaimer || '评论与专家分析仅代表作者及发表媒体观点，不等同于阿联酋官方立场。';
-  renderNavCounts(); renderSources(); renderReviewPool(); renderCommentaryFailures(); renderMethod(); renderNewsFilters(); renderNewsList(); renderCommentaryFilters(); renderCommentaryList();
+  renderNavCounts(); renderSources(); renderReviewPool(); renderCoverageGaps(); renderCommentaryFailures(); renderMethod(); renderNewsFilters(); renderNewsList(); renderCommentaryFilters(); renderCommentaryList();
   if (state.history) setupHistoryDates();
 }
 
@@ -241,7 +264,9 @@ function renderNewsList() {
 }
 
 function getFilteredCommentary() {
-  const items = [...(state.payload?.commentary || [])];
+  const full = (state.payload?.commentary || []).map((item) => ({ ...item, reviewStatus: 'full' }));
+  const indexed = (state.payload?.commentaryIndex || []).map((item) => ({ ...item, reviewStatus: 'index_only' }));
+  const items = [...full, ...indexed];
   const f = state.commentaryFilter;
   if (f === 'all') return items;
   if (f === 'en' || f === 'ar') return items.filter((item) => item.originalLanguage === f);
@@ -261,38 +286,55 @@ function renderCommentaryFilters() {
   els.commentaryFilters.append(fragment);
 }
 
+function commentaryWindowLabel(item) {
+  if (item.priorityWindow === '24h') return '最近24小时';
+  if (item.priorityWindow === '72h') return '72小时补漏';
+  if (item.priorityWindow === '7d') return '7天窗口';
+  return '时间待核';
+}
+
 function createCommentaryCard(item) {
-  const card = createElement('article', 'commentary-card');
+  const isIndex = item.reviewStatus === 'index_only' || item.summaryStatus === 'index_only';
+  const card = createElement('article', `commentary-card${isIndex ? ' commentary-card--index' : ''}`);
   const tags = createElement('div', 'commentary-tags');
   tags.append(createElement('span', 'badge badge--official', item.articleTypeLabel || '评论'));
   tags.append(createElement('span', 'badge', item.originalLanguageLabel || '语言未知'));
   if ((item.topics || []).includes('uae_policy')) tags.append(createElement('span', 'badge', '阿联酋政策'));
   if ((item.topics || []).includes('china')) tags.append(createElement('span', 'badge badge--secondary', '中阿/涉华'));
   if ((item.topics || []).includes('international')) tags.append(createElement('span', 'badge', '国际格局'));
-  if (item.extendedWindow) tags.append(createElement('span', 'badge', '72小时补漏'));
+  if (isIndex) tags.append(createElement('span', 'badge badge--secondary', '仅索引'));
+  else if (item.extendedWindow) tags.append(createElement('span', 'badge', item.priorityWindow === '7d' ? '7天补漏' : '72小时补漏'));
 
-  const title = createElement('h3', 'commentary-title', item.translatedTitle || item.originalTitle);
+  const title = createElement('h3', 'commentary-title');
+  const titleLink = createElement('a', '', item.translatedTitle || item.originalTitle);
+  titleLink.href = item.originalUrl || item.url; titleLink.target = '_blank'; titleLink.rel = 'noopener noreferrer';
+  title.append(titleLink);
   const original = createElement('p', 'commentary-original', `原文标题：${item.originalTitle}`);
   const meta = createElement('div', 'commentary-meta');
   meta.append(createElement('span', '', `媒体：${item.media}`), createElement('span', '', `作者：${item.author || '未标注作者'}`), createElement('span', '', `发布：${formatDateTime(item.publishedAt)}`));
-  const brief = createElement('p', 'commentary-brief', item.keyViewpoint || '暂无核心观点');
+  const brief = createElement('p', 'commentary-brief', item.keyViewpoint || (isIndex ? '正文暂不可获取，未生成核心观点' : '暂无核心观点'));
 
   const expand = createElement('details', 'commentary-expand');
-  expand.append(createElement('summary', '', '展开350字中文综述、论据与原文链接'));
+  expand.append(createElement('summary', '', isIndex ? '展开原文链接与索引说明' : '展开350字中文综述、论据与原文链接'));
   const expandBody = createElement('div', 'commentary-expand__body');
-  expandBody.append(createElement('p', 'commentary-summary', item.summary));
-  if (item.arguments?.length) {
-    const list = createElement('ol', 'argument-list');
-    for (const argument of item.arguments) list.append(createElement('li', '', argument));
-    expandBody.append(createElement('h4', '', '主要论据'), list);
-  }
-  if (item.qualityChecks) {
-    const checks = item.qualityChecks;
-    const passed = [checks.attributionOk && '归因', checks.encodingOk && '编码', checks.factsConsistent && '数字一致', checks.viewpointAttributionOk && '观点归属', checks.contentCoverageOk && '主题完整'].filter(Boolean).join('、');
-    expandBody.append(createElement('p', 'quality-note', `质量校验：${checks.charCount} 个汉字 · ${passed || '已通过'} · 模型 ${item.summaryModel || item.summaryProvider || '未标注'}`));
+  if (isIndex) {
+    expandBody.append(createElement('p', 'commentary-summary news-summary--failed', item.reason || '正文暂不可获取，系统不会根据标题或搜索摘要编造全文综述。'));
+    if (item.bodyAvailable) expandBody.append(createElement('p', 'summary-method', '正文已获取，但 AI 全文综述暂不可用；当前仅展示评论索引。'));
+  } else {
+    if (item.summary) expandBody.append(createElement('p', 'commentary-summary', item.summary));
+    if (item.arguments?.length) {
+      const list = createElement('ol', 'argument-list');
+      for (const argument of item.arguments) list.append(createElement('li', '', argument));
+      expandBody.append(createElement('h4', '', '主要论据'), list);
+    }
+    if (item.qualityChecks) {
+      const checks = item.qualityChecks;
+      const passed = [checks.attributionOk && '归因', checks.encodingOk && '编码', checks.factsConsistent && '数字一致', checks.viewpointAttributionOk && '观点归属', checks.contentCoverageOk && '主题完整'].filter(Boolean).join('、');
+      expandBody.append(createElement('p', 'quality-note', `质量校验：${checks.charCount} 个汉字 · ${passed || '已通过'} · 模型 ${item.summaryModel || item.summaryProvider || '未标注'}`));
+    }
   }
   const actions = createElement('div', 'commentary-actions');
-  const note = createElement('span', 'window-tag', item.extendedWindow ? '超过24小时补漏' : '最近24小时');
+  const note = createElement('span', 'window-tag', isIndex ? `仅索引 · ${commentaryWindowLabel(item)}` : commentaryWindowLabel(item));
   const link = createElement('a', 'original-link', '查看原文 ↗'); link.href = item.originalUrl || item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
   actions.append(note, link); expandBody.append(actions); expand.append(expandBody);
   card.append(tags, title, original, meta, brief, expand);
@@ -306,9 +348,9 @@ function renderCommentaryList() {
   if (!items.length) {
     const aiInfo = state.payload?.aiSummary;
     const detail = aiInfo?.configured
-      ? `已配置 ${aiInfo.provider}（${aiInfo.model}），但当前没有同时满足阿联酋媒体来源、评论栏目、完整正文、政治外交主题和 AI 质量校验的文章；${aiInfo.failedCount || 0} 条候选未通过，详见下方失败记录。`
-      : '当前运行环境未配置 AI 全文综述凭据；系统不会用标题、搜索摘要或开头节选替代全文综述，详见下方失败记录。';
-    els.commentaryList.append(createEmptyBox('当前没有高质量评论文章', detail));
+      ? `已配置 ${aiInfo.provider}（${aiInfo.model}），但当前没有符合阿联酋媒体评论白名单和主题优先级的文章；${aiInfo.failedCount || 0} 条候选未生成全文综述。`
+      : '当前运行环境未配置 OPENAI_API_KEY；系统不会用标题、搜索摘要或开头节选替代全文综述，正文暂不可获取的评论只会进入索引。';
+    els.commentaryList.append(createEmptyBox('当前没有符合标准的评论文章', detail));
     return;
   }
   const fragment = document.createDocumentFragment();

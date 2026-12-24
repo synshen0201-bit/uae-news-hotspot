@@ -17,8 +17,24 @@
 
 1. 新建 Secret `OPENAI_API_KEY`（或 `AI_API_KEY`），填入可用的 OpenAI 或兼容接口密钥。默认模型为 `gpt-4.1-mini`。
 2. 可选：在 Variables 中设置 `AI_BASE_URL` 与 `AI_MODEL` 以切换兼容服务。
-3. 如果不配置额外 Secret，工作流会尝试用具有 `models: read` 权限的 `GITHUB_TOKEN` 调用 GitHub Models。
-4. 若 AI 接口不可用，评论板块保持为空并在"落选评论综述"中显示原因，不会生成虚假摘要。
+3. 工作流仅使用 OpenAI API，已移除 GitHub Models 与 `models: read` 权限；密钥不会输出到日志或前端，推送时探测结果写入 `public/data/ai-probe.json`。
+4. 默认每轮最多 35 次、每日最多 160 次调用、估算预算 5 美元，AI 结果和用量通过 `actions/cache` 跨运行复用；调用失败时自动降级到规则分类，并在"落选评论综述"记录原因。
+5. 评论正文暂不可获取时，系统保留符合主题的"最新评论索引"，不会用标题或摘要编造全文综述。
+
+## GitHub Actions 无法访问部分媒体正文时的本地授权采集
+
+GitHub Actions 可能被 Al Khaleej、Gulf News、Al Bayan 等站点以 403 或连接超时限制。系统不绕过付费墙、验证码或访问控制，可在你拥有合法访问权限的本机或独立后端执行以下步骤：
+
+1. 在本机设置环境变量 `OPENAI_API_KEY`（不要写入文件或提交到 Git）。
+2. 在项目目录执行 `node scripts/collect-commentary-local.mjs`；脚本会使用阿联酋媒体白名单、完整正文门槛和同一套 OpenAI 综述/质量校验流程，生成 `public/data/commentary-local.json`。
+3. 检查该文件中的全文综述、索引、失败记录与 `aiUsage`，确认内容真实后提交并推送：
+   ```powershell
+   git add public/data/commentary-local.json
+   git commit -m "Add authorized local commentary snapshot"
+   git push origin main
+   ```
+4. GitHub Actions 下次运行 `scripts/generate-static.mjs` 时会自动合并本地全文综述与云端索引；不需要把密钥交给 Actions，密钥也不要写入仓库。
+5. 独立后端可按同样方式定时运行该脚本，或通过 GitHub API 提交生成的 `commentary-local.json`。
 
 ## 本地运行
 
@@ -37,6 +53,8 @@ node scripts/generate-static.mjs
 node scripts/validate-output.mjs
 node scripts/audit-sources.mjs
 node scripts/audit-links.mjs
+node scripts/probe-ai.mjs
+node scripts/collect-commentary-local.mjs
 ```
 
 生成文件：
@@ -45,7 +63,8 @@ node scripts/audit-links.mjs
 - `public/data/history.json`：永久历史档案
 - `public/data/source-audit.json`：来源可访问性审计证据
 - `public/data/link-audit.json`：原文链接可达性审计证据
-- `public/data/ai-probe.json`：AI 端点连通性探测结果（推送时生成）
+- `public/data/ai-probe.json`：OpenAI 模型访问与 Chat Completions 探测结果（推送时生成）
+- `public/data/commentary-local.json`：可选的本地/授权后端评论快照
 
 ## 检查线上是否已部署最新版
 
@@ -58,4 +77,4 @@ node scripts/audit-links.mjs
 
 - 工作日定时运行会更新当天历史；当天以最近一次成功运行结果为准；仅在本轮结果为空时保留上次记录。
 - 工作流在新日期或阿布扎比时间 23 点提交 `public/data/history.json`；提交信息包含 `[skip ci]`，避免触发循环部署。
-- `.cache/` 不进入 Git，正文、RSS 与翻译缓存在 Actions 运行期间复用。
+- `.cache/` 不进入 Git；Actions 通过 `actions/cache` 复用 RSS/正文/翻译/AI 缓存和每日用量状态。

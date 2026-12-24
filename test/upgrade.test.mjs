@@ -4,7 +4,8 @@ import { normalizeArabic, normalizeArabicSearch, stripArabicDiacritics } from '.
 import { normalizeDate, isUaeRelated, isChinaRelatedText, parseRssItems } from '../server.mjs';
 import {
   analyzeEventFrame, assignMonitorCategory, dedupeMonitorNews, isAdvancingCommentary,
-  cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary
+  cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
+  applyAiNewsAnalysis, getAiConfig, normalizeAiNewsCategory, probeAiService, resetAiRunState
 } from '../lib/monitor.mjs';
 import { COMMENTARY_MEDIA_IDS, SOURCE_LIBRARY } from '../lib/sources.mjs';
 import { ARABIC_KEYWORD_GROUPS, MONITOR_FEEDS } from '../lib/feeds.mjs';
@@ -328,4 +329,135 @@ test('不同涉华科技与市场稿件不会被过度聚合', () => {
   const truce = { id: 'c', title: 'US and China agree to extend trade truce for another six months', originalTitle: 'US and China agree to extend trade truce for another six months', translatedTitle: '中美同意将贸易休战再延长六个月', description: '', url: 'https://theguardian.com/truce', source: 'The Guardian', mediaId: 'guardian', sourceTier: 2, language: 'en', collections: ['china'], publishedAt: '2026-12-23T22:48:12Z' };
   const market = { id: 'd', title: 'Wall Street ends higher on trade optimism and megacap gains', originalTitle: 'Wall Street ends higher on trade optimism and megacap gains', translatedTitle: '由于贸易乐观和大型股上涨，华尔街在平安夜收高', description: 'Stocks rose as an extension of the US-China trade truce lifted sentiment.', url: 'https://reuters.com/stocks', source: 'Reuters', mediaId: 'reuters', sourceTier: 1, isWire: true, language: 'en', collections: ['china'], publishedAt: '2026-12-24T12:00:00Z' };
   assert.equal(dedupeMonitorNews([truce, market]).length, 2);
+});
+
+
+function withAiTestEnv() {
+  const keys = ['OPENAI_API_KEY', 'AI_API_KEY', 'OPENAI_BASE_URL', 'AI_BASE_URL', 'AI_MODEL', 'GITHUB_TOKEN', 'UAE_MONITOR_DISABLE_AI', 'UAE_MONITOR_AI_TEST_MODE'];
+  const saved = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
+  const restore = () => { for (const key of keys) { if (saved[key] === undefined) delete process.env[key]; else process.env[key] = saved[key]; } };
+  return { restore };
+}
+
+test('OpenAI 专用配置忽略 GITHUB_TOKEN，彻底停用 GitHub Models', () => {
+  const env = withAiTestEnv();
+  try {
+    delete process.env.OPENAI_API_KEY; delete process.env.AI_API_KEY; delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.UAE_MONITOR_DISABLE_AI;
+    process.env.GITHUB_TOKEN = 'ghs_should_not_be_used';
+    assert.equal(getAiConfig(), null);
+    process.env.OPENAI_API_KEY = 'sk-test-unit-key';
+    const config = getAiConfig();
+    assert.equal(config.provider, 'OpenAI API');
+    assert.equal(config.baseUrl, 'https://api.openai.com/v1');
+    assert.equal(config.model, 'gpt-4.1-mini');
+    assert.equal(config.token, 'sk-test-unit-key');
+  } finally { env.restore(); }
+});
+
+test('OpenAI 探测只调用官方 API，验证模型访问和最小 Chat Completions 且不泄露密钥', async () => {
+  const env = withAiTestEnv();
+  const originalFetch = globalThis.fetch;
+  const calls = [];
+  try {
+    process.env.OPENAI_API_KEY = 'sk-secret-probe-key';
+    delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.UAE_MONITOR_DISABLE_AI;
+    globalThis.fetch = async (url, options = {}) => {
+      const target = String(url);
+      calls.push(target);
+      if (target.includes('/models/')) return new Response(JSON.stringify({ id: 'gpt-4.1-mini' }), { status: 200, headers: { 'content-type': 'application/json' } });
+      if (target.includes('/chat/completions')) {
+        const body = JSON.parse(options.body);
+        assert.equal(body.model, 'gpt-4.1-mini');
+        assert.equal(options.headers.Authorization, 'Bearer sk-secret-probe-key');
+        return new Response(JSON.stringify({ model: 'gpt-4.1-mini', choices: [{ message: { content: '{"ok":true}' } }], usage: { prompt_tokens: 12, completion_tokens: 4 } }), { status: 200, headers: { 'content-type': 'application/json', 'x-ratelimit-remaining-requests': '99' } });
+      }
+      throw new Error('unexpected URL ' + target);
+    };
+    const result = await probeAiService();
+    assert.equal(result.ok, true);
+    assert.equal(result.provider, 'OpenAI API');
+    assert.equal(result.model, 'gpt-4.1-mini');
+    assert.equal(result.modelAccess.ok, true);
+    assert.equal(result.chatCompletion.ok, true);
+    assert.equal(result.chatCompletion.usage.prompt_tokens, 12);
+    assert.ok(result.chatCompletion.estimatedCostUsd > 0);
+    assert.equal(calls.length, 2);
+    assert.ok(calls.every((url) => url.startsWith('https://api.openai.com/v1/')));
+    assert.equal(JSON.stringify(result).includes('sk-secret-probe-key'), false);
+  } finally { globalThis.fetch = originalFetch; env.restore(); }
+});
+
+test('AI 新闻批量分类可纠正规则分类、生成中文摘要并排除无关内容', async () => {
+  const env = withAiTestEnv();
+  const originalFetch = globalThis.fetch;
+  let chatCalls = 0;
+  try {
+    process.env.OPENAI_API_KEY = 'sk-test-batch-key';
+    process.env.UAE_MONITOR_AI_TEST_MODE = '1';
+    delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.GITHUB_TOKEN; delete process.env.UAE_MONITOR_DISABLE_AI;
+    const summary = '文章指出中美两国将就贸易安排继续磋商，双方在关税与市场准入等问题上保持沟通，并强调通过对话管控分歧，避免局势进一步升级，同时关注全球供应链和地区经济稳定。文章分析认为，持续沟通有助于降低误判风险，并为相关企业提供更稳定的预期。';
+    globalThis.fetch = async (url) => {
+      assert.match(String(url), /api\.openai\.com\/v1\/chat\/completions/);
+      chatCalls += 1;
+      return new Response(JSON.stringify({
+        model: 'gpt-4.1-mini',
+        usage: { prompt_tokens: 120, completion_tokens: 90 },
+        choices: [{ message: { content: JSON.stringify({ items: [
+          { id: 'n0', relevance: 'relevant', category: 'foreign_china', secondary_tags: [], political_impact: 24, topic_relevance: 22, title_zh: '中美就贸易安排进行新一轮磋商', summary_zh: summary, confidence: 0.92, needs_second_review: false, reason: '主体为中国和美国，阿联酋不是直接外交参与方' },
+          { id: 'n1', relevance: 'irrelevant', category: 'irrelevant', secondary_tags: [], political_impact: 2, topic_relevance: 1, title_zh: '迪拜购物节推出促销活动', summary_zh: '', confidence: 0.95, needs_second_review: false, reason: '普通商业促销' }
+        ] }) } }]
+      }), { status: 200, headers: { 'content-type': 'application/json' } });
+    };
+    const now = Date.parse('2026-12-24T12:00:00Z');
+    const description = 'The United States and China agreed to continue trade consultations, keep communication open on tariffs and market access, and manage differences through dialogue while watching global supply chains.';
+    const base = { description, source: 'Reuters', mediaId: 'reuters', sourceTier: 1, language: 'en', collections: ['china'], themes: ['china'], publishedAt: new Date(now).toISOString() };
+    const stories = [
+      { ...base, id: 'ai-1', title: 'US and China hold new round of trade talks', originalTitle: 'US and China hold new round of trade talks', translatedTitle: '美中举行新一轮贸易会谈', url: 'https://example.com/trade' },
+      { ...base, id: 'ai-2', title: 'Dubai Shopping Festival launches promotions', originalTitle: 'Dubai Shopping Festival launches promotions', translatedTitle: '迪拜购物节推出促销活动', url: 'https://example.com/shopping', collections: ['uae'], themes: ['economy'] }
+    ];
+    await resetAiRunState(getAiConfig());
+    const result = await applyAiNewsAnalysis(stories, now);
+    assert.equal(chatCalls, 1);
+    assert.equal(result.accepted.length, 1);
+    assert.equal(result.accepted[0].primaryCategoryId, 'foreign_china');
+    assert.equal(result.accepted[0].classificationProvider, 'OpenAI 初判');
+    assert.equal(result.accepted[0].classificationConfidence, 0.92);
+    assert.ok(result.accepted[0].aiSummaryZh.length >= 80 && result.accepted[0].aiSummaryZh.length <= 150);
+    assert.equal(result.excluded.length, 1);
+    assert.equal(result.excluded[0].aiRelevance, 'irrelevant');
+    assert.equal(normalizeAiNewsCategory('foreign_china'), 'foreign_china');
+    assert.equal(normalizeAiNewsCategory('irrelevant'), 'irrelevant');
+  } finally { globalThis.fetch = originalFetch; env.restore(); }
+});
+
+
+test('AI 分类不确定时自动触发二次复核并采用最终判断', async () => {
+  const env = withAiTestEnv();
+  const originalFetch = globalThis.fetch;
+  let chatCalls = 0;
+  try {
+    process.env.OPENAI_API_KEY = 'sk-test-review-key';
+    process.env.UAE_MONITOR_AI_TEST_MODE = '1';
+    delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.GITHUB_TOKEN; delete process.env.UAE_MONITOR_DISABLE_AI;
+    globalThis.fetch = async (url, options = {}) => {
+      chatCalls += 1;
+      const body = JSON.parse(options.body);
+      const prompt = JSON.stringify(body.messages || []);
+      const isSecond = prompt.includes('first_pass');
+      const items = isSecond
+        ? [{ id: 'r0', relevance: 'relevant', category: 'diplomacy', secondary_tags: [], political_impact: 25, topic_relevance: 22, title_zh: '阿联酋外交部就地区局势发表声明', summary_zh: '', confidence: 0.91, needs_second_review: false, reason: '阿联酋外交部是直接外交主体' }]
+        : [{ id: 'n0', relevance: 'relevant', category: 'review', secondary_tags: [], political_impact: 18, topic_relevance: 15, title_zh: '阿联酋外交部就地区局势发表声明', summary_zh: '', confidence: 0.58, needs_second_review: true, reason: '需要复核外交主体' }];
+      return new Response(JSON.stringify({ model: 'gpt-4.1-mini', usage: { prompt_tokens: 80, completion_tokens: 40 }, choices: [{ message: { content: JSON.stringify({ items }) } }] }), { status: 200, headers: { 'content-type': 'application/json' } });
+    };
+    const now = Date.parse('2026-12-24T12:00:00Z');
+    const story = { id: 'review-1', title: 'UAE Foreign Ministry issues statement on regional tensions', originalTitle: 'UAE Foreign Ministry issues statement on regional tensions', translatedTitle: '阿联酋外交部就地区紧张局势发表声明', description: 'The UAE Ministry of Foreign Affairs issued an official statement on regional tensions and diplomatic efforts to reduce escalation.', source: 'WAM', mediaId: 'wam', sourceTier: 1, officialMedia: true, language: 'en', collections: ['uae'], themes: ['diplomacy'], publishedAt: new Date(now).toISOString(), url: 'https://example.com/review-statement' };
+    await resetAiRunState(getAiConfig());
+    const result = await applyAiNewsAnalysis([story], now);
+    assert.equal(chatCalls, 2);
+    assert.equal(result.secondReviewed, 1);
+    assert.equal(result.accepted.length, 1);
+    assert.equal(result.accepted[0].primaryCategoryId, 'diplomacy');
+    assert.equal(result.accepted[0].classificationProvider, 'OpenAI 二次复核');
+    assert.equal(result.manualReview.length, 0);
+  } finally { globalThis.fetch = originalFetch; env.restore(); }
 });
