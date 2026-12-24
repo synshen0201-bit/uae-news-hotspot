@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { normalizeArabic, normalizeArabicSearch, stripArabicDiacritics } from '../lib/arabic.mjs';
 import { normalizeDate, isUaeRelated, isChinaRelatedText, parseRssItems } from '../server.mjs';
 import {
-  analyzeEventFrame, assignMonitorCategory, dedupeMonitorNews, isAdvancingCommentary,
-  cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
+  analyzeEventFrame, assignMonitorCategory, dedupeMonitorNews, dedupeAnalyzedNews, eventKeysMatch, isAdvancingCommentary,
+  buildChineseNewsSummary, cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
   applyAiNewsAnalysis, getAiConfig, getAiRunStatsSnapshot, normalizeAiNewsCategory, probeAiService, resetAiRunState
 } from '../lib/monitor.mjs';
 import { COMMENTARY_MEDIA_IDS, SOURCE_LIBRARY } from '../lib/sources.mjs';
@@ -403,7 +403,7 @@ test('AI 新闻批量分类可纠正规则分类、生成中文摘要并排除�
         model: 'gpt-4.1-mini',
         usage: { prompt_tokens: 120, completion_tokens: 90 },
         choices: [{ message: { content: JSON.stringify({ items: [
-          { id: 'n0', relevance: 'relevant', category: 'foreign_china', secondary_tags: [], political_impact: 24, topic_relevance: 22, title_zh: '中美就贸易安排进行新一轮磋商', summary_zh: summary, confidence: 0.92, needs_second_review: false, reason: '主体为中国和美国，阿联酋不是直接外交参与方' },
+          { id: 'n0', relevance: 'relevant', category: 'foreign_china', event_key: 'us_china_trade_consultations', secondary_tags: [], political_impact: 24, topic_relevance: 22, title_zh: '中美就贸易安排进行新一轮磋商', summary_zh: summary, confidence: 0.92, needs_second_review: false, reason: '主体为中国和美国，阿联酋不是直接外交参与方' },
           { id: 'n1', relevance: 'irrelevant', category: 'irrelevant', secondary_tags: [], political_impact: 2, topic_relevance: 1, title_zh: '迪拜购物节推出促销活动', summary_zh: '', confidence: 0.95, needs_second_review: false, reason: '普通商业促销' }
         ] }) } }]
       }), { status: 200, headers: { 'content-type': 'application/json' } });
@@ -421,6 +421,7 @@ test('AI 新闻批量分类可纠正规则分类、生成中文摘要并排除�
     assert.equal(result.accepted.length, 1);
     assert.equal(result.accepted[0].primaryCategoryId, 'foreign_china');
     assert.equal(result.accepted[0].classificationProvider, 'OpenAI 初判');
+    assert.equal(result.accepted[0].eventKey, 'us_china_trade_consultations');
     assert.equal(result.accepted[0].classificationConfidence, 0.92);
     assert.ok(result.accepted[0].aiSummaryZh.length >= 80 && result.accepted[0].aiSummaryZh.length <= 150);
     assert.equal(result.excluded.length, 1);
@@ -513,4 +514,107 @@ test('二次复核超过20条时不重复分流且每日用量字段同步', asy
     assert.equal(stats.byTask['news-second-review'].calls, 4);
     assert.ok(stats.dailyEstimatedCostUsd > 0);
   } finally { globalThis.fetch = originalFetch; env.restore(); }
+});
+
+test('专业监测过滤交通天气节庆事故善后等低价值线索但保留重大安全与政策新闻', () => {
+  const low = [
+    'UAE revises speed limits on several federal roads from Dec 29 to reduce accidents',
+    '22 delivery bikes impounded, 300 violations recorded in Dubai after RTA inspections',
+    'UAE warns citizens in US states of expected rain and floods',
+    'Under the patronage of the President, IDEX and NAVDEX 2027 exhibitions held in Abu Dhabi',
+    'UAE New Year 2027: Families swap long drives for Etihad Rail journeys to Liwa',
+    "Magnitude 3.2 earthquake hits Abu Dhabi's Al Sila; residents feel tremors",
+    "Sharjah crash: World Star Holding's Dh1 million aid to cover hospital care, repatriation",
+    'Hamdan bin Zayed sponsors seventh Al Dhafra Book Festival',
+    'Abu Dhabi family forum concludes with vibrant activities',
+    'Emirates NBD plans to take control of Dubai Islamic Bank through share swap',
+    'Azizi plans to raise $900mln to fund project in Dubai South: Report'
+  ];
+  for (const title of low) assert.equal(isLowValue(title, ''), true, title);
+  assert.equal(isLowValue('UAE strongly condemns bombing in Damascus that killed 3 people', ''), false);
+  assert.equal(isLowValue('UAE President issues federal decree on national artificial intelligence strategy', ''), false);
+});
+
+test('跨语言同事件按事件指纹聚合，保留多来源链接并重算独立报道覆盖分', () => {
+  const now = Date.parse('2026-12-24T12:00:00Z');
+  const base = {
+    summary: '', description: '', language: 'en', collections: ['uae'], themes: ['diplomacy'],
+    publishedAt: new Date(now - 3600_000).toISOString(),
+    score: 73,
+    scoreBreakdown: { politicalImpact: 28, topicRelevance: 22, sourceAuthority: 15, independentCoverage: 0, timeliness: 8 }
+  };
+  const items = [
+    { ...base, id: 'ceasefire-1', source: 'Emarat Al Youm', mediaId: 'emaratalyoum', sourceTier: 2, url: 'https://example.com/ceasefire-1', title: 'الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا', originalTitle: 'الإمارات ترحب بإعلان هدنة مؤقتة بين روسيا وأوكرانيا', translatedTitle: '阿联酋欢迎俄乌暂时休战', eventKey: 'uae_welcome_russia_ukraine_ceasefire' },
+    { ...base, id: 'ceasefire-2', source: 'Khaleej Times', mediaId: 'khaleej', sourceTier: 2, url: 'https://example.com/ceasefire-2', title: 'UAE welcomes temporary ceasefire between Russia and Ukraine', originalTitle: 'UAE welcomes temporary ceasefire between Russia and Ukraine', translatedTitle: '阿联酋欢迎俄罗斯与乌克兰临时停火', eventKey: 'uae_welcomes_russia_ukraine_ceasefire' },
+    { ...base, id: 'ceasefire-3', source: 'WAM', mediaId: 'wam', sourceTier: 1, url: 'https://example.com/ceasefire-3', title: 'UAE welcomes announcement of temporary ceasefire between Russia, Ukraine', originalTitle: 'UAE welcomes announcement of temporary ceasefire between Russia, Ukraine', translatedTitle: '阿联酋欢迎俄乌临时停火', eventKey: 'uae_welcome_russia_ukraine_ceasefire' },
+    { ...base, id: 'ceasefire-4', source: 'Gulf News', mediaId: 'gulfnews', sourceTier: 2, url: 'https://example.com/ceasefire-4', title: 'UAE welcomes temporary Russia-Ukraine ceasefire', originalTitle: 'UAE welcomes temporary Russia-Ukraine ceasefire', translatedTitle: '阿联酋欢迎俄乌临时停火', eventKey: 'uae_welcomes_russia_ukraine_ceasefire' }
+  ];
+  const merged = dedupeAnalyzedNews(items, now);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].links.length, 4);
+  assert.equal(merged[0].sources.length, 4);
+  assert.equal(merged[0].independentSourceCount, 4);
+  assert.ok(merged[0].scoreBreakdown.independentCoverage > 0);
+  assert.equal(eventKeysMatch('uae_condemn_damascus_bombing', 'uae_condemns_syria_bombing'), true);
+  assert.equal(eventKeysMatch('uae_condemn_damascus_bombing', 'uae_condemn_tehran_bombing'), false);
+});
+
+test('低价值分类进入排除、缺时间进入时间待核验、高价值不确定才进入人工复核', async () => {
+  const env = withAiTestEnv();
+  const originalFetch = globalThis.fetch;
+  let chatCalls = 0;
+  try {
+    process.env.OPENAI_API_KEY = 'sk-test-triage-key';
+    process.env.UAE_MONITOR_AI_TEST_MODE = '1';
+    delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.GITHUB_TOKEN; delete process.env.UAE_MONITOR_DISABLE_AI;
+    const specs = [
+      { id: 'low', title: 'UAE is giving businesses more room to grow', source: 'Gulf News', mediaId: 'gulfnews', sourceTier: 2, officialMedia: false, publishedAt: '2026-12-24T09:00:00Z', impact: 8, relevance: 10 },
+      { id: 'missing-time', title: 'About Abu Dhabi Media Office', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, officialMedia: true, publishedAt: null, impact: 22, relevance: 18 },
+      { id: 'high', title: 'UAE strategic investment in overseas energy project', source: 'WAM', mediaId: 'wam', sourceTier: 1, officialMedia: true, publishedAt: '2026-12-24T09:00:00Z', impact: 28, relevance: 22 }
+    ];
+    globalThis.fetch = async (url, options = {}) => {
+      assert.match(String(url), /api\.openai\.com\/v1\/chat\/completions/);
+      chatCalls += 1;
+      const body = JSON.parse(options.body);
+      const prompt = JSON.stringify(body.messages || []);
+      const isSecond = prompt.includes('first_pass');
+      const userMessage = (body.messages || []).find((message) => message.role === 'user');
+      const payload = JSON.parse(userMessage.content);
+      const items = (payload.items || []).map((entry) => {
+        const spec = specs.find((item) => item.title === entry.title);
+        return {
+          id: entry.id, relevance: 'relevant', category: 'review', event_key: 'test_' + (spec?.id || 'item'), secondary_tags: [],
+          political_impact: isSecond ? (spec?.impact || 0) : 16, topic_relevance: isSecond ? (spec?.relevance || 0) : 14,
+          title_zh: '测试事件', summary_zh: '', confidence: isSecond ? 0.86 : 0.58,
+          needs_second_review: !isSecond, reason: isSecond ? '复核后仍无法确认分类' : '需要复核'
+        };
+      });
+      return new Response(JSON.stringify({ model: 'gpt-4.1-mini', usage: { prompt_tokens: 90, completion_tokens: 50 }, choices: [{ message: { content: JSON.stringify({ items }) } }] }), { status: 200, headers: { 'content-type': 'application/json' } });
+    };
+    const now = Date.parse('2026-12-24T12:00:00Z');
+    const stories = specs.map((spec) => ({ ...spec, originalTitle: spec.title, translatedTitle: spec.title, description: '', language: 'en', collections: ['uae'], themes: ['economy'], publishedAt: spec.publishedAt, url: 'https://example.com/' + spec.id }));
+    await resetAiRunState(getAiConfig());
+    const result = await applyAiNewsAnalysis(stories, now);
+    assert.equal(chatCalls, 2);
+    assert.equal(result.secondReviewed, 3);
+    assert.equal(result.excluded.length, 1);
+    assert.equal(result.excluded[0].id, 'low');
+    assert.equal(result.timeUnverified.length, 1);
+    assert.equal(result.timeUnverified[0].id, 'missing-time');
+    assert.equal(result.manualReview.length, 1);
+    assert.equal(result.manualReview[0].id, 'high');
+  } finally { globalThis.fetch = originalFetch; env.restore(); }
+});
+
+test('中文新闻摘要清理宗教套话并在80-150字内完整收束', () => {
+  const text = '在阿联酋副总统兼总理、迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下的夫人、阿联酋银行基金会董事会主席谢赫·欣德·本特·马克图姆·本·朱马·阿勒马克图姆殿下的指示和后续行动下，愿上帝保佑他。阿联酋食品银行宣布今年已分发3000万份餐食，覆盖全国多个社区，并计划继续扩大援助范围，为有需要的家庭提供基本生活保障，确保援助覆盖更多地区，以支持国家粮食安全与社会保障工作。';
+  const summary = buildChineseNewsSummary(text, 80, 150);
+  assert.equal(summary.includes('愿上帝'), false);
+  assert.ok(summary.includes('食品银行'));
+  assert.ok([...summary].length >= 80 && [...summary].length <= 150);
+  assert.match(summary, /[。！？]$/);
+  const long = '阿联酋总统发布一项涉及多个部门的国家战略政策，' + '推动经济、科技、教育、能源和社会治理领域的综合改革，'.repeat(12);
+  const trimmed = buildChineseNewsSummary(long, 80, 150);
+  assert.ok([...trimmed].length <= 150);
+  assert.match(trimmed, /[。！？]$/);
 });

@@ -221,6 +221,8 @@ function createNewsItem(item, index) {
   if ((item.sourceTier || 4) === 1) meta.append(createElement('span', 'badge badge--official', item.officialLead ? '官方媒体' : '权威来源'));
   meta.append(createElement('span', 'badge', item.primaryCategoryLabel || categoryLabels[item.primaryCategoryId] || '未分类'));
   if (item.translationStatus === 'unavailable' && !/[\u3400-\u9fff]/.test(item.translatedTitle || '')) meta.append(createElement('span', 'badge', '译文待更新'));
+  if (item.summaryStatus === 'title_only') meta.append(createElement('span', 'badge badge--secondary', '仅标题线索'));
+  else if (item.summaryStatus === 'ai_summary_only' || item.summaryStatus === 'rss_summary_only') meta.append(createElement('span', 'badge badge--secondary', '未取全文'));
   for (const tag of item.secondaryTags || []) meta.append(createElement('span', 'badge badge--secondary', tag));
   meta.append(createElement('time', 'news-time', formatShortDate(item.publishedAt)));
 
@@ -232,7 +234,11 @@ function createNewsItem(item, index) {
   const expandBody = createElement('div', 'news-expand-body');
   if (item.originalTitle) expandBody.append(createElement('p', 'news-original', `原题：${item.originalTitle}`));
   if (item.summary) expandBody.append(createElement('p', 'news-summary', item.summary));
-  else expandBody.append(createElement('p', 'news-summary news-summary--failed', item.summaryStatus === 'body_fetch_failed' ? '正文获取失败或不可合法访问，暂未生成摘要；已保留该重要线索。' : '暂未生成摘要。'));
+  else expandBody.append(createElement('p', 'news-summary news-summary--failed', item.summaryStatus === 'body_fetch_failed' ? '正文获取失败或不可合法访问，暂未生成摘要；已保留该重要线索。' : (item.summaryStatus === 'title_only' ? '正文未获取，仅保留标题与来源线索，暂未生成摘要。' : '暂未生成摘要。')));
+  const completenessNote = item.summaryStatus === 'title_only'
+    ? '仅标题与公开来源线索，正文未获取'
+    : (item.summaryStatus === 'ai_summary_only' ? '中文摘要基于标题与可信公开摘要生成，正文未获取' : (item.summaryStatus === 'rss_summary_only' ? '摘要来自可信公开摘要，正文未获取' : ''));
+  if (completenessNote) expandBody.append(createElement('p', 'summary-method', `信息完整性：${completenessNote}`));
   const foot = createElement('div', 'news-foot');
   foot.append(createElement('span', 'source-count', `${item.independentSourceCount || 1} 家独立来源 · ${item.originalLanguageLabel || '语言未知'}`), createSourceLinks(item));
   expandBody.append(foot, createScorePanel(item), createElement('p', 'summary-method', item.summaryMethod || ''));
