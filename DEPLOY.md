@@ -18,7 +18,7 @@
 1. 新建 Secret `OPENAI_API_KEY`（或 `AI_API_KEY`），填入可用的 OpenAI 或兼容接口密钥。默认模型为 `gpt-4.1-mini`。
 2. 可选：在 Variables 中设置 `AI_BASE_URL` 与 `AI_MODEL` 以切换兼容服务。
 3. 工作流仅使用 OpenAI API，已移除 GitHub Models 与 `models: read` 权限；密钥不会输出到日志或前端，推送时探测结果写入 `public/data/ai-probe.json`。
-4. 默认每轮最多 90 次、每日最多 300 次调用、估算预算 12 美元，AI 结果和用量通过 `actions/cache` 跨运行复用；调用失败时自动降级到规则分类，并在"落选评论综述"记录原因。
+4. 默认每轮最多 90 次、每日最多 600 次调用、估算预算 12 美元，AI 结果和用量通过 `actions/cache` 跨运行复用；调用失败时自动降级到规则分类，并在"落选评论综述"记录原因。
 5. 评论正文暂不可获取时，系统保留符合主题的"最新评论索引"，不会用标题或摘要编造全文综述。
 
 ## GitHub Actions 无法访问部分媒体正文时的本地授权采集
