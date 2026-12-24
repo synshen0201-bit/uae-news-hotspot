@@ -96,7 +96,7 @@ function renderCommentaryFailures() {
   const items = state.payload?.commentaryFailures || [];
   els.commentaryFailureCount.textContent = `${items.length} 条`;
   els.commentaryFailureList.replaceChildren();
-  if (!items.length) { els.commentaryFailureList.append(createEmptyBox('本轮没有评论综述失败记录', '所有进入评论流程的候选均通过来源、正文、主题和 AI 质量校验。')); return; }
+  if (!items.length) { els.commentaryFailureList.append(createEmptyBox('本轮没有落选评论综述', '所有进入评论流程的候选均通过来源、正文、主题和 AI 质量校验。')); return; }
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     const row = createElement('div', 'review-item');

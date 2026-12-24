@@ -18,7 +18,7 @@
 1. 新建 Secret `OPENAI_API_KEY`（或 `AI_API_KEY`），填入可用的 OpenAI 或兼容接口密钥。默认模型为 `gpt-4.1-mini`。
 2. 可选：在 Variables 中设置 `AI_BASE_URL` 与 `AI_MODEL` 以切换兼容服务。
 3. 如果不配置额外 Secret，工作流会尝试用具有 `models: read` 权限的 `GITHUB_TOKEN` 调用 GitHub Models。
-4. 若 AI 接口不可用，评论板块保持为空并在"评论综述失败记录"中显示原因，不会生成虚假摘要。
+4. 若 AI 接口不可用，评论板块保持为空并在"落选评论综述"中显示原因，不会生成虚假摘要。
 
 ## 本地运行
 
@@ -51,7 +51,7 @@ node scripts/audit-links.mjs
 
 1. 打开 **Actions** 页面，确认最新一次 `Update news and deploy` 成功。
 2. 打开线上 `data/latest.json`，检查 `build.commit` 与最新提交 SHA 是否一致。
-3. 检查页面标题为 `UAE Monitor · 阿联酋新闻与舆情监测平台`，并确认每日新闻、媒体评论、历史档案三个板块可切换。
+3. 检查页面标题为 `阿联酋新闻`，并确认每日新闻、媒体评论、历史档案三个板块可切换。
 4. 手机浏览器打开线上地址，选择"添加到主屏幕"即可作为 PWA 使用；离线时至少能打开页面外壳。
 
 ## 历史数据与自动提交
