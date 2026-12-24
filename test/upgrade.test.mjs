@@ -528,7 +528,9 @@ test('专业监测过滤交通天气节庆事故善后等低价值线索但保�
     'Hamdan bin Zayed sponsors seventh Al Dhafra Book Festival',
     'Abu Dhabi family forum concludes with vibrant activities',
     'Emirates NBD plans to take control of Dubai Islamic Bank through share swap',
-    'Azizi plans to raise $900mln to fund project in Dubai South: Report'
+    'Azizi plans to raise $900mln to fund project in Dubai South: Report',
+    '阿布扎比紧急与危机管理中心参与全球风险管理对话',
+    'BBC files UN appeal against Iran over military target designation'
   ];
   for (const title of low) assert.equal(isLowValue(title, ''), true, title);
   assert.equal(isLowValue('UAE strongly condemns bombing in Damascus that killed 3 people', ''), false);
@@ -557,6 +559,11 @@ test('跨语言同事件按事件指纹聚合，保留多来源链接并重算�
   assert.ok(merged[0].scoreBreakdown.independentCoverage > 0);
   assert.equal(eventKeysMatch('uae_condemn_damascus_bombing', 'uae_condemns_syria_bombing'), true);
   assert.equal(eventKeysMatch('uae_condemn_damascus_bombing', 'uae_condemn_tehran_bombing'), false);
+  const distinctUrban = dedupeAnalyzedNews([
+    { id: 'u1', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, score: 60, publishedAt: new Date(now).toISOString(), url: 'https://example.com/u1', title: 'UAE President issues decree establishing Abu Dhabi Urban Planning Council', originalTitle: 'UAE President issues decree establishing Abu Dhabi Urban Planning Council', translatedTitle: '阿联酋总统颁布法令成立阿布扎比城市规划委员会', eventKey: 'uae_president_establish_abu_dhabi_urban_planning_council' },
+    { id: 'u2', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, score: 55, publishedAt: new Date(now).toISOString(), url: 'https://example.com/u2', title: 'Urban Planning and Permits Centre advances family-centred urban planning through 15 initiatives', originalTitle: 'Urban Planning and Permits Centre advances family-centred urban planning through 15 initiatives', translatedTitle: '城市规划与许可中心通过15项举措推进以人为本的城市规划', eventKey: 'abu_dhabi_urban_planning_centre_family_initiatives' }
+  ], now);
+  assert.equal(distinctUrban.length, 2);
 });
 
 test('低价值分类进入排除、缺时间进入时间待核验、高价值不确定才进入人工复核', async () => {

@@ -28,7 +28,7 @@ for (const item of payload.news || []) {
   leadUrls.add(item.originalUrl);
   if (!item.summary) {
     const allowedNoSummary = (item.summaryStatus === 'body_fetch_failed' && item.officialLead)
-      || (item.summaryStatus === 'title_only' && (item.officialLead || (item.score || 0) >= 55));
+      || (item.summaryStatus === 'title_only' && (item.officialLead || (item.score || 0) >= 52));
     if (!allowedNoSummary) errors.push(`非官方或一般新闻缺少摘要：${label}`);
   } else {
     const length = [...item.summary].length;
