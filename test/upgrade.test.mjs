@@ -4,7 +4,7 @@ import { normalizeArabic, normalizeArabicSearch, stripArabicDiacritics } from '.
 import { normalizeDate, isUaeRelated, isChinaRelatedText, parseRssItems } from '../server.mjs';
 import {
   analyzeEventFrame, assignMonitorCategory, dedupeMonitorNews, dedupeAnalyzedNews, eventKeysMatch, isAdvancingCommentary,
-  buildChineseNewsSummary, cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
+  buildChineseNewsSummary, cleanArticleTitle, isLowValue, isOfficialRetentionStory, isRetainableTitleOnlyStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
   applyAiNewsAnalysis, getAiConfig, getAiRunStatsSnapshot, normalizeAiNewsCategory, probeAiService, resetAiRunState
 } from '../lib/monitor.mjs';
 import { COMMENTARY_MEDIA_IDS, SOURCE_LIBRARY } from '../lib/sources.mjs';
@@ -170,6 +170,11 @@ test('跨语言同事件聚合保留多来源链接，通讯社重复转载不�
   const mergedIndependent = dedupeMonitorNews([wireA, independent]);
   assert.equal(mergedIndependent.length, 1);
   assert.ok(mergedIndependent[0].independentSourceCount >= 2);
+  const distinctWireStory = { ...wireA, id: '4', title: 'Trump signs China chip export control bill into law', originalTitle: 'Trump signs China chip export control bill into law', translatedTitle: '特朗普签署中国芯片出口管制法案', url: 'https://apnews.com/chips', source: 'Associated Press', mediaId: 'ap', isWire: true };
+  const distinctWirePeer = { ...wireA, id: '5', title: 'Trump signs bill restricting China chip exports into law', originalTitle: 'Trump signs bill restricting China chip exports into law', translatedTitle: '特朗普签署限制中国芯片出口的法案', url: 'https://reuters.com/chips', source: 'Reuters', mediaId: 'reuters', isWire: true };
+  const mergedDistinctWires = dedupeMonitorNews([distinctWireStory, distinctWirePeer]);
+  assert.equal(mergedDistinctWires.length, 1);
+  assert.equal(mergedDistinctWires[0].independentSourceCount, 2);
 });
 
 test('重要官方单源新闻保留且礼节性内容政治影响降权', () => {
@@ -530,7 +535,11 @@ test('专业监测过滤交通天气节庆事故善后等低价值线索但保�
     'Emirates NBD plans to take control of Dubai Islamic Bank through share swap',
     'Azizi plans to raise $900mln to fund project in Dubai South: Report',
     '阿布扎比紧急与危机管理中心参与全球风险管理对话',
-    'BBC files UN appeal against Iran over military target designation'
+    'BBC files UN appeal against Iran over military target designation',
+    '阿布扎比警方推出人工智能交通创新大厅',
+    '阿布扎比紧急与危机管理中心参与全球风险管理对话',
+    'Abu Dhabi shares risk management experience in Rome',
+    '阿联酋居民2026年失业后创业情况分析'
   ];
   for (const title of low) assert.equal(isLowValue(title, ''), true, title);
   assert.equal(isLowValue('UAE strongly condemns bombing in Damascus that killed 3 people', ''), false);
@@ -564,6 +573,11 @@ test('跨语言同事件按事件指纹聚合，保留多来源链接并重算�
     { id: 'u2', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, score: 55, publishedAt: new Date(now).toISOString(), url: 'https://example.com/u2', title: 'Urban Planning and Permits Centre advances family-centred urban planning through 15 initiatives', originalTitle: 'Urban Planning and Permits Centre advances family-centred urban planning through 15 initiatives', translatedTitle: '城市规划与许可中心通过15项举措推进以人为本的城市规划', eventKey: 'abu_dhabi_urban_planning_centre_family_initiatives' }
   ], now);
   assert.equal(distinctUrban.length, 2);
+  const actualUrban = dedupeMonitorNews([
+    { id: 'au1', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, publishedAt: new Date(now).toISOString(), url: 'https://example.com/au1', title: 'بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني', originalTitle: 'بصفته حاكماً لإمارة أبوظبي.. رئيس الدولة يُصدر مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني', translatedTitle: '阿联酋总统发布法令成立阿布扎比城市规划委员会' },
+    { id: 'au2', source: 'Abu Dhabi Media Office', mediaId: 'abu-dhabi-media-office', sourceTier: 1, publishedAt: new Date(now).toISOString(), url: 'https://example.com/au2', title: 'مركز التخطيط العمراني والتراخيص يضع احتياجات الأسرة في صميم القرارات التخطيطية من خلال محفظة تضم 15 مبادرة ومشروعاً', originalTitle: 'مركز التخطيط العمراني والتراخيص يضع احتياجات الأسرة في صميم القرارات التخطيطية من خلال محفظة تضم 15 مبادرة ومشروعاً', translatedTitle: '城市规划与许可中心通过15项举措推进以人为本的城市规划' }
+  ]);
+  assert.equal(actualUrban.length, 2);
 });
 
 test('低价值分类进入排除、缺时间进入时间待核验、高价值不确定才进入人工复核', async () => {
@@ -624,4 +638,9 @@ test('中文新闻摘要清理宗教套话并在80-150字内完整收束', () =>
   const trimmed = buildChineseNewsSummary(long, 80, 150);
   assert.ok([...trimmed].length <= 150);
   assert.match(trimmed, /[。！？]$/);
+});
+
+test('战略性能源投资在正文受限时保留标题线索，普通房地产资讯不保留', () => {
+  assert.equal(isRetainableTitleOnlyStory({ title: 'Abu Dhabi IRH to invest $1.25bn in Essar energy arm', translatedTitle: '阿布扎比IRH拟投资12.5亿美元于Essar能源部门', sourceTier: 2, score: 50 }), true);
+  assert.equal(isRetainableTitleOnlyStory({ title: 'Al Ghurair bets on Dubai South low-density living', translatedTitle: 'Al Ghair押注迪拜南部低密度生活模式', sourceTier: 2, score: 50 }), false);
 });

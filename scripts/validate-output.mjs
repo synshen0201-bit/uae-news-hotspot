@@ -27,8 +27,9 @@ for (const item of payload.news || []) {
   if (leadUrls.has(item.originalUrl)) errors.push(`主链接重复：${item.originalUrl}`);
   leadUrls.add(item.originalUrl);
   if (!item.summary) {
+    const titleOnlySubstantive = (item.score || 0) >= 52 || ((item.score || 0) >= 48 && /(?:invest|investment|energy|oil|gas|lng|port|trade|tariff|sanction|agreement|memorandum|law|decree|legislation|budget|policy|strategy|security|attack|ceasefire|parliament|election|council|sovereign|投资|能源|石油|天然气|港口|贸易|关税|制裁|协议|法律|法令|预算|政策|战略|安全|袭击|停火|议会|选举|委员会)/i.test(`${item.translatedTitle || ''} ${item.originalTitle || ''}`));
     const allowedNoSummary = (item.summaryStatus === 'body_fetch_failed' && item.officialLead)
-      || (item.summaryStatus === 'title_only' && (item.officialLead || (item.score || 0) >= 52));
+      || (item.summaryStatus === 'title_only' && (item.officialLead || titleOnlySubstantive));
     if (!allowedNoSummary) errors.push(`非官方或一般新闻缺少摘要：${label}`);
   } else {
     const length = [...item.summary].length;
