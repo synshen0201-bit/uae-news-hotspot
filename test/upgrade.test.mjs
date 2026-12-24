@@ -5,7 +5,7 @@ import { normalizeDate, isUaeRelated, isChinaRelatedText, parseRssItems } from '
 import {
   analyzeEventFrame, assignMonitorCategory, dedupeMonitorNews, isAdvancingCommentary,
   cleanArticleTitle, isLowValue, isOfficialRetentionStory, scoreStory, selectOpinionSentences, stripArticleBoilerplate, validateAiSummary,
-  applyAiNewsAnalysis, getAiConfig, normalizeAiNewsCategory, probeAiService, resetAiRunState
+  applyAiNewsAnalysis, getAiConfig, getAiRunStatsSnapshot, normalizeAiNewsCategory, probeAiService, resetAiRunState
 } from '../lib/monitor.mjs';
 import { COMMENTARY_MEDIA_IDS, SOURCE_LIBRARY } from '../lib/sources.mjs';
 import { ARABIC_KEYWORD_GROUPS, MONITOR_FEEDS } from '../lib/feeds.mjs';
@@ -425,6 +425,11 @@ test('AI 新闻批量分类可纠正规则分类、生成中文摘要并排除�
     assert.ok(result.accepted[0].aiSummaryZh.length >= 80 && result.accepted[0].aiSummaryZh.length <= 150);
     assert.equal(result.excluded.length, 1);
     assert.equal(result.excluded[0].aiRelevance, 'irrelevant');
+    const stats = getAiRunStatsSnapshot();
+    assert.equal(stats.calls, 1);
+    assert.equal(stats.successfulCalls, 1);
+    assert.equal(stats.dailyCalls, 1);
+    assert.ok(stats.dailyEstimatedCostUsd > 0);
     assert.equal(normalizeAiNewsCategory('foreign_china'), 'foreign_china');
     assert.equal(normalizeAiNewsCategory('irrelevant'), 'irrelevant');
   } finally { globalThis.fetch = originalFetch; env.restore(); }
@@ -459,5 +464,53 @@ test('AI 分类不确定时自动触发二次复核并采用最终判断', async
     assert.equal(result.accepted[0].primaryCategoryId, 'diplomacy');
     assert.equal(result.accepted[0].classificationProvider, 'OpenAI 二次复核');
     assert.equal(result.manualReview.length, 0);
+  } finally { globalThis.fetch = originalFetch; env.restore(); }
+});
+
+test('二次复核超过20条时不重复分流且每日用量字段同步', async () => {
+  const env = withAiTestEnv();
+  const originalFetch = globalThis.fetch;
+  let chatCalls = 0;
+  try {
+    process.env.OPENAI_API_KEY = 'sk-test-batch24-key';
+    process.env.UAE_MONITOR_AI_TEST_MODE = '1';
+    delete process.env.AI_BASE_URL; delete process.env.AI_MODEL; delete process.env.GITHUB_TOKEN; delete process.env.UAE_MONITOR_DISABLE_AI;
+    globalThis.fetch = async (url, options = {}) => {
+      assert.match(String(url), /api\.openai\.com\/v1\/chat\/completions/);
+      chatCalls += 1;
+      const body = JSON.parse(options.body);
+      const prompt = JSON.stringify(body.messages || []);
+      const isSecond = prompt.includes('first_pass');
+      const userMessage = (body.messages || []).find((message) => message.role === 'user');
+      const payload = JSON.parse(userMessage.content);
+      const items = (payload.items || []).map((entry) => isSecond
+        ? { id: entry.id, relevance: 'relevant', category: 'diplomacy', secondary_tags: [], political_impact: 24, topic_relevance: 22, title_zh: '阿联酋外交部就地区局势发表声明', summary_zh: '', confidence: 0.92, needs_second_review: false, reason: '阿联酋外交部是直接外交主体' }
+        : { id: entry.id, relevance: 'relevant', category: 'review', secondary_tags: [], political_impact: 18, topic_relevance: 15, title_zh: '阿联酋外交部就地区局势发表声明', summary_zh: '', confidence: 0.58, needs_second_review: true, reason: '需要复核外交主体' });
+      return new Response(JSON.stringify({ model: 'gpt-4.1-mini', usage: { prompt_tokens: 90, completion_tokens: 45 }, choices: [{ message: { content: JSON.stringify({ items }) } }] }), { status: 200, headers: { 'content-type': 'application/json' } });
+    };
+    const now = Date.parse('2026-12-24T12:00:00Z');
+    const stories = Array.from({ length: 24 }, (_, index) => ({
+      id: 'review-batch-' + index,
+      title: 'UAE Foreign Ministry issues statement on regional tensions ' + index,
+      originalTitle: 'UAE Foreign Ministry issues statement on regional tensions ' + index,
+      translatedTitle: '阿联酋外交部就地区紧张局势发表声明',
+      description: 'The UAE Ministry of Foreign Affairs issued an official statement on regional tensions and diplomatic efforts to reduce escalation.',
+      source: 'WAM', mediaId: 'wam', sourceTier: 1, officialMedia: true, language: 'en', collections: ['uae'], themes: ['diplomacy'],
+      publishedAt: new Date(now).toISOString(), url: 'https://example.com/review-batch-' + index
+    }));
+    await resetAiRunState(getAiConfig());
+    const result = await applyAiNewsAnalysis(stories, now);
+    assert.equal(chatCalls, 6);
+    assert.equal(result.secondReviewed, 24);
+    assert.equal(result.accepted.length, 24);
+    assert.equal(result.manualReview.length, 0);
+    assert.equal(result.excluded.length, 0);
+    assert.equal(new Set(result.accepted.map((item) => item.id)).size, 24);
+    const stats = getAiRunStatsSnapshot();
+    assert.equal(stats.calls, 6);
+    assert.equal(stats.dailyCalls, 6);
+    assert.equal(stats.byTask['news-classify'].calls, 2);
+    assert.equal(stats.byTask['news-second-review'].calls, 4);
+    assert.ok(stats.dailyEstimatedCostUsd > 0);
   } finally { globalThis.fetch = originalFetch; env.restore(); }
 });
