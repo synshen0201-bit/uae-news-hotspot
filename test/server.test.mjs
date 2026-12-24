@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isUaeRelated, parseNewsNowItems, parseRssItems } from '../server.mjs';
-import { isLowValue, titleSimilarity } from '../lib/monitor.mjs';
+import { assignMonitorCategory, isLowValue, titleSimilarity } from '../lib/monitor.mjs';
 
 const bbcFeed = {
   id: 'bbc-middle-east',
@@ -116,3 +116,9 @@ test('跨语言事件相似度可以识别同一事件', () => {
   assert.ok(similarity > 0.3);
 });
 
+
+test('新闻只归入三个互斥栏目', () => {
+  assert.equal(assignMonitorCategory({ translatedTitle: '中美贸易谈判取得进展', themes: ['china'], collections: ['china'] }), 'china');
+  assert.equal(assignMonitorCategory({ translatedTitle: '阿联酋谴责伊朗对卡塔尔油轮的袭击', themes: ['security'], collections: ['hotspot'] }), 'diplomacy');
+  assert.equal(assignMonitorCategory({ translatedTitle: '阿联酋总统颁布新的大学法', themes: ['politics'], collections: ['uae'] }), 'domestic');
+});

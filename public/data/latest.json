@@ -1,7 +1,7 @@
 {
   "platform": "UAE Monitor · 阿联酋新闻与舆情监测平台",
-  "updatedAt": "2026-12-24T18:07:50.275Z",
-  "generatedAt": "2026-12-24T18:07:53.947Z",
+  "updatedAt": "2026-12-24T18:16:22.267Z",
+  "generatedAt": "2026-12-24T18:16:26.238Z",
   "timezone": "Asia/Dubai",
   "deploymentMode": "static",
   "scoring": {
@@ -36,40 +36,16 @@
   },
   "newsThemes": [
     {
-      "id": "all",
-      "label": "全部主题"
-    },
-    {
-      "id": "politics",
-      "label": "内政治理"
+      "id": "domestic",
+      "label": "阿联酋内政"
     },
     {
       "id": "diplomacy",
-      "label": "外交关系"
-    },
-    {
-      "id": "economy",
-      "label": "经济能源"
-    },
-    {
-      "id": "technology",
-      "label": "科技数字"
-    },
-    {
-      "id": "security",
-      "label": "安全冲突"
-    },
-    {
-      "id": "society",
-      "label": "社会民生"
+      "label": "阿联酋外交"
     },
     {
       "id": "china",
       "label": "涉华动态"
-    },
-    {
-      "id": "international",
-      "label": "国际热点"
     }
   ],
   "commentaryFilters": [
@@ -110,6 +86,8 @@
         "independentCoverage": 0,
         "timeliness": 10
       },
+      "primaryCategoryId": "diplomacy",
+      "primaryCategoryLabel": "阿联酋外交",
       "themes": [
         "economy",
         "security",
@@ -156,6 +134,8 @@
         "independentCoverage": 0,
         "timeliness": 6
       },
+      "primaryCategoryId": "china",
+      "primaryCategoryLabel": "涉华动态",
       "themes": [
         "diplomacy",
         "economy",
@@ -202,6 +182,8 @@
         "independentCoverage": 0,
         "timeliness": 10
       },
+      "primaryCategoryId": "diplomacy",
+      "primaryCategoryLabel": "阿联酋外交",
       "themes": [
         "security",
         "international"
@@ -247,6 +229,8 @@
         "independentCoverage": 0,
         "timeliness": 2
       },
+      "primaryCategoryId": "china",
+      "primaryCategoryLabel": "涉华动态",
       "themes": [
         "economy",
         "technology",
@@ -293,6 +277,8 @@
         "independentCoverage": 0,
         "timeliness": 10
       },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
       "themes": [
         "politics",
         "society"
@@ -325,19 +311,67 @@
       "articleBodyAvailable": true
     },
     {
+      "id": "bing-wam-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+      "translatedTitle": "穆罕默德·本·拉希德颁布《迪拜伊玛目·马利克大学法》",
+      "originalTitle": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
+      "summary": "阿联酋副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜酋长身份颁布了2026年第(26)号法律，将“伊玛目·马利克伊斯兰教法与伊斯兰研究学院”更名为“伊玛目·马利克伊斯兰教法与伊斯兰研究大学”。",
+      "summaryMethod": "原文抽取 + 机器翻译，未加入模型观点",
+      "score": 55,
+      "scoreBreakdown": {
+        "politicalImpact": 19,
+        "topicRelevance": 15,
+        "sourceAuthority": 15,
+        "independentCoverage": 0,
+        "timeliness": 6
+      },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
+      "themes": [
+        "politics"
+      ],
+      "collections": [
+        "uae"
+      ],
+      "publishedAt": "2026-12-24T05:31:00.000Z",
+      "source": "WAM",
+      "sources": [
+        "WAM"
+      ],
+      "independentSourceCount": 1,
+      "sourceTier": 1,
+      "officialLead": true,
+      "originalLanguage": "en",
+      "originalLanguageLabel": "英语",
+      "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+      "originalUrl": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+      "links": [
+        {
+          "source": "WAM",
+          "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
+          "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
+          "publishedAt": "2026-12-24T05:31:00.000Z",
+          "language": "en",
+          "isWire": false
+        }
+      ],
+      "articleBodyAvailable": false
+    },
+    {
       "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-condemns-iranian-attack-qatar-lng-tanker-al-shamal-arabian-gulf",
       "translatedTitle": "阿联酋谴责伊朗对卡塔尔液化天然气油轮的敌对袭击",
       "originalTitle": "UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
       "summary": "[编者注：关注 Khaleej Times 实时博客，了解 2 月 28 日开始的美伊战争的最新地区事态发展] 阿联酋以最强烈的措辞谴责伊朗对卡塔尔天然气运输有限公司 (Nakilat) 拥有的 Al Shamal 液化天然气 (LNG) 油轮在阿拉伯湾航行时的敌对袭击。",
       "summaryMethod": "原文抽取 + 机器翻译，未加入模型观点",
-      "score": 55,
+      "score": 53,
       "scoreBreakdown": {
         "politicalImpact": 18,
         "topicRelevance": 15,
         "sourceAuthority": 12,
         "independentCoverage": 0,
-        "timeliness": 10
+        "timeliness": 8
       },
+      "primaryCategoryId": "diplomacy",
+      "primaryCategoryLabel": "阿联酋外交",
       "themes": [
         "economy",
         "security"
@@ -370,50 +404,6 @@
       "articleBodyAvailable": true
     },
     {
-      "id": "bing-wam-official:https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-      "translatedTitle": "穆罕默德·本·拉希德颁布《迪拜伊玛目·马利克大学法》",
-      "originalTitle": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
-      "summary": "阿联酋副总统兼总理谢赫·穆罕默德·本·拉希德·阿勒马克图姆殿下以迪拜酋长身份颁布了2026年第(26)号法律，将“伊玛目·马利克伊斯兰教法与伊斯兰研究学院”更名为“伊玛目·马利克伊斯兰教法与伊斯兰研究大学”。",
-      "summaryMethod": "原文抽取 + 机器翻译，未加入模型观点",
-      "score": 55,
-      "scoreBreakdown": {
-        "politicalImpact": 19,
-        "topicRelevance": 15,
-        "sourceAuthority": 15,
-        "independentCoverage": 0,
-        "timeliness": 6
-      },
-      "themes": [
-        "politics"
-      ],
-      "collections": [
-        "uae"
-      ],
-      "publishedAt": "2026-12-24T05:31:00.000Z",
-      "source": "WAM",
-      "sources": [
-        "WAM"
-      ],
-      "independentSourceCount": 1,
-      "sourceTier": 1,
-      "officialLead": true,
-      "originalLanguage": "en",
-      "originalLanguageLabel": "英语",
-      "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-      "originalUrl": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-      "links": [
-        {
-          "source": "WAM",
-          "url": "https://www.wam.ae/en/article/c3wvvql-mohammed-bin-rashid-issues-law-imam-malik",
-          "title": "Mohammed bin Rashid issues Law on Imam Malik University in Dubai",
-          "publishedAt": "2026-12-24T05:31:00.000Z",
-          "language": "en",
-          "isWire": false
-        }
-      ],
-      "articleBodyAvailable": false
-    },
-    {
       "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-oral-history-project-resident-interviews-iran-war-community-year-of-resilience",
       "translatedTitle": "阿联酋的韧性之年：对80位居民的采访记录揭示了伊朗战争期间的情况",
       "originalTitle": "UAE Year of Resilience: What 80 resident interviews recorded during Iran war reveal",
@@ -427,6 +417,8 @@
         "independentCoverage": 0,
         "timeliness": 10
       },
+      "primaryCategoryId": "diplomacy",
+      "primaryCategoryLabel": "阿联酋外交",
       "themes": [
         "security"
       ],
@@ -471,6 +463,8 @@
         "independentCoverage": 0,
         "timeliness": 8
       },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
       "themes": [
         "politics"
       ],
@@ -515,6 +509,8 @@
         "independentCoverage": 0,
         "timeliness": 2
       },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
       "themes": [
         "economy",
         "security"
@@ -560,6 +556,8 @@
         "independentCoverage": 0,
         "timeliness": 10
       },
+      "primaryCategoryId": "diplomacy",
+      "primaryCategoryLabel": "阿联酋外交",
       "themes": [
         "politics"
       ],
@@ -604,6 +602,8 @@
         "independentCoverage": 0,
         "timeliness": 6
       },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
       "themes": [
         "economy"
       ],
@@ -648,6 +648,8 @@
         "independentCoverage": 0,
         "timeliness": 8
       },
+      "primaryCategoryId": "domestic",
+      "primaryCategoryLabel": "阿联酋内政",
       "themes": [
         "society"
       ],
@@ -777,7 +779,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:50.290Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.282Z"
     },
     {
       "id": "al-jazeera",
@@ -787,7 +789,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:50.289Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.281Z"
     },
     {
       "id": "bbc-middle-east",
@@ -797,7 +799,7 @@
       "stale": false,
       "error": null,
       "itemCount": 0,
-      "lastSuccessAt": "2026-12-24T18:07:50.276Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.267Z"
     },
     {
       "id": "the-guardian",
@@ -807,7 +809,7 @@
       "stale": false,
       "error": null,
       "itemCount": 0,
-      "lastSuccessAt": "2026-12-24T18:07:50.291Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.283Z"
     },
     {
       "id": "arab-news",
@@ -817,7 +819,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:50.834Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.852Z"
     },
     {
       "id": "khaleej-times",
@@ -827,7 +829,7 @@
       "stale": false,
       "error": null,
       "itemCount": 6,
-      "lastSuccessAt": "2026-12-24T18:07:50.835Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.853Z"
     },
     {
       "id": "bing-wam-official",
@@ -837,7 +839,7 @@
       "stale": false,
       "error": null,
       "itemCount": 4,
-      "lastSuccessAt": "2026-12-24T18:07:51.593Z"
+      "lastSuccessAt": "2026-12-24T18:16:23.776Z"
     },
     {
       "id": "newsnow-uae",
@@ -847,7 +849,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:50.835Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.854Z"
     },
     {
       "id": "bing-reuters-uae",
@@ -857,7 +859,7 @@
       "stale": false,
       "error": null,
       "itemCount": 5,
-      "lastSuccessAt": "2026-12-24T18:07:51.594Z"
+      "lastSuccessAt": "2026-12-24T18:16:23.777Z"
     },
     {
       "id": "bing-commentary-en",
@@ -867,7 +869,7 @@
       "stale": false,
       "error": null,
       "itemCount": 3,
-      "lastSuccessAt": "2026-12-24T18:07:52.427Z"
+      "lastSuccessAt": "2026-12-24T18:16:24.592Z"
     },
     {
       "id": "bing-uae-hotspot",
@@ -877,7 +879,7 @@
       "stale": false,
       "error": null,
       "itemCount": 0,
-      "lastSuccessAt": "2026-12-24T18:07:51.594Z"
+      "lastSuccessAt": "2026-12-24T18:16:23.778Z"
     },
     {
       "id": "bing-china-foreign",
@@ -887,7 +889,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:52.426Z"
+      "lastSuccessAt": "2026-12-24T18:16:24.592Z"
     },
     {
       "id": "bing-commentary-ar",
@@ -897,7 +899,7 @@
       "stale": false,
       "error": null,
       "itemCount": 7,
-      "lastSuccessAt": "2026-12-24T18:07:52.427Z"
+      "lastSuccessAt": "2026-12-24T18:16:24.592Z"
     },
     {
       "id": "bing-commentary-china",
@@ -907,7 +909,7 @@
       "stale": false,
       "error": null,
       "itemCount": 2,
-      "lastSuccessAt": "2026-12-24T18:07:52.427Z"
+      "lastSuccessAt": "2026-12-24T18:16:24.593Z"
     },
     {
       "id": "guardian-china",
@@ -917,7 +919,7 @@
       "stale": false,
       "error": null,
       "itemCount": 2,
-      "lastSuccessAt": "2026-12-24T18:07:50.833Z"
+      "lastSuccessAt": "2026-12-24T18:16:22.852Z"
     },
     {
       "id": "bing-reuters-china",
@@ -927,7 +929,7 @@
       "stale": false,
       "error": null,
       "itemCount": 1,
-      "lastSuccessAt": "2026-12-24T18:07:51.595Z"
+      "lastSuccessAt": "2026-12-24T18:16:23.778Z"
     }
   ],
   "counts": {

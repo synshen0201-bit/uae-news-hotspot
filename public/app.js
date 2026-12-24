@@ -32,7 +32,7 @@ const state = {
   payload: null,
   history: null,
   activeView: 'news',
-  newsTheme: 'all',
+  newsTheme: 'domestic',
   newsSort: 'importance',
   commentaryFilter: 'all',
   historyDate: '',
@@ -164,7 +164,7 @@ async function refreshAll({ force = true, silent = false } = {}) {
 
 function getFilteredNews() {
   const items = [...(state.payload?.news || [])];
-  const filtered = state.newsTheme === 'all' ? items : items.filter((item) => (item.themes || []).includes(state.newsTheme));
+  const filtered = items.filter((item) => item.primaryCategoryId === state.newsTheme);
   return filtered.sort((a, b) => state.newsSort === 'time'
     ? Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0)
     : (b.score || 0) - (a.score || 0) || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0));
@@ -227,10 +227,7 @@ function createNewsItem(item, index) {
   const meta = createElement('div', 'news-meta');
   if (item.officialLead) meta.append(createElement('span', 'badge badge--official', '官方媒体'));
   else if ((item.sourceTier || 4) <= 2) meta.append(createElement('span', 'badge', '权威来源'));
-  if (item.themes?.includes('china')) meta.append(createElement('span', 'badge badge--china', '涉华'));
-  for (const theme of (item.themes || []).filter((value) => value !== 'china').slice(0, 3)) {
-    meta.append(createElement('span', 'badge', themeLabels[theme] || theme));
-  }
+  meta.append(createElement('span', 'badge', item.primaryCategoryLabel || themeLabels[item.primaryCategoryId] || '阿联酋内政'));
   meta.append(createElement('time', 'news-time', formatShortDate(item.publishedAt)));
 
   const title = createElement('a', 'news-title', item.translatedTitle);
@@ -354,6 +351,7 @@ function createArchiveNewsItem(item, index) {
   meta.append(
     createElement('span', '', `#${index + 1}`),
     createElement('span', '', `评分 ${item.score || 0}`),
+    createElement('span', '', item.primaryCategoryLabel || ''),
     createElement('span', '', item.source || ''),
     createElement('span', '', formatShortDate(item.publishedAt))
   );
@@ -423,3 +421,4 @@ document.addEventListener('visibilitychange', () => {
 setInterval(() => { if (document.visibilityState === 'visible') refreshAll({ force: true, silent: true }); }, 10 * 60 * 1000);
 
 refreshAll({ force: true });
+
