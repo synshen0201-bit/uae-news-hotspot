@@ -99,7 +99,8 @@ function renderReviewPool() {
 function renderCoverageGaps() {
   const gaps = [
     ...(state.payload?.bodyFetchFailures || []).map((item) => ({ ...item, gapLabel: '正文/摘要失败' })),
-    ...(state.payload?.timeUnverified || []).map((item) => ({ ...item, gapLabel: '时间待核验' }))
+    ...(state.payload?.timeUnverified || []).map((item) => ({ ...item, gapLabel: '时间待核验' })),
+    ...(state.payload?.translationFailures || []).map((item) => ({ ...item, gapLabel: '译文待处理' }))
   ];
   els.coverageGapCount.textContent = `${gaps.length} 条`;
   els.coverageGapList.replaceChildren();

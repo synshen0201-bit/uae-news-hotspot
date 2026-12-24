@@ -100,11 +100,11 @@ NewsNow 只用于发现，最终正式条目会过滤 `newsnow.co.uk` 跳转链�
 
 - 正式使用 OpenAI API，已移除 GitHub Models 与 `models: read` 权限；API Key 只从 GitHub Actions Secrets 的 `OPENAI_API_KEY`（或 `AI_API_KEY`）读取，不进入前端、公开代码和日志。
 - 默认模型 `gpt-4.1-mini`，可通过 `AI_MODEL`、`AI_BASE_URL` 切换到兼容接口。
-- 新闻批量初判：一次分析 8 条，校正中文标题与摘要，给出 relevance、四分类、次分类标签、political_impact(0-35)、topic_relevance(0-25)、confidence 和理由。
+- 新闻批量初判：一次分析 12 条，校正中文标题与摘要，给出 relevance、四分类、次分类标签、political_impact(0-35)、topic_relevance(0-25)、confidence 和理由。
 - 二次复核：对规则/AI 冲突、低置信度、AI 返回 review 或低置信无关判断的高价值新闻，最多分批复核 20 条；仍无法确认才进入人工复核。
 - 重要性最终分仍为 100 分：AI 估计政治外交影响与主题相关度，代码计算来源权威性、独立媒体交叉报道和时效性。
 - 评论全文综述：仅基于完整正文生成 320-380 汉字综述、核心观点、至少 2 条论据、主题标签；校验字数、归因、编码、数字与原文一致性、观点归属和主题覆盖。
-- 缓存与费用控制：AI 结果按任务/模型/输入哈希缓存到 `.cache/ai-cache.json`；Actions 使用 `actions/cache` 跨运行复用。每轮默认最多 35 次调用，每日最多 160 次、估算预算 5 美元；输入字符、任务调用和每日费用超出上限时停止调用并保留索引/规则降级。
+- 缓存与费用控制：AI 结果按任务/模型/输入哈希缓存到 `.cache/ai-cache.json`；Actions 使用 `actions/cache` 跨运行复用。每轮默认最多 70 次调用，每日最多 240 次、估算预算 10 美元；输入字符、任务调用和每日费用超出上限时停止调用并保留索引/规则降级。
 - 费用按配置单价估算（默认 gpt-4.1-mini 输入 0.4 美元/百万 tokens、输出 1.6 美元/百万 tokens），最终以 OpenAI 账单为准；真实 token 用量、缓存命中、估算费用写入 latest.json 的 aiUsage 与 aiReport。
 - 推送代码时工作流运行一次轻量 AI 探测，写入 ai-probe.json，验证模型访问与最小 Chat Completions 实际调用；精确剩余额度以 OpenAI 账单页为准。
 

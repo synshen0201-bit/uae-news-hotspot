@@ -97,12 +97,20 @@ const report = {
   reviewPool: (payload.reviewPool || []).length,
   bodyFetchFailures: (payload.bodyFetchFailures || []).length,
   timeUnverified: (payload.timeUnverified || []).length,
+  translationFailures: (payload.translationFailures || []).length,
   excluded: (payload.excludedItems || []).length,
   categoryCounts,
   mediaLibrary: (payload.sources || []).length,
   activeDiscoveryJobs: activeJobs,
   totalDiscoveryJobs: (payload.feedJobs || []).length,
   ai: payload.aiReport || null,
+  aiUsage: payload.aiUsage ? {
+    configured: payload.aiUsage.configured, provider: payload.aiUsage.provider, model: payload.aiUsage.model,
+    calls: payload.aiUsage.calls, successfulCalls: payload.aiUsage.successfulCalls, failedCalls: payload.aiUsage.failedCalls,
+    cacheHits: payload.aiUsage.cacheHits, inputTokens: payload.aiUsage.inputTokens, outputTokens: payload.aiUsage.outputTokens,
+    estimatedCostUsd: payload.aiUsage.estimatedCostUsd, dailyCalls: payload.aiUsage.dailyCalls,
+    dailyEstimatedCostUsd: payload.aiUsage.dailyEstimatedCostUsd, dailyBudgetUsd: payload.aiUsage.dailyBudgetUsd
+  } : null,
   warnings,
   errors
 };
