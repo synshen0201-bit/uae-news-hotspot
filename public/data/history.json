@@ -1,54 +1,88 @@
 {
-  "updatedAt": "2026-12-29T20:31:57.840Z",
+  "updatedAt": "2026-12-30T01:37:26.345Z",
   "totalDays": 9,
   "days": [
     {
       "date": "2026-12-30",
-      "updatedAt": "2026-12-29T20:31:57.840Z",
+      "updatedAt": "2026-12-30T01:37:26.345Z",
       "legacy": false,
       "news": [
         {
-          "id": "bing-official:https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
-          "translatedTitle": "阿联酋五支援助车队进入加沙开展“骑士精神3号”行动",
-          "originalTitle": "Five UAE aid convoys enter Gaza under Operation Chivalrous Knight 3",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 71,
+          "id": "al-jazeera:https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "translatedTitle": "伊朗警告韩国勿扩大霍尔木兹海峡附近海军行动",
+          "originalTitle": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "summary": "伊朗警告韩国，在美国几个月的施压下首尔议会批准了此举后，伊朗将对韩国将海军行动扩大到靠近霍尔木兹海峡的后果承担责任。外交部发言人埃斯梅尔·巴格哈伊 (Esmaeil Baghaei) 周二表示，韩国的决定违反了国际法，助长了美国的好战行为。",
+          "summaryStatus": "ok",
+          "score": 74,
           "importanceTier": "important",
-          "secondaryTags": [
-            "humanitarian_aid",
-            "gaza"
-          ],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
           "themes": [
-            "politics"
+            "politics",
+            "security",
+            "international"
           ],
-          "publishedAt": "2026-12-29T09:41:40.000Z",
-          "source": "WAM",
+          "publishedAt": "2026-12-29T23:42:03.000Z",
+          "source": "Al Jazeera",
           "originalLanguage": "en",
           "sources": [
-            "WAM"
+            "Al Jazeera",
+            "Middle East Eye"
           ],
-          "url": "https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
           "links": [
             {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
-              "title": "Five UAE aid convoys enter Gaza under Operation Chivalrous Knight 3",
-              "publishedAt": "2026-12-29T09:41:40.000Z",
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+              "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+              "publishedAt": "2026-12-29T23:42:03.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
+              "title": "Iran warns South Korea over decision to expand naval mission near Hormuz",
+              "publishedAt": "2026-12-29T14:58:00.000Z",
               "language": "en",
               "isWire": false
             }
           ]
         },
         {
-          "id": "bing-regional:https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
-          "translatedTitle": "伊朗称违规油轮霍尔木兹海峡触雷起火",
-          "originalTitle": "Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333439085?-15565:1965",
+          "translatedTitle": "阿联酋与伊朗讨论最新地区事态发展",
+          "originalTitle": "UAE, Iran discuss latest regional developments",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 66,
+          "score": 72,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "UAE-Iran relations",
+            "Middle East regional security"
+          ],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T19:21:23.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333439085?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "arab-news:https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
+          "translatedTitle": "霍尔木兹海峡油轮遭不明弹丸击中",
+          "originalTitle": "Tanker hit by projectile during Strait of Hormuz transit, UKMTO says",
+          "summary": "伦敦：英国海事贸易运营机构表示，已收到霍尔木兹海峡发生的一起事件报告，一艘油轮在进行入境过境时被不明弹丸击中。UKMTO 援引经核实的消息来源称，据报道，船员安全，没有报告环境影响。",
+          "summaryStatus": "ok",
+          "score": 69,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "international_hotspot",
@@ -58,79 +92,69 @@
             "security",
             "international"
           ],
-          "publishedAt": "2026-12-29T10:22:00.000Z",
-          "source": "Middle East Eye",
-          "originalLanguage": "en",
-          "sources": [
-            "Middle East Eye"
-          ],
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
-          "links": [
-            {
-              "source": "Middle East Eye",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
-              "title": "Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
-              "publishedAt": "2026-12-29T10:22:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "arab-news:https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
-          "translatedTitle": "中国外交部长称中美关系迎来“历史性”一年",
-          "originalTitle": "Chinese foreign minister hails ‘historic’ year in US ties",
-          "summary": "北京：中国外交部长周二称赞中美关系迎来“历史性”的一年，但同时他也抨击了华盛顿对古巴的“蛮横”打击，而北京正在考虑如何应对即将到来的芯片出口限制。自2025年1月美国总统唐纳德·特朗普开始其第二个任期以来，他发起了贸易战，此后一年多来，世界两大经济体一直在为这场贸易战维持着摇摇欲坠的停战状态。",
-          "summaryStatus": "ok",
-          "score": 65,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "diplomacy",
-            "economy",
-            "technology",
-            "china"
-          ],
-          "publishedAt": "2026-12-29T20:11:47.853Z",
+          "publishedAt": "2026-12-29T22:20:24.879Z",
           "source": "Arab News",
           "originalLanguage": "en",
           "sources": [
-            "Arab News",
-            "Al Khaleej"
+            "Arab News"
           ],
-          "url": "https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
+          "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
           "links": [
             {
               "source": "Arab News",
-              "url": "https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
-              "title": "Chinese foreign minister hails ‘historic’ year in US ties",
-              "publishedAt": "2026-12-29T20:11:47.853Z",
+              "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
+              "title": "Tanker hit by projectile during Strait of Hormuz transit, UKMTO says",
+              "publishedAt": "2026-12-29T22:20:24.879Z",
               "language": "en",
-              "isWire": false
-            },
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%B9%D8%A7%D9%85-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-              "title": "وزير الخارجية الصيني يشيد بعام «تاريخي» في العلاقات مع واشنطن",
-              "publishedAt": "2026-12-29T00:37:00.000Z",
-              "language": "ar",
               "isWire": false
             }
           ]
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333439085?-15565:1965",
-          "translatedTitle": "阿联酋与伊朗讨论最新地区局势",
-          "originalTitle": "Abdullah bin Zayed receives phone call from Iran's FM",
-          "summary": "双方互致新年问候，并就该地区总体局势交换了意见。阿布扎比：副总理兼外交部长阿卜杜拉·本·扎耶德·阿勒纳哈扬接听了伊朗伊斯兰共和国外交部长阿巴斯·阿拉格齐的电话。",
+          "id": "arab-news:https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232",
+          "translatedTitle": "韩国议会批准扩大霍尔木兹海峡海军任务引伊朗不满",
+          "originalTitle": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+          "summary": "首尔：韩国议会周二批准延长清海海军部队的部署范围，并将其行动范围扩大到阿曼以南、靠近霍尔木兹海峡的水域。234 名议员以 215 票赞成、14 票反对和 5 票弃权获得通过，此前美国总统唐纳德·特朗普数月来向首尔施压，要求首尔为美以与伊朗的战争做出贡献，其中包括批评他所称的韩国支持不足。",
           "summaryStatus": "ok",
-          "score": 64,
+          "score": 69,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "politics",
+            "security",
+            "international"
+          ],
+          "publishedAt": "2026-12-29T21:58:19.883Z",
+          "source": "Arab News",
+          "originalLanguage": "en",
+          "sources": [
+            "Arab News"
+          ],
+          "url": "https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232",
+          "links": [
+            {
+              "source": "Arab News",
+              "url": "https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232",
+              "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+              "publishedAt": "2026-12-29T21:58:19.883Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "gulfnews:https://gulfnews.com/uae/government/c3zv287-abdullah-bin-zayed-receives-phone-call-from-irans-1.500799957",
+          "translatedTitle": "阿联酋与伊朗讨论地区最新局势并互致新年祝福",
+          "originalTitle": "Abdullah bin Zayed receives phone call from Iran's FM",
+          "summary": "双方互致新年祝福，讨论阿布扎比地区整体局势：副总理兼外交部长谢赫阿卜杜拉·本·扎耶德·阿勒纳哈扬接到伊朗伊斯兰共和国外交部长阿巴斯·阿拉格奇的电话。通话中，双方互致新年祝福，讨论地区总体形势和地区最新事态发展。",
+          "summaryStatus": "ok",
+          "score": 68,
           "importanceTier": "important",
           "secondaryTags": [
             "regional_security",
-            "iran"
+            "diplomatic_relations"
           ],
           "primaryCategoryId": "diplomacy",
           "primaryCategoryLabel": "阿联酋外交",
@@ -156,82 +180,142 @@
           ]
         },
         {
-          "id": "arab-news:https://www.arabnews.com/middle-east/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says-3018171",
-          "translatedTitle": "伊拉克近海及霍尔木兹海峡油轮遭遇袭击",
-          "originalTitle": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
-          "summary": "英国海上贸易组织报告称，一艘油轮在伊拉克阿尔法乌南部海域遭遇不明弹道袭击，另一艘油轮在霍尔木兹海峡附近被击中引发火灾，事件未造成人员伤亡。该事件涉及阿联酋重要的航运和能源安全利益。",
-          "summaryStatus": "ai_summary",
-          "score": 64,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
-          "themes": [
-            "economy",
-            "security",
-            "international"
-          ],
-          "publishedAt": "2026-12-29T14:28:18.702Z",
-          "source": "Arab News",
-          "originalLanguage": "en",
-          "sources": [
-            "Arab News"
-          ],
-          "url": "https://www.arabnews.com/middle-east/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says-3018171",
-          "links": [
-            {
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/middle-east/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says-3018171",
-              "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
-              "publishedAt": "2026-12-29T14:28:18.702Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-wide:https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A",
-          "translatedTitle": "阿联酋工业扩大投资与本地生产",
-          "originalTitle": "الصناعة الإماراتية.. توسع في الاستثمارات والإنتاج المحلي",
+          "id": "bing-arabic-diplomacy:https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D8%AF%D8%B9%D9%85-%D8%AA%D8%B1%D8%B3%D9%8A%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A7-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7",
+          "translatedTitle": "阿联酋支持巩固地区与全球安全与和平",
+          "originalTitle": "الإمارات: ندعم ترسيخ الأمن والسلام إقليمياً وعالمياً",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 63,
+          "score": 68,
           "importanceTier": "important",
-          "secondaryTags": [
-            "economy",
-            "industry"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
           "themes": [
-            "diplomacy",
-            "economy"
+            "politics",
+            "security"
           ],
-          "publishedAt": "2026-12-29T01:01:00.000Z",
+          "publishedAt": "2026-12-29T03:46:00.000Z",
           "source": "Al Khaleej",
           "originalLanguage": "ar",
           "sources": [
             "Al Khaleej"
           ],
-          "url": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A",
+          "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D8%AF%D8%B9%D9%85-%D8%AA%D8%B1%D8%B3%D9%8A%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A7-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7",
           "links": [
             {
               "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A",
-              "title": "الصناعة الإماراتية.. توسع في الاستثمارات والإنتاج المحلي",
-              "publishedAt": "2026-12-29T01:01:00.000Z",
+              "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D8%AF%D8%B9%D9%85-%D8%AA%D8%B1%D8%B3%D9%8A%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A7-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7",
+              "title": "الإمارات: ندعم ترسيخ الأمن والسلام إقليمياً وعالمياً",
+              "publishedAt": "2026-12-29T03:46:00.000Z",
               "language": "ar",
               "isWire": false
             }
           ]
         },
         {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333393596?-15565:1965",
-          "translatedTitle": "阿联酋向加沙派遣3700万迪拉姆冬季救援车队",
-          "originalTitle": "UAE sends aid convoy to Gaza under Dh37 million winter relief drive",
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333440117?-14432:11",
+          "translatedTitle": "联合国安理会成员就美国袭击古巴和国际法争论不休",
+          "originalTitle": "UN Security Council members spar over US strike on Cuba, international law",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 62,
+          "score": 67,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "UN Security Council",
+            "US-Cuba conflict"
+          ],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "politics",
+            "security",
+            "china"
+          ],
+          "publishedAt": "2026-12-29T19:44:03.000Z",
+          "source": "Al Jazeera",
+          "originalLanguage": "en",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333440117?-14432:11",
+          "links": []
+        },
+        {
+          "id": "bing-regional:https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say",
+          "translatedTitle": "埃塞俄比亚士兵被指参与苏丹冲突，阿联酋角色引关注",
+          "originalTitle": "Ethiopian soldiers attacking Sudan’s Gedaref alongside RSF, witnesses say",
+          "summary": "在埃塞俄比亚边境一侧进行了数周的军事集结后，无国界医生组织武装分子于周五对苏丹盖达里夫州和青尼罗州的城镇和村庄发动了袭击，迫使数万人逃离家园。MEE 采访了两名成功逃离盖达里夫南部加拉巴特地区袭击的苏丹人。",
+          "summaryStatus": "ok",
+          "score": 66,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "military_conflict",
+            "regional_influence"
+          ],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "security"
+          ],
+          "publishedAt": "2026-12-29T19:11:01.000Z",
+          "source": "Middle East Eye",
+          "originalLanguage": "en",
+          "sources": [
+            "Middle East Eye"
+          ],
+          "url": "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say",
+          "links": [
+            {
+              "source": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say",
+              "title": "Ethiopian soldiers attacking Sudan’s Gedaref alongside RSF, witnesses say",
+              "publishedAt": "2026-12-29T19:11:01.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
+          "translatedTitle": "阿联酋五支援助车队进入加沙执行“骑士行动3”",
+          "originalTitle": "Five UAE aid convoys enter Gaza under Operation Chivalrous Knight 3",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 66,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "humanitarian_aid"
+          ],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T09:41:40.000Z",
+          "source": "WAM",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM"
+          ],
+          "url": "https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3zv1cv-five-uae-aid-convoys-enter-gaza-under-operation",
+              "title": "Five UAE aid convoys enter Gaza under Operation Chivalrous Knight 3",
+              "publishedAt": "2026-12-29T09:41:40.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-wide:https://www.emaratalyoum.com/local-section/other/GEYXHWC2OBOEVLKJ6O3MZTD6CY/",
+          "translatedTitle": "迪拜批准自动驾驶车辆上牌及检查费用，最高罚款2万迪拉姆",
+          "originalTitle": "بغرامات حتى 20 ألف درهم.. دبي تعتمد رسوم ترخيص وفحص المركبات ذاتية القيادة",
+          "summary": "迪拜政府官方公报公布了 2026 年执行委员会第 (73) 号决议，批准了与酋长国自动驾驶汽车运营相关的费用和罚款，其中规定了 39 项违规行为，其中 27 项针对运营商，7 项针对代理商，5 项针对乘客，范围从 根据违规类型，包括违规从事活动或未经许可驾驶车辆、不遵守规定的费率以及不提供售后服务。",
+          "summaryStatus": "ok",
+          "score": 65,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -239,88 +323,63 @@
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-29T09:57:02.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
-          "sources": [
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333393596?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
-          "translatedTitle": "阿布扎比开设首家专业生殖医学研究所",
-          "originalTitle": "أبوظبي توسِّع خيارات الطب الإنجابي المتخصص بافتتاح «إنستيتوت ماركيس» مركزه الأول في المنطقة",
-          "summary": "该中心的开业是“埃特马尔国际控股集团”（Ethmar International Holding Group）与专注于生殖医学和遗传学的欧洲“未来生命集团”（FutureLife Group）合作的成果，并得到了阿布扎比卫生局的支持。",
-          "summaryStatus": "ok",
-          "score": 62,
-          "importanceTier": "important",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "society"
-          ],
-          "publishedAt": "2026-12-29T07:43:29.825Z",
-          "source": "Abu Dhabi Media Office",
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
           "originalLanguage": "ar",
           "sources": [
-            "Abu Dhabi Media Office"
+            "Emarat Al Youm"
           ],
-          "url": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
+          "url": "https://www.emaratalyoum.com/local-section/other/GEYXHWC2OBOEVLKJ6O3MZTD6CY/",
           "links": [
             {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
-              "title": "أبوظبي توسِّع خيارات الطب الإنجابي المتخصص بافتتاح «إنستيتوت ماركيس» مركزه الأول في المنطقة",
-              "publishedAt": "2026-12-29T07:43:29.825Z",
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/other/GEYXHWC2OBOEVLKJ6O3MZTD6CY/",
+              "title": "بغرامات حتى 20 ألف درهم.. دبي تعتمد رسوم ترخيص وفحص المركبات ذاتية القيادة",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
               "language": "ar",
               "isWire": false
             }
           ]
         },
         {
-          "id": "bing-english-local:https://www.arabianbusiness.com/business/healthcare/uae-targets-universal-health-coverage-by-2029-under-new-healthcare-strategy",
-          "translatedTitle": "阿联酋力争2029年实现全民医疗保险覆盖",
-          "originalTitle": "UAE targets universal health coverage by 2029 under new healthcare strategy",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 61,
+          "id": "bing-arabic-china:https://www.albayan.ae/opinions/articles/1575067",
+          "translatedTitle": "阿联酋2027年主题聚焦国家建设决心",
+          "originalTitle": "العزم الذي بنى الإمارات",
+          "summary": "国家总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下选择“愿上帝保护他”作为 2027 年的标题，55 年前，阿拉伯联合酋长国宪法序言中就以复数形式提到了“我们的决心”。阿布扎比投资局成立之日是该联盟成立的第五个年头，该局今年庆祝了成立五十周年。",
+          "summaryStatus": "ok",
+          "score": 64,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "politics",
-            "technology",
-            "society"
+            "politics"
           ],
-          "publishedAt": "2026-12-29T10:38:00.000Z",
-          "source": "Arabian Business",
-          "originalLanguage": "en",
+          "publishedAt": "2026-12-29T20:54:00.000Z",
+          "source": "Al Bayan",
+          "originalLanguage": "ar",
           "sources": [
-            "Arabian Business"
+            "Al Bayan"
           ],
-          "url": "https://www.arabianbusiness.com/business/healthcare/uae-targets-universal-health-coverage-by-2029-under-new-healthcare-strategy",
+          "url": "https://www.albayan.ae/opinions/articles/1575067",
           "links": [
             {
-              "source": "Arabian Business",
-              "url": "https://www.arabianbusiness.com/business/healthcare/uae-targets-universal-health-coverage-by-2029-under-new-healthcare-strategy",
-              "title": "UAE targets universal health coverage by 2029 under new healthcare strategy",
-              "publishedAt": "2026-12-29T10:38:00.000Z",
-              "language": "en",
+              "source": "Al Bayan",
+              "url": "https://www.albayan.ae/opinions/articles/1575067",
+              "title": "العزم الذي بنى الإمارات",
+              "publishedAt": "2026-12-29T20:54:00.000Z",
+              "language": "ar",
               "isWire": false
             }
           ]
         },
         {
           "id": "bing-official:https://www.wam.ae/en/article/c3zv1is-mohap-launches-2027-2029-strategy",
-          "translatedTitle": "阿联酋卫生和预防部发布2027-2029年战略",
+          "translatedTitle": "阿联酋卫生部发布2027-2029年发展战略",
           "originalTitle": "MoHAP launches 2027-2029 strategy",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 61,
+          "score": 63,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -348,140 +407,77 @@
           ]
         },
         {
-          "id": "guardian-china:https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "translatedTitle": "特朗普表示不会否决加强AI芯片出口管制法案",
-          "originalTitle": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "summary": "总统表示，他将允许“误导性立法”推进，但不会签署该法案，因为它对美国“很危险”。唐纳德·特朗普周日表示，他不会签署新的芯片出口管制法案，这是对他此前立场的转变，但他也不会否决该法案，从而允许该措施成为法律。",
+          "id": "bing-arabic-wide:https://www.emaratalyoum.com/business/local/FS5B75TY5ZPSLJ62J6U7KBUB7E/",
+          "translatedTitle": "穆罕默德·本·拉希德太阳能公园第六期工程进入最后阶段",
+          "originalTitle": "أعمال المرحلة السادسة من «مجمع محمد بن راشد للطاقة الشمسية» تصل إلى مراحلها النهائية",
+          "summary": "穆罕默德·本·拉希德·阿勒马克图姆太阳能园区六期工程已进入最后阶段，投资额达55.1亿迪拉姆，产能达1800兆瓦，为迪拜酋长国约54万户家庭提供清洁能源。根据独立能源生产商模式，该局正在与阿布扎比未来能源公司 Masdar 合作，通过 Shuaa Energy 4 实施第六阶段。",
           "summaryStatus": "ok",
-          "score": 61,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "us_politics",
-            "trade_control"
-          ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "politics",
-            "economy",
-            "technology",
-            "society",
-            "china"
-          ],
-          "publishedAt": "2026-12-28T00:39:46.000Z",
-          "source": "The Guardian",
-          "originalLanguage": "en",
-          "sources": [
-            "The Guardian",
-            "Sky News"
-          ],
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "links": [
-            {
-              "source": "The Guardian",
-              "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-              "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-              "publishedAt": "2026-12-28T00:39:46.000Z",
-              "language": "en",
-              "isWire": false
-            },
-            {
-              "source": "Sky News",
-              "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-              "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-              "publishedAt": "2026-12-28T00:24:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333440117?-14432:11",
-          "translatedTitle": "联合国安理会成员围绕美国对古巴袭击及国际法展开争论",
-          "originalTitle": "UN Security Council members spar over US strike on Cuba, international law",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 60,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "un_security_council",
-            "us_cuba"
-          ],
-          "primaryCategoryId": "international_hotspot",
-          "primaryCategoryLabel": "涉阿国际热点",
-          "themes": [
-            "politics",
-            "security",
-            "china"
-          ],
-          "publishedAt": "2026-12-29T19:44:03.000Z",
-          "source": "Al Jazeera",
-          "originalLanguage": "en",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333440117?-14432:11",
-          "links": []
-        },
-        {
-          "id": "bing-arabic-domestic:https://alwatan.ae/posts/1658273",
-          "translatedTitle": "迪拜国际金融中心修订仲裁法并颁布调解新法",
-          "originalTitle": "“دبي المالي العالمي” يسن تعديلات على قانون التحكيم ويُصدر قانوناً جديداً للوساطة",
-          "summary": "迪拜国际金融中心（DIFC）昨天宣布，将对2008年《仲裁法》进行修订，并颁布一项新的独立《调解法》。该中心发布的新闻稿指出：这些修订加强了争议解决框架，体现了该中心持续致力于提供符合国际争议解决标准的现代化、有效机制。",
-          "summaryStatus": "ok",
-          "score": 60,
+          "score": 62,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "politics"
+            "politics",
+            "economy"
           ],
-          "publishedAt": "2026-12-29T02:00:00.000Z",
-          "source": "Al Watan",
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
           "originalLanguage": "ar",
           "sources": [
-            "Al Watan"
+            "Emarat Al Youm"
           ],
-          "url": "https://alwatan.ae/posts/1658273",
+          "url": "https://www.emaratalyoum.com/business/local/FS5B75TY5ZPSLJ62J6U7KBUB7E/",
           "links": [
             {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1658273",
-              "title": "“دبي المالي العالمي” يسن تعديلات على قانون التحكيم ويُصدر قانوناً جديداً للوساطة",
-              "publishedAt": "2026-12-29T02:00:00.000Z",
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/business/local/FS5B75TY5ZPSLJ62J6U7KBUB7E/",
+              "title": "أعمال المرحلة السادسة من «مجمع محمد بن راشد للطاقة الشمسية» تصل إلى مراحلها النهائية",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
               "language": "ar",
               "isWire": false
             }
           ]
         },
         {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
-          "translatedTitle": "哈立德·本·穆罕默德·本·扎耶德殿下重组阿布扎比全球市场董事会",
-          "originalTitle": "خالد بن محمد بن زايد يصدر قراراً بإعادة تشكيل مجلس إدارة سوق أبوظبي العالمي",
-          "summary": "哈立德·本·穆罕默德·本·扎耶德殿下发布关于重组阿布扎比全球市场董事会的决定阿布扎比王储兼阿布扎比酋长国执行委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下发布了该决定。",
+          "id": "arab-news:https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
+          "translatedTitle": "中国外长称中美关系过去一年“历史性”发展",
+          "originalTitle": "الصين تشيد بـ «عام تاريخي» في العلاقات مع أميركا",
+          "summary": "昨天，中国外交部长王毅赞扬他所说的中美关系“历史性的一年”，但他批评华盛顿对古巴发动的打击，而北京正在研究如何回应美国收紧出口限制的立法。上周，这些安排被延长了六个月，直到明年 7 月 10 日，这使得谈判有更大的时间余地。",
           "summaryStatus": "ok",
-          "score": 59,
+          "score": 60,
           "importanceTier": "important",
           "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
           "themes": [
-            "politics"
+            "diplomacy",
+            "economy",
+            "technology",
+            "china"
           ],
-          "publishedAt": "2026-12-28T06:59:00.182Z",
-          "source": "Abu Dhabi Media Office",
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
           "originalLanguage": "ar",
           "sources": [
-            "Abu Dhabi Media Office"
+            "Arab News",
+            "Emarat Al Youm"
           ],
-          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
+          "url": "https://www.emaratalyoum.com/politics/news/4KOKMFFAJFMBJHV7BIALHHYFVM/",
           "links": [
             {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
-              "title": "خالد بن محمد بن زايد يصدر قراراً بإعادة تشكيل مجلس إدارة سوق أبوظبي العالمي",
-              "publishedAt": "2026-12-28T06:59:00.182Z",
+              "source": "Arab News",
+              "url": "https://www.arabnews.com/world/chinese-foreign-minister-hails-historic-year-in-us-ties-3018215",
+              "title": "Chinese foreign minister hails ‘historic’ year in US ties",
+              "publishedAt": "2026-12-29T20:11:47.000Z",
+              "language": "en",
+              "isWire": false
+            },
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/politics/news/4KOKMFFAJFMBJHV7BIALHHYFVM/",
+              "title": "الصين تشيد بـ «عام تاريخي» في العلاقات مع أميركا",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
               "language": "ar",
               "isWire": false
             }
@@ -512,89 +508,139 @@
           "links": []
         },
         {
-          "id": "bing-reuters-china:https://www.reuters.com/video/watch/idRW815429122026RP1/",
-          "translatedTitle": "中国俄罗斯联合国谴责美国对古巴制裁",
-          "originalTitle": "China, Russia condemn US strikes on Cuba at the UN",
-          "summary": "",
-          "summaryStatus": "title_only",
+          "id": "bing-arabic-domestic:https://www.emaratalyoum.com/business/local/VITBKWQLWNLR5PYMKMW6I3LTLI/",
+          "translatedTitle": "迪拜国际金融中心将仲裁上诉期限缩短至30天",
+          "originalTitle": "«دبي المالي العالمي» يقلص مهلة الطعن في «التحكيم» إلى 30 يوماً",
+          "summary": "昨天，迪拜国际金融中心宣布颁布 2008 年仲裁法修正案，并颁布新的独立调解法。该中心在一份声明中表示，这些修正案加强了争端解决框架​​，反映出其继续致力于提供符合解决争端国际标准的现代有效机制，并指出新修正案简化了对仲裁裁决提出上诉的程序。",
+          "summaryStatus": "ok",
           "score": 57,
           "importanceTier": "important",
-          "secondaryTags": [
-            "涉华"
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
           ],
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/business/local/VITBKWQLWNLR5PYMKMW6I3LTLI/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/business/local/VITBKWQLWNLR5PYMKMW6I3LTLI/",
+              "title": "«دبي المالي العالمي» يقلص مهلة الطعن في «التحكيم» إلى 30 يوماً",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-regional:https://www.middleeasteye.net/live-blog/live-blog-update/death-toll",
+          "translatedTitle": "沙特空袭也门红海港口致37人死亡",
+          "originalTitle": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+          "summary": "据也门卫生部称，沙特空袭曼德海峡附近的红海港口城市摩卡，造成的死亡人数已上升至 37 人。发言人阿尼斯·阿斯巴希 (Anis al-Asbahi) 在 X 的社交媒体帖子中表示，另有 12 人受伤，救援队仍在寻找失踪人员。",
+          "summaryStatus": "ok",
+          "score": 57,
+          "importanceTier": "important",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "politics",
+            "economy",
+            "security",
+            "society",
+            "international"
+          ],
+          "publishedAt": "2026-12-29T12:13:00.000Z",
+          "source": "Middle East Eye",
+          "originalLanguage": "en",
+          "sources": [
+            "Middle East Eye"
+          ],
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll",
+          "links": [
+            {
+              "source": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll",
+              "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+              "publishedAt": "2026-12-29T12:13:00.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-reuters-china:https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
+          "translatedTitle": "中国谴责美国袭击古巴并强调与美关系稳定",
+          "originalTitle": "China condemns US strike on Cuba but hails steady ties with Washington",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 56,
+          "importanceTier": "important",
+          "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
           "primaryCategoryLabel": "外媒涉华",
           "themes": [
+            "politics",
             "diplomacy",
             "economy",
             "security",
             "china"
           ],
-          "publishedAt": "2026-12-29T17:43:02.000Z",
+          "publishedAt": "2026-12-29T16:15:00.000Z",
           "source": "Reuters",
           "originalLanguage": "en",
           "sources": [
             "Reuters"
           ],
-          "url": "https://www.reuters.com/video/watch/idRW815429122026RP1/",
+          "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
           "links": [
-            {
-              "source": "Reuters",
-              "url": "https://www.reuters.com/video/watch/idRW815429122026RP1/",
-              "title": "China, Russia condemn US strikes on Cuba at the UN",
-              "publishedAt": "2026-12-29T17:43:02.000Z",
-              "language": "en",
-              "isWire": true
-            },
             {
               "source": "Reuters",
               "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
               "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-              "publishedAt": "2026-12-29T11:04:00.000Z",
+              "publishedAt": "2026-12-29T16:15:00.000Z",
               "language": "en",
               "isWire": true
             }
           ]
         },
         {
-          "id": "bing-arabic-domestic:https://www.emaratalyoum.com/local-section/other/LPP3SJ4JZNHW5FHJNSM6ANCVLI/",
-          "translatedTitle": "巴林王储赞扬巴林与阿联酋牢固兄弟关系",
-          "originalTitle": "ولي عهد البحرين يشيد بالعلاقات الأخوية الراسخة التي تجمع البحرين والإمارات",
-          "summary": "巴林王国副国王兼王储萨勒曼·本·哈马德·阿勒哈利法王子殿下强调巴林王国和阿拉伯联合酋长国之间根深蒂固的兄弟关系以及在此基础上的博爱、兄弟情谊和相互合作的悠久历史。",
-          "summaryStatus": "ok",
-          "score": 57,
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333437412?-15565:1965",
+          "translatedTitle": "2026年阿联酋企业支持海外太阳能项目",
+          "originalTitle": "Where UAE companies backed solar power abroad in 2026",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 55,
           "importanceTier": "important",
           "secondaryTags": [],
-          "primaryCategoryId": "diplomacy",
-          "primaryCategoryLabel": "阿联酋外交",
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-29T16:08:20.992Z",
-          "source": "Emarat Al Youm",
-          "originalLanguage": "ar",
+          "publishedAt": "2026-12-29T18:50:52.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
           "sources": [
-            "Emarat Al Youm"
+            "Gulf News"
           ],
-          "url": "https://www.emaratalyoum.com/local-section/other/LPP3SJ4JZNHW5FHJNSM6ANCVLI/",
-          "links": [
-            {
-              "source": "Emarat Al Youm",
-              "url": "https://www.emaratalyoum.com/local-section/other/LPP3SJ4JZNHW5FHJNSM6ANCVLI/",
-              "title": "ولي عهد البحرين يشيد بالعلاقات الأخوية الراسخة التي تجمع البحرين والإمارات",
-              "publishedAt": "2026-12-29T16:08:20.992Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
+          "url": "https://c.newsnow.co.uk/A/1333437412?-15565:1965",
+          "links": []
         },
         {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/infrastructure/abu-dhabi-real-estate-centre-and-adgm-introduce-new-index-based-framework-for-residential-tenancy-renewals-from-1-january-2027/",
-          "translatedTitle": "阿布扎比推出住宅租赁合同续签新框架",
-          "originalTitle": "مركز أبوظبي العقاري وأبوظبي العالمي يطلقان إطاراً جديداً لتجديد عقود الإيجار السكنية وفقاً للمؤشر الإيجاري بدءاً من 1 يناير 2027",
-          "summary": "负责监管阿布扎比酋长国房地产行业的实体——市政和交通部的阿布扎比​​房地产中心以及负责监督 Al Maryah 和 Al Reem 群岛房地产行业监管的阿布扎比​​全球注册局 (ADGM) 启动了一个新框架。",
-          "summaryStatus": "ok",
-          "score": 57,
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333430118?-15565:1965",
+          "translatedTitle": "穆罕默德·本·拉希德访问阿布扎比露露岛",
+          "originalTitle": "Mohammed bin Rashid visits Abu Dhabi’s Lulu Island",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 55,
           "importanceTier": "important",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
@@ -602,123 +648,80 @@
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-29T10:00:09.560Z",
-          "source": "Abu Dhabi Media Office",
-          "originalLanguage": "ar",
+          "publishedAt": "2026-12-29T16:59:22.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
           "sources": [
-            "Abu Dhabi Media Office"
+            "Gulf News"
           ],
-          "url": "https://www.mediaoffice.abudhabi/ar/infrastructure/abu-dhabi-real-estate-centre-and-adgm-introduce-new-index-based-framework-for-residential-tenancy-renewals-from-1-january-2027/",
-          "links": [
-            {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/infrastructure/abu-dhabi-real-estate-centre-and-adgm-introduce-new-index-based-framework-for-residential-tenancy-renewals-from-1-january-2027/",
-              "title": "مركز أبوظبي العقاري وأبوظبي العالمي يطلقان إطاراً جديداً لتجديد عقود الإيجار السكنية وفقاً للمؤشر الإيجاري بدءاً من 1 يناير 2027",
-              "publishedAt": "2026-12-29T10:00:09.560Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
+          "url": "https://c.newsnow.co.uk/A/1333430118?-15565:1965",
+          "links": []
         },
         {
-          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
-          "translatedTitle": "莫斯科和北京在联合国安理会就古巴问题与华盛顿外交对峙升级",
-          "originalTitle": "موسكو وبكين في مواجهة واشنطن.. تصعيد دبلوماسي في مجلس الأمن بشأن كوبا",
+          "id": "bing-arabic-domestic:https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%8A%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+          "translatedTitle": "阿联酋教育领域2026年战略转型与发展",
+          "originalTitle": "تعليم متكامل يستثمر في الإنسان والمستقبل",
           "summary": "",
           "summaryStatus": "title_only",
-          "score": 57,
+          "score": 55,
           "importanceTier": "important",
           "secondaryTags": [
-            "涉华"
+            "education_policy"
           ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "diplomacy",
-            "security",
-            "china"
-          ],
-          "publishedAt": "2026-12-28T22:48:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
-              "title": "موسكو وبكين في مواجهة واشنطن.. تصعيد دبلوماسي في مجلس الأمن بشأن كوبا",
-              "publishedAt": "2026-12-28T22:48:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-china:https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D9%88%D9%82%D9%81-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%88%D8%B1%D8%A7",
-          "translatedTitle": "俄罗斯和中国呼吁美国立即停止对古巴的军事行动",
-          "originalTitle": "أمام مجلس الأمن.. روسيا والصين تطالبان واشنطن بوقف عملياتها ضد كوبا فوراً",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 57,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "涉华"
-          ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "security",
-            "china"
-          ],
-          "publishedAt": "2026-12-28T22:26:00.000Z",
-          "source": "Al Khaleej",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Khaleej"
-          ],
-          "url": "https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D9%88%D9%82%D9%81-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%88%D8%B1%D8%A7",
-          "links": [
-            {
-              "source": "Al Khaleej",
-              "url": "https://www.alkhaleej.ae/2026-12-29/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D9%88%D9%82%D9%81-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%88%D8%B1%D8%A7",
-              "title": "أمام مجلس الأمن.. روسيا والصين تطالبان واشنطن بوقف عملياتها ضد كوبا فوراً",
-              "publishedAt": "2026-12-28T22:26:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "emaratalyoum:https://www.emaratalyoum.com/business/local/OXT2QLG4NFPBVBXQDYSOM253JE/",
-          "translatedTitle": "阿联酋政府支出28%用于教育、卫生和社会保障",
-          "originalTitle": "28 درهماً من كل 100 تنفقها الحكومة في الإمارات موجهة للتعليم والصحة والحماية الاجتماعية",
-          "summary": "财政部最新数据显示，教育、卫生和社会保障三大领域合计支出占总支出的27%。财政部于本月12月发布了一份题为《阿联酋层面政府在基本服务（教育、卫生和社会保障）方面的支出比例》的统计报告，《今日阿联酋报》获得了该报告的副本。",
-          "summaryStatus": "ok",
-          "score": 56,
-          "importanceTier": "important",
-          "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "politics",
             "society"
           ],
-          "publishedAt": "2026-12-29T00:00:00.000Z",
+          "publishedAt": "2026-12-29T16:49:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%8A%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%8A%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+              "title": "تعليم متكامل يستثمر في الإنسان والمستقبل",
+              "publishedAt": "2026-12-29T16:49:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "emaratalyoum:https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
+          "translatedTitle": "阿布扎比自1月1日起实施租金涨幅新计算框架",
+          "originalTitle": "اعتباراً من 1 يناير.. إطار جديد لاحتساب الحد الأقصى لزيادة عقود الإيجار في أبوظبي",
+          "summary": "负责监管阿布扎比酋长国房地产行业的实体——市政和交通部的阿布扎比​​房地产中心以及负责监督 Al Maryah 和 Al Reem 群岛房地产行业监管的阿布扎比​​全球注册局 (ADGM) 启动了一个新框架。",
+          "summaryStatus": "ok",
+          "score": 55,
+          "importanceTier": "important",
+          "secondaryTags": [
+            "economy",
+            "housing",
+            "policy"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T10:41:06.761Z",
           "source": "Emarat Al Youm",
           "originalLanguage": "ar",
           "sources": [
             "Emarat Al Youm"
           ],
-          "url": "https://www.emaratalyoum.com/business/local/OXT2QLG4NFPBVBXQDYSOM253JE/",
+          "url": "https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
           "links": [
             {
               "source": "Emarat Al Youm",
-              "url": "https://www.emaratalyoum.com/business/local/OXT2QLG4NFPBVBXQDYSOM253JE/",
-              "title": "28 درهماً من كل 100 تنفقها الحكومة في الإمارات موجهة للتعليم والصحة والحماية الاجتماعية",
-              "publishedAt": "2026-12-29T00:00:00.000Z",
+              "url": "https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
+              "title": "اعتباراً من 1 يناير.. إطار جديد لاحتساب الحد الأقصى لزيادة عقود الإيجار في أبوظبي",
+              "publishedAt": "2026-12-29T10:41:06.761Z",
               "language": "ar",
               "isWire": false
             }
@@ -726,12 +729,12 @@
         },
         {
           "id": "alwatan-rss:https://alwatan.ae/posts/1658269",
-          "translatedTitle": "“阿联酋海外投资者”迎来两家新会员企业",
+          "translatedTitle": "阿联酋海外投资者理事会迎来两家新成员企业",
           "originalTitle": "“الإمارات للمستثمرين بالخارج” يعلن انضمام “تايجر القابضة” و”فيوتشر بايب إندستريز” لعضويته",
-          "summary": "阿联酋海外投资者委员会宣布“老虎控股公司”（Tiger Holding）和“未来管道工业公司”（Future Pipe Industries）加入其会员行列，此举反映了阿联酋本土企业日益参与阿联酋海外投资体系的趋势，并壮大了委员会的企业会员基础。",
+          "summary": "阿联酋海外投资者理事会宣布 Tiger Holding 和 Future Pipe Industries 加入其会员资格，此举反映了国内企业越来越多地参与阿联酋海外投资体系，并加强了国际企业理事会成员的基础。",
           "summaryStatus": "ok",
-          "score": 55,
-          "importanceTier": "important",
+          "score": 54,
+          "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -757,32 +760,127 @@
           ]
         },
         {
-          "id": "khaleej-times:https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
-          "translatedTitle": "阿联酋预计2027年GDP增长9.4%，石油产量提升助力",
-          "originalTitle": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
-          "summary": "2026 年 12 月 29 日星期二 | 回历 1448 年 7 月 20 日 | 晨礼 05:41 | 迪拜 17. 4 °C 据阿联酋央行预测，由于石油产量和非碳氢化合物 GDP 预计将快速增长，阿联酋的国内生产总值在 2027 年预计将增长 9.4%。",
+          "id": "alwatan-rss:https://alwatan.ae/posts/1658186",
+          "translatedTitle": "阿联酋31家Seha诊所元旦假期继续提供服务",
+          "originalTitle": "31 مركزاً لـ”عيادات صحة” تواصل تقديم خدماتها خلال عطلة رأس السنة الميلادية",
+          "summary": "PureHealth 集团旗下的 Seha Clinics 宣布，2027 年 1 月 1 日星期五新年假期期间，阿布扎比和艾因的 31 个初级卫生保健中心以及整个酋长国的 14 个住院医师考试中心将继续工作。",
           "summaryStatus": "ok",
-          "score": 55,
-          "importanceTier": "important",
+          "score": 54,
+          "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
-            "economy"
+            "society"
           ],
-          "publishedAt": "2026-12-29T09:01:21.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
+          "publishedAt": "2026-12-29T20:00:53.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
           "sources": [
-            "Khaleej Times"
+            "Al Watan"
           ],
-          "url": "https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
+          "url": "https://alwatan.ae/posts/1658186",
           "links": [
             {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
-              "title": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
-              "publishedAt": "2026-12-29T09:01:21.000Z",
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1658186",
+              "title": "31 مركزاً لـ”عيادات صحة” تواصل تقديم خدماتها خلال عطلة رأس السنة الميلادية",
+              "publishedAt": "2026-12-29T20:00:53.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-china-foreign:https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+          "translatedTitle": "美国指责古巴与俄中关系，但特朗普与其领导人友好",
+          "originalTitle": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "涉华"
+          ],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "politics",
+            "china"
+          ],
+          "publishedAt": "2026-12-29T17:13:00.000Z",
+          "source": "The New York Times",
+          "originalLanguage": "en",
+          "sources": [
+            "The New York Times"
+          ],
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+              "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+              "publishedAt": "2026-12-29T17:13:00.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333399595?-15565:1965",
+          "translatedTitle": "阿布扎比公布新租金指数，允许涨幅最高达20%",
+          "originalTitle": "Abu Dhabi announces new rental index allowing increases up to 20 per cent",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "housing_policy",
+            "economic_policy"
+          ],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T11:07:53.000Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333399595?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "bing-regional:https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
+          "translatedTitle": "伊朗称违规油轮霍尔木兹海峡触雷起火",
+          "originalTitle": "Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "international_hotspot",
+          "primaryCategoryLabel": "涉阿国际热点",
+          "themes": [
+            "economy",
+            "security",
+            "international"
+          ],
+          "publishedAt": "2026-12-29T10:22:00.000Z",
+          "source": "Middle East Eye",
+          "originalLanguage": "en",
+          "sources": [
+            "Middle East Eye"
+          ],
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
+          "links": [
+            {
+              "source": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting",
+              "title": "Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
+              "publishedAt": "2026-12-29T10:22:00.000Z",
               "language": "en",
               "isWire": false
             }
@@ -790,15 +888,13 @@
         },
         {
           "id": "guardian-china:https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
-          "translatedTitle": "逃离中国迫害的维吾尔族穆斯林在中亚难以重返家园",
+          "translatedTitle": "逃离中国迫害的维吾尔族穆斯林难望重返家园",
           "originalTitle": "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
           "summary": "北京正在监视在吉尔吉斯斯坦和哈萨克斯坦寻求庇护的少数民族，因为他们消除了有关战俘营的讨论。过去十年，中国共产党加大镇压力度，将数百万维吾尔人关押在“再教育”营中，并因他们去清真寺或戴头巾等行为而遭受酷刑。",
           "summaryStatus": "ok",
-          "score": 55,
-          "importanceTier": "important",
-          "secondaryTags": [
-            "涉华"
-          ],
+          "score": 54,
+          "importanceTier": "general",
+          "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
           "primaryCategoryLabel": "外媒涉华",
           "themes": [
@@ -825,529 +921,49 @@
           ]
         },
         {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1658225",
-          "translatedTitle": "谢赫扎耶德大清真寺“清真寺大厅”倡议迎来166名参与者",
-          "originalTitle": "ضمن برنامج “جسور”.. مركز جامع الشيخ زايد الكبير يستقبل 166 مشاركًا في مبادرة “ليوان الجامع”",
-          "summary": "谢赫扎耶德大清真寺中心连续第二年组织了“荔湾清真寺”倡议，作为其“Jusoor”社区计划的一部分，有 166 人参与，其中包括烈士子女及其家人，此外还有老年人和年轻女性。",
-          "summaryStatus": "ok",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "society"
-          ],
-          "publishedAt": "2026-12-29T20:00:45.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1658225",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1658225",
-              "title": "ضمن برنامج “جسور”.. مركز جامع الشيخ زايد الكبير يستقبل 166 مشاركًا في مبادرة “ليوان الجامع”",
-              "publishedAt": "2026-12-29T20:00:45.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333430118?-15565:1965",
-          "translatedTitle": "穆罕默德·本·拉希德访问阿布扎比露露岛",
-          "originalTitle": "Mohammed bin Rashid visits Abu Dhabi’s Lulu Island",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T16:59:22.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333430118?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "bing-english-local:https://www.arabianbusiness.com/real-estate/dubai-rental-law-changes-set-to-bring-more-homes-to-market-and-drive-tenants-to-buy-in-2027",
-          "translatedTitle": "迪拜租赁法修订促进市场供应和购房需求",
-          "originalTitle": "Dubai rental law changes set to bring more homes to market and drive tenants to buy in 2027",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "economy"
-          ],
-          "publishedAt": "2026-12-29T10:30:00.000Z",
-          "source": "Arabian Business",
-          "originalLanguage": "en",
-          "sources": [
-            "Arabian Business"
-          ],
-          "url": "https://www.arabianbusiness.com/real-estate/dubai-rental-law-changes-set-to-bring-more-homes-to-market-and-drive-tenants-to-buy-in-2027",
-          "links": [
-            {
-              "source": "Arabian Business",
-              "url": "https://www.arabianbusiness.com/real-estate/dubai-rental-law-changes-set-to-bring-more-homes-to-market-and-drive-tenants-to-buy-in-2027",
-              "title": "Dubai rental law changes set to bring more homes to market and drive tenants to buy in 2027",
-              "publishedAt": "2026-12-29T10:30:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-official:https://www.wam.ae/en/article/c3zv1io-saeed-tayer-inspects-sixth-phase-mohammed-bin",
-          "translatedTitle": "Saeed Al Tayer视察穆罕默德·本·拉希德太阳能园区第六期",
-          "originalTitle": "Saeed Al Tayer inspects sixth phase of Mohammed bin Rashid Al Maktoum Solar Park",
-          "summary": "迪拜水电局 (DEWA) 董事总经理兼首席执行官 Saeed Mohammed Al Tayer 视察了穆罕默德·本·拉希德·阿勒马克图姆太阳能园区第六期工程，该园区是迪拜最大的单体太阳能园区。",
-          "summaryStatus": "rss_summary_only",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T02:43:00.000Z",
-          "source": "WAM",
-          "originalLanguage": "en",
-          "sources": [
-            "WAM"
-          ],
-          "url": "https://www.wam.ae/en/article/c3zv1io-saeed-tayer-inspects-sixth-phase-mohammed-bin",
-          "links": [
-            {
-              "source": "WAM",
-              "url": "https://www.wam.ae/en/article/c3zv1io-saeed-tayer-inspects-sixth-phase-mohammed-bin",
-              "title": "Saeed Al Tayer inspects sixth phase of Mohammed bin Rashid Al Maktoum Solar Park",
-              "publishedAt": "2026-12-29T02:43:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
-          "translatedTitle": "阿布扎比政府部门获2026年“阿联酋创新”奖",
-          "originalTitle": "جهات من حكومة أبوظبي تفوز بجوائز «الإمارات تبتكر» 2026 عن ابتكارات تسهم في تطوير الخدمات الحكومية ورفع كفاءتها وتعزيز جودة الحياة",
-          "summary": "0 – 自治（AutoGov），代表政府服务提供方式的转变，从依赖于客户对服务的请求的模式转变为主动模式，允许政府提供客户有资格的服务，并在客户事先批准后自动实施。",
-          "summaryStatus": "ok",
-          "score": 54,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-28T08:58:00.133Z",
-          "source": "Abu Dhabi Media Office",
-          "originalLanguage": "ar",
-          "sources": [
-            "Abu Dhabi Media Office"
-          ],
-          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
-          "links": [
-            {
-              "source": "Abu Dhabi Media Office",
-              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
-              "title": "جهات من حكومة أبوظبي تفوز بجوائز «الإمارات تبتكر» 2026 عن ابتكارات تسهم في تطوير الخدمات الحكومية ورفع كفاءتها وتعزيز جودة الحياة",
-              "publishedAt": "2026-12-28T08:58:00.133Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333411178?-15565:1965",
-          "translatedTitle": "迪拜要求机动车及雇主保险覆盖事故医疗费用",
-          "originalTitle": "Dubai directs motor and employer insurers to cover medical costs for accidents",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T13:20:13.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
-          "sources": [
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333411178?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333399595?-15565:1965",
-          "translatedTitle": "阿布扎比发布新版租金指数 允许租金最高上调20%",
-          "originalTitle": "Abu Dhabi announces new rental index allowing increases up to 20 per cent",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T11:07:53.000Z",
-          "source": "The National",
-          "originalLanguage": "en",
-          "sources": [
-            "The National"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333399595?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333398476?-15565:1965",
-          "translatedTitle": "阿布扎比2027年租金或上涨20%",
-          "originalTitle": "Abu Dhabi rents could rise by up to 20% in 2027",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T10:52:47.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333398476?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "emaratalyoum:https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
-          "translatedTitle": "阿布扎比自1月1日起实施租赁合同涨幅新框架",
-          "originalTitle": "اعتباراً من 1 يناير.. إطار جديد لاحتساب الحد الأقصى لزيادة عقود الإيجار في أبوظبي",
-          "summary": "负责监管阿布扎比酋长国房地产行业的实体——市政和交通部的阿布扎比​​房地产中心以及负责监督 Al Maryah 和 Al Reem 群岛房地产行业监管的阿布扎比​​全球注册局 (ADGM) 启动了一个新框架。",
+          "id": "bing-arabic-wide:https://www.emaratalyoum.com/business/local/UA7OCUR6ABIGZB64F3UNTZLIKU/",
+          "translatedTitle": "迪拜酒店营业利润三个月内增长30.9%",
+          "originalTitle": "أرباح فنادق دبي التشغيلية تقفز 30.9% خلال 3 أشهر",
+          "summary": "专门分析酒店业绩和盈利能力的Hotstass数据显示，截至11月份的三个月内，迪拜酒店机构的营业利润与前三个月相比继续录得增长，总利润有所增加。每间可用客房的运营成本增加了 30.9%，达到 101.3 美元（372 迪拉姆），这反映出酒店将收入转化为利润并提高运营效率的能力有所提高。",
           "summaryStatus": "ok",
           "score": 53,
           "importanceTier": "general",
-          "secondaryTags": [],
+          "secondaryTags": [
+            "economic_development",
+            "tourism"
+          ],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-29T10:41:06.761Z",
+          "publishedAt": "2026-12-30T00:00:00.000Z",
           "source": "Emarat Al Youm",
           "originalLanguage": "ar",
           "sources": [
             "Emarat Al Youm"
           ],
-          "url": "https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
+          "url": "https://www.emaratalyoum.com/business/local/UA7OCUR6ABIGZB64F3UNTZLIKU/",
           "links": [
             {
               "source": "Emarat Al Youm",
-              "url": "https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
-              "title": "اعتباراً من 1 يناير.. إطار جديد لاحتساب الحد الأقصى لزيادة عقود الإيجار في أبوظبي",
-              "publishedAt": "2026-12-29T10:41:06.761Z",
+              "url": "https://www.emaratalyoum.com/business/local/UA7OCUR6ABIGZB64F3UNTZLIKU/",
+              "title": "أرباح فنادق دبي التشغيلية تقفز 30.9% خلال 3 أشهر",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
               "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "khaleej-times:https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
-          "translatedTitle": "阿布扎比国家互助保险公司遭遇网络安全事件",
-          "originalTitle": "Abu Dhabi National Takaful Company faces 'cybersecurity incident'; no financial impact",
-          "summary": "2026 年 12 月 29 日，星期二 |拉贾布 21, 1448 |晨曦 05:41 | DXB 17. 5 °C 阿布扎比国家回教保险公司是一家总部位于阿联酋的保险公司，该公司在 12 月 28 日向客户和股东披露的信息中表示，该公司面临“网络安全事件”。",
-          "summaryStatus": "ok",
-          "score": 53,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "technology",
-            "security"
-          ],
-          "publishedAt": "2026-12-29T06:50:06.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
-          "sources": [
-            "Khaleej Times"
-          ],
-          "url": "https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
-          "links": [
-            {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
-              "title": "Abu Dhabi National Takaful Company faces 'cybersecurity incident'; no financial impact",
-              "publishedAt": "2026-12-29T06:50:06.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333437939?-15565:1965",
-          "translatedTitle": "家庭政策惠及阿联酋公用事业员工",
-          "originalTitle": "How family policies benefit UAE utilities workers",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 52,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T19:01:04.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333437939?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333434307?-15565:1965",
-          "translatedTitle": "沙迦民防加强新年前夕备勤",
-          "originalTitle": "Sharjah Civil Defence steps up preparedness ahead of New Year celebrations",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 52,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "security"
-          ],
-          "publishedAt": "2026-12-29T18:02:36.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
-          "sources": [
-            "Khaleej Times"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333434307?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333426870?-15565:1965",
-          "translatedTitle": "苏丹酋长接见富查伊拉酋长和阿治曼王储",
-          "originalTitle": "Watch: Sheikh Dr Sultan receives Fujairah Ruler, Ajman Crown Prince at Al Badee Palace",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 52,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T16:30:57.000Z",
-          "source": "Khaleej Times",
-          "originalLanguage": "en",
-          "sources": [
-            "Khaleej Times"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333426870?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333405316?-15565:1965",
-          "translatedTitle": "沙迦和富查伊拉统治者在Al Badee宫会晤",
-          "originalTitle": "Rulers of Sharjah and Fujairah meet at Al Badee Palace",
-          "summary": "",
-          "summaryStatus": "title_only",
-          "score": 52,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T12:03:53.000Z",
-          "source": "Gulf News",
-          "originalLanguage": "en",
-          "sources": [
-            "Gulf News"
-          ],
-          "url": "https://c.newsnow.co.uk/A/1333405316?-15565:1965",
-          "links": []
-        },
-        {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1658188",
-          "translatedTitle": "阿布扎比文化遗产管理局参与加亚提节",
-          "originalTitle": "هيئة أبوظبي للتراث تشارك في “مهرجان غياثي”",
-          "summary": "阿布扎比遗产管理局参加了在阿尔达夫拉地区加亚蒂湖举行的加亚蒂遗产节的活动，在该节上，阿布扎比遗产管理局提出了一项综合遗产和文化计划，突出阿联酋遗产并增强其在社会各阶层的影响力。",
-          "summaryStatus": "ok",
-          "score": 50,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics",
-            "society"
-          ],
-          "publishedAt": "2026-12-29T20:00:55.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1658188",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1658188",
-              "title": "هيئة أبوظبي للتراث تشارك في “مهرجان غياثي”",
-              "publishedAt": "2026-12-29T20:00:55.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1658226",
-          "translatedTitle": "“吟诵谢赫·扎耶德诗歌”比赛吸引大量参赛者",
-          "originalTitle": "إقبال لافت على المشاركة في مسابقة “مجاراة أشعار الشيخ زايد”",
-          "summary": "总统府创始人办公室与阿布扎比遗产管理局合作，宣布“跟上谢赫扎耶德的诗歌步伐”比赛的参与期结束，该比赛见证了阿联酋诗人的踊跃参与，吸引了来自该国各个酋长国的100多篇诗歌作品。",
-          "summaryStatus": "ok",
-          "score": 50,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T20:00:47.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1658226",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1658226",
-              "title": "إقبال لافت على المشاركة في مسابقة “مجاراة أشعار الشيخ زايد”",
-              "publishedAt": "2026-12-29T20:00:47.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-arabic-china:https://www.albayan.ae/financial-times/1575051",
-          "translatedTitle": "中国贸易优势与政府补贴无关",
-          "originalTitle": "الصين تتمتع بميزة تجارية لا علاقة لها بالدعم الحكومي",
-          "summary": "这一说法明确无误，并基于庞大的数据库：根据经济合作与发展组织的说法，“中国的工业企业比其他地方的竞争对手获得更多的政府支持”。许多国际公司可能认为这种说法是显而易见的事实，但其中存在一个不容忽视的漏洞。",
-          "summaryStatus": "ok",
-          "score": 49,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "涉华"
-          ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "china"
-          ],
-          "publishedAt": "2026-12-29T16:57:00.000Z",
-          "source": "Al Bayan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Bayan"
-          ],
-          "url": "https://www.albayan.ae/financial-times/1575051",
-          "links": [
-            {
-              "source": "Al Bayan",
-              "url": "https://www.albayan.ae/financial-times/1575051",
-              "title": "الصين تتمتع بميزة تجارية لا علاقة لها بالدعم الحكومي",
-              "publishedAt": "2026-12-29T16:57:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "arab-news:https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178",
-          "translatedTitle": "蒙古册封11岁精神领袖引发中国批评",
-          "originalTitle": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
-          "summary": "蒙古乌兰巴托：周二，蒙古欢迎一名 11 岁男孩成为该国的精神领袖，并承认他是杰布尊丹巴呼图克图 (Jebtsundamba Khutuktu) 或博格德·格金 (Bogd Gegeen) 人物的第十世转世，这一具有数百年历史的仪式可能会引发与北京的紧张关系。",
-          "summaryStatus": "ok",
-          "score": 49,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "涉华"
-          ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "economy",
-            "china"
-          ],
-          "publishedAt": "2026-12-29T15:34:22.203Z",
-          "source": "Arab News",
-          "originalLanguage": "en",
-          "sources": [
-            "Arab News"
-          ],
-          "url": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178",
-          "links": [
-            {
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178",
-              "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
-              "publishedAt": "2026-12-29T15:34:22.203Z",
-              "language": "en",
               "isWire": false
             }
           ]
         },
         {
           "id": "guardian-china:https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-          "translatedTitle": "欧洲需团结应对中国经济挑战避免政治右倾",
+          "translatedTitle": "欧洲需凝聚力应对中国经济挑战避免政治右倾",
           "originalTitle": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
           "summary": "不公平的中国进口竞争正在损害欧洲的企业和就业机会，并在社区中造成不适。廉价且往往不公平的中国进口竞争的后果正在损害欧洲的企业、就业机会和社区，并加剧了一种不适感，这种不适感已将这一权利带入了德国、法国以及最近的西班牙的地方或国家政府。",
           "summaryStatus": "ok",
-          "score": 49,
+          "score": 53,
           "importanceTier": "general",
-          "secondaryTags": [
-            "涉华"
-          ],
+          "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
           "primaryCategoryLabel": "外媒涉华",
           "themes": [
@@ -1375,10 +991,425 @@
           ]
         },
         {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333393596?-15565:1965",
+          "translatedTitle": "阿联酋向加沙派遣援助车队开展3700万迪拉姆冬季救援",
+          "originalTitle": "UAE sends aid convoy to Gaza under Dh37 million winter relief drive",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 53,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T09:57:02.000Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333393596?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "bing-arabic-wide:https://www.emaratalyoum.com/local-section/accidents/VOLXY62HHZI5JPRVTATSI7WOLQ/",
+          "translatedTitle": "阿布扎比法院驳回银行追讨违约贷款诉讼",
+          "originalTitle": "بنك يفشل في إلزام عميل متعثر بسداد 41.1 ألف درهم",
+          "summary": "阿布扎比商事法院一审裁定不受理银行对违约客户提起的诉讼，要求其支付其获得的个人融资中的41,168迪拉姆，因为诉讼文件缺乏证据证明银行在发放融资时已按照规定获得了足够的担保。",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/accidents/VOLXY62HHZI5JPRVTATSI7WOLQ/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/accidents/VOLXY62HHZI5JPRVTATSI7WOLQ/",
+              "title": "بنك يفشل في إلزام عميل متعثر بسداد 41.1 ألف درهم",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-domestic:https://www.emaratalyoum.com/local-section/accidents/7G34AA6FW5KA3D23VLLMOZINQA/",
+          "translatedTitle": "迪拜法院判决偿还加密货币贷款96250美元",
+          "originalTitle": "رجل يفشل في سداد قرض بالعملة الرقمية حصل عليه لمدة يوم",
+          "summary": "迪拜一审民事法院裁定，某人有义务归还 96,250 美元，即他以数字货币形式获得的贷款价值，并且他承诺在获得贷款之日起一天内偿还。法院在计算服务费、额外的延期付款以及 1 美元的协议利息后，驳回了债权人要求债务人返还超过 804,000 美元的请求。",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/accidents/7G34AA6FW5KA3D23VLLMOZINQA/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/accidents/7G34AA6FW5KA3D23VLLMOZINQA/",
+              "title": "رجل يفشل في سداد قرض بالعملة الرقمية حصل عليه لمدة يوم",
+              "publishedAt": "2026-12-30T00:00:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1658228",
+          "translatedTitle": "阿布扎比克利夫兰诊所完成100例肺移植手术",
+          "originalTitle": "100 عملية زراعة رئة في “كليفلاند كلينك أبوظبي”",
+          "summary": "阿布扎比克利夫兰诊所在2022年至2026年12月期间完成了100例肺移植手术，其中包括三例使用机器人辅助手术技术的手术，以及与其他器官联合进行的复杂肺移植手术。",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "security"
+          ],
+          "publishedAt": "2026-12-29T20:00:49.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1658228",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1658228",
+              "title": "100 عملية زراعة رئة في “كليفلاند كلينك أبوظبي”",
+              "publishedAt": "2026-12-29T20:00:49.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
+          "translatedTitle": "阿布扎比政府部门获2026“阿联酋创新”奖",
+          "originalTitle": "جهات من حكومة أبوظبي تفوز بجوائز «الإمارات تبتكر» 2026 عن ابتكارات تسهم في تطوير الخدمات الحكومية ورفع كفاءتها وتعزيز جودة الحياة",
+          "summary": "0 – 自治（AutoGov），代表政府服务提供方式的转变，从依赖于客户对服务的请求的模式转变为主动模式，允许政府提供客户有资格的服务，并在客户事先批准后自动实施。",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-28T08:58:00.133Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-government-entities-win-uae-innovates-award-2026-for-innovations-enhancing-government-services-efficiency-and-quality-of-life/",
+              "title": "جهات من حكومة أبوظبي تفوز بجوائز «الإمارات تبتكر» 2026 عن ابتكارات تسهم في تطوير الخدمات الحكومية ورفع كفاءتها وتعزيز جودة الحياة",
+              "publishedAt": "2026-12-28T08:58:00.133Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
+          "translatedTitle": "哈立德殿下发布决定重组阿布扎比全球市场董事会",
+          "originalTitle": "خالد بن محمد بن زايد يصدر قراراً بإعادة تشكيل مجلس إدارة سوق أبوظبي العالمي",
+          "summary": "哈立德·本·穆罕默德·本·扎耶德殿下发布关于重组阿布扎比全球市场董事会的决定阿布扎比王储兼阿布扎比酋长国执行委员会主席谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬殿下发布了该决定。",
+          "summaryStatus": "ok",
+          "score": 52,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-28T06:59:00.182Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/government-affairs/khaled-bin-mohamed-bin-zayed-issues-a-resolution-to-restructure-abu-dhabi-global-market-board-of-directors/",
+              "title": "خالد بن محمد بن زايد يصدر قراراً بإعادة تشكيل مجلس إدارة سوق أبوظبي العالمي",
+              "publishedAt": "2026-12-28T06:59:00.182Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333437939?-15565:1965",
+          "translatedTitle": "家庭政策惠及阿联酋公用事业工人",
+          "originalTitle": "How family policies benefit UAE utilities workers",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T19:01:04.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333437939?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "bing-arabic-diplomacy:https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A-%D9%88%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%AA%D9%87%D9%86%D8%A6%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%B9%D8%A7%D9%81%D9%89-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9",
+          "translatedTitle": "谢赫苏丹接见富查伊拉统治者阿尔·沙奇",
+          "originalTitle": "سلطان يستقبل الشرقي ويتلقى تهنئته بالعودة معافى بعد الجراحة",
+          "summary": "昨天星期二上午，最高委员会成员、沙迦统治者谢赫·本·穆罕默德·卡西米博士殿下在谢赫·苏尔塔殿下的见证下，接见了最高委员会成员、富查伊拉统治者谢赫·哈马德·本·穆罕默德·卡西米殿下。",
+          "summaryStatus": "rss_summary_only",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T17:06:00.000Z",
+          "source": "Al Khaleej",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Khaleej"
+          ],
+          "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A-%D9%88%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%AA%D9%87%D9%86%D8%A6%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%B9%D8%A7%D9%81%D9%89-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9",
+          "links": [
+            {
+              "source": "Al Khaleej",
+              "url": "https://www.alkhaleej.ae/2026-12-30/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A-%D9%88%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%AA%D9%87%D9%86%D8%A6%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%B9%D8%A7%D9%81%D9%89-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9",
+              "title": "سلطان يستقبل الشرقي ويتلقى تهنئته بالعودة معافى بعد الجراحة",
+              "publishedAt": "2026-12-29T17:06:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333406267?-15565:1965",
+          "translatedTitle": "富查伊拉警方部署48次巡逻保障2027年新年安全",
+          "originalTitle": "Fujairah Police deploy 48 patrols for New Year 2027",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T12:14:03.000Z",
+          "source": "Gulf News",
+          "originalLanguage": "en",
+          "sources": [
+            "Gulf News"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333406267?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "newsnow-uae:https://c.newsnow.co.uk/A/1333391495?-15565:1965",
+          "translatedTitle": "迪拜领事馆承诺支持无人机袭击中遇难印度水手家属",
+          "originalTitle": "Dubai consulate pledges support after Indian sailor killed in drone strike on ship near UAE",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
+          "themes": [
+            "economy",
+            "security"
+          ],
+          "publishedAt": "2026-12-29T09:16:26.000Z",
+          "source": "The National",
+          "originalLanguage": "en",
+          "sources": [
+            "The National"
+          ],
+          "url": "https://c.newsnow.co.uk/A/1333391495?-15565:1965",
+          "links": []
+        },
+        {
+          "id": "emaratalyoum:https://www.emaratalyoum.com/local-section/health/5XTCNXNPD5DE7C26QJ5N6QQKXI/",
+          "translatedTitle": "阿联酋8家医院为新生儿提供基因检测服务",
+          "originalTitle": "«الإمارات الصحية»: 8 مستشفيات توفر الفحص الجيني للمواليد الإماراتيين",
+          "summary": "阿联酋卫生服务公司继续在其八家医院为阿联酋公民的新生儿提供基因筛查，目的是及早发现遗传疾病，并在孩子生命的最初几周内提供医疗干预的机会。珍妮在其医院，为有需要的病例提供适当的咨询和医疗干预。",
+          "summaryStatus": "ok",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T07:51:45.120Z",
+          "source": "Emarat Al Youm",
+          "originalLanguage": "ar",
+          "sources": [
+            "Emarat Al Youm"
+          ],
+          "url": "https://www.emaratalyoum.com/local-section/health/5XTCNXNPD5DE7C26QJ5N6QQKXI/",
+          "links": [
+            {
+              "source": "Emarat Al Youm",
+              "url": "https://www.emaratalyoum.com/local-section/health/5XTCNXNPD5DE7C26QJ5N6QQKXI/",
+              "title": "«الإمارات الصحية»: 8 مستشفيات توفر الفحص الجيني للمواليد الإماراتيين",
+              "publishedAt": "2026-12-29T07:51:45.120Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
+          "translatedTitle": "阿布扎比国家回教保险公司遭遇网络安全事件 无财务影响",
+          "originalTitle": "Abu Dhabi National Takaful Company faces 'cybersecurity incident'; no financial impact",
+          "summary": "2026 年 12 月 30 日，星期三 |拉贾布 21, 1448 |晨曦 05:41 | DXB 15. 8 °C 阿布扎比国家回教保险公司是一家总部位于阿联酋的保险公司，该公司在 12 月 28 日向客户和股东披露的信息中表示，该公司面临“网络安全事件”。",
+          "summaryStatus": "ok",
+          "score": 50,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "technology",
+            "security"
+          ],
+          "publishedAt": "2026-12-29T06:50:06.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/business/tech/abu-dhabi-national-takaful-company-cybersecurity-incident",
+              "title": "Abu Dhabi National Takaful Company faces 'cybersecurity incident'; no financial impact",
+              "publishedAt": "2026-12-29T06:50:06.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "dubaieye:https://dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
+          "translatedTitle": "阿布扎比将推出住宅租金上涨管理框架",
+          "originalTitle": "Abu Dhabi to introduce framework for residential rent increases",
+          "summary": "阿布扎比房地产中心 (ADREC) 和负责监管 Al Maryah 岛和 Al Reem 岛房地产的阿布扎比​​全球市场注册局 (ADGM) 联合宣布了这些变化。",
+          "summaryStatus": "ok",
+          "score": 49,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T11:27:48.000Z",
+          "source": "Dubai Eye",
+          "originalLanguage": "en",
+          "sources": [
+            "Dubai Eye"
+          ],
+          "url": "https://www.dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
+          "links": [
+            {
+              "source": "Dubai Eye",
+              "url": "https://www.dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
+              "title": "Abu Dhabi to introduce framework for residential rent increases",
+              "publishedAt": "2026-12-29T11:27:48.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "khaleej-times:https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
+          "translatedTitle": "阿联酋2027年GDP预计增长9.4%，石油产量提升助力",
+          "originalTitle": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
+          "summary": "2026 年 12 月 30 日，星期三 |拉贾布 21, 1448 |晨曦 05:41 | DXB 15. 8 °C 根据阿联酋中央银行的数据，由于石油产量和非碳氢化合物 GDP 预计将迅速扩大，2027 年阿联酋的国内生产总值预计将增长 9. 4%。",
+          "summaryStatus": "ok",
+          "score": 49,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "economy"
+          ],
+          "publishedAt": "2026-12-29T09:01:21.000Z",
+          "source": "Khaleej Times",
+          "originalLanguage": "en",
+          "sources": [
+            "Khaleej Times"
+          ],
+          "url": "https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
+          "links": [
+            {
+              "source": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/business/uae-gdp-forecast-grow-94-percent-2027-oil-production-levels-expand",
+              "title": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
+              "publishedAt": "2026-12-29T09:01:21.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/legal/dubai-courts-new-committee-family-business-dispute-resolution",
           "translatedTitle": "迪拜法院成立新委员会解决家族企业纠纷",
           "originalTitle": "New committee in Dubai Courts to resolve disputes in family businesses",
-          "summary": "2026 年 12 月 29 日，星期二 |拉贾布 20, 1448 |晨曦 05:41 | DXB 17. 4 °C 根据迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆颁布的一项法令，迪拜法院将成立一个或多个新委员会，以解决家族企业合伙人之间的纠纷。",
+          "summary": "2026 年 12 月 30 日，星期三 |拉贾布 21, 1448 |晨曦 05:41 | DXB 15. 8 °C 根据迪拜统治者谢赫·穆罕默德·本·拉希德·阿勒马克图姆颁布的一项法令，迪拜法院将成立一个或多个新委员会，以解决家族企业合伙人之间的纠纷。",
           "summaryStatus": "ok",
           "score": 49,
           "importanceTier": "general",
@@ -1408,12 +1439,143 @@
           ]
         },
         {
+          "id": "abu-dhabi-media-office:https://mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
+          "translatedTitle": "阿布扎比卫生局开设首个专业生殖医学中心",
+          "originalTitle": "أبوظبي توسِّع خيارات الطب الإنجابي المتخصص بافتتاح «إنستيتوت ماركيس» مركزه الأول في المنطقة",
+          "summary": "该中心的开业是 Ithmaar 国际控股集团与专门从事生殖医学和遗传学的欧洲 FutureLife 集团合作的一部分，并得到了阿布扎比卫生部的支持。Kholoud Abdullah Al Dhali 阁下表示：“生殖健康是阿布扎比的战略重点，也是对几代人的健康、家庭的稳定及其生活质量的投资。",
+          "summaryStatus": "ok",
+          "score": 48,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "society"
+          ],
+          "publishedAt": "2026-12-29T07:43:29.825Z",
+          "source": "Abu Dhabi Media Office",
+          "originalLanguage": "ar",
+          "sources": [
+            "Abu Dhabi Media Office"
+          ],
+          "url": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
+          "links": [
+            {
+              "source": "Abu Dhabi Media Office",
+              "url": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-expands-access-to-specialised-fertility-care-with-opening-of-regions-1st-institut-marques-centre/",
+              "title": "أبوظبي توسِّع خيارات الطب الإنجابي المتخصص بافتتاح «إنستيتوت ماركيس» مركزه الأول في المنطقة",
+              "publishedAt": "2026-12-29T07:43:29.825Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "bing-arabic-china:https://www.albayan.ae/financial-times/1575051",
+          "translatedTitle": "中国贸易优势与政府支持无关",
+          "originalTitle": "الصين تتمتع بميزة تجارية لا علاقة لها بالدعم الحكومي",
+          "summary": "这一说法明确无误，并基于庞大的数据库：根据经济合作与发展组织的说法，“中国的工业企业比其他地方的竞争对手获得更多的政府支持”。许多国际公司可能认为这种说法是显而易见的事实，但其中存在一个不容忽视的漏洞。",
+          "summaryStatus": "ok",
+          "score": 47,
+          "importanceTier": "general",
+          "secondaryTags": [
+            "涉华"
+          ],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "china"
+          ],
+          "publishedAt": "2026-12-29T16:57:00.000Z",
+          "source": "Al Bayan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Bayan"
+          ],
+          "url": "https://www.albayan.ae/financial-times/1575051",
+          "links": [
+            {
+              "source": "Al Bayan",
+              "url": "https://www.albayan.ae/financial-times/1575051",
+              "title": "الصين تتمتع بميزة تجارية لا علاقة لها بالدعم الحكومي",
+              "publishedAt": "2026-12-29T16:57:00.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1658226",
+          "translatedTitle": "阿联酋“跟上谢赫·扎耶德的诗歌步伐”比赛参与热烈",
+          "originalTitle": "إقبال لافت على المشاركة في مسابقة “مجاراة أشعار الشيخ زايد”",
+          "summary": "阿联酋总统府创始人办公室与阿布扎比文化遗产局联合举办的“跟上谢赫·扎耶德的诗歌步伐”比赛吸引了来自全国各酋长国的100多名诗人参与，旨在弘扬谢赫·扎耶德的诗歌遗产。",
+          "summaryStatus": "ai_summary",
+          "score": 45,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-29T20:00:47.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1658226",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1658226",
+              "title": "إقبال لافت على المشاركة في مسابقة “مجاراة أشعار الشيخ زايد”",
+              "publishedAt": "2026-12-29T20:00:47.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "alwatan-rss:https://alwatan.ae/posts/1658225",
+          "translatedTitle": "谢赫扎耶德大清真寺“荔湾清真寺”计划迎来166名参与者",
+          "originalTitle": "ضمن برنامج “جسور”.. مركز جامع الشيخ زايد الكبير يستقبل 166 مشاركًا في مبادرة “ليوان الجامع”",
+          "summary": "谢赫扎耶德大清真寺中心连续第二年组织了“荔湾清真寺”倡议，作为其“Jusoor”社区计划的一部分，有 166 人参与，其中包括烈士子女及其家人，此外还有老年人和年轻女性。",
+          "summaryStatus": "ok",
+          "score": 45,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "politics",
+            "society"
+          ],
+          "publishedAt": "2026-12-29T20:00:45.000Z",
+          "source": "Al Watan",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Watan"
+          ],
+          "url": "https://alwatan.ae/posts/1658225",
+          "links": [
+            {
+              "source": "Al Watan",
+              "url": "https://alwatan.ae/posts/1658225",
+              "title": "ضمن برنامج “جسور”.. مركز جامع الشيخ زايد الكبير يستقبل 166 مشاركًا في مبادرة “ليوان الجامع”",
+              "publishedAt": "2026-12-29T20:00:45.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
           "id": "arab-news:https://www.arabnews.com/saudi-arabia/king-salman-receives-written-message-from-chinese-president-3018211",
-          "translatedTitle": "中国国家主席向沙特国王致书面贺电",
+          "translatedTitle": "沙特国王萨勒曼收到中国国家主席书面致辞",
           "originalTitle": "King Salman receives written message from Chinese president",
           "summary": "利雅得：据沙特通讯社报道，萨勒曼国王周二收到了中国国家主席习近平关于沙特阿拉伯和中国双边关系的书面信息。沙特外交部副部长瓦利德·埃尔赫雷吉在利雅得外交部总部会见中国大使常华时收到了这一信息。",
           "summaryStatus": "ok",
-          "score": 48,
+          "score": 45,
           "importanceTier": "general",
           "secondaryTags": [],
           "primaryCategoryId": "foreign_china",
@@ -1443,110 +1605,10 @@
           ]
         },
         {
-          "id": "alwatan-rss:https://alwatan.ae/posts/1658186",
-          "translatedTitle": "31家健康诊所在元旦假期继续提供服务",
-          "originalTitle": "31 مركزاً لـ”عيادات صحة” تواصل تقديم خدماتها خلال عطلة رأس السنة الميلادية",
-          "summary": "PureHealth 集团旗下的 Seha Clinics 宣布，2027 年 1 月 1 日星期五新年假期期间，阿布扎比和艾因的 31 个初级卫生保健中心以及整个酋长国的 14 个住院医师考试中心将继续工作。",
-          "summaryStatus": "ok",
-          "score": 45,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "society"
-          ],
-          "publishedAt": "2026-12-29T20:00:53.000Z",
-          "source": "Al Watan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Watan"
-          ],
-          "url": "https://alwatan.ae/posts/1658186",
-          "links": [
-            {
-              "source": "Al Watan",
-              "url": "https://alwatan.ae/posts/1658186",
-              "title": "31 مركزاً لـ”عيادات صحة” تواصل تقديم خدماتها خلال عطلة رأس السنة الميلادية",
-              "publishedAt": "2026-12-29T20:00:53.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-regional:https://www.middleeasteye.net/news/saudi-billionaire-sells-stakes-us-chinese-companies-he-pivot-saudi-companies",
-          "translatedTitle": "沙特亿万富翁出售美中公司股份 聚焦沙特经济",
-          "originalTitle": "Saudi billionaire sells stakes in US, Chinese companies as he pivots to Saudi economy",
-          "summary": "沙特阿拉伯王子阿尔瓦利德·本·塔拉勒出售了价值 20 亿美元的美国和中国公司股票，以期支撑其经济和国内企业。据彭博社周二报道，阿尔瓦利德在 11 月至 12 月期间出售了十几家全球公司的股份，彭博社估计他的净资产为 250 亿美元。",
-          "summaryStatus": "ok",
-          "score": 45,
-          "importanceTier": "general",
-          "secondaryTags": [],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "economy",
-            "china"
-          ],
-          "publishedAt": "2026-12-29T17:44:30.000Z",
-          "source": "Middle East Eye",
-          "originalLanguage": "en",
-          "sources": [
-            "Middle East Eye"
-          ],
-          "url": "https://www.middleeasteye.net/news/saudi-billionaire-sells-stakes-us-chinese-companies-he-pivot-saudi-companies",
-          "links": [
-            {
-              "source": "Middle East Eye",
-              "url": "https://www.middleeasteye.net/news/saudi-billionaire-sells-stakes-us-chinese-companies-he-pivot-saudi-companies",
-              "title": "Saudi billionaire sells stakes in US, Chinese companies as he pivots to Saudi economy",
-              "publishedAt": "2026-12-29T17:44:30.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "alittihad:https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
-          "translatedTitle": "中国呼吁企业加强网络安全应对AI攻击",
-          "originalTitle": "الصين تدعو الشركات إلى تعزيز أمنها السيبراني بعد هجمات باستخدام الذكاء الاصطناعي",
-          "summary": "在一系列利用人工智能进行的网络攻击造成重大经济损失后，中国今天呼吁企业加强网络安全措施。公安部刑侦司在一份声明中表示： 最近，网络攻击者利用人工智能技术针对多个国家的金融系统。",
-          "summaryStatus": "ok",
-          "score": 44,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "涉华"
-          ],
-          "primaryCategoryId": "foreign_china",
-          "primaryCategoryLabel": "外媒涉华",
-          "themes": [
-            "security",
-            "china"
-          ],
-          "publishedAt": "2026-12-29T18:52:39.000Z",
-          "source": "Al Ittihad",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Ittihad"
-          ],
-          "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
-          "links": [
-            {
-              "source": "Al Ittihad",
-              "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
-              "title": "الصين تدعو الشركات إلى تعزيز أمنها السيبراني بعد هجمات باستخدام الذكاء الاصطناعي",
-              "publishedAt": "2026-12-29T18:52:39.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/sharjah-police-investigate-teenage-girl-dies-fall-from-building",
-          "translatedTitle": "沙迦15岁女孩坠楼身亡，警方展开调查",
+          "translatedTitle": "沙迦15岁女孩坠楼身亡 警方展开调查",
           "originalTitle": "15-year-old girl dies in Sharjah after fall from building; police investigate",
-          "summary": "2026 年 12 月 29 日，星期二 |拉贾布 20, 1448 |晨曦 05:41 | DXB 17. 4 °C 沙迦警方正在调查一名 15 岁印度女孩的死亡事件，据报道，该女孩周日从沙迦 Al Majaz 地区的一栋住宅楼坠落。",
+          "summary": "2026 年 12 月 30 日，星期三 |拉贾布 21, 1448 |晨曦 05:41 | DXB 15. 8 °C 沙迦警方正在调查一名 15 岁印度女孩的死亡事件，据报道，该女孩周日从沙迦 Al Majaz 地区的一栋住宅楼坠落。",
           "summaryStatus": "ok",
           "score": 44,
           "importanceTier": "general",
@@ -1575,86 +1637,17 @@
           ]
         },
         {
-          "id": "dubaieye:https://dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
-          "translatedTitle": "阿布扎比拟出台住宅租金上涨框架",
-          "originalTitle": "Abu Dhabi to introduce framework for residential rent increases",
-          "summary": "阿布扎比房地产中心 (ADREC) 和负责监管 Al Maryah 岛和 Al Reem 岛房地产的阿布扎比​​全球市场注册局 (ADGM) 联合宣布了这些变化。",
-          "summaryStatus": "ok",
-          "score": 41,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "住房政策",
-            "经济管理"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T11:27:48.000Z",
-          "source": "Dubai Eye",
-          "originalLanguage": "en",
-          "sources": [
-            "Dubai Eye"
-          ],
-          "url": "https://www.dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
-          "links": [
-            {
-              "source": "Dubai Eye",
-              "url": "https://www.dubaieye1038.com/news/local/abu-dhabi-to-introduce-framework-for-residential-rent-increases/",
-              "title": "Abu Dhabi to introduce framework for residential rent increases",
-              "publishedAt": "2026-12-29T11:27:48.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "bing-english-local:https://www.arabianbusiness.com/business/transport/flydubai-ends-2026-with-100-aircraft-as-airline-expands-routes-fleet-and-passenger-services",
-          "translatedTitle": "flydubai扩充机队至100架，推动国际航线发展",
-          "originalTitle": "flydubai ends 2026 with 100 aircraft as airline expands routes, fleet and passenger services",
-          "summary": "总部位于迪拜的迪拜航空 (flydubai) 继 2026 年增加 11 架波音 737 飞机后，其机队规模已扩大至 100 架，为进一步的国际增长做好准备。航空公司确认了订单。",
-          "summaryStatus": "rss_summary_only",
-          "score": 41,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "aviation",
-            "economic_development"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "economy"
-          ],
-          "publishedAt": "2026-12-29T10:35:00.000Z",
-          "source": "Arabian Business",
-          "originalLanguage": "en",
-          "sources": [
-            "Arabian Business"
-          ],
-          "url": "https://www.arabianbusiness.com/business/transport/flydubai-ends-2026-with-100-aircraft-as-airline-expands-routes-fleet-and-passenger-services",
-          "links": [
-            {
-              "source": "Arabian Business",
-              "url": "https://www.arabianbusiness.com/business/transport/flydubai-ends-2026-with-100-aircraft-as-airline-expands-routes-fleet-and-passenger-services",
-              "title": "flydubai ends 2026 with 100 aircraft as airline expands routes, fleet and passenger services",
-              "publishedAt": "2026-12-29T10:35:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
           "id": "bing-official:https://www.wam.ae/en/article/c3zv1u7-innovation-sustainable-technologies-investment",
-          "translatedTitle": "阿卜杜勒阿齐兹·本·侯迈德谈创新与可持续技术投资",
+          "translatedTitle": "未来创新与可持续技术投资：Abdulaziz bin Humaid",
           "originalTitle": "Innovation, sustainable technologies investment in future: Abdulaziz bin Humaid",
           "summary": "阿治曼控股集团宣布与专门从事电动汽车和清洁技术的阿联酋公司 E Daddy Holdings Ltd 建立战略合作伙伴关系。该投资将支持 E DADDY 的计划。",
           "summaryStatus": "rss_summary_only",
-          "score": 41,
+          "score": 43,
           "importanceTier": "general",
           "secondaryTags": [
-            "economic",
-            "technology"
+            "economy",
+            "technology",
+            "investment"
           ],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -1681,137 +1674,65 @@
           ]
         },
         {
-          "id": "khaleej-times:https://www.khaleejtimes.com/uae/jobs-2027-best-apply-vacancies-follow-up-candidates-know",
-          "translatedTitle": "2027年阿联酋就业指南：申请与跟进时机及注意事项",
-          "originalTitle": "UAE jobs 2027: Best time to apply, when to follow up and what candidates should know",
-          "summary": "招聘专家分享的建议包括周一至周四上午 8 点至下午 2 点之间申请、24 小时内跟进并在一月初开始找工作。接受 Khaleej Times 采访的招聘人员预计，随着公司从寒假中回归并开始填补年度预算批准的职位，招聘活动将在 2027 年前三个月加快步伐。",
+          "id": "alittihad:https://www.alittihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
+          "translatedTitle": "中国呼吁企业加强网络安全应对人工智能攻击",
+          "originalTitle": "الصين تدعو الشركات إلى تعزيز أمنها السيبراني بعد هجمات باستخدام الذكاء الاصطناعي",
+          "summary": "在一系列利用人工智能进行的网络攻击造成重大经济损失后，中国今天呼吁企业加强网络安全措施。公安部刑侦司在一份声明中表示： 最近，网络攻击者利用人工智能技术针对多个国家的金融系统。",
+          "summaryStatus": "ok",
+          "score": 42,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "foreign_china",
+          "primaryCategoryLabel": "外媒涉华",
+          "themes": [
+            "security",
+            "china"
+          ],
+          "publishedAt": "2026-12-29T18:52:39.000Z",
+          "source": "Al Ittihad",
+          "originalLanguage": "ar",
+          "sources": [
+            "Al Ittihad"
+          ],
+          "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
+          "links": [
+            {
+              "source": "Al Ittihad",
+              "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/4714838/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE",
+              "title": "الصين تدعو الشركات إلى تعزيز أمنها السيبراني بعد هجمات باستخدام الذكاء الاصطناعي",
+              "publishedAt": "2026-12-29T18:52:39.000Z",
+              "language": "ar",
+              "isWire": false
+            }
+          ]
+        },
+        {
+          "id": "dubaieye:https://dubaieye1038.com/news/local/bahrains-deputy-king-highlights-strength-of-uae-ties/",
+          "translatedTitle": "巴林副国王强调与阿联酋关系的重要性",
+          "originalTitle": "Bahrain's Deputy King highlights strength of UAE ties",
+          "summary": "萨勒曼亲王表示，两国关系植根于悠久的友谊与合作历史，并强调根据巴林国王哈马德·本·伊萨·阿勒哈利法和阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬殿下的愿景扩大双边伙伴关系的重要性。",
           "summaryStatus": "ok",
           "score": 41,
           "importanceTier": "general",
           "secondaryTags": [],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
+          "primaryCategoryId": "diplomacy",
+          "primaryCategoryLabel": "阿联酋外交",
           "themes": [
             "politics"
           ],
-          "publishedAt": "2026-12-29T02:00:00.000Z",
-          "source": "Khaleej Times",
+          "publishedAt": "2026-12-29T16:05:13.000Z",
+          "source": "Dubai Eye",
           "originalLanguage": "en",
           "sources": [
-            "Khaleej Times"
+            "Dubai Eye"
           ],
-          "url": "https://www.khaleejtimes.com/uae/jobs-2027-best-apply-vacancies-follow-up-candidates-know",
+          "url": "https://www.dubaieye1038.com/news/local/bahrains-deputy-king-highlights-strength-of-uae-ties/",
           "links": [
             {
-              "source": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/jobs-2027-best-apply-vacancies-follow-up-candidates-know",
-              "title": "UAE jobs 2027: Best time to apply, when to follow up and what candidates should know",
-              "publishedAt": "2026-12-29T02:00:00.000Z",
-              "language": "en",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "albayan:https://www.albayan.ae/economy/business/uae-economy/1575040",
-          "translatedTitle": "迪拜由世界知名建筑师打造的建筑杰作",
-          "originalTitle": "دبي لوحة عمرانية بأيدي أشهر معماريي العالم",
-          "summary": "沿着迪拜的街道及其海滨，可以阅读当代国际建筑史的章节，从重新定义哈利法塔高度限制的美国建筑学院，到伊拉克建筑闻名的流畅线条。亚塔尼·扎哈·哈迪德 (Yatani Zaha Hadid) 穿过荷兰、日本和英国的学校，在酋长国找到了体现他们最大胆想法的空间。",
-          "summaryStatus": "ok",
-          "score": 40,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "城市发展",
-            "文化建设"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T16:37:00.000Z",
-          "source": "Al Bayan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Bayan"
-          ],
-          "url": "https://www.albayan.ae/economy/business/uae-economy/1575040",
-          "links": [
-            {
-              "source": "Al Bayan",
-              "url": "https://www.albayan.ae/economy/business/uae-economy/1575040",
-              "title": "دبي لوحة عمرانية بأيدي أشهر معماريي العالم",
-              "publishedAt": "2026-12-29T16:37:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "albayan:https://www.albayan.ae/economy/1575022",
-          "translatedTitle": "电子游戏在阿联酋消费者支出中份额增长",
-          "originalTitle": "الألعاب الإلكترونية تعزز حضورها في إنفاق المستهلكين بالإمارات",
-          "summary": "Visa透露“Visa咨询与分析”发布的新数据显示，阿联酋Visa持卡人在在线电子游戏上的支出在2026年11月创下两年来最高月度水平，较2017年增长61%。",
-          "summaryStatus": "ok",
-          "score": 37,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "消费市场",
-            "经济趋势"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-29T16:39:00.000Z",
-          "source": "Al Bayan",
-          "originalLanguage": "ar",
-          "sources": [
-            "Al Bayan"
-          ],
-          "url": "https://www.albayan.ae/economy/1575022",
-          "links": [
-            {
-              "source": "Al Bayan",
-              "url": "https://www.albayan.ae/economy/1575022",
-              "title": "الألعاب الإلكترونية تعزز حضورها في إنفاق المستهلكين بالإمارات",
-              "publishedAt": "2026-12-29T16:39:00.000Z",
-              "language": "ar",
-              "isWire": false
-            }
-          ]
-        },
-        {
-          "id": "zawya:https://zawya.com/en/economy/banking-and-insurance/abu-dhabi-crown-prince-restructures-adgm-board-of-directors-3298568",
-          "translatedTitle": "阿布扎比王储重组阿布扎比全球市场董事会",
-          "originalTitle": "Abu Dhabi Crown Prince restructures ADGM board of directors",
-          "summary": "阿布扎比王储谢赫·哈立德·本·穆罕默德·本·扎耶德·阿勒纳哈扬发布了重组阿布扎比全球市场 (ADGM) 董事会的决议。免责声明：本文仅供参考。本内容不提供税务、法律或投资建议，也不就任何特定证券、投资组合或投资策略的适宜性、价值或盈利能力发表意见。",
-          "summaryStatus": "ok",
-          "score": 37,
-          "importanceTier": "general",
-          "secondaryTags": [
-            "人事调整",
-            "经济管理"
-          ],
-          "primaryCategoryId": "domestic",
-          "primaryCategoryLabel": "阿联酋内政",
-          "themes": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-28T10:47:30.151Z",
-          "source": "Zawya",
-          "originalLanguage": "en",
-          "sources": [
-            "Zawya"
-          ],
-          "url": "https://www.zawya.com/en/economy/banking-and-insurance/abu-dhabi-crown-prince-restructures-adgm-board-of-directors-3298568",
-          "links": [
-            {
-              "source": "Zawya",
-              "url": "https://www.zawya.com/en/economy/banking-and-insurance/abu-dhabi-crown-prince-restructures-adgm-board-of-directors-3298568",
-              "title": "Abu Dhabi Crown Prince restructures ADGM board of directors",
-              "publishedAt": "2026-12-28T10:47:30.151Z",
+              "source": "Dubai Eye",
+              "url": "https://www.dubaieye1038.com/news/local/bahrains-deputy-king-highlights-strength-of-uae-ties/",
+              "title": "Bahrain's Deputy King highlights strength of UAE ties",
+              "publishedAt": "2026-12-29T16:05:13.000Z",
               "language": "en",
               "isWire": false
             }
@@ -1821,13 +1742,13 @@
           "id": "khaleej-times:https://www.khaleejtimes.com/uae/uae-ai-schools-classrooms-2026-tech-students-teachers-screen-time",
           "translatedTitle": "2026年阿联酋学校人工智能应用探索",
           "originalTitle": "AI in UAE schools 2026: How classrooms adopted tech without more screen time",
-          "summary": "2026 年 12 月 29 日，星期二 |拉贾布 20, 1448 |晨曦 05:41 | DXB 17. 4 °C 作为我们年终系列的一部分，我们将了解迪拜如何在地区战争的情况下继续吸引新居民，以及今年驾车者在燃油上花费了多少。",
+          "summary": "2026 年 12 月 30 日，星期三 |拉贾布 21, 1448 |晨曦 05:41 | DXB 15. 8 °C 作为我们年终系列的一部分，我们将了解迪拜如何在地区战争的情况下继续吸引新居民，以及今年驾车者在燃油上花费了多少。",
           "summaryStatus": "ok",
-          "score": 29,
+          "score": 41,
           "importanceTier": "general",
           "secondaryTags": [
-            "教育技术",
-            "创新"
+            "education",
+            "technology"
           ],
           "primaryCategoryId": "domestic",
           "primaryCategoryLabel": "阿联酋内政",
@@ -1851,6 +1772,38 @@
               "isWire": false
             }
           ]
+        },
+        {
+          "id": "bing-official:https://www.wam.ae/en/article/c3zv1it-sba-opens-entries-for-three-children%E2%80%99s-young-adult",
+          "translatedTitle": "沙迦图书局开放儿童及青少年文学奖参赛",
+          "originalTitle": "SBA opens entries for three children’s, young adult literature awards",
+          "summary": "",
+          "summaryStatus": "title_only",
+          "score": 36,
+          "importanceTier": "general",
+          "secondaryTags": [],
+          "primaryCategoryId": "domestic",
+          "primaryCategoryLabel": "阿联酋内政",
+          "themes": [
+            "security"
+          ],
+          "publishedAt": "2026-12-29T02:56:00.000Z",
+          "source": "WAM",
+          "originalLanguage": "en",
+          "sources": [
+            "WAM"
+          ],
+          "url": "https://www.wam.ae/en/article/c3zv1it-sba-opens-entries-for-three-children%E2%80%99s-young-adult",
+          "links": [
+            {
+              "source": "WAM",
+              "url": "https://www.wam.ae/en/article/c3zv1it-sba-opens-entries-for-three-children%E2%80%99s-young-adult",
+              "title": "SBA opens entries for three children’s, young adult literature awards",
+              "publishedAt": "2026-12-29T02:56:00.000Z",
+              "language": "en",
+              "isWire": false
+            }
+          ]
         }
       ],
       "commentary": [
@@ -1858,13 +1811,13 @@
           "id": "alittihad:https://www.alittihad.ae/opinion/4714850/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%B6%D8%B7%D8%B1%D8%A8",
           "translatedTitle": "印度多边贸易战略与全球供应链多元化",
           "originalTitle": "تجارةُ الهند في عالم مضطرب",
-          "summary": "文章指出，印度总理莫迪近期的外访凸显印度深化与西方国家经济关系的战略意图，特别是在全球供应链多元化背景下，印度通过与加拿大、美国及欧盟签署重要贸易协议，展现其经济外交的积极布局。作者认为，这些协议不仅涵盖关税调整和人员流动自由，还体现印度在面对美国贸易保护主义和欧洲对中国供应链依赖问题时的应对策略。文章分析，印度与欧盟达成的自由贸易协议解决了长期谈判中的关税和人员流动争议，印度与美国的临时双边贸易协议则缓解了两国间的贸易紧张，且印度获得了关税豁免和优惠待遇。与加拿大的协议则进一步体现印度分散风险、避免对单一国家依赖的意图。文章总结，这些贸易协议是印度推动制造业本土化、扩大服务出口、吸引投资和创造就业的关键举措，同时提升其在全球经济体系中的竞争力和战略灵活性。未来，印度通过多边贸易合作，力图成为全球制造和投资的重要替代地，增强其经济自主性和国际影响力。",
+          "summary": "文章指出，印度总理莫迪近期的外访凸显了印度深化与西方国家经济关系的战略意图。此次访问期间，印度分别与加拿大、美国和欧盟签署了重要贸易协议，体现了印度在全球不确定环境下通过多边合作实现经济多元化的努力。文章分析，印度与欧盟达成的自由贸易协定解决了长期悬而未决的关税和人员流动问题，标志着双方合作迈出关键一步。与美国的临时双边贸易协议则缓解了过去两年因美国贸易政策波动带来的不确定性，促进了技术转让和供应链多样化。与加拿大的协议进一步体现印度规避单一依赖风险的策略。文章认为，这些协议不仅扩大了印度在全球市场的竞争力，促进制造业和服务业发展，还增强了印度在国际经济体系中的战略灵活性。结论指出，印度通过强化与西方主要经济体的贸易联系，提升了自身作为制造和投资替代地的地位，有助于实现其成为全球经济大国的目标，同时为应对全球供应链风险提供了有效保障。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 356,
-            "totalCharCount": 380,
+            "charCount": 351,
+            "totalCharCount": 372,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1875,11 +1828,11 @@
             "argumentsOk": true,
             "sourceBodyLength": 4685
           },
-          "keyViewpoint": "印度通过与西方主要经济体签署多边贸易协议，推动供应链多元化和经济自主性，提升其全球经济地位。",
+          "keyViewpoint": "印度通过与美国、欧盟和加拿大签署多边贸易协议，实现供应链多元化和经济战略独立，提升其全球经济地位和战略灵活性。",
           "arguments": [
-            "印度与欧盟达成自由贸易协议，解决长期关税和人员流动问题",
-            "与美国签署临时双边贸易协议，获得关税豁免和优惠待遇，缓解贸易紧张",
-            "与加拿大签署贸易协议，体现印度分散风险、避免依赖单一国家的战略"
+            "印度与欧盟达成自由贸易协定，解决长期关税和人员流动问题，促进双方合作。",
+            "与美国签署临时双边贸易协议，缓解贸易政策不确定性，推动技术转让和供应链多样化。",
+            "与加拿大的贸易协议体现印度规避单一依赖风险，增强多边经济合作。"
           ],
           "media": "Al Ittihad",
           "author": "مركز الاتحاد للأخبار",
@@ -1894,6 +1847,123 @@
           ],
           "priorityTopic": "uae_policy",
           "url": "https://www.aletihad.ae/opinion/4714850/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%B6%D8%B7%D8%B1%D8%A8"
+        },
+        {
+          "id": "bing-commentary-ar:https://www.albayan.ae/opinions/articles/1575075",
+          "translatedTitle": "特朗普与新一届国会的多重对抗",
+          "originalTitle": "ترامب والكونغرس الجديد",
+          "summary": "文章指出，随着民主党在新一届国会中获得多数席位，特朗普总统将面临多方面的政治对抗。作者认为，这些对抗涵盖内政和外交多个领域，尤其是在公共支出、移民政策、医疗保险、能源价格及房地产贷款利率等国内议题上存在分歧。同时，外交政策方面的冲突也日益激烈，涉及对伊朗的战争、加沙局势、对以色列的额外援助以及特朗普对普京支持立场引发的争议。文章分析，民主党及部分共和党议员强烈反对特朗普对古巴的军事行动，认为该行动缺乏充分理由且未充分咨询相关安全机构。基于此，预计新国会将优先通过限制总统在战争和军事行动中权力的决议，尽管特朗普可能行使否决权。若否决权被使用，国会可能通过限制国防部预算及拒绝特朗普提出的巨额增资方案以施加压力。文章结论认为，新一届国会将通过立法手段加强对总统军事决策的监督，未来美政治格局将因党派分歧而更加复杂。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 333,
+            "totalCharCount": 358,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 1332
+          },
+          "keyViewpoint": "新一届民主党主导的国会将与特朗普总统在内政外交多领域展开激烈对抗，重点限制总统军事权力。",
+          "arguments": [
+            "民主党在国会获得多数席位，准备对特朗普政策进行制衡。",
+            "特朗普对古巴的军事行动被民主党及部分共和党议员强烈反对，认为缺乏充分理由和咨询。",
+            "国会将优先通过限制总统战争权力的决议，若遭否决，将通过控制国防预算施压。"
+          ],
+          "media": "Al Bayan",
+          "author": "عماد الدين أديب",
+          "publishedAt": "2026-12-29T20:58:00.000Z",
+          "originalLanguage": "ar",
+          "originalLanguageLabel": "阿拉伯语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.albayan.ae/opinions/articles/1575075"
+        },
+        {
+          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/",
+          "translatedTitle": "机器人在危险环境中的应用挑战与前景",
+          "originalTitle": "Robots that go into danger zones first are a more pertinent engineering challenge",
+          "summary": "文章指出，当前关于先进机器人的讨论多聚焦于其替代人类的可能性，但实际应用中更重要的是机器人在危险环境中替代人类执行任务的能力。作者认为，机器人尤其是具备四足行走能力的机器人，能够进入坍塌建筑、洪水隧道等危险区域，完成搜救、检测泄漏、传递物资等任务，避免人员直接暴露于危险环境。文章分析了轮式机器人在复杂地形中的局限性，强调四足机器人和类人机器人的优势，后者能执行如关闭阀门、移除障碍物等操作，适应人类设计的环境。作者还指出，机器人应由人类指挥，机器先行探测，扩展人类的感知和判断能力。文章强调在阿联酋本地研发的重要性，以适应高温和沙尘等极端环境。尽管电池续航、信号穿透、网络安全和自主决策等技术挑战仍未完全解决，但机器人将作为人机协作团队的重要成员，提升应急响应效率。未来，机器人将更经济实用，具备多场景适应能力，随时准备应对突发灾害。文章结论认为，机器人价值不在于模仿人类外形，而在于能安全进入危险区域，保护更多生命安全。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 377,
+            "totalCharCount": 412,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 5918
+          },
+          "keyViewpoint": "机器人应优先进入危险区域执行任务，辅助人类避免直接暴露于危险环境，提升应急响应能力。",
+          "arguments": [
+            "轮式机器人难以应对复杂地形，四足机器人能跨越障碍进入危险区域",
+            "类人机器人具备操作能力，能使用现有工具完成复杂任务",
+            "本地研发适应极端环境，提升机器人实用性和可靠性"
+          ],
+          "media": "The National",
+          "author": "Enrico Natalizio、Danilo Caporale",
+          "publishedAt": "2026-12-29T04:00:00.000Z",
+          "originalLanguage": "en",
+          "originalLanguageLabel": "英语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/"
+        },
+        {
+          "id": "alittihad:https://www.alittihad.ae/opinion/4714826/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9---%D9%85%D9%82%D8%B5%D8%AF%D8%A7-%D9%88%D8%AF%D9%84%D9%8A%D9%84%D8%A7",
+          "translatedTitle": "国家主权与宗教法理的新思考",
+          "originalTitle": "الدولة الوطنية.. مقصداً ودليلاً",
+          "summary": "文章指出，近期在开罗举行的国际研讨会聚焦“宗教裁决与国家主权”议题，强调在当今政治概念混乱和权威争议的背景下，学者们肩负着历史责任。作者通过三个问题探讨国家主权是否应被视为宗教法理中的最高目标，及其在法律推理中的地位。文章分析了伊斯兰历史上政治形态的多样性，指出现代国家概念源自1648年《威斯特伐利亚和约》，并由人民、领土、权力和主权四要素构成。作者认为，应将国家主权提升为宗教法理中的核心目的，超越传统五大必需品的范畴，保障政治共同体的存续和主权的维护。文章提出“目的性主权推理”方法，强调在宗教裁决中应考虑国家的行政权和国际义务，避免将宗教权威转化为与国家权力平行的权威。作者还呼吁重新审视圣战与和平的宗教裁决，区分宗教裁决与国家权力的执行权，强调国际条约的约束力。结论认为，宗教法理应适应政治社会变迁，更新国家在法理中的地位，确保宗教权威与国家主权的协调发展。",
+          "summaryProvider": "OpenAI API",
+          "summaryModel": "gpt-4.1-mini",
+          "qualityChecks": {
+            "passed": true,
+            "charCount": 349,
+            "totalCharCount": 384,
+            "range": "320-380 个汉字",
+            "attributionOk": true,
+            "encodingOk": true,
+            "translationOk": true,
+            "factsConsistent": true,
+            "viewpointAttributionOk": true,
+            "contentCoverageOk": true,
+            "argumentsOk": true,
+            "sourceBodyLength": 3796
+          },
+          "keyViewpoint": "国家主权应被提升为宗教法理中的最高目的，并在宗教裁决中充分考虑其行政权和国际义务，避免宗教权威与国家权力的冲突。",
+          "arguments": [
+            "伊斯兰历史上政治形态多样，现代国家概念形成于威斯特伐利亚和约，包含人民、领土、权力和主权四要素。",
+            "国家主权超越传统五大必需品，关系政治共同体存续和主权维护，应成为宗教法理的核心目的。",
+            "提出“目的性主权推理”方法，强调宗教裁决应结合国家行政权和国际义务，区分宗教裁决权与国家执行权。"
+          ],
+          "media": "Al Ittihad",
+          "author": "مركز الاتحاد للأخبار",
+          "publishedAt": "2026-12-29T19:08:30.000Z",
+          "originalLanguage": "ar",
+          "originalLanguageLabel": "阿拉伯语",
+          "articleTypeLabel": "署名评论",
+          "topics": [
+            "international"
+          ],
+          "priorityTopic": "international",
+          "url": "https://www.aletihad.ae/opinion/4714826/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9---%D9%85%D9%82%D8%B5%D8%AF%D8%A7-%D9%88%D8%AF%D9%84%D9%8A%D9%84%D8%A7"
         },
         {
           "id": "albayan:https://www.albayan.ae/opinions/articles/1574870",
@@ -1936,16 +2006,16 @@
           "url": "https://www.albayan.ae/opinions/articles/1574870"
         },
         {
-          "id": "alittihad:https://www.alittihad.ae/opinion/4714823/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-2026---%D8%B1%D8%B3%D9%88%D8%AE-%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%AA%D8%BA%D9%8A%D8%B1",
-          "translatedTitle": "阿联酋2026：在变革世界中的稳固发展",
-          "originalTitle": "الإمارات 2026.. رسوخ النهضة في عالم متغيّر",
-          "summary": "文章指出，阿联酋在2026年迎来联邦成立五十五周年，经济与科技进步显著，国际竞争力持续提升。作者认为，阿联酋的发展特色在于经济科技的现代化与文化传统的并存，强调在全球技术变革背景下保持文化身份的重要性。文章分析，国家领导人穆罕默德·本·扎耶德继承开国元勋扎耶德的理念，推动以人为本的发展战略，注重知识开放与民族认同的结合。国际报告显示阿联酋在全球竞争力和创新指数中排名靠前，尤其在国家文化和价值体系方面表现突出，反映出文化开放与传统价值的融合对经济社会环境的积极影响。文章还强调智能技术对文化认知的影响，提出阿拉伯知识内容的数字化投资对未来发展至关重要。国家教育宪章和“家庭年”政策体现了对民族身份传承和人才培养的战略重视。结论认为，阿联酋的未来发展应继续坚持文化自觉与创新驱动并重，推动社会责任感和文化认同的传承，实现国家的持续繁荣与全球影响力提升。",
+          "id": "alittihad:https://www.alittihad.ae/opinion/4714670/%D9%87%D9%8A%D8%A6%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9---%D9%84%D9%85%D8%A7%D8%B0%D8%A7",
+          "translatedTitle": "阿布扎比成立社会长者赋能局的意义",
+          "originalTitle": "هيئة تمكين كبار المجتمع.. لماذا؟",
+          "summary": "文章指出，阿布扎比酋长兼国家主席穆罕默德·本·扎耶德颁布法律，成立社会长者赋能局，取代已有二十年历史的家庭发展机构，体现了领导层对长者群体的高度重视和尊重。作者认为，该机构不仅是组织架构调整，更是落实领导层理念的体现，强调长者不仅是需要照顾的群体，更是经验丰富、应持续发挥作用的社会伙伴。文章分析，赋能局将通过综合性项目和服务，满足长者多样化需求，促进其社会参与和生活质量提升，同时涵盖心理社会咨询和护理服务。机构由“阿联酋之母”法蒂玛·本·穆巴拉克担任最高主席，彰显对长者关怀的持续承诺。文章还回顾了国家自2018年以来在长者政策、法律保障及福利措施上的系统推进，认为新机构是这一发展进程的制度化延续。作者强调，赋能局服务对象不仅限于公民，也包括在阿布扎比长期生活的60岁以上居民，体现了对所有贡献者的感恩与回馈。结论认为，成立赋能局标志着阿布扎比在长者关怀领域迈出重要步伐，将促进长者权益保护、社会参与和生活质量的全面提升。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 347,
-            "totalCharCount": 376,
+            "charCount": 373,
+            "totalCharCount": 414,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1954,37 +2024,38 @@
             "viewpointAttributionOk": true,
             "contentCoverageOk": true,
             "argumentsOk": true,
-            "sourceBodyLength": 3818
+            "sourceBodyLength": 3822
           },
-          "keyViewpoint": "阿联酋的发展成功在于经济科技进步与文化传统的有机结合，未来应继续坚持文化自觉与创新驱动并重，实现持续繁荣。",
+          "keyViewpoint": "成立社会长者赋能局体现了领导层对长者群体的高度重视，强调长者是社会重要伙伴，应通过综合服务促进其赋能和参与。",
           "arguments": [
-            "阿联酋在全球竞争力和创新指数中排名显著提升，体现经济和科技实力增强",
-            "国家文化和价值体系的开放性与传统性融合，有助于提升经济社会环境的竞争力",
-            "智能技术对文化认知的影响日益加深，阿拉伯知识内容数字化投资对未来发展至关重要"
+            "赋能局继承并超越了家庭发展机构的职能，体现制度化发展",
+            "由‘阿联酋之母’担任最高主席，彰显对长者关怀的持续承诺",
+            "赋能局服务对象涵盖公民及长期居住的60岁以上居民，体现广泛包容性"
           ],
           "media": "Al Ittihad",
           "author": "مركز الاتحاد للأخبار",
-          "publishedAt": "2026-12-29T18:26:14.000Z",
+          "publishedAt": "2026-12-28T19:30:42.000Z",
           "originalLanguage": "ar",
           "originalLanguageLabel": "阿拉伯语",
           "articleTypeLabel": "署名评论",
           "topics": [
-            "uae_policy"
+            "uae_policy",
+            "international"
           ],
           "priorityTopic": "uae_policy",
-          "url": "https://www.aletihad.ae/opinion/4714823/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-2026---%D8%B1%D8%B3%D9%88%D8%AE-%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%AA%D8%BA%D9%8A%D8%B1"
+          "url": "https://www.aletihad.ae/opinion/4714670/%D9%87%D9%8A%D8%A6%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9---%D9%84%D9%85%D8%A7%D8%B0%D8%A7"
         },
         {
-          "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/",
-          "translatedTitle": "危险区域首入机器人技术挑战与应用",
-          "originalTitle": "Robots that go into danger zones first are a more pertinent engineering challenge",
-          "summary": "文章指出，当前机器人技术的核心挑战在于开发能够进入危险区域执行任务的机器人，而非单纯替代人类工作。作者认为，机器人在灾后废墟、泄漏化工厂、淹没隧道等复杂环境中执行侦查、救援和物资运输等任务，能有效避免人员直接暴露于危险环境。文章分析了轮式机器人在障碍物面前的局限性，强调四足机器人和类人机器人的优势，前者具备较强的越障能力，后者则能完成阀门关闭、移除障碍物等操作。韩国科学技术院最新研究表明四足机器人能高效完成长距离行走，显示出能源利用的突破。作者还指出，机器人应由人类指挥，机器先行探路，扩展人类感知和判断能力。文章强调在阿联酋本地研发的重要性，因环境条件对设备性能影响显著。尽管电池续航、信号穿透、网络安全及复杂环境下的自主行为预测仍是难题，但机器人将作为人机协作团队的重要成员，且成本下降将促进其广泛应用。结论认为，机器人技术的真正价值在于安全进入危险区域，保护更多生命安全。",
+          "id": "gulfnews:https://gulfnews.com/business/analysis/hormuz-proved-that-a-port-is-only-as-strong-as-its-network-1.500798067",
+          "translatedTitle": "霍尔木兹海峡事件凸显港口网络重要性",
+          "originalTitle": "Hormuz proved that a port is only as strong as its network",
+          "summary": "文章指出，霍尔木兹海峡的中断对区域供应链造成严重冲击，促使业界重新思考港口的发展和运营模式。作者认为，港口的竞争力不仅取决于地理位置，更依赖于其背后的网络支持，包括海陆空多式联运和通关流程。文章分析了杰贝阿里港通过建立自由区和多元化运输通道，成功应对航运路线中断，保障了货物流通和经济活动的持续。作者强调，单一港口无法独立支撑供应链，必须依靠与政府和私营部门的协作，构建灵活且互联的运输网络。文章还指出，全球供应链过度依赖传统航道存在风险，未来应在保持竞争力的同时，发展多元化替代路线，使其在日常贸易中发挥作用。作者以杰贝阿里港及其东海岸富查伊拉新码头为例，展示了通过扩容和网络整合提升港口韧性的策略。结论认为，未来港口的领导力将体现在规模优势与网络灵活性的结合上，港口竞争力将更多由其网络建设水平决定，而非单纯地理位置。",
           "summaryProvider": "OpenAI API",
           "summaryModel": "gpt-4.1-mini",
           "qualityChecks": {
             "passed": true,
-            "charCount": 361,
-            "totalCharCount": 391,
+            "charCount": 336,
+            "totalCharCount": 361,
             "range": "320-380 个汉字",
             "attributionOk": true,
             "encodingOk": true,
@@ -1993,64 +2064,25 @@
             "viewpointAttributionOk": true,
             "contentCoverageOk": true,
             "argumentsOk": true,
-            "sourceBodyLength": 5918
+            "sourceBodyLength": 3732
           },
-          "keyViewpoint": "机器人技术的关键在于开发能进入危险区域执行任务的机器人，以保护人类安全，而非简单替代人类工作。",
+          "keyViewpoint": "港口的竞争力不仅取决于地理位置，更依赖于其背后的多式联运网络和协作体系，灵活的网络是保障供应链韧性的关键。",
           "arguments": [
-            "轮式机器人难以跨越楼梯、废墟等障碍，限制了其应用范围",
-            "四足机器人能高效完成长距离行走，能耗低于人类，显示出能源利用突破",
-            "类人机器人具备操作能力，能使用现有工具完成复杂任务"
+            "霍尔木兹海峡中断导致传统航运路线受阻，迫使寻找替代运输通道。",
+            "杰贝阿里港通过自由区建设和多元化陆路及铁路连接，维持了货物流通和经济活动。",
+            "全球供应链过度依赖单一航道存在风险，需发展多元化替代路线并确保其商业可行性。"
           ],
-          "media": "The National",
-          "author": "Enrico Natalizio、Danilo Caporale",
-          "publishedAt": "2026-12-29T04:00:00.000Z",
+          "media": "Gulf News",
+          "author": "Ahmad Yousef Al Hassan",
+          "publishedAt": "2026-12-28T08:51:42.000Z",
           "originalLanguage": "en",
           "originalLanguageLabel": "英语",
-          "articleTypeLabel": "署名评论",
+          "articleTypeLabel": "分析文章",
           "topics": [
             "international"
           ],
           "priorityTopic": "international",
-          "url": "https://www.thenationalnews.com/opinion/comment/2026/12/29/robots-that-go-into-danger-zones-first-are-a-more-pertinent-engineering-challenge/"
-        },
-        {
-          "id": "alittihad:https://www.alittihad.ae/opinion/4714826/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9---%D9%85%D9%82%D8%B5%D8%AF%D8%A7-%D9%88%D8%AF%D9%84%D9%8A%D9%84%D8%A7",
-          "translatedTitle": "国家主权与宗教法理的现代适应",
-          "originalTitle": "الدولة الوطنية.. مقصداً ودليلاً",
-          "summary": "文章指出，近期在开罗举行的国际研讨会聚焦“宗教裁决与国家主权”议题，强调在当今政治概念混乱和权威争议的背景下，宗教学者需承担历史责任，重新审视国家主权的法理地位。作者认为，国家作为现代法律概念，源于历史演变，具有人民、领土、权力和主权四大要素，体现了伊斯兰政治社会形态的灵活性。文章分析，国家主权应被提升为宗教法理中的核心目的之一，超越传统五大宗教必需品的范畴，保障政治共同体的存续和主权完整。作者提出“目的性主权推理”方法，主张在宗教法推断中纳入国家主权的法律属性和国际义务，避免将宗教裁决与国家权力混淆。文章还强调，战争与和平的宗教裁决应考虑国家主权的专属权，防止个人随意发动战争或废约。最后，作者呼吁宗教学界构建适应现代政治变迁的思维模式，明确宗教裁决与国家权力的界限，实现宗教权威与国家主权的协调发展。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 325,
-            "totalCharCount": 355,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 3796
-          },
-          "keyViewpoint": "国家主权应被提升为宗教法理中的核心目的，宗教裁决需结合国家主权的法律属性和国际义务进行推断。",
-          "arguments": [
-            "现代国家概念源自历史演变，包含人民、领土、权力和主权四要素，体现伊斯兰政治社会形态的灵活性。",
-            "国家主权超越传统宗教必需品范畴，保障政治共同体存续和主权完整，应成为宗教法理的核心目的。",
-            "战争与和平的宗教裁决必须考虑国家主权的专属权，防止个人随意发动战争或废约，体现国际义务的重要性。"
-          ],
-          "media": "Al Ittihad",
-          "author": "مركز الاتحاد للأخبار",
-          "publishedAt": "2026-12-29T19:08:30.000Z",
-          "originalLanguage": "ar",
-          "originalLanguageLabel": "阿拉伯语",
-          "articleTypeLabel": "署名评论",
-          "topics": [
-            "international"
-          ],
-          "priorityTopic": "international",
-          "url": "https://www.aletihad.ae/opinion/4714826/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9---%D9%85%D9%82%D8%B5%D8%AF%D8%A7-%D9%88%D8%AF%D9%84%D9%8A%D9%84%D8%A7"
+          "url": "https://gulfnews.com/business/analysis/hormuz-proved-that-a-port-is-only-as-strong-as-its-network-1.500798067"
         },
         {
           "id": "gulfnews:https://gulfnews.com/opinion/op-eds/2027-uae-and-region-at-the-forefront-of-a-new-era-in-healthcare-1.500798727",
@@ -2092,165 +2124,6 @@
           "url": "https://gulfnews.com/opinion/op-eds/2027-uae-and-region-at-the-forefront-of-a-new-era-in-healthcare-1.500798727"
         },
         {
-          "id": "alittihad:https://www.alittihad.ae/opinion/4714670/%D9%87%D9%8A%D8%A6%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9---%D9%84%D9%85%D8%A7%D8%B0%D8%A7",
-          "translatedTitle": "阿布扎比成立社会长者赋能局的意义",
-          "originalTitle": "هيئة تمكين كبار المجتمع.. لماذا؟",
-          "summary": "文章指出，阿布扎比酋长兼国家主席穆罕默德·本·扎耶德颁布法律，成立社会长者赋能局，取代已有二十年历史的家庭发展机构，体现了领导层对长者群体的高度重视和尊重。作者认为，该机构不仅是组织架构调整，更是落实领导层理念的体现，强调长者不仅是需要照顾的群体，更是经验丰富、应持续发挥作用的社会伙伴。文章分析，赋能局将通过综合性项目和服务，满足长者多样化需求，促进其社会参与和生活质量提升，同时涵盖心理社会咨询和护理服务。机构由“阿联酋之母”法蒂玛·本·穆巴拉克担任最高主席，彰显对长者关怀的持续承诺。文章还回顾了国家自2018年以来在长者政策、法律保障及福利措施上的系统推进，认为新机构是这一发展进程的制度化延续。作者强调，赋能局服务对象不仅限于公民，也包括在阿布扎比长期生活的60岁以上居民，体现了对所有贡献者的感恩与回馈。结论认为，成立赋能局标志着阿布扎比在长者关怀领域迈出重要步伐，将促进长者权益保护、社会参与和生活质量的全面提升。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 373,
-            "totalCharCount": 414,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 3822
-          },
-          "keyViewpoint": "成立社会长者赋能局体现了领导层对长者群体的高度重视，强调长者是社会重要伙伴，应通过综合服务促进其赋能和参与。",
-          "arguments": [
-            "赋能局继承并超越了家庭发展机构的职能，体现制度化发展",
-            "由‘阿联酋之母’担任最高主席，彰显对长者关怀的持续承诺",
-            "赋能局服务对象涵盖公民及长期居住的60岁以上居民，体现广泛包容性"
-          ],
-          "media": "Al Ittihad",
-          "author": "مركز الاتحاد للأخبار",
-          "publishedAt": "2026-12-28T19:30:42.000Z",
-          "originalLanguage": "ar",
-          "originalLanguageLabel": "阿拉伯语",
-          "articleTypeLabel": "署名评论",
-          "topics": [
-            "uae_policy",
-            "international"
-          ],
-          "priorityTopic": "uae_policy",
-          "url": "https://www.aletihad.ae/opinion/4714670/%D9%87%D9%8A%D8%A6%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9---%D9%84%D9%85%D8%A7%D8%B0%D8%A7"
-        },
-        {
-          "id": "albayan:https://www.albayan.ae/opinions/articles/1574654",
-          "translatedTitle": "迪拜伊玛目马利克大学彰显中庸与包容",
-          "originalTitle": "واحة الوسطية والاعتدال",
-          "summary": "文章指出，迪拜酋长穆罕默德·本·拉希德颁布的将伊玛目马利克学院升格为大学的法律，是巩固迪拜及阿联酋作为中庸与包容之地的重要举措。作者认为，大学作为美德与科学的摇篮，是抵御极端主义和无知的首要防线。新大学专注于伊斯兰科学、法律及伊斯兰经济学，旨在培养具备专业知识的研究人员和人才，服务于阿联酋社会及其政府和私营机构，确保其能够应对时代挑战且不脱离社会文化价值。文章分析，大学将营造适宜的科研环境，推动创新思维，促进立法发展及伊斯兰经济产品的提升，这与迪拜作为区域及全球伊斯兰经济和清真产业中心的地位相契合。作者强调，正确理解宗教、科学传播宗教教育是防止极端主义的关键，大学的设立有助于成为中庸与正统学术的灯塔。文章总结，作为中庸之邦，阿联酋通过此举进一步推动社会的敬虔与和谐，延续伊斯兰文明的光辉，同时延续学院在法律与宗教教育领域的创新传统，巩固迪拜在中庸与包容方面的领先地位。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 360,
-            "totalCharCount": 388,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 2585
-          },
-          "keyViewpoint": "将伊玛目马利克学院升格为大学是巩固迪拜及阿联酋作为中庸与包容之地的重要举措，有助于通过科学宗教教育抵御极端主义，推动社会和谐发展。",
-          "arguments": [
-            "大学作为美德与科学的摇篮，是抵御极端主义和无知的首要防线",
-            "新大学专注于伊斯兰科学、法律及伊斯兰经济学，培养专业人才服务社会",
-            "大学营造科研环境，推动创新与立法发展，契合迪拜伊斯兰经济中心地位"
-          ],
-          "media": "Al Bayan",
-          "author": "رأي البيان",
-          "publishedAt": "2026-12-27T21:19:00.000Z",
-          "originalLanguage": "ar",
-          "originalLanguageLabel": "阿拉伯语",
-          "articleTypeLabel": "署名评论",
-          "topics": [
-            "uae_policy",
-            "international"
-          ],
-          "priorityTopic": "uae_policy",
-          "url": "https://www.albayan.ae/opinions/articles/1574654"
-        },
-        {
-          "id": "albayan:https://www.albayan.ae/opinions/articles/1574858",
-          "translatedTitle": "韩国国防工业的战略挑战与转型",
-          "originalTitle": "الصناعة الحربية لكوريا الجنوبية",
-          "summary": "文章指出，韩国国防工业发展迅速，拥有多家国际知名武器制造企业，成功研发了多种先进武器系统，显示出较强的竞争力。然而，作者认为韩国面临战略性问题，即国防工业是否优先发展能够有效防御朝鲜和中国威胁的军事能力，还是更注重武器出口以追求经济利益。文章分析，全球战争形态正从传统重武器转向低成本高效的电子战和无人智能武器，朝鲜正积极发展导弹、无人机和高超音速武器，构成重大战略威胁。韩国传统军事理念与朝鲜新型武器威胁之间存在矛盾，促使首尔加快投资基于人工智能的先进指挥控制系统，提升战场信息处理和指挥协调能力。文章还指出，韩国经济高度依赖半导体出口，相关产业链脆弱，若遭受无人机等新型武器攻击，将对经济和民生产生严重影响。综上，文章建议韩国国防工业需调整战略重点，强化新型智能武器和防御体系建设，以应对未来复杂安全环境。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 329,
-            "totalCharCount": 355,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 3996
-          },
-          "keyViewpoint": "韩国国防工业需优先发展具备防御朝鲜和中国威胁能力的军事技术，而非单纯追求武器出口经济利益。",
-          "arguments": [
-            "韩国拥有多家国际知名武器制造企业和先进武器系统，显示出强大竞争力。",
-            "全球战争形态转向低成本高效的电子战和无人智能武器，朝鲜积极发展此类武器构成战略威胁。",
-            "韩国经济高度依赖半导体出口，相关产业链脆弱，易受新型武器攻击影响。"
-          ],
-          "media": "Al Bayan",
-          "author": "عبد الله المدني",
-          "publishedAt": "2026-12-28T20:00:00.000Z",
-          "originalLanguage": "ar",
-          "originalLanguageLabel": "阿拉伯语",
-          "articleTypeLabel": "署名评论",
-          "topics": [
-            "china",
-            "international"
-          ],
-          "priorityTopic": "china",
-          "url": "https://www.albayan.ae/opinions/articles/1574858"
-        },
-        {
-          "id": "gulfnews:https://gulfnews.com/business/analysis/hormuz-proved-that-a-port-is-only-as-strong-as-its-network-1.500798067",
-          "translatedTitle": "霍尔木兹海峡事件启示港口网络建设",
-          "originalTitle": "Hormuz proved that a port is only as strong as its network",
-          "summary": "文章指出，霍尔木兹海峡的中断对区域供应链造成严重冲击，促使业界重新思考港口的发展和运营模式。作者认为，港口的竞争力不仅取决于地理位置，更依赖于其背后的网络连接和综合服务能力。以杰贝阿里港为例，自1985年设立自由区以来，港口不仅是贸易门户，更成为贸易生成中心，形成了完整的产业链和供应链。面对航运路线受限，杰贝阿里通过与政府和行业合作，开辟了连接富查伊拉和霍尔法坎的保税通道，建立了通往阿曼和沙特的陆路桥梁，增加卡车和铁路运输能力，保障了货物流通和经济活动的持续。文章分析指出，单一港口无法独立支撑贸易，必须依靠海关流程、陆路和铁路等多元化网络。霍尔木兹事件及其他航运瓶颈暴露了依赖单一通道的风险，未来供应链需构建多元且具竞争力的替代路线。作者建议，港口应在确保自身市场商业可行性的同时，提升整体网络韧性，推动海陆空一体化发展，以应对未来不确定性。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 342,
-            "totalCharCount": 374,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 3732
-          },
-          "keyViewpoint": "港口的竞争力不仅取决于地理位置，更依赖于其背后的综合网络和多元连接能力",
-          "arguments": [
-            "杰贝阿里自由区的设立使港口成为贸易生成中心，形成完整产业链",
-            "通过开辟保税通道和陆路桥梁，保障货物流通和经济活动持续",
-            "霍尔木兹事件暴露单一航运通道风险，需构建多元且具竞争力的替代路线"
-          ],
-          "media": "Gulf News",
-          "author": "Ahmad Yousef Al Hassan",
-          "publishedAt": "2026-12-28T08:51:42.000Z",
-          "originalLanguage": "en",
-          "originalLanguageLabel": "英语",
-          "articleTypeLabel": "分析文章",
-          "topics": [
-            "international"
-          ],
-          "priorityTopic": "international",
-          "url": "https://gulfnews.com/business/analysis/hormuz-proved-that-a-port-is-only-as-strong-as-its-network-1.500798067"
-        },
-        {
           "id": "thenational:https://www.thenationalnews.com/opinion/editorial/2026/12/28/lebanon-hezbollah-israel-beirut/",
           "translatedTitle": "黎巴嫩主权面临内外双重挑战",
           "originalTitle": "Lebanon must not be held hostage by Hezbollah or Israel",
@@ -2288,46 +2161,6 @@
           ],
           "priorityTopic": "international",
           "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/28/lebanon-hezbollah-israel-beirut/"
-        },
-        {
-          "id": "gulfnews:https://gulfnews.com/opinion/op-eds/how-ai-and-human-ingenuity-can-shape-the-uaes-next-growth-story-1.500792948",
-          "translatedTitle": "人工智能与人类智慧助力阿联酋未来发展",
-          "originalTitle": "How AI and human ingenuity can shape the UAE’s next growth story",
-          "summary": "文章指出，人工智能（AI）已成为阿联酋经济和社会发展的核心议题，尤其在迪拜表现突出。作者认为，阿联酋早在2019年就设立了穆罕默德·本·扎耶德人工智能大学，领先于全球多数国家，显示出其对AI未来的重视。文章分析，AI技术虽能辅助决策，但领导者仍需具备基础知识、领导力和AI素养三大能力，以有效引导人机协作团队。作者强调，单纯自动化部分流程可能导致新的瓶颈，必须从整体流程重设计角度推动AI应用，才能实现真正的生产力提升。此外，文章指出不同领域和文化背景下AI应用效果不同，信任成为AI时代最宝贵的资产，领导者应平衡技术采用速度与治理责任。作者认为，阿联酋具备完善的制度和投资环境，正处于全球少数拥有完整AI产业链的国家之一，面临如何选择重点领域并将资源转化为实际生产力的战略抉择。文章结论是，阿联酋有能力通过合理布局和人机协同，推动AI驱动的可持续创新和经济增长。",
-          "summaryProvider": "OpenAI API",
-          "summaryModel": "gpt-4.1-mini",
-          "qualityChecks": {
-            "passed": true,
-            "charCount": 329,
-            "totalCharCount": 382,
-            "range": "320-380 个汉字",
-            "attributionOk": true,
-            "encodingOk": true,
-            "translationOk": true,
-            "factsConsistent": true,
-            "viewpointAttributionOk": true,
-            "contentCoverageOk": true,
-            "argumentsOk": true,
-            "sourceBodyLength": 6808
-          },
-          "keyViewpoint": "阿联酋应通过提升领导力和整体流程重设计，结合人类智慧与AI技术，实现生产力提升和长期竞争优势。",
-          "arguments": [
-            "阿联酋早期设立专门AI大学，体现前瞻性布局",
-            "领导者需具备基础知识、领导力和AI素养三大能力，确保人机协作有效",
-            "单点自动化易产生瓶颈，需整体流程重设计以实现价值最大化"
-          ],
-          "media": "Gulf News",
-          "author": "Sergei Guriev",
-          "publishedAt": "2026-12-23T01:15:00.000Z",
-          "originalLanguage": "en",
-          "originalLanguageLabel": "英语",
-          "articleTypeLabel": "署名评论",
-          "topics": [
-            "china",
-            "international"
-          ],
-          "priorityTopic": "china",
-          "url": "https://gulfnews.com/opinion/op-eds/how-ai-and-human-ingenuity-can-shape-the-uaes-next-growth-story-1.500792948"
         },
         {
           "id": "thenational:https://www.thenationalnews.com/opinion/comment/2026/12/25/nvidia-ceo-jensen-huang-scandal/",
